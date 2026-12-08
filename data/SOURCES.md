@@ -53,7 +53,7 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 - **下载**：Harvard Dataverse https://dataverse.harvard.edu/dataverse/chgis_v6（中国大陆用户的官方分发方是复旦大学历史地理研究中心）
 - **EULA**：https://doi.org/10.7910/DVN/FDLFJ3
   - 仅限非商业的学术研究和教育用途；
-  - 必须注明出处：`"CHGIS, Version: 6." (c) Fairbank Center for Chinese Studies of Harvard University and the Center for Historical Geographical Studies at Fudan University, 2016.`，并说明对数据做了哪些修改；
+  - 必须注明出处，**使用 EULA 第 4 条规定的「Mandatory Citation」原文**：`"CHGIS Version 6." (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016.`，并说明对数据做了哪些修改。（注意：官网和 README 上的引用写法略有不同；EULA 是协议本身，以 EULA 为准。）
   - 禁止在网上再分发（见上文）；
   - 第 7 条：**下载或使用即视为接受 EULA** → 所以按项目规则，数据文件由你本人下载。
 - **不需要注册账号**，Dataverse 可以直接下载。
