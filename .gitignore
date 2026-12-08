@@ -1,0 +1,25 @@
+# 依赖与构建
+node_modules/
+dist/
+.vite/
+
+# 原始数据：只保留说明和下载脚本
+data/raw/**
+!data/raw/**/
+!data/raw/.gitkeep
+!data/raw/**/README.md
+
+# 生成的大文件
+public/tiles/*.pmtiles
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# 系统与编辑器
+.DS_Store
+.env
+.env.*
+.idea/
+.vscode/
