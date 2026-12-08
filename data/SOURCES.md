@@ -1,0 +1,157 @@
+# 数据来源调研（Phase 0）
+
+调研日期：2026-12-08。所有许可条款都在当天从官方页面或 API 读取，不是凭记忆写的。
+样本放在 `data/raw/`（不进 git），每个子目录有 README 说明下载方式。
+
+---
+
+## 总结论
+
+| 来源 | 用途 | 结论 |
+|---|---|---|
+| **CHGIS V6** | 历史政区、治所、河流（核心） | ✅ 最合适，**需要你本人下载**（下载即视为接受 EULA）。⚠️ **禁止在网上再分发**，影响部署方式，见下文 |
+| historical-basemaps | 朝代疆域 | ❌ **不推荐用于中国**：实测精度不够，有明显错误 |
+| AWS Terrain Tiles (Terrarium) | 3D 地形 | ✅ 直接可用，免注册；需附较长的署名 |
+| Mapterhorn | 3D 地形（备选） | 🟡 更新更精细的开源地形，许可还没核实清楚，作为备选 |
+| OpenFreeMap | 现代底图（县/村/路/河） | ✅ 直接可用，免 key；有中文字段 `name:zh` / `name:zh-Hans` |
+| Wikidata | 古地名坐标补充 | 🟡 CC0 可用，但古地名覆盖很稀疏，只能补充 |
+| CBDB | 古地名坐标与隶属关系 | 🟡 CC BY-NC-SA 4.0，有坐标字段和 CHGIS ID；文件约 140 MB，**下载前问你** |
+| 宋代数字地名录 (Digital Gazetteer of the Song Dynasty) | 宋代政区 | 🟡 CC BY-ND，**不允许改编**，只能参考或原样引用 |
+| OpenHistoricalMap | 疆域、历史要素 | 🟡 CC0，但没找到宋金等中国疆域数据，暂不依赖 |
+| 谭其骧《中国历史地图集》 | 人工比对 | 🔒 有版权，只做人工参考 |
+
+### 最重要的两个发现
+
+**1. CHGIS 不允许把数据放到网上再分发。**
+EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联网以可下载方式再分发 CHGIS 数据，也不得把整个图层放进面向公众的作品。第 3 条：仅限非商业的学术研究和教育用途。
+
+对项目的影响：
+- **自己本地使用完全没问题。**
+- 如果把网站公开部署，并把 CHGIS 图层做成瓦片放上去，就等于在网上再分发，**不允许**。
+- 可选方案：
+  - (a) 网站只在本地运行，或部署后加访问控制，只有你自己能看；
+  - (b) 公开版只放我们**手工整理**的数据（引用 CHGIS 作为依据，属于「使用部分数据并注明出处」），不放整个 CHGIS 图层；
+  - (c) 给 CHGIS 发邮件申请许可（chgis@fas.harvard.edu）。
+- 我的建议：先按 (a) 做，以后想公开再考虑 (b) 或 (c)。这需要你确认。
+
+**2. historical-basemaps 的中国疆域不能用。**
+实测（见 `data/raw/historical-basemaps/`）：
+- 1200 年的文件里仍然是「Liao（辽）」，而辽在 1125 年已经灭亡，那时应该是金；
+- 1200 年的「Song Empire」北界到了北纬 39.9°，相当于覆盖整个华北。南宋实际以淮河—秦岭为界，大约在北纬 32–34°；
+- 1100 年西南写的是「Nan Chao（南诏）」，而当时应该是大理；
+- 公元 200 年只有一个「Han」，没有三国割据；
+- 时间切片很稀疏（100 年一档），没有 1142、262 这种关键年份；
+- 许可是 GPL-3.0。
+
+**替代方案（建议）：用 CHGIS 推算政权疆域。** CHGIS 有按年份变化的府州级多边形（`v6_time_pref_pgn`）。把某一年属于同一政权的府州合并，就得到这个政权的疆域，精度远高于 historical-basemaps。前提是 CHGIS 覆盖了辽、金、西夏等政权的府州，这一点需要等你下载后核实。没有覆盖到的部分，就手工画重点边界（如宋金以淮河—秦岭为界），并标成「约略」。
+
+---
+
+## 1. CHGIS V6 — 中国历史地理信息系统
+
+- **官网**：https://chgis.fas.harvard.edu/data/chgis/v6/
+- **下载**：Harvard Dataverse https://dataverse.harvard.edu/dataverse/chgis_v6（中国大陆用户的官方分发方是复旦大学历史地理研究中心）
+- **EULA**：https://doi.org/10.7910/DVN/FDLFJ3
+  - 仅限非商业的学术研究和教育用途；
+  - 必须注明出处：`"CHGIS, Version: 6." (c) Fairbank Center for Chinese Studies of Harvard University and the Center for Historical Geographical Studies at Fudan University, 2016.`，并说明对数据做了哪些修改；
+  - 禁止在网上再分发（见上文）；
+  - 第 7 条：**下载或使用即视为接受 EULA** → 所以按项目规则，数据文件由你本人下载。
+- **不需要注册账号**，Dataverse 可以直接下载。
+- **关键数据集**（都有 UTF-8 + WGS84 版本）：
+
+| 数据集 | DOI | 内容 | 大小 |
+|---|---|---|---|
+| V6 Time Series Prefecture Points | 10.7910/DVN/WW1PD6 | 历代府州级治所点（带起止年份） | ~0.3 MB |
+| V6 Time Series County Points | 10.7910/DVN/Q9VOF5 | 历代县级治所点 | ~0.5 MB |
+| **V6 Time Series Prefecture Polygons** | 10.7910/DVN/I0Q7SM | **历代府州级辖区多边形**（推算疆域的关键） | ~31 MB |
+| 1820 Layers UTF8 | 10.7910/DVN/ST5KKM | 1820 年省/府/县、河流、湖泊 | ~13 MB |
+| 1911 Layers UTF8 | 10.7910/DVN/HHVVHX | 1911 年各级政区 | 未查 |
+| Ming Courier Routes and Stations | 10.7910/DVN/SB8ZTM | 明代驿路、驿站（Phase 6 用） | ~0.15 MB |
+| README / Data Dictionary | 6CHSR7 / SNCEAU | 说明文档（CC0，**已下载**） | — |
+
+- **数据模型**（来自已下载的 data dictionary，见 `data/raw/chgis-docs/`）：
+  - 每条记录：`name_utf`（简体）、`name_utf_alt`（繁体）、`name_rom`（拼音）、`type_utf`（政区类型，如 州/郡/国/县/府/路）、`beg_year` / `end_year`、`beg_chg_type` / `end_chg_type`（为什么开始或结束，如改名、废除）、`pres_loc`（今地）、`x_coord` / `y_coord`、`x_y_type`（坐标是真实治所还是质心）、`geo_src`（定位依据，如 `FROM_TAN` = 与谭图比对过）、`beg_rule` / `end_rule`（年份精确到朝代、年号还是具体年份）；
+  - `partof_table`：上下级隶属关系，带年份；
+  - `pt_id` 是治所点，`bou_id` 是辖区多边形 —— **CHGIS 本身就把「治所」和「辖区」分开存**，和我们 PLAN.md §2.5 的设计一致，可以直接映射；
+  - 政区类型里有「州 Han–南北朝 = region（刺史部）」「郡」「王国」「侯国」「县」，所以东汉末的徐州、下邳国、彭城国、沛国、沛县**应该都有记录**（需要下载后核实）。
+- **其他**：`data/raw/chgis-docs/periods/MajorChinaPeriods_Lex_2015-12-21.csv` 是一张朝代表，含起止年份、首都和坐标，可以直接作为我们时间轴预设的参考（CC0）。
+- **待核实（等你下载后）**：时间序列多边形覆盖哪些年代；是否包含辽、金、西夏等非宋政权的府州；Phase 1 用的东汉末徐州相关记录。
+
+## 2. historical-basemaps（朝代疆域）
+
+- **仓库**：https://github.com/aourednik/historical-basemaps（2026-12 仍在更新）
+- **许可**：GPL-3.0（GitHub API 确认）
+- **格式**：GeoJSON，每个时间切片一个文件，字段 `NAME, ABBREVN, SUBJECTO, BORDERPRECISION, PARTOF`
+- **时间切片**：公元前 123000 年到 2012 年，中国相关时期约 100 年一档（200, 300 … 1100, 1200, 1279, 1300 …）
+- **样本**：已下载 200、1100、1200 三年
+- **结论**：❌ 不用于中国疆域，原因见上文。
+
+## 3. 3D 地形
+
+### AWS Terrain Tiles（推荐，Phase 1 用）
+- **介绍**：https://registry.opendata.aws/terrain-tiles/
+- **瓦片地址**：`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png`（实测可用，免注册，256×256 PNG）
+- **MapLibre**：`raster-dem` source，`encoding: "terrarium"`
+- **许可 / 署名**：https://github.com/tilezen/joerd/blob/master/docs/attribution.md —— 需要列出底层各数据源（中国区域主要来自 SRTM、GMTED2010、ETOPO1）。界面上放一个简短署名 + 链接到完整署名
+- **样本**：`data/raw/terrain/terrarium_7_104_52.png`
+
+### Mapterhorn（备选）
+- **介绍**：https://protomaps.com/blog/mapterhorn-terrain/ ，数据在 https://source.coop/mapterhorn
+- 新的开源地形项目，基于 Copernicus DEM 等，PMTiles 格式，精度可能比 AWS 更好
+- **许可没核实清楚** → 如果 Phase 1 发现 AWS 精度不够，再来核实
+
+## 4. 现代底图：OpenFreeMap
+
+- **网站**：https://openfreemap.org/
+- **样式 URL**：`https://tiles.openfreemap.org/styles/liberty`（实测可用）
+- **免注册、免 API key、无请求限制**；服务按现状提供，可能变更
+- **许可**：代码 MIT；数据来自 OpenStreetMap（ODbL），必须署名：OpenFreeMap、© OpenMapTiles、© OpenStreetMap contributors
+- **矢量瓦片 schema**：OpenMapTiles，maxzoom 14；`place` 和 `boundary` 图层都有 `name:zh`、`name:zh-Hans`、`name:zh-Hant`，能做中文标注；`boundary` 有 `admin_level`（县级界在 OSM 中国一般是 level 6，Phase 1 实测确认）
+- 默认 liberty 样式用的是 `name:latin` / `name:nonlatin`，要改成中文，并按 PLAN.md 换成淡雅配色
+- **现代行政区划**：直接用这套瓦片的 `boundary` 图层，不再单独下载 GADM（GADM 是非商业许可，没必要多引入一个）
+
+## 5. Wikidata
+
+- **SPARQL**：https://query.wikidata.org/ ，许可 CC0
+- **实测**：查「下邳、小沛、彭城、沛县」：
+  - 现代「沛县」(Q1361247) 有坐标；
+  - 「下邳」有一条标为「三國演義地名」的记录 (Q123584725)，有坐标；
+  - 「彭城」「小沛」多数条目没有坐标，或者只是消歧义页
+- **结论**：覆盖稀疏，只能作为补充和交叉核对，不能作为主数据源
+
+## 6. CBDB 中国历代人物传记资料库
+
+- **网站**：https://cbdb.hsites.harvard.edu/
+- **许可**：CC BY-NC-SA 4.0（https://cbdb.hsites.harvard.edu/cbdb-data-licensing-terms）—— 非商业；衍生作品必须用同样许可；需注明 CBDB 和版本号
+- **下载**：Hugging Face `cbdb/cbdb-sqlite`，`latest.zip` 约 **140 MB**（SQLite）
+- **地点表 `ADDR_CODES`**：有 `c_name_chn`、`c_firstyear` / `c_lastyear`、`c_admin_type`、`x_coord` / `y_coord`、**`CHGIS_PT_ID`**（能和 CHGIS 对接）、`c_alt_names`（别名）
+- **另有**：Hugging Face `cbdb/chgis-map`（CHGIS 地图 mbtiles，标为 CC BY-NC-SA 4.0）—— 和 CHGIS EULA 的关系不清楚，暂不使用
+- **结论**：适合补别名和交叉核对坐标。没有下载样本，因为文件较大，**下载前需要你确认**
+
+## 7. 宋代数字地名录 (Digital Gazetteer of the Song Dynasty)
+
+- https://d-scholarship.pitt.edu/44108/ ，覆盖 906–1276 年的政区
+- **许可 CC BY-ND**：不允许改编 → 只能人工参考，或原样引用
+- Phase 2（南宋与金）可以用来人工核对
+
+## 8. OpenHistoricalMap
+
+- https://www.openhistoricalmap.org/ ，CC0（单个要素可能另有 `license` 标签）
+- 没找到宋金等中国疆域数据，暂不依赖。以后自己画的疆域，可以考虑贡献回去
+
+## 9. 谭其骧《中国历史地图集》
+
+- 有版权，只做人工比对参考，不复制、不抓取
+- 注：CHGIS 的 `geo_src = FROM_TAN` 表示该记录与谭图比对过，可以作为我们的精度依据之一
+
+---
+
+## 需要你做的事
+
+1. **决定部署方式**（因为 CHGIS 不允许网上再分发）：(a) 只在本地或私有部署（推荐）/ (b) 公开版不含 CHGIS 图层 / (c) 申请许可。
+2. **下载 CHGIS**（下载即接受 EULA，所以要你本人操作）。在 https://dataverse.harvard.edu/dataverse/chgis_v6 下载以下文件（都选 `utf` + `wgs84` 版本），放到 `data/raw/chgis/`：
+   - `v6_time_pref_pts_utf_wgs84.zip`（Time Series Prefecture Points）
+   - `v6_time_cnty_pts_utf_wgs84.zip`（Time Series County Points）
+   - `v6_time_pref_pgn_utf_wgs84.zip`（Time Series Prefecture Polygons，31 MB）
+   - 1820 Layers UTF8 中的 `v6_1820_coded_rvr_lin_utf.zip`（河流，Phase 1 可选）
+3. **CBDB**（可选）：是否同意下载约 140 MB 的 SQLite 文件。
