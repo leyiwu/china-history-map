@@ -1,0 +1,77 @@
+// 把 data/curated/ 里的手工数据校验后，生成前端用的 public/data/entities.json。
+// 规则（见 CLAUDE.md）：每条历史数据必须有来源；精度必须标注；年份是整数，不能是 0。
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const CUR = join(ROOT, "data/curated");
+const OUT = join(ROOT, "public/data");
+
+const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "road", "canal", "wall", "battle"]);
+const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
+
+const errors = [];
+const fail = (where, msg) => errors.push(`${where}: ${msg}`);
+
+const sources = JSON.parse(readFileSync(join(CUR, "sources.json"), "utf8"));
+const sourceIds = new Set(sources.map((s) => s.id));
+
+// 已摘取的 CHGIS 几何（只含指定记录，见 scripts/extract_chgis.py）
+const extracts = {};
+const extractDir = join(CUR, "extracts");
+for (const f of readdirSync(extractDir).filter((f) => f.endsWith(".geojson"))) {
+  const fc = JSON.parse(readFileSync(join(extractDir, f), "utf8"));
+  const name = f.replace(/\.geojson$/, "");
+  for (const feat of fc.features) extracts[`${name}#${feat.id}`] = feat;
+}
+
+const entities = [];
+for (const f of readdirSync(join(CUR, "entities")).filter((f) => f.endsWith(".json"))) {
+  entities.push(...JSON.parse(readFileSync(join(CUR, "entities", f), "utf8")));
+}
+const ids = new Set();
+for (const e of entities) {
+  const w = e.id ?? "(无 id)";
+  if (!e.id) fail(w, "缺少 id");
+  if (ids.has(e.id)) fail(w, "id 重复");
+  ids.add(e.id);
+  if (!KINDS.has(e.kind)) fail(w, `kind 不合法：${e.kind}`);
+  if (!e.names?.length) fail(w, "没有名称");
+  if (!e.sources?.length) fail(w, "没有来源");
+  for (const s of e.sources ?? []) if (!sourceIds.has(s)) fail(w, `未知来源 ${s}`);
+  const checkYears = (o, label) => {
+    for (const k of ["begin", "end"]) {
+      if (!Number.isInteger(o[k])) fail(w, `${label}.${k} 不是整数`);
+      if (o[k] === 0) fail(w, `${label}.${k} 为 0（公元 0 年不存在）`);
+    }
+    if (o.begin > o.end) fail(w, `${label} 开始年份晚于结束年份`);
+  };
+  e.names.forEach((n, i) => checkYears(n, `names[${i}]`));
+  for (const [i, s] of (e.states ?? []).entries()) {
+    checkYears(s, `states[${i}]`);
+    if (!PRECISIONS.has(s.precision)) fail(w, `states[${i}].precision 不合法`);
+    if (!s.sourceIds?.length) fail(w, `states[${i}] 没有来源`);
+    for (const id of s.sourceIds ?? []) if (!sourceIds.has(id)) fail(w, `states[${i}] 未知来源 ${id}`);
+    if (s.geometry?.ref) {
+      const feat = extracts[s.geometry.ref];
+      if (!feat) fail(w, `找不到几何引用 ${s.geometry.ref}`);
+      else {
+        s.geometryChanges = feat.properties.changes;
+        s.geometry = feat.geometry;
+      }
+    }
+  }
+  for (const r of e.relations ?? []) checkYears(r, `relation→${r.target}`);
+}
+for (const e of entities)
+  for (const r of e.relations ?? []) if (!ids.has(r.target)) fail(e.id, `关系指向不存在的 ${r.target}`);
+
+if (errors.length) {
+  console.error("数据校验失败：\n  " + errors.join("\n  "));
+  process.exit(1);
+}
+
+mkdirSync(OUT, { recursive: true });
+writeFileSync(join(OUT, "entities.json"), JSON.stringify({ entities, sources }));
+console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源 → public/data/entities.json`);

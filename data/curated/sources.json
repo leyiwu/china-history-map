@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hhs-jgz2",
+    "title": "《后汉书·郡国志二》（豫州·沛国）",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7110",
+    "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百一十。维基文库本。"
+  },
+  {
+    "id": "hhs-jgz3",
+    "title": "《后汉书·郡国志三》（徐州）",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7111",
+    "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百一十一。维基文库本。"
+  },
+  {
+    "id": "sjz-25",
+    "title": "《水经注》卷二十五（泗水、沂水）",
+    "url": "https://zh.wikisource.org/zh/%E6%B0%B4%E7%B6%93%E6%B3%A8/25",
+    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。成书比东汉末晚约三百年。"
+  },
+  {
+    "id": "sgz-32",
+    "title": "《三国志·蜀书·先主传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B732",
+    "citation": "陈寿《三国志》卷三十二。维基文库本。"
+  },
+  {
+    "id": "chgis-cnty",
+    "title": "CHGIS V6 Time Series County Points",
+    "url": "https://doi.org/10.7910/DVN/Q9VOF5",
+    "citation": "\"CHGIS Version 6.\" (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016."
+  },
+  {
+    "id": "chgis-pref-pts",
+    "title": "CHGIS V6 Time Series Prefecture Points",
+    "url": "https://doi.org/10.7910/DVN/WW1PD6",
+    "citation": "\"CHGIS Version 6.\" (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016."
+  },
+  {
+    "id": "chgis-pref-pgn",
+    "title": "CHGIS V6 Time Series Prefecture Polygons",
+    "url": "https://doi.org/10.7910/DVN/I0Q7SM",
+    "citation": "\"CHGIS Version 6.\" (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016. 本站修改：几何简化（约 200 米），多个郡国合并为州。"
+  }
+]

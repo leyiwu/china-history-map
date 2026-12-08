@@ -1,0 +1,134 @@
+import MiniSearch from "minisearch";
+import * as OpenCC from "opencc-js/t2cn";
+import type { Feature, FeatureCollection, Geometry } from "geojson";
+import type { Dataset, Entity, GeoState, NameRecord } from "./types";
+import { KIND_LABEL, PRECISION_LABEL } from "./config";
+
+export async function loadDataset(): Promise<Dataset> {
+  const res = await fetch(`${import.meta.env.BASE_URL}data/entities.json`);
+  if (!res.ok) throw new Error(`加载数据失败：${res.status}`);
+  return res.json();
+}
+
+const within = (o: { begin: number; end: number }, year: number) => o.begin <= year && year <= o.end;
+
+export const stateAt = (e: Entity, year: number): GeoState | undefined => e.states.find((s) => within(s, year));
+
+export const nameAt = (e: Entity, year: number): NameRecord =>
+  e.names.find((n) => !n.alias && within(n, year)) ?? e.names.find((n) => within(n, year)) ?? e.names[0];
+
+export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
+export const formatRange = (b: number, e: number) => `${formatYear(b)}–${formatYear(e)}`;
+
+/** 地图标签：主名称，加上要括注的别名，如「沛（小沛）」 */
+const mapLabel = (e: Entity, year: number) => {
+  const extra = e.names.find((x) => x.showOnMap && within(x, year));
+  const n = nameAt(e, year);
+  return extra ? `${n.name}（${extra.name}）` : n.name;
+};
+
+/** 当前断面上的历史要素，供地图渲染。 */
+export function snapshotFeatures(entities: Entity[], year: number): FeatureCollection<Geometry> {
+  const features: Feature<Geometry>[] = [];
+  for (const e of entities) {
+    const s = stateAt(e, year);
+    if (!s) continue;
+    const isAreaPoint = e.kind === "admin" && s.geometry.type === "Point";
+    features.push({
+      type: "Feature",
+      id: e.id,
+      properties: {
+        id: e.id,
+        kind: e.kind,
+        name: mapLabel(e, year),
+        precision: s.precision,
+        inferred: !!s.inferred,
+        areaPoint: isAreaPoint,
+        // 州一级画得更醒目
+        rank: e.id.endsWith("cishibu") ? 1 : 2,
+      },
+      geometry: s.geometry,
+    });
+  }
+  return { type: "FeatureCollection", features };
+}
+
+export type SearchHit = { entityId: string; label: string; sub: string };
+
+type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: string; label: string; via?: string };
+
+const t2cn = OpenCC.Converter({ from: "hk", to: "cn" });
+
+/** 搜索：名称、繁体、拼音、别名；另外让「某地治所」也能被搜到（比如搜「徐州」出现郯）。 */
+export function buildSearch(entities: Entity[], year: number) {
+  const docs: Doc[] = [];
+  const byId = new Map(entities.map((e) => [e.id, e]));
+  for (const e of entities) {
+    e.names.forEach((n, i) =>
+      docs.push({
+        id: `${e.id}:${i}`,
+        entityId: e.id,
+        name: n.name,
+        trad: n.trad ?? "",
+        pinyin: (n.pinyin ?? "").toLowerCase(),
+        label: n.name,
+      }),
+    );
+    for (const r of e.relations ?? []) {
+      if (r.type !== "seat_of") continue;
+      const target = byId.get(r.target);
+      if (!target) continue;
+      e.names.forEach((n, i) =>
+        docs.push({
+          id: `${e.id}:seat:${i}`,
+          entityId: target.id,
+          name: n.name,
+          trad: n.trad ?? "",
+          pinyin: (n.pinyin ?? "").toLowerCase(),
+          label: `${nameAt(target, year).name}（${nameAt(e, year).name}治所）`,
+          via: e.id,
+        }),
+      );
+    }
+  }
+  const ms = new MiniSearch<Doc>({
+    fields: ["name", "trad", "pinyin"],
+    storeFields: ["entityId", "label", "via"],
+    // 中文没有空格分词：把每个字和整个词都作为词元
+    tokenize: (s) => {
+      const t = s.trim();
+      return /[一-鿿]/.test(t) ? [t, ...Array.from(t)] : t.split(/\s+/);
+    },
+    searchOptions: { prefix: true, fuzzy: 0.2, combineWith: "OR" },
+  });
+  ms.addAll(docs);
+
+  return (query: string): SearchHit[] => {
+    const q = t2cn(query.trim());
+    if (!q) return [];
+    const isCjk = /[一-鿿]/.test(q);
+    const raw = ms.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined);
+    const seen = new Set<string>();
+    const hits: SearchHit[] = [];
+    for (const r of raw) {
+      const doc = docs.find((d) => d.id === r.id)!;
+      // 中文：要求整个查询串出现在名称里，避免「沛」把所有含一个字的都带出来又排序混乱
+      if (isCjk && !(doc.name.includes(q) || doc.trad.includes(query.trim()))) continue;
+      const key = `${doc.entityId}|${doc.via ?? ""}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const e = byId.get(doc.entityId)!;
+      const s = stateAt(e, year);
+      const n = nameAt(e, year);
+      const precision = s ? s.precision : "";
+      hits.push({
+        entityId: e.id,
+        label: doc.via ? doc.label : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
+        sub: [doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange(n.begin, n.end), precision && PRECISION_LABEL[precision].short]
+          .filter(Boolean)
+          .join(" · "),
+      });
+    }
+    return hits.slice(0, 12);
+  };
+}

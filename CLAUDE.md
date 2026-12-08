@@ -73,12 +73,16 @@ src/                   # 前端代码
 
 ## 常用命令
 
-> 前端项目在 Phase 1 建立后补充以下命令的实际内容。
-
 ```bash
-npm install          # 安装依赖
-npm run dev          # 本地开发服务器
-npm run build        # 生产构建
-npm run typecheck    # 类型检查
-python scripts/<name>.py   # 数据处理脚本
+npm install                     # 安装前端依赖（需要 Node.js，已用 Homebrew 安装）
+npm run dev                     # 先生成数据，再启动开发服务器 http://localhost:5173
+npm run build                   # 生成数据 → 类型检查 → 生产构建 → check:public
+npm run build:data              # 只校验并生成 public/data/entities.json
+npm run typecheck               # 类型检查
+python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt   # 数据脚本环境
+.venv/bin/python scripts/extract_chgis.py   # 从 CHGIS 摘取指定的少量记录（需要先下载 CHGIS）
 ```
+
+- 数据入口：`data/curated/entities/*.json`（手工记录）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（CHGIS 摘取结果，单条引用，属于 public 层）
+- `public/data/` 是生成的，不进 git
+- 开发模式下地图对象挂在 `window.__map`，只用于调试

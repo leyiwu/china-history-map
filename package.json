@@ -1,0 +1,31 @@
+{
+  "name": "yutu-china-history-map",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:data && vite",
+    "build": "npm run build:data && tsc -p tsconfig.json && vite build && npm run check:public",
+    "build:data": "node scripts/build-data.mjs",
+    "check:public": "node scripts/check-public.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@turf/distance": "^7.5.1",
+    "@turf/helpers": "^7.5.1",
+    "maplibre-gl": "^6.21.0",
+    "minisearch": "^7.2.0",
+    "opencc-js": "^1.4.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

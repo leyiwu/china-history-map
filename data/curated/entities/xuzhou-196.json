@@ -1,0 +1,748 @@
+[
+  {
+    "id": "xuzhou-cishibu",
+    "kind": "admin",
+    "names": [
+      {
+        "name": "徐州",
+        "trad": "徐州",
+        "pinyin": "Xuzhou",
+        "begin": 25,
+        "end": 220,
+        "level": "州（刺史部）"
+      },
+      {
+        "name": "徐州刺史部",
+        "trad": "徐州刺史部",
+        "pinyin": "Xuzhou Cishibu",
+        "alias": true,
+        "begin": 25,
+        "end": 220,
+        "level": "州（刺史部）"
+      }
+    ],
+    "states": [
+      {
+        "begin": 126,
+        "end": 197,
+        "geometry": {
+          "ref": "chgis-xuzhou-196#xuzhou-cishibu"
+        },
+        "precision": "area",
+        "sourceIds": [
+          "hhs-jgz3",
+          "chgis-pref-pgn"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "苏北、鲁南一带",
+      "province": "江苏、山东",
+      "note": "大致相当于今江苏长江以北东部与山东东南部"
+    },
+    "relations": [
+      {
+        "type": "seat_of",
+        "target": "tan",
+        "begin": 25,
+        "end": 220,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "据《郡国志》，徐州刺史部辖东海郡、琅邪国、彭城国、广陵郡、下邳国五个郡国，刺史治郯。地图上的范围由其中四个郡国的 CHGIS 多边形合并而成；琅邪国缺少多边形，所以北部不完整。初平三年（192）从琅邪、东海分出城阳、利城、昌虑三郡，196 年的实际郡国划分与《郡国志》有出入。东汉末陶谦、刘备、吕布实际驻在哪座城，是否仍在郯，待考。",
+    "novelNotes": [
+      {
+        "book": "通用",
+        "note": "「徐州」在东汉是州名（一大片辖区），不是一座城。今天的徐州市（古彭城）到隋代才以「徐州」为州名，见 CHGIS 徐州（583 年起，治今铜山）。读三国故事时，「到了徐州」通常指进入徐州辖区，或到了州的治所。"
+      }
+    ],
+    "sources": [
+      "hhs-jgz3",
+      "chgis-pref-pgn"
+    ]
+  },
+  {
+    "id": "donghai-jun",
+    "kind": "admin",
+    "names": [
+      {
+        "name": "东海郡",
+        "trad": "東海郡",
+        "pinyin": "Donghai Jun",
+        "begin": 81,
+        "end": 197,
+        "level": "郡"
+      }
+    ],
+    "states": [
+      {
+        "begin": 81,
+        "end": 197,
+        "geometry": {
+          "ref": "chgis-xuzhou-196#donghai-jun"
+        },
+        "precision": "approx",
+        "sourceIds": [
+          "chgis-pref-pgn"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "山东郯城、临沂南部至江苏连云港、邳州一带",
+      "province": "山东、江苏"
+    },
+    "relations": [
+      {
+        "type": "seat_of",
+        "target": "tan",
+        "begin": 81,
+        "end": 197,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      },
+      {
+        "type": "part_of",
+        "target": "xuzhou-cishibu",
+        "begin": 81,
+        "end": 197,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "《郡国志》：东海郡，十三城，首县郯（「本國，刺史治」）。CHGIS 这条多边形的有效期为 81–197 年。",
+    "sources": [
+      "hhs-jgz3",
+      "chgis-pref-pgn"
+    ]
+  },
+  {
+    "id": "xiapi-guo",
+    "kind": "admin",
+    "names": [
+      {
+        "name": "下邳国",
+        "trad": "下邳國",
+        "pinyin": "Xiapi Guo",
+        "begin": 72,
+        "end": 205,
+        "level": "王国"
+      }
+    ],
+    "states": [
+      {
+        "begin": 126,
+        "end": 205,
+        "geometry": {
+          "ref": "chgis-xuzhou-196#xiapi-guo"
+        },
+        "precision": "approx",
+        "sourceIds": [
+          "chgis-pref-pgn"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "江苏睢宁、宿迁、泗洪一带",
+      "province": "江苏"
+    },
+    "relations": [
+      {
+        "type": "seat_of",
+        "target": "xiapi",
+        "begin": 72,
+        "end": 205,
+        "sourceIds": [
+          "hhs-jgz3",
+          "chgis-pref-pts"
+        ]
+      },
+      {
+        "type": "part_of",
+        "target": "xuzhou-cishibu",
+        "begin": 72,
+        "end": 205,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "《郡国志》：「武帝置爲臨淮郡，永平十五年更爲下邳國」，十七城，首县下邳。CHGIS 把这一级的类型标为「侯国」，与一般认为的王国不同，待核实。206 年改为下邳郡（CHGIS）。",
+    "sources": [
+      "hhs-jgz3",
+      "chgis-pref-pgn",
+      "chgis-pref-pts"
+    ]
+  },
+  {
+    "id": "pengcheng-guo",
+    "kind": "admin",
+    "names": [
+      {
+        "name": "彭城国",
+        "trad": "彭城國",
+        "pinyin": "Pengcheng Guo",
+        "begin": 88,
+        "end": 219,
+        "level": "王国"
+      }
+    ],
+    "states": [
+      {
+        "begin": 88,
+        "end": 219,
+        "geometry": {
+          "ref": "chgis-xuzhou-196#pengcheng-guo"
+        },
+        "precision": "approx",
+        "sourceIds": [
+          "chgis-pref-pgn"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "江苏徐州市区及周边",
+      "province": "江苏"
+    },
+    "relations": [
+      {
+        "type": "seat_of",
+        "target": "pengcheng",
+        "begin": 88,
+        "end": 219,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      },
+      {
+        "type": "part_of",
+        "target": "xuzhou-cishibu",
+        "begin": 88,
+        "end": 219,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "《郡国志》：「髙祖置爲楚，章帝改」，八城，首县彭城。CHGIS 类型标为「侯国」，待核实。",
+    "sources": [
+      "hhs-jgz3",
+      "chgis-pref-pgn"
+    ]
+  },
+  {
+    "id": "langya-guo",
+    "kind": "admin",
+    "names": [
+      {
+        "name": "琅邪国",
+        "trad": "琅邪國",
+        "pinyin": "Langya Guo",
+        "begin": 80,
+        "end": 215,
+        "level": "王国"
+      }
+    ],
+    "states": [
+      {
+        "begin": 80,
+        "end": 215,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            118.3314,
+            35.0612
+          ]
+        },
+        "precision": "area",
+        "sourceIds": [
+          "chgis-pref-pts"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "山东临沂一带",
+      "province": "山东"
+    },
+    "relations": [
+      {
+        "type": "part_of",
+        "target": "xuzhou-cishibu",
+        "begin": 80,
+        "end": 215,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "CHGIS 没有这一时期琅邪国的辖区多边形，地图上只标出治所附近（CHGIS 府级点：今临沂市区）。《郡国志》列琅邪国首县为开阳。辖区范围待考。",
+    "sources": [
+      "hhs-jgz3",
+      "chgis-pref-pts"
+    ]
+  },
+  {
+    "id": "pei-guo",
+    "kind": "admin",
+    "names": [
+      {
+        "name": "沛国",
+        "trad": "沛國",
+        "pinyin": "Pei Guo",
+        "begin": 25,
+        "end": 220,
+        "level": "王国"
+      }
+    ],
+    "states": [
+      {
+        "begin": 25,
+        "end": 220,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            116.7904,
+            33.9937
+          ]
+        },
+        "precision": "area",
+        "sourceIds": [
+          "hhs-jgz2",
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "苏北、皖北交界一带（今安徽淮北、宿州至江苏沛县、丰县）",
+      "province": "安徽、江苏"
+    },
+    "notes": "属**豫州**，不属徐州。《郡国志》：「沛國，秦泗水郡，高帝改」，二十一城，首县相，其下有沛县（即小沛）、丰县（「高祖斬白蛇於此」）。CHGIS 缺少东汉时期的沛国记录，地图上只在治所相县处标出大致位置。辖区范围待考。",
+    "sources": [
+      "hhs-jgz2",
+      "chgis-cnty"
+    ]
+  },
+  {
+    "id": "tan",
+    "kind": "site",
+    "names": [
+      {
+        "name": "郯",
+        "trad": "郯",
+        "pinyin": "Tan",
+        "begin": -212,
+        "end": 555,
+        "level": "县"
+      },
+      {
+        "name": "郯县",
+        "trad": "郯縣",
+        "alias": true,
+        "begin": -212,
+        "end": 555,
+        "level": "县"
+      }
+    ],
+    "states": [
+      {
+        "begin": -212,
+        "end": 555,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            118.3346,
+            34.6211
+          ]
+        },
+        "precision": "exact",
+        "sourceIds": [
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "山东郯城县北",
+      "province": "山东",
+      "note": "CHGIS：「今山东郯城县北一百公尺」"
+    },
+    "relations": [
+      {
+        "type": "part_of",
+        "target": "donghai-jun",
+        "begin": 81,
+        "end": 197,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "东海郡首县，徐州刺史治所（《郡国志》：「本國，刺史治」）。CHGIS 把这条记录命名为「郯城县」（CHGIS SYS_ID 85649），汉代通称「郯」或「郯县」，这里按《郡国志》称「郯」。",
+    "sources": [
+      "hhs-jgz3",
+      "chgis-cnty"
+    ]
+  },
+  {
+    "id": "xiapi",
+    "kind": "site",
+    "names": [
+      {
+        "name": "下邳",
+        "trad": "下邳",
+        "pinyin": "Xiapi",
+        "begin": 23,
+        "end": 532,
+        "level": "县"
+      }
+    ],
+    "states": [
+      {
+        "begin": 23,
+        "end": 532,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            117.8869,
+            34.1183
+          ]
+        },
+        "precision": "exact",
+        "sourceIds": [
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "江苏睢宁县古邳镇",
+      "province": "江苏",
+      "note": "CHGIS：「江苏睢宁县北古邳镇东三里」"
+    },
+    "relations": [
+      {
+        "type": "part_of",
+        "target": "xiapi-guo",
+        "begin": 72,
+        "end": 205,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "下邳国首县。《水经注》：泗水「東南逕下邳縣故城西」，沂水在此注入泗水。建安元年（196），吕布乘刘备与袁术相持，袭取下邳（《先主传》）。Wikidata 中有一条「三国演义地名·下邳」坐标偏南约 24 公里，这里以 CHGIS 为准（CHGIS SYS_ID 42821）。",
+    "sources": [
+      "chgis-cnty",
+      "hhs-jgz3",
+      "sjz-25",
+      "sgz-32"
+    ]
+  },
+  {
+    "id": "pengcheng",
+    "kind": "site",
+    "names": [
+      {
+        "name": "彭城",
+        "trad": "彭城",
+        "pinyin": "Pengcheng",
+        "begin": -223,
+        "end": 1264,
+        "level": "县"
+      }
+    ],
+    "states": [
+      {
+        "begin": -223,
+        "end": 1264,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            117.1877,
+            34.2696
+          ]
+        },
+        "precision": "approx",
+        "sourceIds": [
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "江苏徐州市区",
+      "province": "江苏",
+      "note": "CHGIS 今地注「江苏铜山县」；定位依据为与现代地点比对（FROM_AC），所以标为大致位置"
+    },
+    "relations": [
+      {
+        "type": "part_of",
+        "target": "pengcheng-guo",
+        "begin": 88,
+        "end": 219,
+        "sourceIds": [
+          "hhs-jgz3"
+        ]
+      }
+    ],
+    "notes": "彭城国首县，「古大彭邑」（《郡国志》）。《水经注》：泗水「南逕彭城縣故城東」。隋代以后这里成为「徐州」的治所，所以今天叫徐州（CHGIS SYS_ID 42777）。",
+    "sources": [
+      "chgis-cnty",
+      "hhs-jgz3",
+      "sjz-25"
+    ]
+  },
+  {
+    "id": "xiaopei",
+    "kind": "site",
+    "names": [
+      {
+        "name": "沛",
+        "trad": "沛",
+        "pinyin": "Pei",
+        "begin": -223,
+        "end": 1264,
+        "level": "县"
+      },
+      {
+        "name": "小沛",
+        "trad": "小沛",
+        "pinyin": "Xiaopei",
+        "alias": true,
+        "begin": 25,
+        "end": 220,
+        "level": "县",
+        "showOnMap": true
+      },
+      {
+        "name": "沛县",
+        "trad": "沛縣",
+        "pinyin": "Peixian",
+        "alias": true,
+        "begin": -223,
+        "end": 1264,
+        "level": "县"
+      }
+    ],
+    "states": [
+      {
+        "begin": -223,
+        "end": 1264,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            116.9269,
+            34.738
+          ]
+        },
+        "precision": "approx",
+        "sourceIds": [
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "江苏沛县",
+      "province": "江苏",
+      "note": "CHGIS 定位依据为与现代地点比对（FROM_AC），所以标为大致位置"
+    },
+    "relations": [
+      {
+        "type": "part_of",
+        "target": "pei-guo",
+        "begin": 25,
+        "end": 220,
+        "sourceIds": [
+          "hhs-jgz2"
+        ]
+      }
+    ],
+    "notes": "沛国属县，属**豫州**而不是徐州。通说「小沛」即沛县，以区别于沛国。《先主传》：陶谦「表先主為豫州刺史，屯小沛」（约 194 年）；建安元年（196）吕布袭取下邳后，「先主還小沛」。《水经注》：泗水「又東過沛縣東」（CHGIS SYS_ID 42807）。",
+    "novelNotes": [
+      {
+        "book": "三国演义",
+        "note": "小说里「小沛」和「徐州」常常连着出现，但小沛在行政上属豫州沛国。刘备的「豫州刺史」头衔与驻地小沛对得上，与「徐州」是两回事。"
+      }
+    ],
+    "sources": [
+      "chgis-cnty",
+      "hhs-jgz2",
+      "sgz-32",
+      "sjz-25"
+    ]
+  },
+  {
+    "id": "xiang",
+    "kind": "site",
+    "names": [
+      {
+        "name": "相",
+        "trad": "相",
+        "pinyin": "Xiang",
+        "begin": 23,
+        "end": 549,
+        "level": "县"
+      },
+      {
+        "name": "相县",
+        "trad": "相縣",
+        "alias": true,
+        "begin": 23,
+        "end": 549,
+        "level": "县"
+      }
+    ],
+    "states": [
+      {
+        "begin": 23,
+        "end": 549,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            116.7904,
+            33.9937
+          ]
+        },
+        "precision": "exact",
+        "sourceIds": [
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "安徽淮北市",
+      "province": "安徽",
+      "note": "CHGIS：「安徽淮北市治北」"
+    },
+    "relations": [
+      {
+        "type": "part_of",
+        "target": "pei-guo",
+        "begin": 25,
+        "end": 220,
+        "sourceIds": [
+          "hhs-jgz2"
+        ]
+      }
+    ],
+    "notes": "沛国首县（《郡国志》沛国下第一个列出的县）。CHGIS SYS_ID 43224。",
+    "sources": [
+      "chgis-cnty",
+      "hhs-jgz2"
+    ]
+  },
+  {
+    "id": "sishui-han",
+    "kind": "river",
+    "names": [
+      {
+        "name": "泗水",
+        "trad": "泗水",
+        "pinyin": "Sishui",
+        "begin": 25,
+        "end": 220,
+        "level": "河流"
+      }
+    ],
+    "states": [
+      {
+        "begin": 25,
+        "end": 220,
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              116.9861,
+              35.5975
+            ],
+            [
+              116.9269,
+              34.738
+            ],
+            [
+              117.1877,
+              34.2696
+            ],
+            [
+              117.8869,
+              34.1183
+            ],
+            [
+              118.9336,
+              33.5313
+            ]
+          ]
+        },
+        "precision": "approx",
+        "inferred": true,
+        "sourceIds": [
+          "sjz-25",
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "今泗河（上游）；下游河道已被黄河夺占后改变",
+      "province": "山东、江苏"
+    },
+    "notes": "**推定示意**：按《水经注》记载经过的城邑，把它们的位置连成线，不是实测河道。经行顺序：鲁（「自城北南逕魯城」）→ 沛县东（「又東過沛縣東」）→ 彭城东北（「又東南過彭城縣東北」）→ 下邳西（「又東南過下邳縣西」）→ 入淮（「又東南入于淮」，入口在角城）。角城今地待考，终点暂用淮阴县治示意。《水经注》成书于北魏，比 196 年晚约三百年。1194 年以后黄河南泛夺泗入淮，下游河道面目全非；今天的微山湖、骆马湖都是明清以后才形成的。 有效期只标为东汉（25–220），因为这条示意线只用于东汉断面。",
+    "sources": [
+      "sjz-25",
+      "chgis-cnty"
+    ]
+  },
+  {
+    "id": "yishui-han",
+    "kind": "river",
+    "names": [
+      {
+        "name": "沂水",
+        "trad": "沂水",
+        "pinyin": "Yishui",
+        "begin": 25,
+        "end": 220,
+        "level": "河流"
+      }
+    ],
+    "states": [
+      {
+        "begin": 25,
+        "end": 220,
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              118.3014,
+              35.2916
+            ],
+            [
+              118.3895,
+              35.1538
+            ],
+            [
+              117.8869,
+              34.1183
+            ]
+          ]
+        },
+        "precision": "approx",
+        "inferred": true,
+        "sourceIds": [
+          "sjz-25",
+          "hhs-jgz3",
+          "chgis-cnty"
+        ]
+      }
+    ],
+    "modern": {
+      "name": "今沂河",
+      "province": "山东、江苏"
+    },
+    "notes": "**推定示意**：按《水经注》「南過琅邪臨沂縣東，又南過開陽縣東」，连接临沂县、开阳县故城，至下邳注入泗水（《郡国志》下邳条注引《西征记》：「沂水自城西西南注泗」）。开阳以南到下邳之间的流路没有逐城记载，是直线示意。 有效期只标为东汉（25–220），因为这条示意线只用于东汉断面。",
+    "sources": [
+      "sjz-25",
+      "hhs-jgz3",
+      "chgis-cnty"
+    ]
+  }
+]

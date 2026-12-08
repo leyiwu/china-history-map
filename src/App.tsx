@@ -1,0 +1,231 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { Map as MLMap } from "maplibre-gl";
+import distance from "@turf/distance";
+import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./MapView";
+import { DetailCard } from "./DetailCard";
+import { buildSearch, loadDataset, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { INITIAL_VIEW, PRECISION_LABEL, SNAPSHOT } from "./config";
+import type { Dataset, Entity, Source } from "./types";
+
+// ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
+function readUrl(): { sel: string | null; view: ViewState } {
+  const q = new URLSearchParams(location.search);
+  const c = q.get("c")?.split(",").map(Number);
+  const view =
+    c && c.length === 5 && c.every(Number.isFinite)
+      ? { center: [c[0], c[1]] as [number, number], zoom: c[2], pitch: c[3], bearing: c[4] }
+      : INITIAL_VIEW;
+  return { sel: q.get("sel"), view };
+}
+function writeUrl(sel: string | null, v: ViewState | null) {
+  const q = new URLSearchParams(location.search);
+  q.set("y", String(SNAPSHOT.year));
+  if (sel) q.set("sel", sel);
+  else q.delete("sel");
+  if (v) q.set("c", [v.center[0].toFixed(4), v.center[1].toFixed(4), v.zoom.toFixed(2), v.pitch.toFixed(0), v.bearing.toFixed(0)].join(","));
+  history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
+}
+
+const DEFAULT_VIS: LayerVisibility = { modernBase: true, modernWater: true, histSites: true, histAdmin: true, histRivers: true };
+
+export default function App() {
+  const initial = useRef(readUrl()).current;
+  const [data, setData] = useState<Dataset | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [selectedId, setSelectedId] = useState<string | null>(initial.sel);
+  const [visibility, setVisibility] = useState(DEFAULT_VIS);
+  const [exaggeration, setExaggeration] = useState(1.5);
+  const [measuring, setMeasuring] = useState(false);
+  const [measurePoints, setMeasurePoints] = useState<[number, number][]>([]);
+  const [measureLabels, setMeasureLabels] = useState<(string | undefined)[]>([]);
+  const [query, setQuery] = useState("");
+  const [hits, setHits] = useState<SearchHit[]>([]);
+  const [elevation, setElevation] = useState<number | null>(null);
+  const [map, setMap] = useState<MLMap | null>(null);
+  const viewRef = useRef<ViewState>(initial.view);
+
+  useEffect(() => {
+    loadDataset().then(setData).catch((e) => setError(String(e)));
+  }, []);
+
+  const byId = useMemo(() => new Map<string, Entity>((data?.entities ?? []).map((e) => [e.id, e])), [data]);
+  const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
+  const features = useMemo(() => snapshotFeatures(data?.entities ?? [], SNAPSHOT.year), [data]);
+  const search = useMemo(() => (data ? buildSearch(data.entities, SNAPSHOT.year) : null), [data]);
+  const selected = selectedId ? byId.get(selectedId) ?? null : null;
+
+  useEffect(() => setHits(search && query ? search(query) : []), [query, search]);
+
+  const select = useCallback(
+    (id: string | null, fly = true) => {
+      setSelectedId(id);
+      writeUrl(id, viewRef.current);
+      const e = id ? byId.get(id) : null;
+      const s = e ? stateAt(e, SNAPSHOT.year) : null;
+      if (fly && map && s) flyToGeometry(map, s.geometry);
+    },
+    [byId, map],
+  );
+
+  // 从 URL 打开时，地图就绪后飞到选中的地点
+  const flewInitial = useRef(false);
+  useEffect(() => {
+    if (!map || !data || flewInitial.current) return;
+    flewInitial.current = true;
+    if (initial.sel && !new URLSearchParams(location.search).get("c")) select(initial.sel);
+  }, [map, data, initial.sel, select]);
+
+  // 海拔：从地形数据读取（地形瓦片加载后才有值）
+  useEffect(() => {
+    setElevation(null);
+    if (!map || !selected) return;
+    const s = stateAt(selected, SNAPSHOT.year);
+    if (!s || s.geometry.type !== "Point") return;
+    const [lng, lat] = s.geometry.coordinates as [number, number];
+    const read = () => {
+      const h = map.queryTerrainElevation([lng, lat]);
+      if (h !== null && h !== undefined) setElevation(h / (map.getTerrain()?.exaggeration ?? 1));
+      return h !== null && h !== undefined;
+    };
+    if (read()) return;
+    const onIdle = () => {
+      if (read()) map.off("idle", onIdle);
+    };
+    map.on("idle", onIdle);
+    return () => {
+      map.off("idle", onIdle);
+    };
+  }, [map, selected, exaggeration]);
+
+  const onViewChange = useCallback(
+    (v: ViewState) => {
+      viewRef.current = v;
+      writeUrl(selectedId, v);
+    },
+    [selectedId],
+  );
+
+  const onMeasureClick = useCallback((p: [number, number], label?: string) => {
+    setMeasurePoints((pts) => (pts.length >= 2 ? [p] : [...pts, p]));
+    setMeasureLabels((ls) => (ls.length >= 2 ? [label] : [...ls, label]));
+  }, []);
+
+  const km = measurePoints.length === 2 ? distance(measurePoints[0], measurePoints[1], { units: "kilometers" }) : null;
+  const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
+
+  return (
+    <div className="app">
+      <header className="topbar">
+        <div className="brand">舆图</div>
+        <div className="search">
+          <input
+            value={query}
+            placeholder="搜古地名：小沛、徐州、下邳…"
+            onChange={(e) => setQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && hits[0]) {
+                select(hits[0].entityId);
+                setQuery("");
+              }
+              if (e.key === "Escape") setQuery("");
+            }}
+          />
+          {hits.length > 0 && (
+            <ul className="hits">
+              {hits.map((h) => (
+                <li key={h.entityId + h.label}>
+                  <button
+                    onClick={() => {
+                      select(h.entityId);
+                      setQuery("");
+                    }}
+                  >
+                    <span className="hit-name">{h.label}</span>
+                    <span className="hit-sub">{h.sub}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+          {query && hits.length === 0 && search && <div className="hits empty">没有找到「{query}」。第一版只收录了徐州一带的记录。</div>}
+        </div>
+        <div className="year" title={SNAPSHOT.note}>
+          <span className="year-label">{SNAPSHOT.label}</span>
+          <span className="year-note">{SNAPSHOT.note}</span>
+        </div>
+      </header>
+
+      {error && <div className="error">{error}</div>}
+
+      <MapView
+        initialView={initial.view}
+        features={features}
+        selectedId={selectedId}
+        visibility={visibility}
+        exaggeration={exaggeration}
+        measuring={measuring}
+        measurePoints={measurePoints}
+        onSelect={(id) => select(id, false)}
+        onMeasureClick={onMeasureClick}
+        onViewChange={onViewChange}
+        onMapReady={setMap}
+      />
+
+      <div className="panel">
+        <h3>图层</h3>
+        <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
+        <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖</label>
+        <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 历史地点</label>
+        <label><input type="checkbox" checked={visibility.histAdmin} onChange={() => toggleVis("histAdmin")} /> 历史辖区</label>
+        <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> 东汉河道（推定）</label>
+        <h3>地形</h3>
+        <label className="range">
+          夸张 {exaggeration.toFixed(1)}×
+          <input type="range" min={1} max={3} step={0.1} value={exaggeration} onChange={(e) => setExaggeration(Number(e.target.value))} />
+        </label>
+        <button onClick={() => map?.easeTo({ pitch: 0, bearing: 0, duration: 800 })}>切回俯视</button>
+        <button onClick={() => map?.easeTo({ pitch: 55, duration: 800 })}>倾斜 3D</button>
+        <h3>测距</h3>
+        <button
+          className={measuring ? "active" : ""}
+          onClick={() => {
+            setMeasuring((m) => !m);
+            setMeasurePoints([]);
+            setMeasureLabels([]);
+          }}
+        >
+          {measuring ? "结束测距" : "开始测距"}
+        </button>
+        {measuring && measurePoints.length < 2 && (
+          <div className="hint">在地图上点{measurePoints.length === 0 ? "起点" : "终点"}（点在城址附近会自动对准城址）</div>
+        )}
+        {km !== null && (
+          <div className="measure-result">
+            <div>{measureLabels.map((l) => l ?? "地图上的点").join(" → ")}</div>
+            <strong>{km.toFixed(1)} 公里</strong>
+            <div className="hint">直线距离（两点间的大圆距离），不是实际行程。</div>
+          </div>
+        )}
+        <h3>图例</h3>
+        <ul className="legend">
+          <li><span className="sw sw-exact" />确切城址</li>
+          <li><span className="sw sw-approx" />{PRECISION_LABEL.approx.short}</li>
+          <li><span className="sw sw-poly" />辖区（CHGIS 边界）</li>
+          <li><span className="sw sw-area" />辖区范围不完整 / 待考</li>
+          <li><span className="sw sw-river" />河道（推定示意）</li>
+        </ul>
+      </div>
+
+      {selected && (
+        <DetailCard
+          entity={selected}
+          byId={byId}
+          sources={sources}
+          elevation={elevation}
+          onSelect={(id) => select(id)}
+          onClose={() => select(null, false)}
+        />
+      )}
+    </div>
+  );
+}

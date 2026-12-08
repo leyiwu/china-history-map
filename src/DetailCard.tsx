@@ -1,0 +1,161 @@
+import type { ReactNode } from "react";
+import type { Entity, Source } from "./types";
+import { KIND_LABEL, PRECISION_LABEL, SNAPSHOT } from "./config";
+import { formatRange, nameAt, stateAt } from "./data";
+
+type Props = {
+  entity: Entity;
+  byId: Map<string, Entity>;
+  sources: Map<string, Source>;
+  elevation: number | null;
+  onSelect: (id: string) => void;
+  onClose: () => void;
+};
+
+/** 把 **粗体** 转成 <strong>，其他保持纯文本。 */
+const rich = (s: string): ReactNode[] =>
+  s.split(/(\*\*[^*]+\*\*)/).map((part, i) => (part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part));
+
+const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者" } as const;
+
+export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onClose }: Props) {
+  const year = SNAPSHOT.year;
+  const s = stateAt(e, year);
+  const n = nameAt(e, year);
+  const aliases = e.names.filter((x) => x !== n);
+  // 反向关系：哪些辖区以这里为治所 / 哪些地方隶属于这里
+  const incoming = [...byId.values()].flatMap((o) =>
+    (o.relations ?? []).filter((r) => r.target === e.id).map((r) => ({ from: o, r })),
+  );
+  const coord = s?.geometry.type === "Point" ? (s.geometry.coordinates as number[]) : null;
+
+  return (
+    <aside className="card">
+      <button className="close" onClick={onClose} aria-label="关闭">
+        ×
+      </button>
+      <div className="card-kind">
+        {KIND_LABEL[e.kind]}
+        {n.level ? ` · ${n.level}` : ""}
+      </div>
+      <h2>
+        {n.name}
+        {n.trad && n.trad !== n.name ? <span className="trad">{n.trad}</span> : null}
+      </h2>
+      {aliases.length > 0 && (
+        <div className="aliases">
+          又称：{aliases.map((a) => `${a.name}（${formatRange(a.begin, a.end)}）`).join("、")}
+        </div>
+      )}
+
+      <dl className="facts">
+        <dt>适用年代</dt>
+        <dd>{formatRange(n.begin, n.end)}</dd>
+        {s && (
+          <>
+            <dt>定位精度</dt>
+            <dd>
+              <span className={`badge p-${s.precision}`}>{PRECISION_LABEL[s.precision].short}</span>
+              {s.inferred && <span className="badge p-inferred">推定</span>}
+              <div className="hint">{PRECISION_LABEL[s.precision].long}</div>
+            </dd>
+          </>
+        )}
+        {e.modern && (
+          <>
+            <dt>今地</dt>
+            <dd>
+              {e.modern.name}
+              {e.modern.note && <div className="hint">{e.modern.note}</div>}
+            </dd>
+          </>
+        )}
+        {coord && (
+          <>
+            <dt>坐标</dt>
+            <dd>
+              {coord[1].toFixed(4)}°N, {coord[0].toFixed(4)}°E
+            </dd>
+          </>
+        )}
+        {coord && (
+          <>
+            <dt>海拔</dt>
+            <dd>{elevation === null ? "读取中…" : `约 ${Math.round(elevation)} 米`}<div className="hint">取自现代地形数据，不是古代地面高度</div></dd>
+          </>
+        )}
+      </dl>
+
+      {(e.relations?.length || incoming.length) ? (
+        <section>
+          <h3>关系（{year} 年前后）</h3>
+          <ul className="rels">
+            {(e.relations ?? []).map((r, i) => {
+              const t = byId.get(r.target);
+              if (!t) return null;
+              return (
+                <li key={`o${i}`}>
+                  {REL_LABEL[r.type]}：
+                  <button className="link" onClick={() => onSelect(t.id)}>
+                    {nameAt(t, year).name}
+                  </button>
+                  <span className="muted">（{formatRange(r.begin, r.end)}）</span>
+                </li>
+              );
+            })}
+            {incoming.map(({ from, r }, i) => (
+              <li key={`i${i}`}>
+                {r.type === "seat_of" ? "作为治所 → " : "下辖："}
+                <button className="link" onClick={() => onSelect(from.id)}>
+                  {nameAt(from, year).name}
+                </button>
+                <span className="muted">（{formatRange(r.begin, r.end)}）</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      {e.notes && (
+        <section>
+          <h3>说明</h3>
+          <p>{rich(e.notes)}</p>
+        </section>
+      )}
+      {e.novelNotes?.map((nn, i) => (
+        <section key={i} className="novel">
+          <h3>读书提示 · {nn.book}</h3>
+          <p>{rich(nn.note)}</p>
+        </section>
+      ))}
+      {s?.geometryChanges && (
+        <section>
+          <h3>本站对数据的修改</h3>
+          <p className="muted">{s.geometryChanges}</p>
+        </section>
+      )}
+
+      <section>
+        <h3>来源</h3>
+        <ol className="sources">
+          {e.sources.map((id) => {
+            const src = sources.get(id);
+            if (!src) return null;
+            return (
+              <li key={id}>
+                {src.url ? (
+                  <a href={src.url} target="_blank" rel="noreferrer">
+                    {src.title}
+                  </a>
+                ) : (
+                  src.title
+                )}
+                {src.citation && <div className="hint">{src.citation}</div>}
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    </aside>
+  );
+}
