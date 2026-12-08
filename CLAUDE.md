@@ -11,7 +11,7 @@
 - 搜索：MiniSearch 或 Fuse.js，简繁转换用 OpenCC-js
 - 数据格式：小数据用 GeoJSON / JSON，大数据用 PMTiles（静态托管、按需加载）
 - 数据处理：Python（geopandas / shapely）+ tippecanoe，脚本放在 `scripts/`
-- 部署：纯静态网站，无后端（Cloudflare Pages / GitHub Pages）
+- 部署：纯静态网站，无后端。**只在本地运行或私有部署（必须有访问控制），不公开。** 原因：CHGIS EULA 禁止在网上再分发。不要把含 CHGIS 数据的构建产物推到公开的 GitHub Pages 或其他公开托管上。
 
 不要擅自更换技术栈。确实需要换的话，先说明理由并等我确认。
 
@@ -53,6 +53,8 @@ src/                   # 前端代码
 - **年份用整数，公元前用负数**（公元前 210 年 = `-210`）。公元 0 年不存在。
 - **原始大文件不进 git**：`data/raw/` 下的数据文件已在 `.gitignore` 中忽略，只提交说明和下载脚本。
 - 有版权的资料（如谭其骧《中国历史地图集》）**只能用于人工比对**，不能复制或抓取。
+- **CHGIS 数据**：不进 git（如果以后把仓库推到 GitHub，也不会泄露数据）；用到 CHGIS 的地方，界面上必须显示规定的引用文字（见 data/SOURCES.md §1）。
+- **historical-basemaps 不用于中国疆域**（实测有错，见 data/SOURCES.md §2）。
 - 遇到需要注册账号、同意条款或下载许可受限的数据，**停下来告诉我**，由我自己操作。
 
 ## 工作方式
