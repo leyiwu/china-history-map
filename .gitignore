@@ -9,6 +9,10 @@ data/raw/**
 !data/raw/.gitkeep
 !data/raw/**/README.md
 
+# 仅本地数据（CHGIS 派生，许可禁止再分发）
+data/local/
+public/local/
+
 # 生成的大文件
 public/tiles/*.pmtiles
 
