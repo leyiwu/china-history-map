@@ -45,17 +45,21 @@ const DISPUTED = "#7d2a6b";
 const FRONTIER = "#2b1d3a";
 const FRONTIER_FLAG = "#4a3366";
 const LAKE = "#4f8fa3";
+// 传统舆图把河水（黄河）画成黄色；哪条河用黄色由数据里的 lineColor 决定
+const RIVER_YELLOW = "#e0a611";
+const RIVER_YELLOW_EDGE = "#9a6a06";
+const RIVER_YELLOW_LABEL = "#7d5604";
 // 十三州的底色：低饱和、相邻差异明显
 const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8fb3b0", "#c7a0a8", "#b5b07a", "#a3bcd0", "#d1a585", "#9fc2a0", "#c2a2c9", "#bfae94"];
 const HIST_LAYERS = {
   histZhou: ["zhou-fill", "zhou-line", "zhou-label"],
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
-  histRivers: ["lake-halo", "hist-river", "hist-river-label", "lake-dot"],
+  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-river-label", "lake-dot"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "lake-dot", "jun-fill", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "hist-river-yellow", "lake-dot", "jun-fill", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -244,9 +248,29 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     id: "hist-river",
     type: "line",
     source: "hist",
-    filter: ["==", ["get", "kind"], "river"],
+    filter: ["all", ["==", ["get", "kind"], "river"], ["!=", ["get", "lineColor"], "yellow"]] as never,
     layout: { "line-cap": "round", "line-join": "round" },
     paint: { "line-color": "#3f7482", "line-width": 3, "line-dasharray": [1.5, 1.2], "line-opacity": 0.85 },
+  });
+  // 黄色的河：底下一条细的深色描边，让黄色压在米色纸面和州色上也看得清；
+  // 两层的虚线按像素对齐（line-dasharray 以线宽为单位，所以要按各自线宽换算）
+  const isYellowRiver = ["all", ["==", ["get", "kind"], "river"], ["==", ["get", "lineColor"], "yellow"]];
+  const dash = (w: number) => [6 / w, 4 / w];
+  map.addLayer({
+    id: "hist-river-yellow-edge",
+    type: "line",
+    source: "hist",
+    filter: isYellowRiver as never,
+    layout: { "line-cap": "butt", "line-join": "round" },
+    paint: { "line-color": RIVER_YELLOW_EDGE, "line-width": 5.5, "line-dasharray": dash(5.5), "line-opacity": 0.75 },
+  });
+  map.addLayer({
+    id: "hist-river-yellow",
+    type: "line",
+    source: "hist",
+    filter: isYellowRiver as never,
+    layout: { "line-cap": "butt", "line-join": "round" },
+    paint: { "line-color": RIVER_YELLOW, "line-width": 3.5, "line-dasharray": dash(3.5) },
   });
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
   map.addLayer({
@@ -361,7 +385,11 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     source: "hist",
     filter: ["==", ["get", "kind"], "river"],
     layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 13 },
-    paint: { "text-color": "#2f5c68", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
+    paint: {
+      "text-color": ["match", ["get", "lineColor"], "yellow", RIVER_YELLOW_LABEL, "#2f5c68"] as never,
+      "text-halo-color": "#f6efdf",
+      "text-halo-width": 2,
+    },
   });
   // 湖泽符号：传统舆图的「水波 + 芦苇」，图标代替圆点，范围仍只用底下的光晕示意
   if (!map.hasImage("marsh")) map.addImage("marsh", marshIcon(), { pixelRatio: 2 });

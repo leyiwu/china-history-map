@@ -5,7 +5,7 @@ import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./
 import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
-import { buildSearch, loadDataset, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { buildSearch, loadDataset, nameAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { INITIAL_VIEW, PRECISION_LABEL, SNAPSHOT } from "./config";
 import type { Dataset, Entity, Source } from "./types";
 
@@ -228,6 +228,9 @@ export default function App() {
           <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>
           <li><span className="sw sw-area" />州（推算的约略范围）</li>
           <li><span className="sw sw-river" />河道（推定示意）</li>
+          {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, SNAPSHOT.year)).map((e) => (
+            <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, SNAPSHOT.year).name}（推定示意）</li>
+          ))}
           <li><span className="sw sw-lake" />湖泽（只标位置）</li>
         </ul>
       </div>

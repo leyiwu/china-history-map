@@ -47,6 +47,8 @@ export type Entity = {
   relations?: Relation[];
   notes?: string;
   novelNotes?: { book: string; note: string }[];
+  /** 线状要素在地图上的特别颜色（传统舆图把河水画成黄色）；不写就用默认的水色 */
+  lineColor?: "yellow";
   sources: string[];
 };
 
