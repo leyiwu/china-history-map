@@ -19,15 +19,15 @@ import zipfile
 from pathlib import Path
 
 import shapefile
-from shapely.geometry import MultiPoint, Point, box, mapping, shape
-from shapely.ops import unary_union, voronoi_diagram
+from shapely.geometry import MultiPoint, Point, Polygon, box, mapping, shape
+from shapely.ops import polylabel, unary_union, voronoi_diagram
 
 ROOT = Path(__file__).resolve().parent.parent
 ENT = ROOT / "data/curated/entities"
 OUT = ROOT / "data/curated/generated/zhou-voronoi-196.geojson"
 YEAR = 196
 BUFFER_DEG = 1.8  # 约 200 公里（纬度方向）
-CLOSE_DEG = 1.2  # 先外扩再内缩，把相邻治所之间的空隙连起来
+CLOSE_DEG = 2.5  # 先外扩再内缩，把相邻治所之间的空隙连起来
 SIMPLIFY_DEG = 0.01
 
 entities = {}
@@ -95,7 +95,12 @@ for cell in cells.geoms:
         by_zhou[owner].append(cell)
 
 xz = json.loads((ROOT / "data/curated/extracts/chgis-xuzhou-196.geojson").read_text(encoding="utf-8"))
-xuzhou_chgis = shape(next(f for f in xz["features"] if f["id"] == "xuzhou-cishibu")["geometry"])
+def fill_holes(g):
+    return unary_union([Polygon(p.exterior) for p in getattr(g, "geoms", [g])])
+
+
+# CHGIS 多边形之间有细缝，先补上
+xuzhou_chgis = fill_holes(shape(next(f for f in xz["features"] if f["id"] == "xuzhou-cishibu")["geometry"]))
 
 features = []
 for z, cs in by_zhou.items():
@@ -103,14 +108,17 @@ for z, cs in by_zhou.items():
         continue
     g = unary_union(cs).intersection(clip)
     if z == "xuzhou-cishibu":
-        g = unary_union([g, xuzhou_chgis])
+        g = fill_holes(unary_union([g, xuzhou_chgis]))
     else:
         g = g.difference(xuzhou_chgis)
     g = g.simplify(SIMPLIFY_DEG, preserve_topology=True).buffer(0)
+    main = max(getattr(g, "geoms", [g]), key=lambda x: x.area)
+    lp = polylabel(main, tolerance=0.05)
     features.append({
         "type": "Feature",
         "id": z,
         "properties": {
+            "labelPoint": [round(lp.x, 3), round(lp.y, 3)],
             "changes": "约略范围，本站生成：按郡国治所点做泰森多边形，按《郡国志》隶属关系合并为州，"
                        "用 Natural Earth 海岸线和治所外扩约 200 公里的范围裁剪"
                        + ("；并入 CHGIS 徐州四郡国多边形。" if z == "xuzhou-cishibu" else "。"),

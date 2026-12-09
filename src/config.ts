@@ -1,4 +1,4 @@
-// 当前唯一的历史断面（Phase 1）。以后由时间轴控制。
+// 当前唯一的历史断面（v0.1）。以后由时间轴控制。
 export const SNAPSHOT = {
   year: 196,
   label: "196 · 东汉末",
@@ -9,13 +9,19 @@ export const SNAPSHOT = {
 // Phase 1 还没有仅本地图层，这里先留出开关。
 export const ENABLE_LOCAL_LAYERS = import.meta.env.VITE_ENABLE_LOCAL_LAYERS === "true";
 
-export const INITIAL_VIEW = { center: [117.6, 34.35] as [number, number], zoom: 7.6, pitch: 50, bearing: -10 };
+const NARROW = typeof window !== "undefined" && window.innerWidth < 720;
+export const INITIAL_VIEW = NARROW
+  ? { center: [111.5, 32.5] as [number, number], zoom: 3.2, pitch: 0, bearing: 0 }
+  : { center: [110.5, 33.0] as [number, number], zoom: 4.2, pitch: 25, bearing: 0 };
+
+// 开源仓库：纠错、补充史料都在这里提 issue
+export const REPO_URL = "https://github.com/leyiwu/china-history-map";
 
 export const CHGIS_CITATION =
   '"CHGIS Version 6." (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016.';
 
 export const KIND_LABEL: Record<string, string> = {
-  site: "城址",
+  site: "地点",
   admin: "行政辖区",
   region: "区域称谓",
   regime: "政权",

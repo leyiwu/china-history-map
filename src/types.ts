@@ -23,6 +23,8 @@ export type GeoState = {
   inferred?: boolean;
   sourceIds: string[];
   geometryChanges?: string;
+  /** 多边形的标签位置（生成几何时算好） */
+  labelPoint?: [number, number];
 };
 
 export type Relation = {

@@ -3,6 +3,7 @@ import type { Map as MLMap } from "maplibre-gl";
 import distance from "@turf/distance";
 import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./MapView";
 import { DetailCard } from "./DetailCard";
+import { About } from "./About";
 import { buildSearch, loadDataset, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { INITIAL_VIEW, PRECISION_LABEL, SNAPSHOT } from "./config";
 import type { Dataset, Entity, Source } from "./types";
@@ -26,7 +27,8 @@ function writeUrl(sel: string | null, v: ViewState | null) {
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
 
-const DEFAULT_VIS: LayerVisibility = { modernBase: true, modernWater: true, histSites: true, histAdmin: true, histRivers: true };
+const DEFAULT_VIS: LayerVisibility = { modernBase: true, modernWater: true, histSites: true, histZhou: true, histJun: true, histRivers: true };
+const NARROW = window.innerWidth < 720;
 
 export default function App() {
   const initial = useRef(readUrl()).current;
@@ -42,6 +44,8 @@ export default function App() {
   const [hits, setHits] = useState<SearchHit[]>([]);
   const [elevation, setElevation] = useState<number | null>(null);
   const [map, setMap] = useState<MLMap | null>(null);
+  const [panelOpen, setPanelOpen] = useState(!NARROW);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const viewRef = useRef<ViewState>(initial.view);
 
   useEffect(() => {
@@ -63,6 +67,7 @@ export default function App() {
       const e = id ? byId.get(id) : null;
       const s = e ? stateAt(e, SNAPSHOT.year) : null;
       if (fly && map && s) flyToGeometry(map, s.geometry);
+      if (id && NARROW) setPanelOpen(false);
     },
     [byId, map],
   );
@@ -147,11 +152,21 @@ export default function App() {
               ))}
             </ul>
           )}
-          {query && hits.length === 0 && search && <div className="hits empty">没有找到「{query}」。第一版只收录了徐州一带的记录。</div>}
+          {query && hits.length === 0 && search && (
+            <div className="hits empty">
+              没有找到「{query}」。目前收录了东汉十三州、105 个郡国和《三国演义》常见地名；缺的地方欢迎在 GitHub 上提出。
+            </div>
+          )}
         </div>
         <div className="year" title={SNAPSHOT.note}>
           <span className="year-label">{SNAPSHOT.label}</span>
           <span className="year-note">{SNAPSHOT.note}</span>
+        </div>
+        <div className="top-actions">
+          <button onClick={() => setPanelOpen((o) => !o)} className={panelOpen ? "active" : ""}>
+            图层
+          </button>
+          <button onClick={() => setAboutOpen(true)}>关于</button>
         </div>
       </header>
 
@@ -171,12 +186,13 @@ export default function App() {
         onMapReady={setMap}
       />
 
-      <div className="panel">
+      <div className={`panel${panelOpen ? "" : " hidden"}`}>
         <h3>图层</h3>
         <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
         <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖</label>
-        <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 历史地点</label>
-        <label><input type="checkbox" checked={visibility.histAdmin} onChange={() => toggleVis("histAdmin")} /> 历史辖区</label>
+        <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> 十三州（约略范围）</label>
+        <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> 郡国治所</label>
+        <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
         <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> 东汉河道（推定）</label>
         <h3>地形</h3>
         <label className="range">
@@ -208,13 +224,17 @@ export default function App() {
         )}
         <h3>图例</h3>
         <ul className="legend">
-          <li><span className="sw sw-exact" />确切城址</li>
-          <li><span className="sw sw-approx" />{PRECISION_LABEL.approx.short}</li>
-          <li><span className="sw sw-poly" />辖区（CHGIS 边界）</li>
-          <li><span className="sw sw-area" />辖区范围不完整 / 待考</li>
+          <li><span className="sw sw-exact" />{PRECISION_LABEL.exact.short}</li>
+          <li><span className="sw sw-approx" />{PRECISION_LABEL.approx.short} / {PRECISION_LABEL.area.short}</li>
+          <li><span className="sw sw-disputed" />{PRECISION_LABEL.disputed.short}（几个候选点）</li>
+          <li><span className="sw sw-pass" />关隘</li>
+          <li><span className="sw sw-jun" />郡国治所</li>
+          <li><span className="sw sw-area" />州（推算的约略范围）</li>
           <li><span className="sw sw-river" />河道（推定示意）</li>
         </ul>
       </div>
+
+      {aboutOpen && <About onClose={() => setAboutOpen(false)} />}
 
       {selected && (
         <DetailCard

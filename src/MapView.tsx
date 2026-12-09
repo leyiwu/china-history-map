@@ -10,7 +10,8 @@ export type LayerVisibility = {
   modernBase: boolean;
   modernWater: boolean;
   histSites: boolean;
-  histAdmin: boolean;
+  histZhou: boolean;
+  histJun: boolean;
   histRivers: boolean;
 };
 
@@ -31,12 +32,19 @@ type Props = {
 };
 
 const INK = "#7a2e12";
+const PAPER = "#f6efdf";
+const PASS = "#3d5a2a";
+const DISPUTED = "#7d2a6b";
+// 十三州的底色：低饱和、相邻差异明显
+const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8fb3b0", "#c7a0a8", "#b5b07a", "#a3bcd0", "#d1a585", "#9fc2a0", "#c2a2c9", "#bfae94"];
 const HIST_LAYERS = {
-  histAdmin: ["hist-admin-fill", "hist-admin-line", "hist-admin-line-area", "hist-area-point", "hist-admin-label"],
+  histZhou: ["zhou-fill", "zhou-line", "zhou-label"],
+  histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
   histRivers: ["hist-river", "hist-river-label"],
-  histSites: ["hist-site-exact", "hist-site-approx", "hist-site-label"],
+  histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
 };
-const CLICKABLE = ["hist-site-exact", "hist-site-approx", "hist-area-point", "hist-river", "hist-admin-fill"];
+const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
+const CLICKABLE = [...SITE_LAYERS, "jun-point", "hist-river", "jun-fill", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -94,10 +102,16 @@ export function MapView(props: Props) {
               [e.point.x - r, e.point.y - r],
               [e.point.x + r, e.point.y + r],
             ],
-            { layers: ["hist-site-exact", "hist-site-approx"].filter((l) => map.getLayer(l)) },
+            { layers: SITE_LAYERS.filter((l) => map.getLayer(l)) },
           );
-          const site = near.find((f) => f.geometry.type === "Point");
+          const site = near.find((f) => f.geometry.type === "Point" || f.geometry.type === "MultiPoint");
           if (site && site.geometry.type === "Point") p.onMeasureClick(site.geometry.coordinates as [number, number], String(site.properties?.name));
+          else if (site && site.geometry.type === "MultiPoint") {
+            // 有争议的多个候选点：取离点击处最近的一个
+            const pts = site.geometry.coordinates as [number, number][];
+            const best = pts.reduce((a, b) => (map.project(a).dist(e.point) <= map.project(b).dist(e.point) ? a : b));
+            p.onMeasureClick(best, String(site.properties?.name));
+          }
           else p.onMeasureClick([e.lngLat.lng, e.lngLat.lat]);
           return;
         }
@@ -147,48 +161,57 @@ export function MapView(props: Props) {
 function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   map.addSource("hist", { type: "geojson", data, promoteId: "id" });
   map.addSource("measure", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
-  const isPoly = ["==", ["geometry-type"], "Polygon"] as const;
-  const isMultiPoly = ["==", ["geometry-type"], "MultiPolygon"] as const;
-  const polyFilter = ["all", ["==", ["get", "kind"], "admin"], ["any", isPoly, isMultiPoly]];
+  const isPolygon = ["in", ["geometry-type"], ["literal", ["Polygon", "MultiPolygon"]]];
+  const isPoint = ["==", ["geometry-type"], "Point"];
+  const tier = (t: string) => ["==", ["get", "tier"], t];
+  const zhouPoly = ["all", tier("zhou"), ["==", ["get", "kind"], "admin"], isPolygon];
+  // 十三州：底色 + 虚线边界（范围是约略的）
   map.addLayer({
-    id: "hist-admin-fill",
+    id: "zhou-fill",
     type: "fill",
     source: "hist",
-    filter: polyFilter as never,
+    filter: zhouPoly as never,
     paint: {
-      "fill-color": ["case", ["==", ["get", "rank"], 1], "#a0522d", "#c08040"],
-      "fill-opacity": ["case", ["==", ["get", "rank"], 1], 0.05, 0.1],
+      "fill-color": ["to-color", ["at", ["%", ["get", "color"], ZHOU_PALETTE.length], ["literal", ZHOU_PALETTE]]] as never,
+      "fill-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.32, 6, 0.2, 9, 0.08],
     },
   });
   map.addLayer({
-    id: "hist-admin-line",
+    id: "zhou-line",
     type: "line",
     source: "hist",
-    filter: ["all", polyFilter, ["!=", ["get", "precision"], "area"]] as never,
-    paint: { "line-color": "#9c5b2e", "line-width": 1.4, "line-opacity": 0.8 },
+    filter: zhouPoly as never,
+    layout: { "line-join": "round" },
+    paint: {
+      "line-color": "#8b3a1a",
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 1.2, 7, 2.6],
+      "line-dasharray": [3, 1.5],
+      "line-opacity": 0.75,
+    },
   });
-  // 只知区域（州的合并范围等）：虚线
+  // 郡国：有多边形的（徐州一带，CHGIS）画细线；其他只画治所点
+  const junPoly = ["all", tier("jun"), isPolygon];
+  map.addLayer({ id: "jun-fill", type: "fill", source: "hist", minzoom: 6, filter: junPoly as never, paint: { "fill-color": "#c08040", "fill-opacity": 0.06 } });
   map.addLayer({
-    id: "hist-admin-line-area",
+    id: "jun-line",
     type: "line",
     source: "hist",
-    filter: ["all", polyFilter, ["==", ["get", "precision"], "area"]] as never,
-    paint: { "line-color": "#8b3a1a", "line-width": 3, "line-dasharray": [2.5, 1.5], "line-opacity": 0.9 },
+    minzoom: 6,
+    filter: junPoly as never,
+    paint: { "line-color": "#9c5b2e", "line-width": 1, "line-opacity": 0.7 },
   });
-  // 没有多边形、只知道大致区域的辖区：半透明大圆
   map.addLayer({
-    id: "hist-area-point",
+    id: "jun-point",
     type: "circle",
     source: "hist",
-    filter: ["==", ["get", "areaPoint"], true],
+    minzoom: 4.5,
+    filter: ["all", tier("jun"), isPoint] as never,
     paint: {
-      "circle-radius": ["interpolate", ["linear"], ["zoom"], 5, 14, 8, 38, 10, 80],
-      "circle-color": "#c08040",
-      "circle-opacity": 0.12,
-      "circle-stroke-color": "#9c5b2e",
-      "circle-stroke-width": 1.5,
-      "circle-stroke-opacity": 0.7,
-      "circle-pitch-alignment": "map",
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 4.5, 2.5, 8, 5],
+      "circle-color": "#8b4a22",
+      "circle-opacity": 0.55,
+      "circle-stroke-color": PAPER,
+      "circle-stroke-width": 1,
     },
   });
   map.addLayer({
@@ -199,38 +222,77 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     layout: { "line-cap": "round", "line-join": "round" },
     paint: { "line-color": "#3f7482", "line-width": 3, "line-dasharray": [1.5, 1.2], "line-opacity": 0.85 },
   });
+  const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
   map.addLayer({
     id: "hist-site-approx",
     type: "circle",
     source: "hist",
-    filter: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"]],
-    paint: { "circle-radius": 7, "circle-color": "#f6efdf", "circle-stroke-color": INK, "circle-stroke-width": 2.5 },
+    filter: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"]] as never,
+    paint: {
+      "circle-radius": siteR(7) as never,
+      "circle-color": PAPER,
+      "circle-stroke-color": ["case", ["==", ["get", "precision"], "disputed"], DISPUTED, INK] as never,
+      "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 4, 1.5, 8, 2.5],
+    },
   });
   map.addLayer({
     id: "hist-site-exact",
     type: "circle",
     source: "hist",
-    filter: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"]],
-    paint: { "circle-radius": 6.5, "circle-color": INK, "circle-stroke-color": "#f6efdf", "circle-stroke-width": 2 },
+    filter: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"]] as never,
+    paint: { "circle-radius": siteR(6.5) as never, "circle-color": INK, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
-  const label = (id: string, filter: unknown, size: number, color: string, offset: [number, number]) =>
-    map.addLayer({
-      id,
-      type: "symbol",
-      source: "hist",
-      filter: filter as never,
-      layout: {
-        "text-field": ["get", "name"],
-        "text-font": ["Noto Sans Regular"],
-        "text-size": size,
-        "text-offset": offset,
-        "text-anchor": "top",
-        "text-allow-overlap": false,
-      },
-      paint: { "text-color": color, "text-halo-color": "#f6efdf", "text-halo-width": 2 },
-    });
-  label("hist-site-label", ["==", ["get", "kind"], "site"], 15, INK, [0, 0.9]);
-  label("hist-admin-label", ["==", ["get", "kind"], "admin"], 13, "#8b4a22", [0, 0]);
+  map.addLayer({
+    id: "hist-pass",
+    type: "circle",
+    source: "hist",
+    filter: ["==", ["get", "kind"], "pass"],
+    paint: { "circle-radius": siteR(6.5) as never, "circle-color": PASS, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
+  });
+  const font = ["Noto Sans Regular"];
+  map.addLayer({
+    id: "hist-site-label",
+    type: "symbol",
+    source: "hist",
+    minzoom: 4.8,
+    filter: ["in", ["get", "kind"], ["literal", ["site", "pass"]]] as never,
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": font,
+      "text-size": ["interpolate", ["linear"], ["zoom"], 5, 12, 9, 15],
+      "text-offset": [0, 0.8],
+      "text-anchor": "top",
+    },
+    paint: {
+      "text-color": ["match", ["get", "kind"], "pass", PASS, ["case", ["==", ["get", "precision"], "disputed"], DISPUTED, INK]] as never,
+      "text-halo-color": PAPER,
+      "text-halo-width": 2,
+    },
+  });
+  map.addLayer({
+    id: "jun-label",
+    type: "symbol",
+    source: "hist",
+    minzoom: 6,
+    filter: ["all", tier("jun"), isPoint] as never,
+    layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, 0.6], "text-anchor": "top" },
+    paint: { "text-color": "#8b4a22", "text-halo-color": PAPER, "text-halo-width": 1.5 },
+  });
+  map.addLayer({
+    id: "zhou-label",
+    type: "symbol",
+    source: "hist",
+    maxzoom: 7.5,
+    filter: ["==", ["get", "kind"], "label"],
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": font,
+      "text-size": ["interpolate", ["linear"], ["zoom"], 3, 14, 6, 22],
+      "text-letter-spacing": 0.3,
+      "text-allow-overlap": true,
+    },
+    paint: { "text-color": "#6b2a10", "text-opacity": 0.85, "text-halo-color": PAPER, "text-halo-width": 2.5 },
+  });
   map.addLayer({
     id: "hist-river-label",
     type: "symbol",
@@ -285,8 +347,8 @@ function applyVisibility(map: MLMap, v: LayerVisibility) {
 }
 
 function applySelection(map: MLMap, id: string | null) {
-  map.setFilter("hist-selected-line", ["all", ["==", ["get", "id"], id ?? ""], ["!=", ["geometry-type"], "Point"]]);
-  map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["==", ["geometry-type"], "Point"]]);
+  map.setFilter("hist-selected-line", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]]);
+  map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["!=", ["get", "kind"], "label"], ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]);
 }
 
 function updateMeasure(map: MLMap, pts: [number, number][]) {
@@ -297,7 +359,8 @@ function updateMeasure(map: MLMap, pts: [number, number][]) {
 
 export function flyToGeometry(map: MLMap, g: Geometry) {
   if (g.type === "Point") {
-    map.flyTo({ center: g.coordinates as LngLatLike, zoom: Math.max(map.getZoom(), 9.2), essential: true });
+    const narrow = map.getContainer().clientWidth < 720;
+    map.flyTo({ center: g.coordinates as LngLatLike, zoom: Math.max(map.getZoom(), 8.5), essential: true, padding: narrow ? { top: 0, bottom: 240, left: 0, right: 0 } : { top: 0, bottom: 0, left: 0, right: 380 } });
     return;
   }
   const b = new maplibregl.LngLatBounds();
@@ -306,5 +369,10 @@ export function flyToGeometry(map: MLMap, g: Geometry) {
     else if (Array.isArray(c)) c.forEach(walk);
   };
   walk((g as { coordinates: unknown }).coordinates);
-  map.fitBounds(b, { padding: { top: 90, bottom: 60, left: 60, right: 420 }, maxZoom: 9.5, pitch: map.getPitch() });
+  const narrow = map.getContainer().clientWidth < 720;
+  map.fitBounds(b, {
+    padding: narrow ? { top: 80, bottom: 260, left: 30, right: 30 } : { top: 90, bottom: 60, left: 250, right: 420 },
+    maxZoom: 9.5,
+    pitch: map.getPitch(),
+  });
 }

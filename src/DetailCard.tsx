@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { Entity, Source } from "./types";
-import { KIND_LABEL, PRECISION_LABEL, SNAPSHOT } from "./config";
+import { KIND_LABEL, PRECISION_LABEL, REPO_URL, SNAPSHOT } from "./config";
 import { formatRange, nameAt, stateAt } from "./data";
 
 type Props = {
@@ -17,6 +17,16 @@ const rich = (s: string): ReactNode[] =>
   s.split(/(\*\*[^*]+\*\*)/).map((part, i) => (part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part));
 
 const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者" } as const;
+
+/** 打开预填好的 GitHub issue（表单定义见 .github/ISSUE_TEMPLATE/correction.yml） */
+const issueUrl = (e: Entity, name: string) => {
+  const q = new URLSearchParams({
+    template: "correction.yml",
+    title: `[纠错/补充] ${name}（${e.id}）`,
+    entity: `${name}（${e.id}）\n${location.origin}${location.pathname}?sel=${e.id}`,
+  });
+  return `${REPO_URL}/issues/new?${q}`;
+};
 
 export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onClose }: Props) {
   const year = SNAPSHOT.year;
@@ -116,6 +126,9 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
         </section>
       ) : null}
 
+      {!s && (
+        <p className="hint">{e.kind === "region" ? "区域称谓没有明确边界，地图上不画范围。" : "位置待考，地图上暂不显示。"}</p>
+      )}
       {e.notes && (
         <section>
           <h3>说明</h3>
@@ -156,6 +169,22 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
           })}
         </ol>
       </section>
+
+      <div className="card-actions">
+        <a className="btn" href={issueUrl(e, n.name)} target="_blank" rel="noreferrer">
+          纠错 / 补充史料
+        </a>
+        <button
+          className="btn"
+          onClick={() => {
+            const url = `${location.origin}${location.pathname}?sel=${e.id}`;
+            if (navigator.share) navigator.share({ title: `${n.name} · 舆图`, url }).catch(() => {});
+            else navigator.clipboard?.writeText(url).then(() => alert("链接已复制"));
+          }}
+        >
+          分享这个地点
+        </button>
+      </div>
     </aside>
   );
 }

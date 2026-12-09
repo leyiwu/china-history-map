@@ -27,28 +27,44 @@ const mapLabel = (e: Entity, year: number) => {
   return extra ? `${n.name}（${extra.name}）` : n.name;
 };
 
+/** 行政辖区的层级：州（含司隶校尉部）或郡国。按名称记录里的 level 判断。 */
+export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
+  if (e.kind !== "admin") return null;
+  const level = nameAt(e, year).level ?? "";
+  return /州|司隶/.test(level) ? "zhou" : "jun";
+};
+
 /** 当前断面上的历史要素，供地图渲染。 */
 export function snapshotFeatures(entities: Entity[], year: number): FeatureCollection<Geometry> {
   const features: Feature<Geometry>[] = [];
+  // 州的配色序号：按 id 排序后依次取色，相邻的州尽量不同色由调色板顺序决定
+  const zhouIds = entities.filter((e) => adminTier(e, year) === "zhou").map((e) => e.id).sort();
   for (const e of entities) {
     const s = stateAt(e, year);
     if (!s) continue;
-    const isAreaPoint = e.kind === "admin" && s.geometry.type === "Point";
+    const tier = adminTier(e, year);
+    const name = mapLabel(e, year);
     features.push({
       type: "Feature",
       id: e.id,
       properties: {
         id: e.id,
         kind: e.kind,
-        name: mapLabel(e, year),
+        tier: tier ?? e.kind,
+        name,
         precision: s.precision,
         inferred: !!s.inferred,
-        areaPoint: isAreaPoint,
-        // 州一级画得更醒目
-        rank: e.id.endsWith("cishibu") ? 1 : 2,
+        color: Math.max(0, zhouIds.indexOf(e.id)),
       },
       geometry: s.geometry,
     });
+    // 州名单独放一个点，避免多块多边形重复标注
+    if (tier === "zhou" && s.labelPoint)
+      features.push({
+        type: "Feature",
+        properties: { id: e.id, kind: "label", tier: "zhou", name },
+        geometry: { type: "Point", coordinates: s.labelPoint },
+      });
   }
   return { type: "FeatureCollection", features };
 }
