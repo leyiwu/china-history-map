@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "奉高",
+      "trad": "奉高",
+      "pinyin": "Fenggao",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

@@ -9,6 +9,26 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "壶关",
+      "trad": "壺關",
+      "pinyin": "Huguan",
+      "begin": 189,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "据 CHGIS，189 年起上党郡治壶关（今长治市区）；维基百科「上党郡」条说三国时郡治才东北迁到壶口关（今长治市北），迁移年代两说"
+    },
+    {
+      "name": "长子",
+      "trad": "長子",
+      "pinyin": "Zhangzi",
+      "begin": 25,
+      "end": 188,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县；据 CHGIS，188 年以前上党郡治此"
     }
   ],
   "states": [
@@ -46,6 +66,7 @@
   "notes": "属**并州**。《郡国志》首县长子。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210170（上党郡，189–264）。CHGIS：189 年起上党郡治移至壶关（今山西长治），此前在长子。",
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "zhwiki-shangdang-jun"
   ]
 }

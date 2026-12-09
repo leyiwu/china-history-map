@@ -20,6 +20,16 @@
       "end": 205,
       "level": "王国",
       "note": "148 年改名，196 年时的名称"
+    },
+    {
+      "name": "甘陵",
+      "trad": "甘陵",
+      "pinyin": "Ganling",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

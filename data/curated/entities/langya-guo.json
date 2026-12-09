@@ -9,6 +9,16 @@
       "begin": 80,
       "end": 215,
       "level": "王国"
+    },
+    {
+      "name": "开阳",
+      "trad": "開陽",
+      "pinyin": "Kaiyang",
+      "begin": 80,
+      "end": 215,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

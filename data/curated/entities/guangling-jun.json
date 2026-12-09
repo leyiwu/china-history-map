@@ -9,6 +9,26 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "射阳",
+      "trad": "射陽",
+      "pinyin": "Sheyang",
+      "begin": 196,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "据 CHGIS，196 年起广陵郡治射阳；《三国志》卷四十六裴注引《江表传》：「廣陵太守陳登治射陽」"
+    },
+    {
+      "name": "广陵",
+      "trad": "廣陵",
+      "pinyin": "Guangling",
+      "begin": 25,
+      "end": 195,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县；据 CHGIS，195 年以前广陵郡治此"
     }
   ],
   "states": [
@@ -46,6 +66,7 @@
   "notes": "属**徐州**。《郡国志》首县广陵。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 33416（广陵郡，196–223）。CHGIS：广陵郡治 196 年起移至射阳（今江苏宝应东北），此前在广陵（今扬州）。",
   "sources": [
     "hhs-jgz3",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgz-46"
   ]
 }

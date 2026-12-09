@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "属国"
+    },
+    {
+      "name": "居延",
+      "trad": "居延",
+      "pinyin": "Juyan",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

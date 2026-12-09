@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "合浦",
+      "trad": "合浦",
+      "pinyin": "Hepu",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

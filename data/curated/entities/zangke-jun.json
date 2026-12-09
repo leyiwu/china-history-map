@@ -9,6 +9,15 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "故且兰",
+      "trad": "故且蘭",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

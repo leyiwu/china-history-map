@@ -9,6 +9,26 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "巨鹿",
+      "trad": "鉅鹿",
+      "pinyin": "Julu",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "CHGIS 的郡治点在这里（巨鹿县，今平乡），168 年起；196 年的治所待考"
+    },
+    {
+      "name": "廮陶",
+      "trad": "廮陶",
+      "pinyin": "Yingtao",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县；据维基百科「鉅鹿郡」条，东汉郡治在廮陶，延熹八年（165）廮陶改为王国后郡治迁往别县、不知何县，此后是否迁回也不清楚"
     }
   ],
   "states": [
@@ -46,6 +66,7 @@
   "notes": "属**冀州**。《郡国志》首县廮陶。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 87049（巨鹿郡，168–264）。",
   "sources": [
     "hhs-jgz2",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "zhwiki-julu-jun"
   ]
 }

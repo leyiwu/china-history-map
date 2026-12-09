@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "王国"
+    },
+    {
+      "name": "元氏",
+      "trad": "元氏",
+      "pinyin": "Yuanshi",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

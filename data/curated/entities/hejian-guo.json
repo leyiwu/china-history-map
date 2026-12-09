@@ -9,6 +9,15 @@
       "begin": 25,
       "end": 220,
       "level": "王国"
+    },
+    {
+      "name": "乐成",
+      "trad": "樂成",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

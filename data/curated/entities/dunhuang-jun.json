@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "敦煌",
+      "trad": "敦煌",
+      "pinyin": "Dunhuang",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县"
     }
   ],
   "states": [

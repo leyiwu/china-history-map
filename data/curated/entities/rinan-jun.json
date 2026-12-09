@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "西卷",
+      "trad": "西卷",
+      "pinyin": "Xiquan",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县；据维基百科「日南郡」条为郡治；位置待考"
     }
   ],
   "relations": [
@@ -24,6 +34,7 @@
   ],
   "notes": "属**交州**。《郡国志》首县西卷。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。",
   "sources": [
-    "hhs-jgz5"
+    "hhs-jgz5",
+    "zhwiki-rinan-jun"
   ]
 }

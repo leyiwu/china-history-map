@@ -19,6 +19,26 @@
       "level": "王国",
       "alias": true,
       "note": "CHGIS 坐标记录用此名，是否同一地待考"
+    },
+    {
+      "name": "睢阳",
+      "trad": "睢陽",
+      "pinyin": "Suiyang",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "CHGIS 的郡治点在这里（今商丘南）；《郡国志》首县是下邑，梁国治所是哪一个待考"
+    },
+    {
+      "name": "下邑",
+      "trad": "下邑",
+      "pinyin": "Xiayi",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "《郡国志》首县；梁国治所是下邑还是睢阳，待考"
     }
   ],
   "states": [
