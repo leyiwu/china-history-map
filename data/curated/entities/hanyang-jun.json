@@ -1,0 +1,51 @@
+{
+  "id": "hanyang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "汉阳郡",
+      "trad": "漢陽郡",
+      "pinyin": "Hanyang",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 64,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.4485,
+          34.7375
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在甘肃省甘谷县东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liangzhou-cishibu",
+      "begin": 64,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**凉州**。《郡国志》首县冀。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211775（汉阳郡，64–223）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

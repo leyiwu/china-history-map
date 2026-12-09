@@ -1,0 +1,51 @@
+{
+  "id": "zhuo-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "涿郡",
+      "trad": "涿郡",
+      "pinyin": "Zhuojun",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9776,
+          39.4821
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河北涿州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "youzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**幽州**。《郡国志》首县涿。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 87304（涿郡，23–223）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

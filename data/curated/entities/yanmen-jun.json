@@ -1,0 +1,51 @@
+{
+  "id": "yanmen-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "雁门郡",
+      "trad": "鴈門郡",
+      "pinyin": "Yanmen",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 52,
+      "end": 212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7276,
+          39.2423
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在山西朔州市朔城区夏关城"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bingzhou-cishibu",
+      "begin": 52,
+      "end": 212,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**并州**。《郡国志》首县阴馆。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210040（雁门郡，52–212）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

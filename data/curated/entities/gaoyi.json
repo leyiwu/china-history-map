@@ -1,0 +1,40 @@
+{
+  "id": "gaoyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高邑",
+      "trad": "高邑",
+      "pinyin": "Gaoyi",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7326,
+          37.5305
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北柏乡县东北"
+  },
+  "notes": "《郡国志》常山国：「高邑，故鄗，光武更名。刺史治。」（冀州刺史治所） 坐标取 CHGIS SYS_ID 87024（高邑县，25–316）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2"
+  ]
+}

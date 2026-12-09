@@ -1,0 +1,50 @@
+{
+  "id": "yuzhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "豫州",
+      "trad": "豫州",
+      "pinyin": "Yuzhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "豫州刺史部",
+      "trad": "豫州刺史部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#yuzhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "qiao",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。",
+  "sources": [
+    "hhs-jgz2"
+  ]
+}

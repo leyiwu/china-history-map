@@ -1,0 +1,79 @@
+{
+  "id": "xiaopei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沛",
+      "trad": "沛",
+      "pinyin": "Pei",
+      "begin": -223,
+      "end": 1264,
+      "level": "县"
+    },
+    {
+      "name": "小沛",
+      "trad": "小沛",
+      "pinyin": "Xiaopei",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "showOnMap": true
+    },
+    {
+      "name": "沛县",
+      "trad": "沛縣",
+      "pinyin": "Peixian",
+      "alias": true,
+      "begin": -223,
+      "end": 1264,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": -223,
+      "end": 1264,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9269,
+          34.738
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏沛县",
+    "province": "江苏",
+    "note": "CHGIS 定位依据为与现代地点比对（FROM_AC），所以标为大致位置"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pei-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "沛国属县，属**豫州**而不是徐州。通说「小沛」即沛县，以区别于沛国。《先主传》：陶谦「表先主為豫州刺史，屯小沛」（约 194 年）；建安元年（196）吕布袭取下邳后，「先主還小沛」。《水经注》：泗水「又東過沛縣東」（CHGIS SYS_ID 42807）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "小说里「小沛」和「徐州」常常连着出现，但小沛在行政上属豫州沛国。刘备的「豫州刺史」头衔与驻地小沛对得上，与「徐州」是两回事。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-32",
+    "sjz-25"
+  ]
+}

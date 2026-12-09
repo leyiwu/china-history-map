@@ -1,0 +1,40 @@
+{
+  "id": "linzi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临菑",
+      "trad": "臨菑",
+      "pinyin": "Linzai",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3704,
+          36.864
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东淄博市临淄区北东、西古城"
+  },
+  "notes": "《郡国志》齐国：「臨菑，本齊，刺史治」（青州刺史治所）。 坐标取 CHGIS SYS_ID 85234（临淄县，23–555）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4"
+  ]
+}

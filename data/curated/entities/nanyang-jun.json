@@ -1,0 +1,51 @@
+{
+  "id": "nanyang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "南阳郡",
+      "trad": "南陽郡",
+      "pinyin": "Nanyang",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5357,
+          33.0016
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz4",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河南省南阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "属**荆州**。《郡国志》首县宛。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210925（南阳郡，-272–264）。",
+  "sources": [
+    "hhs-jgz4",
+    "chgis-pref-pts"
+  ]
+}

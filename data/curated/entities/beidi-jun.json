@@ -1,0 +1,51 @@
+{
+  "id": "beidi-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "北地郡",
+      "trad": "北地郡",
+      "pinyin": "Beidi",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 35,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.006,
+          37.8807
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在宁夏省青铜峡黄河南岸"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liangzhou-cishibu",
+      "begin": 35,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**凉州**。《郡国志》首县富平。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211613（北地郡，35–223）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

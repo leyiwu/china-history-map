@@ -1,0 +1,51 @@
+{
+  "id": "wei-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "魏郡",
+      "trad": "魏郡",
+      "pinyin": "Weijun",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3964,
+          36.2687
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz2",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河北省临漳县邺镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jizhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "属**冀州**。《郡国志》首县邺。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210653（魏郡，-195–579）。",
+  "sources": [
+    "hhs-jgz2",
+    "chgis-pref-pts"
+  ]
+}

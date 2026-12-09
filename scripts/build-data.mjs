@@ -19,16 +19,20 @@ const sourceIds = new Set(sources.map((s) => s.id));
 
 // 已摘取的 CHGIS 几何（只含指定记录，见 scripts/extract_chgis.py）
 const extracts = {};
-const extractDir = join(CUR, "extracts");
-for (const f of readdirSync(extractDir).filter((f) => f.endsWith(".geojson"))) {
-  const fc = JSON.parse(readFileSync(join(extractDir, f), "utf8"));
+// 以及本站生成的几何（data/curated/generated/，如十三州约略范围）
+for (const dir of ["extracts", "generated"].map((d) => join(CUR, d))) for (const f of readdirSync(dir).filter((f) => f.endsWith(".geojson"))) {
+  const fc = JSON.parse(readFileSync(join(dir, f), "utf8"));
   const name = f.replace(/\.geojson$/, "");
   for (const feat of fc.features) extracts[`${name}#${feat.id}`] = feat;
 }
 
 const entities = [];
 for (const f of readdirSync(join(CUR, "entities")).filter((f) => f.endsWith(".json"))) {
-  entities.push(...JSON.parse(readFileSync(join(CUR, "entities", f), "utf8")));
+  const v = JSON.parse(readFileSync(join(CUR, "entities", f), "utf8"));
+  for (const e of Array.isArray(v) ? v : [v]) {
+    if (e.id && f !== `${e.id}.json`) errors.push(`${f}: 文件名应为 ${e.id}.json`);
+    entities.push(e);
+  }
 }
 const ids = new Set();
 for (const e of entities) {
@@ -38,6 +42,8 @@ for (const e of entities) {
   ids.add(e.id);
   if (!KINDS.has(e.kind)) fail(w, `kind 不合法：${e.kind}`);
   if (!e.names?.length) fail(w, "没有名称");
+  e.states ??= []; // 位置待考的记录可以没有 states
+  e.relations ??= [];
   if (!e.sources?.length) fail(w, "没有来源");
   for (const s of e.sources ?? []) if (!sourceIds.has(s)) fail(w, `未知来源 ${s}`);
   const checkYears = (o, label) => {

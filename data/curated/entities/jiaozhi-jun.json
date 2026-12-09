@@ -1,0 +1,53 @@
+{
+  "id": "jiaozhi-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "交趾郡",
+      "trad": "交趾郡",
+      "pinyin": "Jiaozhi",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8412,
+          21.0245
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "zhwiki-longbian-xian",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在越南河内东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiaozhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**交州**。《郡国志》首县龙编。地图上的点是郡国治所，不是郡国范围。治所位置据维基百科「龙编县」条；点位取今地 Wikidata Q1858 的坐标，只表示大致位置。交州刺史治所原在龙编；据维基百科，建安八年（203 年）迁至广信。",
+  "sources": [
+    "hhs-jgz5",
+    "zhwiki-longbian-xian",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "yishui-han",
+  "kind": "river",
+  "names": [
+    {
+      "name": "沂水",
+      "trad": "沂水",
+      "pinyin": "Yishui",
+      "begin": 25,
+      "end": 220,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            118.3014,
+            35.2916
+          ],
+          [
+            118.3895,
+            35.1538
+          ],
+          [
+            117.8869,
+            34.1183
+          ]
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "sjz-25",
+        "hhs-jgz3",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今沂河",
+    "province": "山东、江苏"
+  },
+  "notes": "**推定示意**：按《水经注》「南過琅邪臨沂縣東，又南過開陽縣東」，连接临沂县、开阳县故城，至下邳注入泗水（《郡国志》下邳条注引《西征记》：「沂水自城西西南注泗」）。开阳以南到下邳之间的流路没有逐城记载，是直线示意。 有效期只标为东汉（25–220），因为这条示意线只用于东汉断面。",
+  "sources": [
+    "sjz-25",
+    "hhs-jgz3",
+    "chgis-cnty"
+  ]
+}

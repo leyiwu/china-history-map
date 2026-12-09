@@ -1,0 +1,51 @@
+{
+  "id": "liang-guo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "梁国",
+      "trad": "梁國",
+      "pinyin": "Liangguo",
+      "begin": 25,
+      "end": 220,
+      "level": "王国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 219,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.604,
+          34.3656
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz2",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河南省商丘县南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuzhou-cishibu",
+      "begin": 25,
+      "end": 219,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "属**豫州**。《郡国志》首县下邑。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210768（砀郡，-179–219）。CHGIS 这条记录名为「砀郡」，治所点在今河南商丘南。《郡国志》梁国首县为下邑，两者是否一致待考。",
+  "sources": [
+    "hhs-jgz2",
+    "chgis-pref-pts"
+  ]
+}

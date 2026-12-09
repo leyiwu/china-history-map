@@ -1,0 +1,41 @@
+{
+  "id": "longbian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙编",
+      "trad": "龍編",
+      "pinyin": "Longbian",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8412,
+          21.0245
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "zhwiki-longbian-xian",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "越南河内东"
+  },
+  "notes": "交趾郡治，交州刺史治所。据维基百科「龙编县」条，在今越南河内东；建安八年（203 年）交州治迁广信。点位取河内（Wikidata Q1858）坐标，只表示大致位置。",
+  "sources": [
+    "hhs-jgz5",
+    "zhwiki-longbian-xian",
+    "wikidata"
+  ]
+}

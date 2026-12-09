@@ -1,0 +1,51 @@
+{
+  "id": "yizhou-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "益州郡",
+      "trad": "益州郡",
+      "pinyin": "Yizhou",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7432,
+          24.7031
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在云南省晋宁县治东北晋城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**益州**。《郡国志》首县滇池。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 80724（益州郡，23–224）。益州郡（治滇池）与益州刺史部是两回事，注意区分。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "xiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "相",
+      "trad": "相",
+      "pinyin": "Xiang",
+      "begin": 23,
+      "end": 549,
+      "level": "县"
+    },
+    {
+      "name": "相县",
+      "trad": "相縣",
+      "alias": true,
+      "begin": 23,
+      "end": 549,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 23,
+      "end": 549,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7904,
+          33.9937
+        ]
+      },
+      "precision": "exact",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽淮北市",
+    "province": "安徽",
+    "note": "CHGIS：「安徽淮北市治北」"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pei-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "沛国首县（《郡国志》沛国下第一个列出的县）。CHGIS SYS_ID 43224。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2"
+  ]
+}

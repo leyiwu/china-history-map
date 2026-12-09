@@ -1,0 +1,51 @@
+{
+  "id": "zuopingyi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "左冯翊",
+      "trad": "左馮翊",
+      "pinyin": "Zuofengyi",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 219,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0774,
+          34.5309
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz1",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在高陵县西南一里"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sili-xiaoweibu",
+      "begin": 25,
+      "end": 219,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "notes": "属**司隶**。《郡国志》首县高陵。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 县级治所点（首县 高陵），SYS_ID 70740（高陵县，23–219）。",
+  "sources": [
+    "hhs-jgz1",
+    "chgis-cnty"
+  ]
+}

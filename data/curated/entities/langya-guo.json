@@ -1,0 +1,51 @@
+{
+  "id": "langya-guo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "琅邪国",
+      "trad": "琅邪國",
+      "pinyin": "Langya Guo",
+      "begin": 80,
+      "end": 215,
+      "level": "王国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 80,
+      "end": 215,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3314,
+          35.0612
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东临沂一带",
+    "province": "山东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-cishibu",
+      "begin": 80,
+      "end": 215,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "CHGIS 没有这一时期琅邪国的辖区多边形，地图上只标出治所附近（CHGIS 府级点：今临沂市区）。《郡国志》列琅邪国首县为开阳。辖区范围待考。",
+  "sources": [
+    "hhs-jgz3",
+    "chgis-pref-pts"
+  ]
+}

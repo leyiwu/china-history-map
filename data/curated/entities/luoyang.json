@@ -1,0 +1,40 @@
+{
+  "id": "luoyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "雒阳",
+      "trad": "雒陽",
+      "pinyin": "Luoyang",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5963,
+          34.7316
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南洛阳市东北15公里汉魏故城"
+  },
+  "notes": "东汉都城，《郡国志》河南尹首县。司隶校尉部治所。 坐标取 CHGIS SYS_ID 82828（雒阳县，23–264）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz1"
+  ]
+}

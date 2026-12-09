@@ -1,0 +1,40 @@
+{
+  "id": "shouchun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "寿春",
+      "trad": "壽春",
+      "pinyin": "Shouchun",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7771,
+          32.5757
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽寿县治"
+  },
+  "notes": "九江郡属县。《郡国志》寿春条注引《汉官》：「刺史治」，与历阳条说法不同。 坐标取 CHGIS SYS_ID 43153（寿春县，-223–372）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4"
+  ]
+}

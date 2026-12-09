@@ -1,0 +1,56 @@
+{
+  "id": "pengcheng-guo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "彭城国",
+      "trad": "彭城國",
+      "pinyin": "Pengcheng Guo",
+      "begin": 88,
+      "end": 219,
+      "level": "王国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 88,
+      "end": 219,
+      "geometry": {
+        "ref": "chgis-xuzhou-196#pengcheng-guo"
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pgn"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏徐州市区及周边",
+    "province": "江苏"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "pengcheng",
+      "begin": 88,
+      "end": 219,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "xuzhou-cishibu",
+      "begin": 88,
+      "end": 219,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "《郡国志》：「髙祖置爲楚，章帝改」，八城，首县彭城。CHGIS 类型标为「侯国」，待核实。",
+  "sources": [
+    "hhs-jgz3",
+    "chgis-pref-pgn"
+  ]
+}

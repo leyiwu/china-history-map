@@ -1,0 +1,51 @@
+{
+  "id": "runan-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "汝南郡",
+      "trad": "汝南郡",
+      "pinyin": "Runan",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 79,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5267,
+          33.1829
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz2",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河南省平舆县北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuzhou-cishibu",
+      "begin": 79,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "属**豫州**。《郡国志》首县平舆。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210811（汝南郡，79–327）。",
+  "sources": [
+    "hhs-jgz2",
+    "chgis-pref-pts"
+  ]
+}

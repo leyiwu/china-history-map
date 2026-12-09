@@ -1,0 +1,53 @@
+{
+  "id": "pengcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "彭城",
+      "trad": "彭城",
+      "pinyin": "Pengcheng",
+      "begin": -223,
+      "end": 1264,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": -223,
+      "end": 1264,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1877,
+          34.2696
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏徐州市区",
+    "province": "江苏",
+    "note": "CHGIS 今地注「江苏铜山县」；定位依据为与现代地点比对（FROM_AC），所以标为大致位置"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pengcheng-guo",
+      "begin": 88,
+      "end": 219,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "彭城国首县，「古大彭邑」（《郡国志》）。《水经注》：泗水「南逕彭城縣故城東」。隋代以后这里成为「徐州」的治所，所以今天叫徐州（CHGIS SYS_ID 42777）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sjz-25"
+  ]
+}

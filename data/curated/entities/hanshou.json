@@ -1,0 +1,40 @@
+{
+  "id": "hanshou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汉寿",
+      "trad": "漢壽",
+      "pinyin": "Hanshou",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8957,
+          29.117
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南常德市鼎城区断港头乡城址村"
+  },
+  "notes": "《郡国志》武陵郡：阳嘉三年（134 年）更名汉寿，「刺史治」（荆州刺史治所）。 坐标取 CHGIS SYS_ID 41901（汉寿县，134–221）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4"
+  ]
+}

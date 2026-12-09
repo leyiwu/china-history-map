@@ -1,0 +1,53 @@
+{
+  "id": "liaoxi-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "辽西郡",
+      "trad": "遼西郡",
+      "pinyin": "Liaoxi",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2349,
+          41.5325
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "zhwiki-yangle-xian",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在辽宁义县西南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "youzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**幽州**。《郡国志》首县阳乐。地图上的点是郡国治所，不是郡国范围。治所位置据维基百科「阳乐县」条；点位取今地 Wikidata Q1331458 的坐标，只表示大致位置。",
+  "sources": [
+    "hhs-jgz5",
+    "zhwiki-yangle-xian",
+    "wikidata"
+  ]
+}

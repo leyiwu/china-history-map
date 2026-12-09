@@ -1,0 +1,51 @@
+{
+  "id": "yuexi-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "越巂郡",
+      "trad": "越巂郡",
+      "pinyin": "Yuegui",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2742,
+          27.8715
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在四川省西昌市东南五里"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**益州**。《郡国志》首县邛都。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211352（越嶲郡，-111–280）。CHGIS 写作「越嶲郡」。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

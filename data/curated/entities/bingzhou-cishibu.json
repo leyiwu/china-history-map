@@ -1,0 +1,50 @@
+{
+  "id": "bingzhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "并州",
+      "trad": "并州",
+      "pinyin": "Bingzhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "并州刺史部",
+      "trad": "并州刺史部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#bingzhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "jinyang",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。北边五原、云中、定襄、朔方等郡在东汉末多已废弃或内迁，范围按《郡国志》画出，实际控制情况待考。",
+  "sources": [
+    "hhs-jgz5"
+  ]
+}

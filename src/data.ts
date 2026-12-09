@@ -75,12 +75,12 @@ export function buildSearch(entities: Entity[], year: number) {
       }),
     );
     for (const r of e.relations ?? []) {
-      if (r.type !== "seat_of") continue;
+      if (r.type !== "seat_of" || year < r.begin || year > r.end) continue;
       const target = byId.get(r.target);
       if (!target) continue;
       e.names.forEach((n, i) =>
         docs.push({
-          id: `${e.id}:seat:${i}`,
+          id: `${e.id}:seat:${r.target}:${i}`,
           entityId: target.id,
           name: n.name,
           trad: n.trad ?? "",

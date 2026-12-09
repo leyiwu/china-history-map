@@ -1,0 +1,51 @@
+{
+  "id": "qi-guo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "齐国",
+      "trad": "齊國",
+      "pinyin": "Qiguo",
+      "begin": 25,
+      "end": 220,
+      "level": "王国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 205,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3446,
+          36.8512
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz4",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在山东省淄博市临淄区齐都镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou-cishibu",
+      "begin": 25,
+      "end": 205,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "属**青州**。《郡国志》首县临菑。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210495（齐国，23–205）。",
+  "sources": [
+    "hhs-jgz4",
+    "chgis-pref-pts"
+  ]
+}

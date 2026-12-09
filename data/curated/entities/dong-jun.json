@@ -1,0 +1,29 @@
+{
+  "id": "dong-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "东郡",
+      "trad": "東郡",
+      "pinyin": "Dongjun",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "属**兖州**。《郡国志》首县濮阳。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。首县濮阳，CHGIS 中没有东汉濮阳的记录，坐标待考（v0.1 地点核对时补）。",
+  "sources": [
+    "hhs-jgz3"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "donglai-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "东莱郡",
+      "trad": "東萊郡",
+      "pinyin": "Donglai",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 140,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6748,
+          37.6565
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz4",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在山东省黄县东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou-cishibu",
+      "begin": 140,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "属**青州**。《郡国志》首县黄。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210513（东莱郡，140–221）。",
+  "sources": [
+    "hhs-jgz4",
+    "chgis-pref-pts"
+  ]
+}

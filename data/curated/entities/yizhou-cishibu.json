@@ -1,0 +1,60 @@
+{
+  "id": "yizhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "益州",
+      "trad": "益州",
+      "pinyin": "Yizhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "益州刺史部",
+      "trad": "益州刺史部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#yizhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "luo",
+      "begin": 25,
+      "end": 194,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
+    {
+      "type": "seat_of",
+      "target": "chengdu",
+      "begin": 195,
+      "end": 220,
+      "sourceIds": [
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。《郡国志》记刺史治雒；CHGIS 记 186–194 年治所在今广汉北，195 年起在成都。益州刺史部与益州郡（治滇池）是两回事。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

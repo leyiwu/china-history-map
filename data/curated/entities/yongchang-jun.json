@@ -1,0 +1,51 @@
+{
+  "id": "yongchang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "永昌郡",
+      "trad": "永昌郡",
+      "pinyin": "Yongchang",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 76,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.2579,
+          25.1548
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在云南省保山市金鸡村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 76,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**益州**。《郡国志》首县不韦。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211954（永昌郡，76–298）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

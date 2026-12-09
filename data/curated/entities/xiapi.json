@@ -1,0 +1,54 @@
+{
+  "id": "xiapi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "下邳",
+      "trad": "下邳",
+      "pinyin": "Xiapi",
+      "begin": 23,
+      "end": 532,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 23,
+      "end": 532,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8869,
+          34.1183
+        ]
+      },
+      "precision": "exact",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏睢宁县古邳镇",
+    "province": "江苏",
+    "note": "CHGIS：「江苏睢宁县北古邳镇东三里」"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xiapi-guo",
+      "begin": 72,
+      "end": 205,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "下邳国首县。《水经注》：泗水「東南逕下邳縣故城西」，沂水在此注入泗水。建安元年（196），吕布乘刘备与袁术相持，袭取下邳（《先主传》）。Wikidata 中有一条「三国演义地名·下邳」坐标偏南约 24 公里，这里以 CHGIS 为准（CHGIS SYS_ID 42821）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sjz-25",
+    "sgz-32"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "liyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "历阳",
+      "trad": "歷陽",
+      "pinyin": "Liyang",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3611,
+          31.7142
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽和县治"
+  },
+  "notes": "《郡国志》九江郡：「歷陽，侯國，刺史治」（扬州刺史治所）。同卷寿春条注引《汉官》说刺史治寿春，两说并存。 坐标取 CHGIS SYS_ID 43103（历阳侯国，126–194）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4"
+  ]
+}

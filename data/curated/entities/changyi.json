@@ -1,0 +1,40 @@
+{
+  "id": "changyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌邑",
+      "trad": "昌邑",
+      "pinyin": "Changyi",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1235,
+          35.1428
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东巨野县东南昌邑集"
+  },
+  "notes": "《郡国志》山阳郡昌邑：「刺史治」（兖州刺史治所）。 坐标取 CHGIS SYS_ID 85133（昌邑县，-225–419）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3"
+  ]
+}

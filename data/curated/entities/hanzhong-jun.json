@@ -1,0 +1,61 @@
+{
+  "id": "hanzhong-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "汉中郡",
+      "trad": "漢中郡",
+      "pinyin": "Hanzhong",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    },
+    {
+      "name": "汉宁郡",
+      "trad": "漢寧郡",
+      "pinyin": "Hanning",
+      "alias": true,
+      "showOnMap": false,
+      "begin": 191,
+      "end": 214,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 191,
+      "end": 214,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0361,
+          33.0729
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在陕西省汉中市治东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 191,
+      "end": 214,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**益州**。《郡国志》首县南郑。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211676（汉宁郡，191–214）。CHGIS 记作「汉宁郡」（191–214），即张鲁据汉中时期。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

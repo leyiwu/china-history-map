@@ -1,0 +1,56 @@
+{
+  "id": "donghai-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "东海郡",
+      "trad": "東海郡",
+      "pinyin": "Donghai Jun",
+      "begin": 81,
+      "end": 197,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 81,
+      "end": 197,
+      "geometry": {
+        "ref": "chgis-xuzhou-196#donghai-jun"
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pgn"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东郯城、临沂南部至江苏连云港、邳州一带",
+    "province": "山东、江苏"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "tan",
+      "begin": 81,
+      "end": 197,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "xuzhou-cishibu",
+      "begin": 81,
+      "end": 197,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "《郡国志》：东海郡，十三城，首县郯（「本國，刺史治」）。CHGIS 这条多边形的有效期为 81–197 年。",
+  "sources": [
+    "hhs-jgz3",
+    "chgis-pref-pgn"
+  ]
+}

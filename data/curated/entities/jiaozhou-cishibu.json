@@ -1,0 +1,50 @@
+{
+  "id": "jiaozhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "交州",
+      "trad": "交州",
+      "pinyin": "Jiaozhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "交州刺史部",
+      "trad": "交州刺史部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#jiaozhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "longbian",
+      "begin": 25,
+      "end": 203,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。据维基百科「龙编县」条，建安八年（203 年）交州治迁广信。",
+  "sources": [
+    "hhs-jgz5"
+  ]
+}

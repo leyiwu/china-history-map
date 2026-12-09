@@ -1,0 +1,53 @@
+{
+  "id": "xihe-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "西河郡",
+      "trad": "西河郡",
+      "pinyin": "Xihe",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.129,
+          37.5119
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "hhs-jgz5",
+        "zhwiki-xihe-jun",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在山西吕梁市离石区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bingzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**并州**。《郡国志》首县离石。地图上的点是郡国治所，不是郡国范围。治所位置据维基百科「西河郡」条；点位取今地 Wikidata Q256594 的坐标，只表示大致位置。据维基百科：永和五年（140 年）移治离石。",
+  "sources": [
+    "hhs-jgz5",
+    "zhwiki-xihe-jun",
+    "wikidata"
+  ]
+}

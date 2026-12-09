@@ -1,0 +1,40 @@
+{
+  "id": "luo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "雒",
+      "trad": "雒",
+      "pinyin": "Luo",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.3063,
+          30.995
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川广汉县城北鸭子河北岸北外镇"
+  },
+  "notes": "《郡国志》广汉郡：「雒，刺史治」（益州刺史治所）。 坐标取 CHGIS SYS_ID 44428（雒县，23–597）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5"
+  ]
+}

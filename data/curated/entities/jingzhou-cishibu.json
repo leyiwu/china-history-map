@@ -1,0 +1,50 @@
+{
+  "id": "jingzhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "荆州",
+      "trad": "荊州",
+      "pinyin": "Jingzhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "荆州刺史部",
+      "trad": "荆州刺史部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#jingzhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "hanshou",
+      "begin": 134,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。《郡国志》记刺史治汉寿；东汉末刘表任荆州刺史后的实际驻地待考。",
+  "sources": [
+    "hhs-jgz4"
+  ]
+}

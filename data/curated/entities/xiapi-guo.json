@@ -1,0 +1,58 @@
+{
+  "id": "xiapi-guo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "下邳国",
+      "trad": "下邳國",
+      "pinyin": "Xiapi Guo",
+      "begin": 72,
+      "end": 205,
+      "level": "王国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 126,
+      "end": 205,
+      "geometry": {
+        "ref": "chgis-xuzhou-196#xiapi-guo"
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pgn"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏睢宁、宿迁、泗洪一带",
+    "province": "江苏"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "xiapi",
+      "begin": 72,
+      "end": 205,
+      "sourceIds": [
+        "hhs-jgz3",
+        "chgis-pref-pts"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "xuzhou-cishibu",
+      "begin": 72,
+      "end": 205,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "《郡国志》：「武帝置爲臨淮郡，永平十五年更爲下邳國」，十七城，首县下邳。CHGIS 把这一级的类型标为「侯国」，与一般认为的王国不同，待核实。206 年改为下邳郡（CHGIS）。",
+  "sources": [
+    "hhs-jgz3",
+    "chgis-pref-pgn",
+    "chgis-pref-pts"
+  ]
+}

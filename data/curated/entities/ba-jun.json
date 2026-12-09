@@ -1,0 +1,51 @@
+{
+  "id": "ba-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "巴郡",
+      "trad": "巴郡",
+      "pinyin": "Bajun",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 194,
+      "end": 200,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.1102,
+          30.8089
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在四川省南充市舞凤乡清泉坝"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 194,
+      "end": 200,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**益州**。《郡国志》首县江州。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211255（巴郡，194–200）。CHGIS：194–200 年巴郡治所在安汉（今四川南充），此前此后在江州（今重庆）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

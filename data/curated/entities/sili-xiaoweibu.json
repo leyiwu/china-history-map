@@ -1,0 +1,50 @@
+{
+  "id": "sili-xiaoweibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "司隶",
+      "trad": "司隸",
+      "pinyin": "Sili",
+      "begin": 25,
+      "end": 220,
+      "level": "司隶校尉部"
+    },
+    {
+      "name": "司隶校尉部",
+      "trad": "司隶校尉部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "司隶校尉部"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#sili-xiaoweibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "luoyang",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。京畿七郡，由司隶校尉监察，不设刺史。196 年献帝迁都许，许属豫州颍川郡。",
+  "sources": [
+    "hhs-jgz1"
+  ]
+}

@@ -28,3 +28,4 @@ __pycache__/
 .idea/
 .vscode/
 /public/data/
+data/raw/natural-earth/_unzipped/

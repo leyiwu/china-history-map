@@ -1,0 +1,64 @@
+{
+  "id": "xuzhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "徐州",
+      "trad": "徐州",
+      "pinyin": "Xuzhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "徐州刺史部",
+      "trad": "徐州刺史部",
+      "pinyin": "Xuzhou Cishibu",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#xuzhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz3",
+        "chgis-pref-pgn"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "苏北、鲁南一带",
+    "province": "江苏、山东",
+    "note": "大致相当于今江苏长江以北东部与山东东南部"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "tan",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "据《郡国志》，徐州刺史部辖东海郡、琅邪国、彭城国、广陵郡、下邳国五个郡国，刺史治郯。地图上的范围由其中四个郡国的 CHGIS 多边形，加上琅邪国按泰森多边形法算出的约略范围合并而成。初平三年（192）从琅邪、东海分出城阳、利城、昌虑三郡，196 年的实际郡国划分与《郡国志》有出入。东汉末陶谦、刘备、吕布实际驻在哪座城，是否仍在郯，待考。",
+  "novelNotes": [
+    {
+      "book": "通用",
+      "note": "「徐州」在东汉是州名（一大片辖区），不是一座城。今天的徐州市（古彭城）到隋代才以「徐州」为州名，见 CHGIS 徐州（583 年起，治今铜山）。读三国故事时，「到了徐州」通常指进入徐州辖区，或到了州的治所。"
+    }
+  ],
+  "sources": [
+    "hhs-jgz3",
+    "chgis-pref-pgn"
+  ]
+}

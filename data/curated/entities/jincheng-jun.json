@@ -1,0 +1,51 @@
+{
+  "id": "jincheng-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "金城郡",
+      "trad": "金城郡",
+      "pinyin": "Jincheng",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 59,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2951,
+          36.0866
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在甘肃省永靖县盐锅峡镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liangzhou-cishibu",
+      "begin": 59,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**凉州**。《郡国志》首县允吾。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211752（金城郡，59–223）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

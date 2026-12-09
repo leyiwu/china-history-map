@@ -1,0 +1,40 @@
+{
+  "id": "qiao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "谯",
+      "trad": "譙",
+      "pinyin": "Qiao",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7709,
+          33.8793
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽亳州市治"
+  },
+  "notes": "《郡国志》沛国谯县：「刺史治」（豫州刺史治所）。曹操的家乡。 坐标取 CHGIS SYS_ID 43340（谯县，23–384）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2"
+  ]
+}

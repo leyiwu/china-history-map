@@ -1,0 +1,60 @@
+{
+  "id": "tan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郯",
+      "trad": "郯",
+      "pinyin": "Tan",
+      "begin": -212,
+      "end": 555,
+      "level": "县"
+    },
+    {
+      "name": "郯县",
+      "trad": "郯縣",
+      "alias": true,
+      "begin": -212,
+      "end": 555,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": -212,
+      "end": 555,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3346,
+          34.6211
+        ]
+      },
+      "precision": "exact",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东郯城县北",
+    "province": "山东",
+    "note": "CHGIS：「今山东郯城县北一百公尺」"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "donghai-jun",
+      "begin": 81,
+      "end": 197,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "东海郡首县，徐州刺史治所（《郡国志》：「本國，刺史治」）。CHGIS 把这条记录命名为「郯城县」（CHGIS SYS_ID 85649），汉代通称「郯」或「郯县」，这里按《郡国志》称「郯」。",
+  "sources": [
+    "hhs-jgz3",
+    "chgis-cnty"
+  ]
+}

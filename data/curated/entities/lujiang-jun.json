@@ -1,0 +1,51 @@
+{
+  "id": "lujiang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "庐江郡",
+      "trad": "廬江郡",
+      "pinyin": "Lujiang",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1744,
+          31.189
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz4",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在安徽庐江县金桥东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou-cishibu",
+      "begin": 25,
+      "end": 212,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "属**扬州**。《郡国志》首县舒。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 县级治所点（首县 舒），SYS_ID 43175（舒县，23–212）。",
+  "sources": [
+    "hhs-jgz4",
+    "chgis-cnty"
+  ]
+}

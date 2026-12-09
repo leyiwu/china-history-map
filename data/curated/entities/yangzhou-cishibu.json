@@ -1,0 +1,50 @@
+{
+  "id": "yangzhou-cishibu",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "扬州",
+      "trad": "揚州",
+      "pinyin": "Yangzhou",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    },
+    {
+      "name": "扬州刺史部",
+      "trad": "扬州刺史部",
+      "alias": true,
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "zhou-voronoi-196#yangzhou-cishibu"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "liyang",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "范围是**约略**的：按各郡国治所点做泰森多边形，再按《郡国志》的隶属关系合并，不是史料记载的边界。刺史治所有历阳、寿春两说（均见《郡国志》九江郡）。",
+  "sources": [
+    "hhs-jgz4"
+  ]
+}

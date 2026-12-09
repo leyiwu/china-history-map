@@ -1,0 +1,51 @@
+{
+  "id": "shang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "上郡",
+      "trad": "上郡",
+      "pinyin": "Shangjun",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 216,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.8471,
+          37.9906
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在陕西榆林市鱼河镇鱼儿河寨"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bingzhou-cishibu",
+      "begin": 25,
+      "end": 216,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**并州**。《郡国志》首县肤施。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211742（上郡，-221–216）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

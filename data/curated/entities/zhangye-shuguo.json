@@ -1,0 +1,29 @@
+{
+  "id": "zhangye-shuguo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "张掖属国",
+      "trad": "張掖屬國",
+      "pinyin": "Zhangyeshu",
+      "begin": 25,
+      "end": 220,
+      "level": "属国"
+    }
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liangzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**凉州**。《郡国志》首县候官。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。",
+  "sources": [
+    "hhs-jgz5"
+  ]
+}

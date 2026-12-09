@@ -1,0 +1,52 @@
+{
+  "id": "pei-guo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "沛国",
+      "trad": "沛國",
+      "pinyin": "Pei Guo",
+      "begin": 25,
+      "end": 220,
+      "level": "王国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7904,
+          33.9937
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz2",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "苏北、皖北交界一带（今安徽淮北、宿州至江苏沛县、丰县）",
+    "province": "安徽、江苏"
+  },
+  "notes": "属**豫州**，不属徐州。《郡国志》：「沛國，秦泗水郡，高帝改」，二十一城，首县相，其下有沛县（即小沛）、丰县（「高祖斬白蛇於此」）。CHGIS 缺少东汉时期的沛国记录，地图上只在治所相县处标出大致位置。辖区范围待考。",
+  "sources": [
+    "hhs-jgz2",
+    "chgis-cnty"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuzhou-cishibu",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ]
+}

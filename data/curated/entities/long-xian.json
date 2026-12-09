@@ -1,0 +1,18 @@
+{
+  "id": "long-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陇",
+      "trad": "隴",
+      "pinyin": "Long",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "notes": "《郡国志》汉阳郡：「陇，刺史治。有大坂名陇坻」（凉州刺史治所）。CHGIS 中没有东汉陇县记录。 位置**待考**。",
+  "sources": [
+    "hhs-jgz5"
+  ]
+}

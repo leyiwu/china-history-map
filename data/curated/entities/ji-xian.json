@@ -1,0 +1,40 @@
+{
+  "id": "ji-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蓟",
+      "trad": "薊",
+      "pinyin": "Ji",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3498,
+          39.9197
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京西南广安门一带"
+  },
+  "notes": "《郡国志》广阳郡：「蓟，本燕国，刺史治」（幽州刺史治所）。坐标取 CHGIS 广阳郡治所点（首县即蓟），大致即今北京城区西南。 坐标取 CHGIS SYS_ID 210402（广阳郡，98–231）。",
+  "sources": [
+    "chgis-pref-pts",
+    "hhs-jgz5"
+  ]
+}

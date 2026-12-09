@@ -1,0 +1,40 @@
+{
+  "id": "chengdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "成都",
+      "trad": "成都",
+      "pinyin": "Chengdu",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.078,
+          30.6504
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川成都市旧城区"
+  },
+  "notes": "蜀郡首县。CHGIS 记 195 年起益州治所在成都。 坐标取 CHGIS SYS_ID 44394（成都县，-314–1911）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5"
+  ]
+}

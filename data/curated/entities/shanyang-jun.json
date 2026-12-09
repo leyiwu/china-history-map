@@ -1,0 +1,51 @@
+{
+  "id": "shanyang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "山阳郡",
+      "trad": "山陽郡",
+      "pinyin": "Shanyang",
+      "begin": 25,
+      "end": 220,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 58,
+      "end": 211,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1269,
+          35.1395
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz3",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在山东省巨野县前昌邑"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-cishibu",
+      "begin": 58,
+      "end": 211,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "属**兖州**。《郡国志》首县昌邑。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 212613（山阳郡，58–211）。",
+  "sources": [
+    "hhs-jgz3",
+    "chgis-pref-pts"
+  ]
+}

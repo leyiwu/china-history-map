@@ -1,0 +1,40 @@
+{
+  "id": "jinyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "晋阳",
+      "trad": "晉陽",
+      "pinyin": "Jinyang",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4888,
+          37.7396
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西太原市晋源区古城营村"
+  },
+  "notes": "《郡国志》太原郡晋阳：「本唐国……刺史治」（并州刺史治所）。坐标取 CHGIS 的并州治所点。 坐标取 CHGIS SYS_ID 210261（并州，-106–212）。",
+  "sources": [
+    "chgis-pref-pts",
+    "hhs-jgz5"
+  ]
+}

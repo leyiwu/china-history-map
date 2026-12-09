@@ -1,0 +1,51 @@
+{
+  "id": "qianwei-shuguo",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "犍为属国",
+      "trad": "犍為屬國",
+      "pinyin": "Qianweishu",
+      "begin": 25,
+      "end": 220,
+      "level": "属国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 107,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7153,
+          27.3433
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在云南省昭通市治"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 107,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属**益州**。《郡国志》首县朱提。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 80171（犍为属国，107–220）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts"
+  ]
+}

@@ -1,13 +1,13 @@
 [
   {
     "id": "hhs-jgz2",
-    "title": "《后汉书·郡国志二》（豫州·沛国）",
+    "title": "《后汉书·郡国志二》（豫州、冀州）",
     "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7110",
     "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百一十。维基文库本。"
   },
   {
     "id": "hhs-jgz3",
-    "title": "《后汉书·郡国志三》（徐州）",
+    "title": "《后汉书·郡国志三》（兖州、徐州）",
     "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7111",
     "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百一十一。维基文库本。"
   },
@@ -40,5 +40,77 @@
     "title": "CHGIS V6 Time Series Prefecture Polygons",
     "url": "https://doi.org/10.7910/DVN/I0Q7SM",
     "citation": "\"CHGIS Version 6.\" (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016. 本站修改：几何简化（约 200 米），多个郡国合并为州。"
+  },
+  {
+    "id": "hhs-jgz1",
+    "title": "《后汉书·郡国志一》（司隶）",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7109",
+    "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百零九。维基文库本。"
+  },
+  {
+    "id": "hhs-jgz4",
+    "title": "《后汉书·郡国志四》（青州、荆州、扬州）",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7112",
+    "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百一十二。维基文库本。"
+  },
+  {
+    "id": "hhs-jgz5",
+    "title": "《后汉书·郡国志五》（益州、凉州、并州、幽州、交州）",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7113",
+    "citation": "司马彪《续汉书·郡国志》，收入范晔《后汉书》卷一百一十三。维基文库本。"
+  },
+  {
+    "id": "zhwiki-xihe-jun",
+    "title": "维基百科「西河郡」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B2%B3%E9%83%A1",
+    "citation": "维基百科中文版「西河郡」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-wuyuan-jun",
+    "title": "维基百科「五原郡」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E5%8E%9F%E9%83%A1",
+    "citation": "维基百科中文版「五原郡」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-yangle-xian",
+    "title": "维基百科「阳乐县」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%98%B3%E4%B9%90%E5%8E%BF",
+    "citation": "维基百科中文版「阳乐县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-xiangping-xian",
+    "title": "维基百科「襄平县」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A5%84%E5%B9%B3%E5%8E%BF",
+    "citation": "维基百科中文版「襄平县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-gaogouli-xian",
+    "title": "维基百科「高句骊县」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%8F%A5%E9%AA%8A%E5%8E%BF",
+    "citation": "维基百科中文版「高句骊县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-lelang-jun",
+    "title": "维基百科「乐浪郡」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%90%E6%B5%AA%E9%83%A1",
+    "citation": "维基百科中文版「乐浪郡」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-longbian-xian",
+    "title": "维基百科「龙编县」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E7%BC%96%E5%8E%BF",
+    "citation": "维基百科中文版「龙编县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-xupu-xian",
+    "title": "维基百科「胥浦县」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%83%A5%E6%B5%A6%E5%8E%BF",
+    "citation": "维基百科中文版「胥浦县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "wikidata",
+    "title": "Wikidata",
+    "url": "https://www.wikidata.org/",
+    "citation": "Wikidata，CC0。只用于今地坐标，具体条目编号写在各记录说明里。"
   }
 ]
