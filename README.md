@@ -1,6 +1,6 @@
 # 舆图 · 三国地名地图
 
-**在线使用：<https://leyiwu.github.io/china-history-map/>**
+**在线使用：<https://leyiwu.me/china-history-map/>**
 
 读《三国演义》《三国志》时碰到一个古地名，在这里搜一下：它在哪、今天叫什么、当时属于哪个州郡、周围是什么地形，两地相距多远。
 
