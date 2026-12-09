@@ -4,7 +4,7 @@
 
 ## 上线前
 
-- [ ] 发出 CHGIS 申请邮件（由本人发，草稿在本机 `private/chgis-permission-request.md`，不公开）
+- [x] 发出 CHGIS 申请邮件（2026-12-08 已发；草稿在本机 `private/`）。等回复，收到后记到 PLAN.md §8 和 data/SOURCES.md §1
 - [x] 创建公开仓库 `leyiwu/china-history-map`，推送，开启 GitHub Pages（2026-12-08，网址 https://leyiwu.me/china-history-map/）
 
 ## 小问题
