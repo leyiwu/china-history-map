@@ -1,0 +1,44 @@
+{
+  "id": "yanqi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "焉耆",
+      "trad": "焉耆",
+      "pinyin": "Yanqi",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.567,
+          42.0612
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-88",
+        "sgz-30",
+        "zhwiki-yanqi",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆焉耆回族自治县"
+  },
+  "notes": "只标大致位置，不画边界。「焉耆國王居南河城，北去長史所居八百里，東去洛陽八千二百里」（《后汉书·西域传》）。明帝死后（75 年）「焉耆、龜茲攻沒都護陳睦」；永建二年（127 年）西域长史班勇「復擊降焉耆」。《魏略·西戎传》说三国时「尉梨國、危須國、山王國皆並屬焉耆」。据维基百科，焉耆国都员渠在今焉耆回族自治县黑城遗址；标点取焉耆回族自治县县城（Wikidata Q1023082）。王城的名字《后汉书》作「南河城」，维基百科作「员渠」，待考。",
+  "sources": [
+    "hhs-88",
+    "sgz-30",
+    "zhwiki-yanqi",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "qiuci",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "龟兹",
+      "trad": "龜茲",
+      "pinyin": "Qiuci",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9604,
+          41.7152
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-88",
+        "sgz-30",
+        "zhwiki-qiuci",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆库车市"
+  },
+  "notes": "只标大致位置，不画边界。东汉永元三年（91 年）「班超遂定西域，因以超為都護，居龜茲」（《后汉书·西域传》）。《三国志·东夷传》序说魏时西域「其大國龜茲、于寘、康居、烏孫、疏勒、月氏、鄯善、車師之屬，無歲不奉朝貢」。《魏略·西戎传》说三国时「姑墨國、溫宿國、尉頭國皆並屬龜茲也」。据维基百科，龟兹国以库车绿洲为中心；标点取今新疆库车市（Wikidata Q1023116）。",
+  "sources": [
+    "hhs-88",
+    "sgz-30",
+    "zhwiki-qiuci",
+    "wikidata"
+  ]
+}

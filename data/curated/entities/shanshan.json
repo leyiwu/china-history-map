@@ -1,0 +1,56 @@
+{
+  "id": "shanshan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "鄯善",
+      "trad": "鄯善",
+      "pinyin": "Shanshan",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    },
+    {
+      "name": "楼兰",
+      "trad": "樓蘭",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "据维基百科，鄯善本名楼兰，前 77 年改名；《魏略·西戎传》又说「樓蘭國」并属鄯善"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.169,
+          39.0205
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "hhs-88",
+        "sgz-30",
+        "zhwiki-loulan",
+        "zhwiki-yutian",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆若羌县一带"
+  },
+  "notes": "只标大致位置，不画边界。《后汉书·西域传》说东汉初「小宛、精絕、戎廬、且末為鄯善所併」。《三国志·东夷传》序说魏时西域「其大國龜茲、于寘、康居、烏孫、疏勒、月氏、鄯善、車師之屬，無歲不奉朝貢」。裴注引《魏略·西戎传》说南道「且志國、小宛國、精絕國、樓蘭國皆並屬鄯善也」。据维基百科，鄯善本名楼兰，公元前 77 年改名并迁都；「于阗」条说鄯善首都在若羌，「楼兰」条对迁都地点的说法不一，所以精度标「有争议」。标点取今新疆若羌县（Wikidata Q1023120）。楼兰故城在罗布泊西北岸，与这里不是一处。",
+  "sources": [
+    "hhs-88",
+    "sgz-30",
+    "zhwiki-loulan",
+    "zhwiki-yutian",
+    "wikidata"
+  ]
+}
