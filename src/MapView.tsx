@@ -48,12 +48,12 @@ const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8
 const HIST_LAYERS = {
   histZhou: ["zhou-fill", "zhou-line", "zhou-label"],
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
-  histRivers: ["lake-halo", "hist-river", "hist-river-label", "lake-dot", "lake-label"],
+  histRivers: ["lake-halo", "hist-river", "hist-river-label", "lake-dot"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
   histFrontier: ["frontier-halo", "frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "lake-dot", "lake-label", "jun-fill", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "lake-dot", "jun-fill", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -233,8 +233,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     paint: {
       "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 3, 5, 6, 22, 9, 120] as never,
       "circle-color": LAKE,
-      "circle-opacity": 0.28,
-      "circle-blur": 0.5,
+      "circle-opacity": 0.4,
+      "circle-blur": 0.45,
       "circle-pitch-alignment": "map",
     },
   });
@@ -363,27 +363,26 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 13 },
     paint: { "text-color": "#2f5c68", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
   });
+  // 湖泽符号：传统舆图的「水波 + 芦苇」，图标代替圆点，范围仍只用底下的光晕示意
+  if (!map.hasImage("marsh")) map.addImage("marsh", marshIcon(), { pixelRatio: 2 });
   map.addLayer({
     id: "lake-dot",
-    type: "circle",
-    source: "hist",
-    filter: isLake as never,
-    paint: { "circle-radius": 3.5, "circle-color": PAPER, "circle-stroke-color": "#3f7482", "circle-stroke-width": 1.5 },
-  });
-  map.addLayer({
-    id: "lake-label",
     type: "symbol",
     source: "hist",
-    minzoom: 4.5,
     filter: isLake as never,
     layout: {
+      "icon-image": "marsh",
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.6, 6, 0.9, 9, 1.2] as never,
+      "icon-allow-overlap": true,
       "text-field": ["get", "name"],
       "text-font": ["Noto Sans Regular"],
-      "text-size": 12,
+      "text-size": ["interpolate", ["linear"], ["zoom"], 3, 11, 7, 14] as never,
+      "text-letter-spacing": 0.1,
       "text-variable-anchor": ["top", "bottom", "left", "right"],
-      "text-radial-offset": 0.6,
+      "text-radial-offset": 1,
+      "text-optional": true,
     },
-    paint: { "text-color": "#2f5c68", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
+    paint: { "text-color": "#1f5566", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
   });
   // 选中高亮
   map.addLayer({
@@ -459,4 +458,44 @@ export function flyToGeometry(map: MLMap, g: Geometry) {
     maxZoom: 9.5,
     pitch: map.getPitch(),
   });
+}
+
+/** 画湖泽图标：淡蓝底、三道水波、两丛芦苇（2 倍像素） */
+function marshIcon(): ImageData {
+  const w = 56, h = 40;
+  const c = document.createElement("canvas");
+  c.width = w;
+  c.height = h;
+  const g = c.getContext("2d")!;
+  g.fillStyle = "rgba(246,239,223,0.92)";
+  g.strokeStyle = "#2f6f82";
+  g.lineWidth = 2;
+  g.beginPath();
+  g.ellipse(w / 2, h / 2, w / 2 - 2, h / 2 - 2, 0, 0, Math.PI * 2);
+  g.fill();
+  g.stroke();
+  g.fillStyle = "rgba(79,143,163,0.35)";
+  g.fill();
+  g.lineCap = "round";
+  g.lineWidth = 2.4;
+  for (const [y, x0, x1] of [[16, 12, 44], [23, 8, 48], [30, 14, 42]]) {
+    g.beginPath();
+    for (let x = x0; x <= x1; x += 1) {
+      const yy = y + Math.sin(((x - x0) / 8) * Math.PI) * 2;
+      if (x === x0) g.moveTo(x, yy);
+      else g.lineTo(x, yy);
+    }
+    g.stroke();
+  }
+  g.strokeStyle = "#4a6b3a";
+  g.lineWidth = 1.8;
+  for (const bx of [18, 38]) {
+    for (const dx of [-3, 0, 3]) {
+      g.beginPath();
+      g.moveTo(bx, 14);
+      g.quadraticCurveTo(bx + dx * 0.6, 9, bx + dx, 5);
+      g.stroke();
+    }
+  }
+  return g.getImageData(0, 0, w, h);
 }
