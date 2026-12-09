@@ -28,7 +28,7 @@ function writeUrl(sel: string | null, v: ViewState | null) {
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
 
-const DEFAULT_VIS: LayerVisibility = { modernBase: true, modernWater: true, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
+const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: true, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
 const NARROW = window.innerWidth < 720;
 
 export default function App() {
