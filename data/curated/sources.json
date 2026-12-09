@@ -430,5 +430,29 @@
     "title": "维基百科「虎牢关」",
     "url": "https://zh.wikipedia.org/wiki/%E8%99%8E%E7%89%A2%E5%85%B3",
     "citation": "维基百科中文版「虎牢关」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "sjz-04",
+    "title": "《水经注》卷四（河水）",
+    "url": "https://zh.wikisource.org/zh/%E6%B0%B4%E7%B6%93%E6%B3%A8/04",
+    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。这里只用「经」文（《水经》原文）。"
+  },
+  {
+    "id": "sjz-05",
+    "title": "《水经注》卷五（河水）",
+    "url": "https://zh.wikisource.org/zh/%E6%B0%B4%E7%B6%93%E6%B3%A8/05",
+    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。这里只用「经」文（《水经》原文）。"
+  },
+  {
+    "id": "zhwiki-huanghe-gaidao",
+    "title": "维基百科「黄河改道」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E6%94%B9%E9%81%93",
+    "citation": "维基百科中文版「黄河改道」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shuijing",
+    "title": "维基百科「水经」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E7%BB%8F",
+    "citation": "维基百科中文版「水经」条目（2026-12 查阅）。二手资料。"
   }
 ]
