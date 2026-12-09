@@ -1,7 +1,7 @@
 import type { StyleSpecification, LayerSpecification } from "maplibre-gl";
 
 const BASE_STYLE = "https://tiles.openfreemap.org/styles/liberty";
-const TERRARIUM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
+export const TERRARIUM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
 const TERRAIN_ATTRIBUTION =
   '地形：<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank">SRTM、GMTED2010、ETOPO1 等（Mapzen Joerd / AWS Terrain Tiles）</a>';
 

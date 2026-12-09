@@ -91,7 +91,7 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
         {coord && (
           <>
             <dt>海拔</dt>
-            <dd>{elevation === null ? "读取中…" : `约 ${Math.round(elevation)} 米`}<div className="hint">取自现代地形数据，不是古代地面高度</div></dd>
+            <dd>{elevation === null ? "读取中…" : Number.isNaN(elevation) ? "暂时读不到" : `约 ${Math.round(elevation)} 米`}<div className="hint">取自现代地形数据，不是古代地面高度</div></dd>
           </>
         )}
       </dl>

@@ -4,6 +4,7 @@ import distance from "@turf/distance";
 import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./MapView";
 import { DetailCard } from "./DetailCard";
 import { About } from "./About";
+import { elevationAt } from "./elevation";
 import { buildSearch, loadDataset, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { INITIAL_VIEW, PRECISION_LABEL, SNAPSHOT } from "./config";
 import type { Dataset, Entity, Source } from "./types";
@@ -80,27 +81,21 @@ export default function App() {
     if (initial.sel && !new URLSearchParams(location.search).get("c")) select(initial.sel);
   }, [map, data, initial.sel, select]);
 
-  // 海拔：从地形数据读取（地形瓦片加载后才有值）
+  // 海拔：直接读这个点的地形瓦片（与地图视角、地形夸张无关）
   useEffect(() => {
     setElevation(null);
-    if (!map || !selected) return;
+    if (!selected) return;
     const s = stateAt(selected, SNAPSHOT.year);
     if (!s || s.geometry.type !== "Point") return;
     const [lng, lat] = s.geometry.coordinates as [number, number];
-    const read = () => {
-      const h = map.queryTerrainElevation([lng, lat]);
-      if (h !== null && h !== undefined) setElevation(h / (map.getTerrain()?.exaggeration ?? 1));
-      return h !== null && h !== undefined;
-    };
-    if (read()) return;
-    const onIdle = () => {
-      if (read()) map.off("idle", onIdle);
-    };
-    map.on("idle", onIdle);
+    let alive = true;
+    elevationAt(lng, lat)
+      .then((h) => alive && setElevation(h))
+      .catch(() => alive && setElevation(NaN));
     return () => {
-      map.off("idle", onIdle);
+      alive = false;
     };
-  }, [map, selected, exaggeration]);
+  }, [selected]);
 
   const onViewChange = useCallback(
     (v: ViewState) => {
