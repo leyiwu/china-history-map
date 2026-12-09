@@ -91,7 +91,7 @@ export function MapView(props: Props) {
       map.addControl(
         new maplibregl.AttributionControl({
           compact: true,
-          customAttribution: [`历史数据部分引自 CHGIS：${CHGIS_CITATION}`, "史料：《后汉书》《三国志》《水经注》（维基文库）"],
+          customAttribution: [`历史数据部分引自 CHGIS：${CHGIS_CITATION}`, "史料：《后汉书》《三国志》《华阳国志》《水经注》（维基文库）"],
         }),
         "bottom-right",
       );
