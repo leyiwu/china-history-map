@@ -1,0 +1,74 @@
+{
+  "id": "zhenze",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "震泽",
+      "trad": "震澤",
+      "pinyin": "Zhenze",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽"
+    },
+    {
+      "name": "具区泽",
+      "trad": "具區澤",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "郡国志「後名具區澤」"
+    },
+    {
+      "name": "具区",
+      "trad": "具區",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《尔雅》十薮之一"
+    },
+    {
+      "name": "太湖",
+      "trad": "太湖",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "今名；郭璞注「縣南太湖也」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.15,
+          31.1667
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-jgz4",
+        "wikidata",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今太湖"
+  },
+  "notes": "《续汉书·郡国志》吴郡吴县（吴县 CHGIS 40404）条：「震澤在西，後名具區澤」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。注引《尔雅》「吳越之閒有具區」，郭璞曰「縣南太湖也」。位置取 Wikidata「太湖」（Q140712）的点。",
+  "sources": [
+    "hhs-jgz4",
+    "wikidata",
+    "chgis-cnty"
+  ]
+}

@@ -8,7 +8,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CUR = join(ROOT, "data/curated");
 const OUT = join(ROOT, "public/data");
 
-const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "road", "canal", "wall", "battle"]);
+const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle"]);
 const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
 
 const errors = [];

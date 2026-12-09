@@ -1,0 +1,62 @@
+{
+  "id": "putian-ze",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "圃田泽",
+      "trad": "圃田澤",
+      "pinyin": "Putianze",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽"
+    },
+    {
+      "name": "原圃",
+      "trad": "原圃",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《左传》称呼"
+    },
+    {
+      "name": "圃田",
+      "trad": "圃田",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《尔雅》十薮之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0587,
+          34.7616
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-jgz1",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今河南郑州与中牟之间，已淤为平地"
+  },
+  "notes": "《续汉书·郡国志》河南尹中牟（中牟县 CHGIS 44356）条：「有圃田泽」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。注引「左傳曰原圃。爾雅十藪，鄭有圃田」。官渡就在中牟附近。",
+  "sources": [
+    "hhs-jgz1",
+    "chgis-cnty"
+  ]
+}

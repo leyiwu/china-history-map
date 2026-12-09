@@ -1,0 +1,62 @@
+{
+  "id": "mengzhu-ze",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "孟诸泽",
+      "trad": "孟諸澤",
+      "pinyin": "Mengzhuze",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽"
+    },
+    {
+      "name": "孟诸",
+      "trad": "孟諸",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《尔雅》十薮之一"
+    },
+    {
+      "name": "孟猪",
+      "trad": "孟豬",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "异写"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7301,
+          34.5317
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-jgz2",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今河南商丘东北一带，已淤为平地"
+  },
+  "notes": "《续汉书·郡国志》梁国睢阳注（睢阳县 CHGIS 82072）条：「吾賜汝孟諸之麋」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。《郡国志》正文没有记载，见于睢阳条刘昭注：引《左传》楚子玉梦河神，「杜預曰在縣東北。爾雅十藪，宋有孟諸」。东汉末是否还有水面待考。",
+  "sources": [
+    "hhs-jgz2",
+    "chgis-cnty"
+  ]
+}

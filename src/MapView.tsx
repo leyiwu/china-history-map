@@ -42,17 +42,18 @@ const PAPER = "#f6efdf";
 const PASS = "#3d5a2a";
 const DISPUTED = "#7d2a6b";
 const FRONTIER = "#2f5d78";
+const LAKE = "#4f8fa3";
 // 十三州的底色：低饱和、相邻差异明显
 const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8fb3b0", "#c7a0a8", "#b5b07a", "#a3bcd0", "#d1a585", "#9fc2a0", "#c2a2c9", "#bfae94"];
 const HIST_LAYERS = {
   histZhou: ["zhou-fill", "zhou-line", "zhou-label"],
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
-  histRivers: ["hist-river", "hist-river-label"],
+  histRivers: ["lake-halo", "hist-river", "hist-river-label", "lake-dot", "lake-label"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
   histFrontier: ["frontier-halo", "frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "jun-fill", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "lake-dot", "lake-label", "jun-fill", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -222,6 +223,21 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "circle-stroke-width": 1,
     },
   });
+  // 湖泽：只知所在县和方位，画一团淡水色示意，不画岸线
+  const isLake = ["==", ["get", "kind"], "lake"];
+  map.addLayer({
+    id: "lake-halo",
+    type: "circle",
+    source: "hist",
+    filter: isLake as never,
+    paint: {
+      "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 3, 5, 6, 22, 9, 120] as never,
+      "circle-color": LAKE,
+      "circle-opacity": 0.28,
+      "circle-blur": 0.5,
+      "circle-pitch-alignment": "map",
+    },
+  });
   map.addLayer({
     id: "hist-river",
     type: "line",
@@ -345,6 +361,28 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     source: "hist",
     filter: ["==", ["get", "kind"], "river"],
     layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 13 },
+    paint: { "text-color": "#2f5c68", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
+  });
+  map.addLayer({
+    id: "lake-dot",
+    type: "circle",
+    source: "hist",
+    filter: isLake as never,
+    paint: { "circle-radius": 3.5, "circle-color": PAPER, "circle-stroke-color": "#3f7482", "circle-stroke-width": 1.5 },
+  });
+  map.addLayer({
+    id: "lake-label",
+    type: "symbol",
+    source: "hist",
+    minzoom: 4.5,
+    filter: isLake as never,
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": ["Noto Sans Regular"],
+      "text-size": 12,
+      "text-variable-anchor": ["top", "bottom", "left", "right"],
+      "text-radial-offset": 0.6,
+    },
     paint: { "text-color": "#2f5c68", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
   });
   // 选中高亮

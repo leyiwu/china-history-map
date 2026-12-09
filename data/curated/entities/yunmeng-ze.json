@@ -1,0 +1,52 @@
+{
+  "id": "yunmeng-ze",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "云梦泽",
+      "trad": "雲夢澤",
+      "pinyin": "Yunmengze",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽"
+    },
+    {
+      "name": "云梦",
+      "trad": "雲夢",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《尔雅》十薮之一，楚有云梦"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7737,
+          30.1002
+        ]
+      },
+      "precision": "disputed",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-jgz4",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今湖北江汉平原，已不存在"
+  },
+  "notes": "《续汉书·郡国志》南郡华容（华容县 CHGIS 43711）条：「雲夢澤在南」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。云梦泽的范围历来说法很多：同条刘昭注就列了枝江、安陆、华容东南几处「云梦城」，还说「巴丘湖，江南之雲夢也」。这里只按郡国志正文标在华容县南，标为「有争议」。曹操赤壁战败后走「华容道」，就是经过这一带。",
+  "sources": [
+    "hhs-jgz4",
+    "chgis-cnty"
+  ]
+}

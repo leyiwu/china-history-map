@@ -27,6 +27,7 @@ export const KIND_LABEL: Record<string, string> = {
   regime: "政权",
   pass: "关隘",
   river: "河道",
+  lake: "湖泽",
   road: "道路",
   canal: "运河",
   wall: "长城",

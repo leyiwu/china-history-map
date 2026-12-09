@@ -1,0 +1,64 @@
+{
+  "id": "pengli-ze",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "彭蠡泽",
+      "trad": "彭蠡澤",
+      "pinyin": "Penglize",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽"
+    },
+    {
+      "name": "彭蠡",
+      "trad": "彭蠡",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "史书中的称呼"
+    },
+    {
+      "name": "鄱阳湖",
+      "trad": "鄱陽湖",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "今名；古彭蠡泽与今鄱阳湖的关系有不同说法，一说古彭蠡在江北"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1122,
+          29.585
+        ]
+      },
+      "precision": "disputed",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-jgz4",
+        "sjz-29",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今江西鄱阳湖北部一带（一说）"
+  },
+  "notes": "《续汉书·郡国志》豫章郡彭泽（彭泽县 CHGIS 41154）条：「彭蠡澤在西」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。江水「過彭蠡澤」（《水经注》卷二十九经文）。古彭蠡泽和今鄱阳湖是不是一回事，学界有不同看法，所以标为「有争议」，只按郡国志正文标在彭泽县西。",
+  "sources": [
+    "hhs-jgz4",
+    "sjz-29",
+    "chgis-cnty"
+  ]
+}

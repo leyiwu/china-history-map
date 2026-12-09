@@ -1,6 +1,6 @@
 import type { Geometry } from "geojson";
 
-export type Kind = "site" | "admin" | "region" | "regime" | "pass" | "river" | "road" | "canal" | "wall" | "battle";
+export type Kind = "site" | "admin" | "region" | "regime" | "pass" | "river" | "lake" | "road" | "canal" | "wall" | "battle";
 export type Precision = "exact" | "approx" | "area" | "disputed";
 
 export type NameRecord = {

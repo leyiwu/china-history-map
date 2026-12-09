@@ -1,0 +1,64 @@
+{
+  "id": "dalu-ze",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "大陆泽",
+      "trad": "大陸澤",
+      "pinyin": "Daluze",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽"
+    },
+    {
+      "name": "广阿泽",
+      "trad": "廣阿澤",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "注引高诱之说"
+    },
+    {
+      "name": "大陆",
+      "trad": "大陸",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "湖泽",
+      "alias": true,
+      "note": "史书中的称呼"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8,
+          37.2
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-jgz2",
+        "wikidata",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今河北邢台任泽区、隆尧一带（今有大陆泽水库）"
+  },
+  "notes": "《续汉书·郡国志》巨鹿郡钜鹿（巨鹿县 CHGIS 87051）条：「鉅鹿，故大鹿，有大陸澤」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。位置取 Wikidata「大陆泽」（Q31846342，今为水库）的点，与钜鹿县城相距约 25 公里，只作示意。",
+  "sources": [
+    "hhs-jgz2",
+    "wikidata",
+    "chgis-cnty"
+  ]
+}

@@ -189,7 +189,7 @@ export default function App() {
         <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> 郡国治所</label>
         <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
         <label><input type="checkbox" checked={visibility.histFrontier} onChange={() => toggleVis("histFrontier")} /> 周边政权与民族</label>
-        <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> 东汉河道（推定）</label>
+        <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> 东汉河道与湖泽（推定）</label>
         <h3>地形</h3>
         <label className="range">
           夸张 {exaggeration.toFixed(1)}×
@@ -228,6 +228,7 @@ export default function App() {
           <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>
           <li><span className="sw sw-area" />州（推算的约略范围）</li>
           <li><span className="sw sw-river" />河道（推定示意）</li>
+          <li><span className="sw sw-lake" />湖泽（只标位置）</li>
         </ul>
       </div>
 
