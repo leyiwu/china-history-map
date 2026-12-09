@@ -36,8 +36,8 @@
     {
       "type": "part_of",
       "target": "jizhou-cishibu",
-      "begin": 31,
-      "end": 219,
+      "begin": 25,
+      "end": 220,
       "sourceIds": [
         "hhs-jgz2"
       ]

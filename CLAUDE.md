@@ -81,8 +81,10 @@ npm run build:data              # 只校验并生成 public/data/entities.json
 npm run typecheck               # 类型检查
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt   # 数据脚本环境
 .venv/bin/python scripts/extract_chgis.py   # 从 CHGIS 摘取指定的少量记录（需要先下载 CHGIS）
+.venv/bin/python scripts/build_zhou_voronoi.py   # 由郡国治所重新生成十三州约略范围（需要 Natural Earth，见 data/raw/natural-earth/README.md）
 ```
 
-- 数据入口：`data/curated/entities/*.json`（手工记录）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（CHGIS 摘取结果，单条引用，属于 public 层）
+- 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（CHGIS 摘取结果，单条引用，属于 public 层）、`data/curated/generated/`（本站生成的几何，如十三州范围）
+- 部署：push 到 main 后 GitHub Actions 自动构建并发布到 GitHub Pages（`.github/workflows/deploy.yml`）
 - `public/data/` 是生成的，不进 git
 - 开发模式下地图对象挂在 `window.__map`，只用于调试

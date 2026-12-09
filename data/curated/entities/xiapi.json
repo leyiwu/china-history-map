@@ -37,8 +37,8 @@
     {
       "type": "part_of",
       "target": "xiapi-guo",
-      "begin": 72,
-      "end": 205,
+      "begin": 25,
+      "end": 220,
       "sourceIds": [
         "hhs-jgz3"
       ]

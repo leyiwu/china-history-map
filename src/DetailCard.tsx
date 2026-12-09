@@ -23,7 +23,7 @@ const issueUrl = (e: Entity, name: string) => {
   const q = new URLSearchParams({
     template: "correction.yml",
     title: `[纠错/补充] ${name}（${e.id}）`,
-    entity: `${name}（${e.id}）\n${location.origin}${location.pathname}?sel=${e.id}`,
+    entity: `${name}（${e.id}） ${location.origin}${location.pathname}?sel=${e.id}`,
   });
   return `${REPO_URL}/issues/new?${q}`;
 };

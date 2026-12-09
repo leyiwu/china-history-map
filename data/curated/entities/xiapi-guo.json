@@ -42,8 +42,8 @@
     {
       "type": "part_of",
       "target": "xuzhou-cishibu",
-      "begin": 72,
-      "end": 205,
+      "begin": 25,
+      "end": 220,
       "sourceIds": [
         "hhs-jgz3"
       ]

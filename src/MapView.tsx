@@ -2,6 +2,9 @@ import { useEffect, useRef } from "react";
 import * as maplibregl from "maplibre-gl";
 import type { GeoJSONSource, LngLatLike, Map as MLMap } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
+// MapLibre 6 在运行时按自己的文件位置拼出 Web Worker 地址，打包后这个文件不会被复制。
+// 用 ?url 让 Vite 把 worker 当作静态资源输出，再告诉 MapLibre 去哪里加载。
+import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { CHGIS_CITATION } from "./config";
@@ -30,6 +33,8 @@ type Props = {
   onViewChange: (v: ViewState) => void;
   onMapReady: (map: MLMap) => void;
 };
+
+maplibregl.setWorkerUrl(workerUrl);
 
 const INK = "#7a2e12";
 const PAPER = "#f6efdf";
