@@ -50,7 +50,7 @@
 
 | 项目 | 内容 |
 |---|---|
-| 仓库 | GitHub 公开仓库，中文 README |
+| 仓库 | **已决定：`github.com/leyiwu/china-history-map`**（公开仓库，中文 README）；网址 `leyiwu.github.io/china-history-map` |
 | 许可 | **已决定：代码 MIT；我们整理的数据 CC BY-NC 4.0（禁止商业使用）**；第三方数据（CHGIS 引用、OSM、地形）各按原许可，README 写清楚 |
 | 数据格式 | **一个地点一个 JSON 文件**，方便别人提 PR、方便审阅改动 |
 | Issue 模板 | 三种表单：「地名纠错」「新增地名」「补充史料」。**必须填出处**：书名、卷、原文 |
