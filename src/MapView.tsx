@@ -416,11 +416,23 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   });
 }
 
+/** 关掉「现代河湖」时仍保留的：海面和海名（水面图层里按 class 筛出海） */
+const SEA_LAYERS = ["water", "water_name_point_label"];
+const seaOnly = ["in", ["get", "class"], ["literal", ["ocean", "sea"]]];
+const origFilters = new Map<string, unknown>();
+
 function applyVisibility(map: MLMap, v: LayerVisibility) {
   for (const layer of map.getStyle().layers) {
     const g = modernGroupOf(layer);
     if (!g) continue;
-    const on = g === "modern-water" ? v.modernWater : v.modernBase;
+    let on = g === "modern-water" ? v.modernWater : v.modernBase;
+    if (g === "modern-water" && SEA_LAYERS.includes(layer.id)) {
+      if (!origFilters.has(layer.id)) origFilters.set(layer.id, (layer as { filter?: unknown }).filter ?? null);
+      const orig = origFilters.get(layer.id);
+      if (v.modernWater) map.setFilter(layer.id, (orig ?? null) as never);
+      else map.setFilter(layer.id, (orig ? ["all", orig, seaOnly] : seaOnly) as never);
+      on = true; // 海始终显示
+    }
     map.setLayoutProperty(layer.id, "visibility", on ? "visible" : "none");
   }
   for (const [key, ids] of Object.entries(HIST_LAYERS)) {

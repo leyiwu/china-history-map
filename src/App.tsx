@@ -28,7 +28,7 @@ function writeUrl(sel: string | null, v: ViewState | null) {
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
 
-const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: true, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
+const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
 const NARROW = window.innerWidth < 720;
 
 export default function App() {
@@ -184,7 +184,7 @@ export default function App() {
       <div className={`panel${panelOpen ? "" : " hidden"}`}>
         <h3>图层</h3>
         <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
-        <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖</label>
+        <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖（海始终显示）</label>
         <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> 十三州（约略范围）</label>
         <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> 郡国治所</label>
         <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
