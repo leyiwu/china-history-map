@@ -140,4 +140,4 @@ html, body, #root { margin: 0; height: 100%; }
   .about { padding: 14px 16px; }
   .maplibregl-ctrl-bottom-right { bottom: 0; }
 }
-.sw-frontier { border-radius: 50%; background: radial-gradient(circle, rgba(47,93,120,.45), rgba(47,93,120,.08)); width: 14px; height: 14px; margin: 1px; }
+.sw-frontier { width: 14px; height: 18px; margin-top: -2px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 26'><path d='M4.5 2.4V25' stroke='%232b1d3a' stroke-width='1.6' stroke-linecap='round'/><circle cx='4.5' cy='2.2' r='1.6' fill='%232b1d3a'/><path d='M5.3 4H18.5L14.6 8.4 18.5 12.8H5.3Z' fill='%234a3366' stroke='%232b1d3a' stroke-width='1.1' stroke-linejoin='round'/></svg>") center / contain no-repeat; }

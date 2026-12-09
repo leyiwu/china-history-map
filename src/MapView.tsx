@@ -41,7 +41,9 @@ const INK = "#7a2e12";
 const PAPER = "#f6efdf";
 const PASS = "#3d5a2a";
 const DISPUTED = "#7d2a6b";
-const FRONTIER = "#2f5d78";
+// 周边政权与民族：近黑的深紫色旗帜和名字，和水系的蓝、汉郡县的赭红分开
+const FRONTIER = "#2b1d3a";
+const FRONTIER_FLAG = "#4a3366";
 const LAKE = "#4f8fa3";
 // 十三州的底色：低饱和、相邻差异明显
 const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8fb3b0", "#c7a0a8", "#b5b07a", "#a3bcd0", "#d1a585", "#9fc2a0", "#c2a2c9", "#bfae94"];
@@ -50,7 +52,7 @@ const HIST_LAYERS = {
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
   histRivers: ["lake-halo", "hist-river", "hist-river-label", "lake-dot"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
-  histFrontier: ["frontier-halo", "frontier-dot", "frontier-label"],
+  histFrontier: ["frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
 const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "lake-dot", "jun-fill", "zhou-fill"];
@@ -273,28 +275,10 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     filter: ["==", ["get", "kind"], "pass"],
     paint: { "circle-radius": siteR(6.5) as never, "circle-color": PASS, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
-  // 周边政权与民族：只有大致活动中心，用一圈淡色光晕表示「范围不明」，不画边界
+  // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
+  // 旗杆底端落在标点上；旗帜永远显示（不会被挤掉），但占位，名字会避开旗帜，放不下时才隐藏。
   const isRegime = ["==", ["get", "kind"], "regime"];
-  map.addLayer({
-    id: "frontier-halo",
-    type: "circle",
-    source: "hist",
-    filter: isRegime as never,
-    paint: {
-      "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 3, 28, 6, 120, 9, 600] as never,
-      "circle-color": FRONTIER,
-      "circle-opacity": 0.1,
-      "circle-blur": 0.6,
-      "circle-pitch-alignment": "map",
-    },
-  });
-  map.addLayer({
-    id: "frontier-dot",
-    type: "circle",
-    source: "hist",
-    filter: isRegime as never,
-    paint: { "circle-radius": 4, "circle-color": PAPER, "circle-stroke-color": FRONTIER, "circle-stroke-width": 1.5 },
-  });
+  if (!map.hasImage("banner")) map.addImage("banner", bannerIcon(), { pixelRatio: 2 });
   const font = ["Noto Sans Regular"];
   map.addLayer({
     id: "frontier-label",
@@ -306,9 +290,10 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "text-font": font,
       "text-size": ["interpolate", ["linear"], ["zoom"], 3, 14, 7, 20],
       "text-letter-spacing": 0.25,
-      // 和州名重叠时自动换到点的另一侧
-      "text-variable-anchor": ["top", "bottom", "left", "right"],
-      "text-radial-offset": 0.7,
+      // 名字默认在旗杆脚下；和州名或别的旗帜重叠时，换到斜下方或旗杆左边
+      // （自己的旗帜占着上方和右边，所以不放那里）
+      "text-variable-anchor": ["top", "top-left", "top-right", "right"],
+      "text-radial-offset": 0.6,
     },
     paint: { "text-color": FRONTIER, "text-halo-color": PAPER, "text-halo-width": 2.5 },
   });
@@ -354,6 +339,21 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "text-allow-overlap": true,
     },
     paint: { "text-color": "#6b2a10", "text-opacity": 0.85, "text-halo-color": PAPER, "text-halo-width": 2.5 },
+  });
+  // 旗帜画在州名上面，免得被州名盖住（如扬州名下的山越）
+  map.addLayer({
+    id: "frontier-dot",
+    type: "symbol",
+    source: "hist",
+    filter: isRegime as never,
+    layout: {
+      "icon-image": "banner",
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.75, 6, 1, 9, 1.2] as never,
+      "icon-anchor": "bottom-left",
+      "icon-offset": [-BANNER_POLE_X, 0],
+      "icon-allow-overlap": true,
+      "icon-ignore-placement": false,
+    },
   });
   map.addLayer({
     id: "hist-river-label",
@@ -509,5 +509,71 @@ function marshIcon(): ImageData {
       g.stroke();
     }
   }
+  return g.getImageData(0, 0, w, h);
+}
+
+/** 燕尾旗图标里旗杆的横坐标（逻辑像素）；图层用它把旗杆底端对准标点 */
+const BANNER_POLE_X = 4.5;
+
+/** 画周边政权的旗帜：旗杆 + 燕尾旗（2 倍像素，逻辑尺寸 20×26），颜色取 FRONTIER / FRONTIER_FLAG */
+function bannerIcon(): ImageData {
+  const S = 2;
+  const w = 20 * S, h = 26 * S;
+  const c = document.createElement("canvas");
+  c.width = w;
+  c.height = h;
+  const g = c.getContext("2d")!;
+  g.scale(S, S);
+  const x = BANNER_POLE_X;
+  const flag = () => {
+    g.beginPath();
+    g.moveTo(x + 0.8, 4);
+    g.lineTo(18.5, 4);
+    g.lineTo(14.6, 8.4);
+    g.lineTo(18.5, 12.8);
+    g.lineTo(x + 0.8, 12.8);
+    g.closePath();
+  };
+  // 杆脚的影子，像插在地上
+  g.fillStyle = FRONTIER;
+  g.globalAlpha = 0.3;
+  g.beginPath();
+  g.ellipse(x, 25, 2.8, 0.9, 0, 0, Math.PI * 2);
+  g.fill();
+  g.globalAlpha = 1;
+  // 先描一圈纸色的边，压在地形和州色上也看得清
+  g.strokeStyle = "rgba(246,239,223,0.95)";
+  g.lineJoin = "round";
+  g.lineCap = "round";
+  g.lineWidth = 3.4;
+  g.beginPath();
+  g.moveTo(x, 2.4);
+  g.lineTo(x, 25);
+  g.stroke();
+  flag();
+  g.lineWidth = 3;
+  g.stroke();
+  // 旗杆和杆头
+  g.strokeStyle = FRONTIER;
+  g.lineWidth = 1.6;
+  g.beginPath();
+  g.moveTo(x, 2.4);
+  g.lineTo(x, 25);
+  g.stroke();
+  g.fillStyle = FRONTIER;
+  g.beginPath();
+  g.arc(x, 2.2, 1.6, 0, Math.PI * 2);
+  g.fill();
+  // 旗面
+  flag();
+  g.fillStyle = FRONTIER_FLAG;
+  g.fill();
+  g.lineWidth = 1.1;
+  g.stroke();
+  // 靠旗杆的一道深色边，让旗面有点层次
+  g.fillStyle = FRONTIER;
+  g.globalAlpha = 0.35;
+  g.fillRect(x + 0.8, 4, 1.6, 8.8);
+  g.globalAlpha = 1;
   return g.getImageData(0, 0, w, h);
 }
