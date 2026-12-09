@@ -34,6 +34,15 @@
   },
   "relations": [
     {
+      "type": "seat_of",
+      "target": "changyi",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "yanzhou-cishibu",
       "begin": 25,

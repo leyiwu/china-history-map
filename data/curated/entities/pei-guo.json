@@ -40,6 +40,15 @@
   ],
   "relations": [
     {
+      "type": "seat_of",
+      "target": "xiang",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "yuzhou-cishibu",
       "begin": 25,

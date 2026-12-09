@@ -15,7 +15,7 @@ const within = (o: { begin: number; end: number }, year: number) => o.begin <= y
 export const stateAt = (e: Entity, year: number): GeoState | undefined => e.states.find((s) => within(s, year));
 
 export const nameAt = (e: Entity, year: number): NameRecord =>
-  e.names.find((n) => !n.alias && within(n, year)) ?? e.names.find((n) => within(n, year)) ?? e.names[0];
+  e.names.find((n) => !n.alias && !n.seat && within(n, year)) ?? e.names.find((n) => !n.seat && within(n, year)) ?? e.names[0];
 
 export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
 export const formatRange = (b: number, e: number) => `${formatYear(b)}–${formatYear(e)}`;
@@ -112,6 +112,7 @@ export function buildSearch(entities: Entity[], year: number) {
       const target = byId.get(r.target);
       if (!target) continue;
       e.names.forEach((n, i) =>
+        !n.seat &&
         docs.push({
           id: `${e.id}:seat:${r.target}:${i}`,
           entityId: target.id,
@@ -156,12 +157,15 @@ export function buildSearch(entities: Entity[], year: number) {
       const precision = s ? s.precision : "";
       // 排序：名字与搜索词完全一致的在前，其中主名在别名前
       const exact = doc.name === q || doc.trad === query.trim();
-      const isAlias = e.names.find((x) => x.name === doc.name)?.alias || !!doc.via;
+      const rec = doc.via ? undefined : e.names.find((x) => x.name === doc.name);
+      // 治所县名（如辽东郡记录上的「襄平」）：显示成「襄平（辽东郡治所）」，年代取这个治所的年代
+      const seat = rec?.seat ? rec : undefined;
+      const isAlias = rec?.alias || !!seat || !!doc.via;
       hits.push({
         rank: (exact ? 0 : 2) + (isAlias ? 1 : 0),
         entityId: e.id,
-        label: doc.via ? doc.label : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
-        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange(n.begin, n.end), precision && PRECISION_LABEL[precision].short]
+        label: doc.via ? doc.label : seat ? `${doc.name}（${n.name}治所）` : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
+        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), precision && PRECISION_LABEL[precision].short]
           .filter(Boolean)
           .join(" · "),
       });

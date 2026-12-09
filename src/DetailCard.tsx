@@ -32,7 +32,9 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
   const year = SNAPSHOT.year;
   const s = stateAt(e, year);
   const n = nameAt(e, year);
-  const aliases = e.names.filter((x) => x !== n);
+  const aliases = e.names.filter((x) => x !== n && !x.seat);
+  // 治所县名：没有单独城址记录的治所，名字挂在郡国记录上（见 types.ts）
+  const seats = e.names.filter((x) => x.seat);
   // 反向关系：哪些辖区以这里为治所 / 哪些地方隶属于这里
   const incoming = [...byId.values()].flatMap((o) =>
     (o.relations ?? []).filter((r) => r.target === e.id).map((r) => ({ from: o, r })),
@@ -96,10 +98,16 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
         )}
       </dl>
 
-      {(e.relations?.length || incoming.length) ? (
+      {(e.relations?.length || incoming.length || seats.length) ? (
         <section>
           <h3>关系（{year} 年前后）</h3>
           <ul className="rels">
+            {seats.map((x, i) => (
+              <li key={`s${i}`}>
+                治所：{x.name}
+                <span className="muted">（{x.note ? `${x.note}，` : ""}{formatRange(x.begin, x.end)}）</span>
+              </li>
+            ))}
             {(e.relations ?? []).map((r, i) => {
               const t = byId.get(r.target);
               if (!t) return null;

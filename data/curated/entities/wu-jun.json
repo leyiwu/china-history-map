@@ -34,6 +34,15 @@
   },
   "relations": [
     {
+      "type": "seat_of",
+      "target": "wu-xian",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "yangzhou-cishibu",
       "begin": 25,

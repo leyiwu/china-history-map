@@ -56,6 +56,12 @@ for (const e of entities) {
     if (o.begin > o.end) fail(w, `${label} 开始年份晚于结束年份`);
   };
   e.names.forEach((n, i) => checkYears(n, `names[${i}]`));
+  for (const [i, n] of e.names.entries()) {
+    if (!n.seat) continue;
+    if (e.kind !== "admin") fail(w, `names[${i}] 是治所县名，但记录不是行政辖区`);
+    if (i === 0) fail(w, "主名不能是治所县名");
+    if (n.alias) fail(w, `names[${i}] 不能同时是别名和治所县名`);
+  }
   for (const [i, s] of (e.states ?? []).entries()) {
     checkYears(s, `states[${i}]`);
     if (!PRECISIONS.has(s.precision)) fail(w, `states[${i}].precision 不合法`);

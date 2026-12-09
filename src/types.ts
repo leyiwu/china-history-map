@@ -12,6 +12,12 @@ export type NameRecord = {
   showOnMap?: boolean;
   /** 这个名字的性质，搜索和详情里会显示，如「小说用语」「一说」「CHGIS 作此名，缘由待考」 */
   note?: string;
+  /**
+   * 治所县名：郡国在地图上画的就是治所点，这是那座县城的名字，不是郡国的别名。
+   * 详情卡显示为「治所：某县」，搜索结果显示为「某县（某郡治所）」。
+   * 治所城已有单独的城址记录时，改用 seat_of 关系。
+   */
+  seat?: boolean;
   begin: number;
   end: number;
   level?: string;

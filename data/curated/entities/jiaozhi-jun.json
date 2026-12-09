@@ -35,6 +35,15 @@
   },
   "relations": [
     {
+      "type": "seat_of",
+      "target": "longbian",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "jiaozhou-cishibu",
       "begin": 25,

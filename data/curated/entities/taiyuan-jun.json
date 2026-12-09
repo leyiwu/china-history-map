@@ -34,6 +34,15 @@
   },
   "relations": [
     {
+      "type": "seat_of",
+      "target": "jinyang",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "bingzhou-cishibu",
       "begin": 25,

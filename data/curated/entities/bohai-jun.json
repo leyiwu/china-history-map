@@ -34,6 +34,15 @@
   },
   "relations": [
     {
+      "type": "seat_of",
+      "target": "nanpi",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "jizhou-cishibu",
       "begin": 25,
