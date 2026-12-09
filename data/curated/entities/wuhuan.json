@@ -1,0 +1,50 @@
+{
+  "id": "wuhuan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "乌桓",
+      "trad": "烏桓",
+      "pinyin": "Wuhuan",
+      "begin": 25,
+      "end": 220,
+      "level": "部族"
+    },
+    {
+      "name": "乌丸",
+      "trad": "烏丸",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "部族",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4486,
+          41.5757
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-90",
+        "sgz-30",
+        "zhwiki-liucheng",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "只标大致活动中心，不画边界。灵帝初，乌桓大人分在上谷（难楼）、辽西（丘力居）、辽东（苏仆延）、右北平（乌延）等郡塞外。初平中丘力居死，从子蹋顿「總攝三郡」；建安初蹋顿遣兵助袁绍击公孙瓒（《后汉书·乌桓鲜卑列传》）。建安十二年（207 年）曹操「大破蹋頓於柳城」。标点取柳城（据维基百科在今辽宁朝阳市西南，坐标用朝阳市 Wikidata Q75336）。",
+  "sources": [
+    "hhs-90",
+    "sgz-30",
+    "zhwiki-liucheng",
+    "wikidata"
+  ]
+}

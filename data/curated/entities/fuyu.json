@@ -1,0 +1,68 @@
+{
+  "id": "fuyu",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "夫馀",
+      "trad": "夫餘",
+      "pinyin": "Buyeo",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    },
+    {
+      "name": "扶馀",
+      "trad": "扶餘",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true
+    },
+    {
+      "name": "扶余",
+      "trad": "扶餘",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true
+    },
+    {
+      "name": "夫余",
+      "trad": "夫餘",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.5616,
+          43.8461
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-85",
+        "sgz-30",
+        "zhwiki-fuyu",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "只标大致活动中心，不画边界。夫馀「在玄菟北千里。南與高句驪，東與挹婁，西與鮮卑接，北有弱水。地方二千里」（《后汉书·东夷列传》）。《三国志》说东汉末公孙度「以夫餘在二虜之間，妻以宗女」。据维基百科，夫馀以今吉林省吉林市为中心，标点取吉林市坐标（Wikidata Q92277）。",
+  "sources": [
+    "hhs-85",
+    "sgz-30",
+    "zhwiki-fuyu",
+    "wikidata"
+  ]
+}

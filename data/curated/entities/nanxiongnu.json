@@ -1,0 +1,50 @@
+{
+  "id": "nanxiongnu",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "南匈奴",
+      "trad": "南匈奴",
+      "pinyin": "Nan Xiongnu",
+      "begin": 50,
+      "end": 220,
+      "level": "部族"
+    },
+    {
+      "name": "匈奴",
+      "trad": "匈奴",
+      "pinyin": "",
+      "begin": 50,
+      "end": 220,
+      "level": "部族",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 50,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2268,
+          39.8655
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-89",
+        "zhwiki-meiji",
+        "zhwiki-nanxiongnu",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "只标大致活动中心，不画边界。东汉初南匈奴内附，诏单于「徙居西河美稷」，即南庭（《后汉书·南匈奴列传》）；标点取美稷所在的今内蒙古准格尔旗（Wikidata Q1342508 的旗驻地坐标，不是古城遗址）。东汉末单于於扶罗不得归国，「乃止河東」；兴平二年（195 年）其弟呼厨泉立，建安元年（196 年）右贤王去卑「待衛天子，拒擊李傕、郭汜」。所以 196 年单于本人在河东一带，与南庭不在一处。",
+  "sources": [
+    "hhs-89",
+    "zhwiki-meiji",
+    "zhwiki-nanxiongnu",
+    "wikidata"
+  ]
+}

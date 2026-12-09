@@ -1,0 +1,60 @@
+{
+  "id": "hu-wuhuan-xiaowei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "护乌桓校尉治所（广宁）",
+      "trad": "護烏桓校尉",
+      "pinyin": "Hu Wuhuan Xiaowei",
+      "begin": 25,
+      "end": 220,
+      "level": "官署"
+    },
+    {
+      "name": "乌桓校尉",
+      "trad": "烏桓校尉",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "官署",
+      "alias": true
+    },
+    {
+      "name": "护乌丸校尉",
+      "trad": "護烏丸校尉",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "官署",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8859,
+          40.7913
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "hhs-118",
+        "sgz-30",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "notes": "护乌桓校尉「主烏桓胡」，应劭《汉官》说还「幷領鮮卑」，「歳時胡巿焉」（《后汉书·百官志五》）。东汉末广阳人阎柔「殺烏丸校尉邢舉代之」，归附曹操后仍「治廣甯如舊」（《三国志·乌丸鲜卑东夷传》）。坐标取 CHGIS SYS_ID 87125（广宁县，23–264，今河北张家口市一带）。此外上谷郡另有宁县（CHGIS 87122），护乌桓校尉的治所究竟在宁还是广宁，待考。",
+  "sources": [
+    "hhs-118",
+    "sgz-30",
+    "chgis-cnty"
+  ],
+  "modern": {
+    "name": "河北张家口市一带"
+  }
+}

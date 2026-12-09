@@ -298,5 +298,95 @@
     "title": "《三国志·吴书·陆逊传》",
     "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B758",
     "citation": "陈寿《三国志》卷58。维基文库本。"
+  },
+  {
+    "id": "hhs-85",
+    "title": "《后汉书·东夷列传》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B785",
+    "citation": "范晔《后汉书》卷八十五。维基文库本。"
+  },
+  {
+    "id": "hhs-87",
+    "title": "《后汉书·西羌传》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B787",
+    "citation": "范晔《后汉书》卷八十七。维基文库本。"
+  },
+  {
+    "id": "hhs-88",
+    "title": "《后汉书·西域传》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B788",
+    "citation": "范晔《后汉书》卷八十八。维基文库本。"
+  },
+  {
+    "id": "hhs-89",
+    "title": "《后汉书·南匈奴列传》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B789",
+    "citation": "范晔《后汉书》卷八十九。维基文库本。"
+  },
+  {
+    "id": "hhs-90",
+    "title": "《后汉书·乌桓鲜卑列传》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B790",
+    "citation": "范晔《后汉书》卷九十。维基文库本。"
+  },
+  {
+    "id": "hhs-118",
+    "title": "《后汉书·百官志五》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B7118",
+    "citation": "司马彪《续汉书·百官志》，收入范晔《后汉书》卷一百一十八。维基文库本。"
+  },
+  {
+    "id": "sgz-30",
+    "title": "《三国志·魏书·乌丸鲜卑东夷传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B730",
+    "citation": "陈寿《三国志》卷三十（含裴松之注引《魏书》）。维基文库本。"
+  },
+  {
+    "id": "sgz-64",
+    "title": "《三国志·吴书·诸葛恪传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B764",
+    "citation": "陈寿《三国志》卷六十四。维基文库本。"
+  },
+  {
+    "id": "zhwiki-meiji",
+    "title": "维基百科「美稷县」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E7%A8%B7%E5%8E%BF",
+    "citation": "维基百科中文版「美稷县」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-liucheng",
+    "title": "维基百科「柳城」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9F%B3%E5%9F%8E",
+    "citation": "维基百科中文版「柳城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wandu",
+    "title": "维基百科「丸都城」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%B8%E9%83%BD%E5%9F%8E",
+    "citation": "维基百科中文版「丸都城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-fuyu",
+    "title": "维基百科「扶餘國」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%89%B6%E9%A4%98%E5%9C%8B",
+    "citation": "维基百科中文版「扶餘國」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-liuzhong",
+    "title": "维基百科「柳中古城遗址」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9F%B3%E4%B8%AD%E5%8F%A4%E5%9F%8E%E9%81%97%E5%9D%80",
+    "citation": "维基百科中文版「柳中古城遗址」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shanyue",
+    "title": "维基百科「山越」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E8%B6%8A",
+    "citation": "维基百科中文版「山越」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-nanxiongnu",
+    "title": "维基百科「南匈奴」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8C%88%E5%A5%B4",
+    "citation": "维基百科中文版「南匈奴」条目（2026-12 查阅）。二手资料。"
   }
 ]

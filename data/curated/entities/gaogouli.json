@@ -1,0 +1,59 @@
+{
+  "id": "gaogouli",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "高句丽",
+      "trad": "高句驪",
+      "pinyin": "Goguryeo",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    },
+    {
+      "name": "高句骊",
+      "trad": "高句驪",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true
+    },
+    {
+      "name": "高句麗",
+      "trad": "高句麗",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.1815,
+          41.1231
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-85",
+        "sgz-30",
+        "zhwiki-wandu",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "高句丽「在遼東之東千里，南與朝鮮、濊貊，東與沃沮，北與夫餘接」（《后汉书·东夷列传》）；《三国志》说它「都於丸都之下」。标点取今吉林集安市（Wikidata Q1016720），丸都山城遗址在市区西约 2.5 公里（维基百科）。注意：地图上另有玄菟郡的「高句骊县」，那是汉朝的县，不是这个国家。",
+  "sources": [
+    "hhs-85",
+    "sgz-30",
+    "zhwiki-wandu",
+    "wikidata"
+  ]
+}

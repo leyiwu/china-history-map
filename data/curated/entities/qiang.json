@@ -1,0 +1,48 @@
+{
+  "id": "qiang",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "羌",
+      "trad": "羌",
+      "pinyin": "Qiang",
+      "begin": 25,
+      "end": 280,
+      "level": "部族"
+    },
+    {
+      "name": "西羌",
+      "trad": "西羌",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "部族",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.5691,
+          36.4963
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-87",
+        "hhs-118",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "只标大致活动中心，不画边界。《后汉书·西羌传》记羌人始祖之后「独留湟中」，「河湟間少五穀，多禽獸」，汉「始置护羌校尉，持節统領焉」。标点取湟中（今青海西宁市湟中区，Wikidata Q264434）。实际上东汉时羌人分布很广，陇西、汉阳、安定、北地等郡都有羌人，凉州的长期战乱多与此有关。护羌校尉东汉末的驻地待考。",
+  "sources": [
+    "hhs-87",
+    "hhs-118",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "xiyu-zhangshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西域长史驻地（柳中）",
+      "trad": "西域長史",
+      "pinyin": "Xiyu Zhangshi",
+      "begin": 123,
+      "end": 220,
+      "level": "官署"
+    },
+    {
+      "name": "西域都护",
+      "trad": "西域都護",
+      "pinyin": "",
+      "begin": 74,
+      "end": 107,
+      "level": "官署",
+      "alias": true
+    },
+    {
+      "name": "柳中",
+      "trad": "柳中",
+      "pinyin": "",
+      "begin": 123,
+      "end": 220,
+      "level": "官署",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 123,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.752,
+          42.7432
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "hhs-88",
+        "zhwiki-liuzhong",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "这里回答「东汉有没有西域都护」：西汉宣帝始置西域都护。东汉初西域「自絕六十五載」，永平十七年（74 年）「始置都護、戊己校尉」，此后时断时续。东汉永初元年（107 年），西域诸国「頻攻圍都護任尚、叚禧等」，朝廷「詔罷都護。自此遂棄西域」。延光年间（约 123 年）改「以班勇為西域長史……西屯柳中」（《后汉书·西域传》）。此后「朝威稍損」，元嘉二年（152 年）长史王敬为于阗所杀。东汉末（196 年前后）西域长史是否还在、驻在哪里，史书没有明确记载，待考，所以精度标「有争议」。标点取柳中古城遗址（今新疆鄯善县鲁克沁镇，Wikidata Q65053354；现存遗址主要是唐代以后的）。唐代的安西、北庭等都护府是另一回事。",
+  "sources": [
+    "hhs-88",
+    "zhwiki-liuzhong",
+    "wikidata"
+  ],
+  "modern": {
+    "name": "新疆鄯善县鲁克沁镇"
+  }
+}

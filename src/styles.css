@@ -138,3 +138,4 @@ html, body, #root { margin: 0; height: 100%; }
   .about { padding: 14px 16px; }
   .maplibregl-ctrl-bottom-right { bottom: 0; }
 }
+.sw-frontier { border-radius: 50%; background: radial-gradient(circle, rgba(47,93,120,.45), rgba(47,93,120,.08)); width: 14px; height: 14px; margin: 1px; }

@@ -1,0 +1,39 @@
+{
+  "id": "xianbei",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "鲜卑",
+      "trad": "鮮卑",
+      "pinyin": "Xianbei",
+      "begin": 25,
+      "end": 280,
+      "level": "部族"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.75,
+          41.48
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-90",
+        "sgz-30",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "notes": "只标大致活动中心，不画边界。桓帝时檀石槐「立庭於彈汗山歠仇水上，去高柳北三百餘里」（《后汉书·乌桓鲜卑列传》）。标点是按这句推算的：从高柳县（CHGIS SYS_ID 95075）向正北约 300 汉里（约 125 公里），弹汗山的确切位置待考。檀石槐死后鲜卑分裂，东汉末有步度根、轲比能等部；轲比能后来「自雲中、五原以東抵遼水，皆爲鮮卑庭」（《三国志·乌丸鲜卑东夷传》）。",
+  "sources": [
+    "hhs-90",
+    "sgz-30",
+    "chgis-cnty"
+  ]
+}

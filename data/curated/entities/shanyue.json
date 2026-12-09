@@ -1,0 +1,39 @@
+{
+  "id": "shanyue",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "山越",
+      "trad": "山越",
+      "pinyin": "Shanyue",
+      "begin": 25,
+      "end": 280,
+      "level": "部族"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3151,
+          29.7132
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "sgz-64",
+        "zhwiki-shanyue",
+        "wikidata"
+      ]
+    }
+  ],
+  "notes": "据维基百科，山越是三国时期在今江苏、浙江、安徽、江西、福建交界山区生活的部族人群的统称，不是一个政权，没有统一首领。标点只是示意，取皖南山区（今黄山市，Wikidata Q180470）。孙吴长期征讨山越，诸葛恪「以丹楊山險，民多果勁」，请求出兵；薛综称「山越恃阻，不賓歷世」（《三国志·诸葛恪传》）。",
+  "sources": [
+    "sgz-64",
+    "zhwiki-shanyue",
+    "wikidata"
+  ]
+}

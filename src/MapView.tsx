@@ -15,6 +15,7 @@ export type LayerVisibility = {
   histSites: boolean;
   histZhou: boolean;
   histJun: boolean;
+  histFrontier: boolean;
   histRivers: boolean;
 };
 
@@ -40,6 +41,7 @@ const INK = "#7a2e12";
 const PAPER = "#f6efdf";
 const PASS = "#3d5a2a";
 const DISPUTED = "#7d2a6b";
+const FRONTIER = "#2f5d78";
 // 十三州的底色：低饱和、相邻差异明显
 const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8fb3b0", "#c7a0a8", "#b5b07a", "#a3bcd0", "#d1a585", "#9fc2a0", "#c2a2c9", "#bfae94"];
 const HIST_LAYERS = {
@@ -47,9 +49,10 @@ const HIST_LAYERS = {
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
   histRivers: ["hist-river", "hist-river-label"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
+  histFrontier: ["frontier-halo", "frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
-const CLICKABLE = [...SITE_LAYERS, "jun-point", "hist-river", "jun-fill", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "jun-fill", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -254,7 +257,45 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     filter: ["==", ["get", "kind"], "pass"],
     paint: { "circle-radius": siteR(6.5) as never, "circle-color": PASS, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
+  // 周边政权与民族：只有大致活动中心，用一圈淡色光晕表示「范围不明」，不画边界
+  const isRegime = ["==", ["get", "kind"], "regime"];
+  map.addLayer({
+    id: "frontier-halo",
+    type: "circle",
+    source: "hist",
+    filter: isRegime as never,
+    paint: {
+      "circle-radius": ["interpolate", ["exponential", 2], ["zoom"], 3, 28, 6, 120, 9, 600] as never,
+      "circle-color": FRONTIER,
+      "circle-opacity": 0.1,
+      "circle-blur": 0.6,
+      "circle-pitch-alignment": "map",
+    },
+  });
+  map.addLayer({
+    id: "frontier-dot",
+    type: "circle",
+    source: "hist",
+    filter: isRegime as never,
+    paint: { "circle-radius": 4, "circle-color": PAPER, "circle-stroke-color": FRONTIER, "circle-stroke-width": 1.5 },
+  });
   const font = ["Noto Sans Regular"];
+  map.addLayer({
+    id: "frontier-label",
+    type: "symbol",
+    source: "hist",
+    filter: isRegime as never,
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": font,
+      "text-size": ["interpolate", ["linear"], ["zoom"], 3, 14, 7, 20],
+      "text-letter-spacing": 0.25,
+      // 和州名重叠时自动换到点的另一侧
+      "text-variable-anchor": ["top", "bottom", "left", "right"],
+      "text-radial-offset": 0.7,
+    },
+    paint: { "text-color": FRONTIER, "text-halo-color": PAPER, "text-halo-width": 2.5 },
+  });
   map.addLayer({
     id: "hist-site-label",
     type: "symbol",

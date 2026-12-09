@@ -27,7 +27,7 @@ function writeUrl(sel: string | null, v: ViewState | null) {
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
 
-const DEFAULT_VIS: LayerVisibility = { modernBase: true, modernWater: true, histSites: true, histZhou: true, histJun: true, histRivers: true };
+const DEFAULT_VIS: LayerVisibility = { modernBase: true, modernWater: true, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
 const NARROW = window.innerWidth < 720;
 
 export default function App() {
@@ -193,6 +193,7 @@ export default function App() {
         <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> 十三州（约略范围）</label>
         <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> 郡国治所</label>
         <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
+        <label><input type="checkbox" checked={visibility.histFrontier} onChange={() => toggleVis("histFrontier")} /> 周边政权与民族</label>
         <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> 东汉河道（推定）</label>
         <h3>地形</h3>
         <label className="range">
@@ -229,6 +230,7 @@ export default function App() {
           <li><span className="sw sw-disputed" />{PRECISION_LABEL.disputed.short}（几个候选点）</li>
           <li><span className="sw sw-pass" />关隘</li>
           <li><span className="sw sw-jun" />郡国治所</li>
+          <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>
           <li><span className="sw sw-area" />州（推算的约略范围）</li>
           <li><span className="sw sw-river" />河道（推定示意）</li>
         </ul>
