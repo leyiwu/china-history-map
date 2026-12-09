@@ -22,8 +22,33 @@
       ]
     }
   ],
-  "notes": "属**兖州**。《郡国志》首县濮阳。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。首县濮阳，CHGIS 中没有东汉濮阳的记录，坐标待考（v0.1 地点核对时补）。",
+  "notes": "属**兖州**。《郡国志》首县濮阳。地图上的点是郡国治所，不是郡国范围。治所取濮阳：据维基百科「濮阳卫国故城」，该城「秦汉为东郡治所」（坐标 Wikidata Q133306042）。注意：初平二年（191 年）曹操任东郡太守时「治東武陽」（《三国志·武帝纪》），所以东汉末东郡太守的实际驻地可能不在濮阳。",
   "sources": [
-    "hhs-jgz3"
-  ]
+    "hhs-jgz3",
+    "zhwiki-puyang-weiguo",
+    "wikidata",
+    "sgz-1"
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0843,
+          35.6636
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz3",
+        "zhwiki-puyang-weiguo",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河南濮阳县西南"
+  }
 }

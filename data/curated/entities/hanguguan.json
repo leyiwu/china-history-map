@@ -1,0 +1,47 @@
+{
+  "id": "hanguguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "函谷关",
+      "trad": "函谷關",
+      "pinyin": "Hanguguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1658,
+          34.7206
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "enwiki-hangu-pass",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南洛阳市新安县（汉函谷关遗址）"
+  },
+  "notes": "「函谷关」有两处：战国秦函谷关在今河南灵宝市函谷关镇（维基百科「函谷关」）；汉代的函谷关在今河南新安县，2014 年作为丝绸之路的一部分列入世界遗产（英文维基百科 \"Hangu Pass\"）。东汉时期这里标的是新安的汉关。维基百科说，三国时曹魏又在灵宝的旧关附近建关楼，称「新关」。 坐标依据：Wikidata Q848793（该条目同时给了两处坐标，这里取新安一处）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "小说里的「虎牢关」「汜水关」其实是同一处（见虎牢关），和函谷关不是一回事。"
+    }
+  ],
+  "sources": [
+    "enwiki-hangu-pass",
+    "zhwiki-hanguguan",
+    "wikidata"
+  ]
+}

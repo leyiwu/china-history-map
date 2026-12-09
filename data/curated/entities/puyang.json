@@ -1,0 +1,48 @@
+{
+  "id": "puyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "濮阳",
+      "trad": "濮陽",
+      "pinyin": "Puyang",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0843,
+          35.6636
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "zhwiki-puyang-weiguo",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南濮阳县五星乡高城村南（濮阳卫国故城）"
+  },
+  "notes": "东郡首县（《郡国志》）。据维基百科「濮阳卫国故城」，这座古城「秦汉为东郡治所」。兴平元年（194 年）吕布「攻鄄城不能下，西屯濮陽」，曹操攻之，「墜馬，燒左手」（《三国志·武帝纪》）。 坐标依据：Wikidata Q133306042。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "曹操濮阳大战吕布、被火烧伤一段即在此。"
+    }
+  ],
+  "sources": [
+    "zhwiki-puyang-weiguo",
+    "wikidata",
+    "hhs-jgz3",
+    "sgz-1"
+  ]
+}
