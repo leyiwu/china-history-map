@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在河南省淮阳县"
+    "name": "治所在河南省周口市淮阳区",
+    "formerly": [
+      "治所在河南省淮阳县"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**豫州**。《郡国志》首县陈。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 212615（陈国，88–196）。CHGIS：陈国到 196 年为止，197 年起为陈郡。",
   "sources": [
     "hhs-jgz2",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

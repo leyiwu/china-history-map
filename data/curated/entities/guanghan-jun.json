@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在四川省广汉县北外乡"
+    "name": "治所在四川省德阳广汉市北外乡",
+    "formerly": [
+      "治所在四川省广汉县北外乡"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**益州**。《郡国志》首县雒。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211105（广汉郡，120–265）。",
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

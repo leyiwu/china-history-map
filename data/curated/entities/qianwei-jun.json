@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在四川省彭山县东北双河"
+    "name": "治所在四川省眉山市彭山区东北双河",
+    "formerly": [
+      "治所在四川省彭山县东北双河"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**益州**。《郡国志》首县武阳。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211034（犍为郡，23–479）。",
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

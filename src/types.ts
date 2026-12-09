@@ -42,7 +42,8 @@ export type Entity = {
   kind: Kind;
   names: NameRecord[];
   states: GeoState[];
-  modern?: { name: string; province?: string; note?: string };
+  /** formerly：旧写法（如 CHGIS 原注里已撤并的县名），不显示，但能搜到 */
+  modern?: { name: string; province?: string; note?: string; formerly?: string[] };
   relations?: Relation[];
   notes?: string;
   novelNotes?: { book: string; note: string }[];

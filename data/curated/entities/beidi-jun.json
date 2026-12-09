@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在宁夏省青铜峡黄河南岸"
+    "name": "治所在宁夏青铜峡黄河南岸",
+    "formerly": [
+      "治所在宁夏省青铜峡黄河南岸"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**凉州**。《郡国志》首县富平。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211613（北地郡，35–223）。",
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

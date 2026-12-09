@@ -30,7 +30,11 @@
     }
   ],
   "modern": {
-    "name": "治所在河南省武涉县西南"
+    "name": "治所在河南省焦作市武陟县西南",
+    "formerly": [
+      "治所在河南省武涉县西南"
+    ],
+    "note": "CHGIS 原注作「武涉县」，现行区划中没有此县，应为武陟县。"
   },
   "relations": [
     {
@@ -46,6 +50,7 @@
   "notes": "属**司隶**。《郡国志》首县怀。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210688（河内郡，-205–266）。",
   "sources": [
     "hhs-jgz1",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

@@ -75,15 +75,19 @@ type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: s
 
 const t2cn = OpenCC.Converter({ from: "hk", to: "cn" });
 
-// 今地名匹配要落在地名的开头，避免「黄河南岸」被当成「河南」。
-// 允许的前一个字：开头、标点，或者省名、「省市县区旗」「在」「今」之后。
+// 今地名匹配：只要包含就算搜到；落在地名开头的（如「河南省」）排前面，
+// 落在词中间的（如「黄河南岸」里的「河南」）排后面。
+// 「开头」指：字符串开头、标点，或者省名、「省市县区旗」「在」「今」之后。
 const PROVINCES = ["北京", "天津", "上海", "重庆", "河北", "山西", "辽宁", "吉林", "黑龙江", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆", "内蒙古", "台湾", "香港", "澳门"];
-function modernMatch(text: string, q: string) {
+/** 0 = 地名开头匹配，1 = 词中间匹配，-1 = 不匹配 */
+function modernMatch(text: string, q: string): number {
+  let found = -1;
   for (let i = text.indexOf(q); i >= 0; i = text.indexOf(q, i + 1)) {
     const before = text.slice(0, i);
-    if (!before || /[^一-鿿]$/.test(before) || /[省市县区旗在今及与]$/.test(before) || PROVINCES.some((p) => before.endsWith(p))) return true;
+    if (!before || /[^一-鿿]$/.test(before) || /[省市县区旗在今及与]$/.test(before) || PROVINCES.some((p) => before.endsWith(p))) return 0;
+    found = 1;
   }
-  return false;
+  return found;
 }
 
 /** 搜索：名称、繁体、拼音、别名；另外让「某地治所」也能被搜到（比如搜「徐州」出现郯）。 */
@@ -165,12 +169,15 @@ export function buildSearch(entities: Entity[], year: number) {
     if (isCjk && q.length >= 2) {
       for (const e of entities) {
         const m = e.modern?.name;
-        if (!m || !modernMatch(m, q) || seen.has(`${e.id}|`)) continue;
+        if (!m || seen.has(`${e.id}|`)) continue;
+        // 也搜旧写法（如 CHGIS 原注的旧县名），但不显示
+        const scores = [m, ...(e.modern?.formerly ?? [])].map((t) => modernMatch(t, q)).filter((x) => x >= 0);
+        if (!scores.length) continue;
         seen.add(`${e.id}|`);
         const n = nameAt(e, year);
         const s = stateAt(e, year);
         hits.push({
-          rank: 4,
+          rank: 4 + Math.min(...scores),
           entityId: e.id,
           label: n.name,
           sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
@@ -180,7 +187,7 @@ export function buildSearch(entities: Entity[], year: number) {
     return hits
       .map((h, i) => ({ h, i }))
       .sort((a, b) => a.h.rank - b.h.rank || a.i - b.i)
-      .slice(0, 12)
+      .slice(0, 30)
       .map(({ h: { rank: _rank, ...hit } }) => hit);
   };
 }

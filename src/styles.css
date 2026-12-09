@@ -30,6 +30,7 @@ html, body, #root { margin: 0; height: 100%; }
 .search input:focus { outline: 2px solid var(--accent); }
 .hits {
   position: absolute; top: 42px; left: 0; right: 0; margin: 0; padding: 4px; list-style: none;
+  max-height: 60vh; overflow-y: auto;
   background: var(--paper); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 6px 18px rgba(60, 40, 10, 0.18);
 }
 .hits.empty { padding: 10px; font-size: 13px; color: var(--ink-soft); }

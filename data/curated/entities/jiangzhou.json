@@ -44,10 +44,14 @@
     }
   ],
   "modern": {
-    "name": "四川重庆市嘉陵江江北区"
+    "name": "重庆市江北区（嘉陵江北岸）",
+    "formerly": [
+      "四川重庆市嘉陵江江北区"
+    ]
   },
   "notes": "巴郡首县，今重庆。CHGIS 记 201 年起县治从嘉陵江北岸移到南岸。 坐标依据：CHGIS SYS_ID 44661（江州县，-314–200）；CHGIS SYS_ID 44662（江州县，201–486）。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "wikidata"
   ]
 }

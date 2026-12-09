@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在山东省章丘县西北"
+    "name": "治所在山东省济南市章丘区西北",
+    "formerly": [
+      "治所在山东省章丘县西北"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**青州**。《郡国志》首县东平陵。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210446（济南国，39–281）。",
   "sources": [
     "hhs-jgz4",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

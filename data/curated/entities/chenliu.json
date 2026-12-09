@@ -29,10 +29,14 @@
     }
   ],
   "modern": {
-    "name": "河南开封县东南陈留镇"
+    "name": "河南开封市祥符区东南陈留镇",
+    "formerly": [
+      "河南开封县东南陈留镇"
+    ]
   },
   "notes": "陈留郡首县。 坐标依据：CHGIS SYS_ID 44324（陈留县，-221–265）。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "wikidata"
   ]
 }

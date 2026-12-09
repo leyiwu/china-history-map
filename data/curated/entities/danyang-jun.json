@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在安徽宣州市治"
+    "name": "治所在安徽宣城市宣州区",
+    "formerly": [
+      "治所在安徽宣州市治"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**扬州**。《郡国志》首县宛陵。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 32362（丹阳郡，-121–280）。",
   "sources": [
     "hhs-jgz4",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

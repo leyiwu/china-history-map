@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在山东省黄县东"
+    "name": "治所在山东省烟台龙口市（原黄县）东",
+    "formerly": [
+      "治所在山东省黄县东"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**青州**。《郡国志》首县黄。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210513（东莱郡，140–221）。",
   "sources": [
     "hhs-jgz4",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在甘肃省敦煌县西南"
+    "name": "治所在甘肃省敦煌市西南",
+    "formerly": [
+      "治所在甘肃省敦煌县西南"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**凉州**。《郡国志》首县敦煌。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211893（敦煌郡，-111–582）。",
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }

@@ -30,7 +30,10 @@
     }
   ],
   "modern": {
-    "name": "治所在北京市怀柔县梨园庄东南"
+    "name": "治所在北京市怀柔区梨园庄东南",
+    "formerly": [
+      "治所在北京市怀柔县梨园庄东南"
+    ]
   },
   "relations": [
     {
@@ -46,6 +49,7 @@
   "notes": "属**幽州**。《郡国志》首县渔阳。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211383（渔阳郡，23–240）。",
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "wikidata"
   ]
 }
