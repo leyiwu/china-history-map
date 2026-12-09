@@ -64,7 +64,8 @@ for (const e of entities) {
       if (!feat) fail(w, `找不到几何引用 ${s.geometry.ref}`);
       else {
         s.geometryChanges = feat.properties.changes;
-        if (feat.properties.labelPoint) s.labelPoint = feat.properties.labelPoint;
+        // 记录里手写的 labelPoint 优先（比如自动算的位置被别的符号挡住）
+        if (feat.properties.labelPoint && !s.labelPoint) s.labelPoint = feat.properties.labelPoint;
         s.geometry = feat.geometry;
       }
     }
