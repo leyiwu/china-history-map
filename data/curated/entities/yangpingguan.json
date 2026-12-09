@@ -1,0 +1,49 @@
+{
+  "id": "yangpingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "阳平关",
+      "trad": "陽平關",
+      "pinyin": "Yangpingguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "阳安关",
+      "trad": "陽安關",
+      "pinyin": "Yanganguan",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6166,
+          33.1492
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yangpingguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西勉县武侯镇"
+  },
+  "notes": "据维基百科「阳平关」条：汉代古阳平关在今勉县武侯镇，汉水与浕水交汇处；今宁强县的阳平关是后来的，**两地不同**。点位取武侯镇坐标。 坐标依据：Wikidata Q11123833。",
+  "sources": [
+    "wikidata",
+    "zhwiki-yangpingguan"
+  ]
+}

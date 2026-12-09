@@ -1,0 +1,39 @@
+{
+  "id": "nanzheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南郑",
+      "trad": "南鄭",
+      "pinyin": "Nanzheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0458,
+          33.0761
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西汉中市东二里"
+  },
+  "notes": "汉中郡首县。建安二十年（215 年）张鲁降，曹操「入南鄭」（《三国志·张鲁传》）。 坐标依据：CHGIS SYS_ID 70983（南郑县，-202–553）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-8"
+  ]
+}

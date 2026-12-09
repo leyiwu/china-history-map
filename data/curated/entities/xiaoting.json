@@ -1,0 +1,37 @@
+{
+  "id": "xiaoting",
+  "kind": "site",
+  "names": [
+    {
+      "name": "猇亭",
+      "trad": "猇亭",
+      "pinyin": "Xiaoting",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4238,
+          30.5303
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yilingzhizhan"
+      ]
+    }
+  ],
+  "notes": "据维基百科「夷陵之战」条，在今湖北宜昌东南。点位取今宜昌市猇亭区。 坐标依据：Wikidata Q1199234。",
+  "sources": [
+    "wikidata",
+    "zhwiki-yilingzhizhan"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "xinye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新野",
+      "trad": "新野",
+      "pinyin": "Xinye",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3584,
+          32.5249
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南新野"
+  },
+  "notes": "南阳郡属县。刘备投刘表，刘表「使屯新野」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 82749（新野县，-207–452）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-32"
+  ]
+}

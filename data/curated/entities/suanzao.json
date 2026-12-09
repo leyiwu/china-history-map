@@ -1,0 +1,39 @@
+{
+  "id": "suanzao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "酸枣",
+      "trad": "酸棗",
+      "pinyin": "Suanzao",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0664,
+          35.1386
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南原阳县东北延州"
+  },
+  "notes": "陈留郡属县。初平元年（190 年）关东诸军讨董卓，张邈、刘岱等「屯酸棗」（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82282（酸枣县，-242–486）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-1"
+  ]
+}

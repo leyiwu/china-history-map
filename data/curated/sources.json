@@ -112,5 +112,191 @@
     "title": "Wikidata",
     "url": "https://www.wikidata.org/",
     "citation": "Wikidata，CC0。只用于今地坐标，具体条目编号写在各记录说明里。"
+  },
+  {
+    "id": "zhwiki-fanchengqu",
+    "title": "维基百科「樊城区」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%A8%8A%E5%9F%8E%E5%8C%BA",
+    "citation": "维基百科中文版「樊城区」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-tongguan",
+    "title": "维基百科「潼关」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BD%BC%E5%85%B3",
+    "citation": "维基百科中文版「潼关」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-yangpingguan",
+    "title": "维基百科「阳平关」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%B9%B3%E5%85%B3",
+    "citation": "维基百科中文版「阳平关」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jianmenguan",
+    "title": "维基百科「剑门关」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%89%91%E9%97%A8%E5%85%B3",
+    "citation": "维基百科中文版「剑门关」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jiamengguan",
+    "title": "维基百科「葭萌关」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%91%AD%E8%90%8C%E5%85%B3",
+    "citation": "维基百科中文版「葭萌关」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wuchaozhizhan",
+    "title": "维基百科「乌巢之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%B7%A2%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「乌巢之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-guanduzhizhan",
+    "title": "维基百科「官渡之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%98%E6%B8%A1%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「官渡之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-changbanpozhizhan",
+    "title": "维基百科「长坂坡之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%9D%82%E5%9D%A1%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「长坂坡之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-chibizhizhan",
+    "title": "维基百科「赤壁之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B5%A4%E5%A3%81%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「赤壁之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wulin",
+    "title": "维基百科「乌林」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%9E%97",
+    "citation": "维基百科中文版「乌林」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-xiaoyaojinzhizhan",
+    "title": "维基百科「逍遥津之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%80%8D%E9%81%A5%E6%B4%A5%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「逍遥津之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-ruxukou",
+    "title": "维基百科「濡须口」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BF%A1%E9%A1%BB%E5%8F%A3",
+    "citation": "维基百科中文版「濡须口」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-dingjunshan",
+    "title": "维基百科「定军山」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%9A%E5%86%9B%E5%B1%B1",
+    "citation": "维基百科中文版「定军山」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-yilingzhizhan",
+    "title": "维基百科「夷陵之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%B7%E9%99%B5%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「夷陵之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jieting",
+    "title": "维基百科「街亭」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A1%97%E4%BA%AD",
+    "citation": "维基百科中文版「街亭」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wuzhangyuan",
+    "title": "维基百科「五丈原」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%88%E5%8E%9F",
+    "citation": "维基百科中文版「五丈原」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-maicheng",
+    "title": "维基百科「麦城」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BA%A6%E5%9F%8E",
+    "citation": "维基百科中文版「麦城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jiangdong",
+    "title": "维基百科「江东」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E4%B8%9C",
+    "citation": "维基百科中文版「江东」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-nanzhongdiming",
+    "title": "维基百科「南中 (地名)」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%B8%AD_%28%E5%9C%B0%E5%90%8D%29",
+    "citation": "维基百科中文版「南中 (地名)」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-guanzhongpendi",
+    "title": "维基百科「关中盆地」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%AD%E7%9B%86%E5%9C%B0",
+    "citation": "维基百科中文版「关中盆地」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "sgz-1",
+    "title": "《三国志·魏书·武帝纪》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B701",
+    "citation": "陈寿《三国志》卷一。维基文库本。"
+  },
+  {
+    "id": "sgz-6",
+    "title": "《三国志·魏书·董二袁刘传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B706",
+    "citation": "陈寿《三国志》卷六。维基文库本。"
+  },
+  {
+    "id": "sgz-8",
+    "title": "《三国志·魏书·二公孙陶四张传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B708",
+    "citation": "陈寿《三国志》卷8。维基文库本。"
+  },
+  {
+    "id": "sgz-17",
+    "title": "《三国志·魏书·张乐于张徐传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B717",
+    "citation": "陈寿《三国志》卷17。维基文库本。"
+  },
+  {
+    "id": "sgz-35",
+    "title": "《三国志·蜀书·诸葛亮传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B735",
+    "citation": "陈寿《三国志》卷35。维基文库本。"
+  },
+  {
+    "id": "sgz-36",
+    "title": "《三国志·蜀书·关张马黄赵传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B736",
+    "citation": "陈寿《三国志》卷36。维基文库本。"
+  },
+  {
+    "id": "sgz-39",
+    "title": "《三国志·蜀书·董刘马陈董吕传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B739",
+    "citation": "陈寿《三国志》卷39。维基文库本。"
+  },
+  {
+    "id": "sgz-44",
+    "title": "《三国志·蜀书·蒋琬费祎姜维传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B744",
+    "citation": "陈寿《三国志》卷44。维基文库本。"
+  },
+  {
+    "id": "sgz-47",
+    "title": "《三国志·吴书·吴主传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B747",
+    "citation": "陈寿《三国志》卷47。维基文库本。"
+  },
+  {
+    "id": "sgz-54",
+    "title": "《三国志·吴书·周瑜鲁肃吕蒙传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B754",
+    "citation": "陈寿《三国志》卷54。维基文库本。"
+  },
+  {
+    "id": "sgz-58",
+    "title": "《三国志·吴书·陆逊传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B758",
+    "citation": "陈寿《三国志》卷58。维基文库本。"
   }
 ]

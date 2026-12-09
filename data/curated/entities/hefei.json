@@ -1,0 +1,40 @@
+{
+  "id": "hefei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "合肥",
+      "trad": "合肥",
+      "pinyin": "Hefei",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2765,
+          31.8645
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽合肥市"
+  },
+  "notes": "九江郡属县。孙权多次围攻合肥（《三国志·吴主传》《张辽传》）。 坐标依据：CHGIS SYS_ID 43057（合肥县，86–233）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-47",
+    "sgz-17"
+  ]
+}

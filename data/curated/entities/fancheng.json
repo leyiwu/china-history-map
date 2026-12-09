@@ -1,0 +1,47 @@
+{
+  "id": "fancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "樊城",
+      "trad": "樊城",
+      "pinyin": "Fancheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1295,
+          32.0469
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-fanchengqu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北襄阳市樊城区"
+  },
+  "notes": "与襄阳隔汉水相对的城。建安二十四年（219 年）关羽「攻曹仁於樊」，汉水泛溢，于禁所督七军被淹（《三国志·关羽传》）。点位取今襄阳市樊城区，只表示大致位置。 坐标依据：Wikidata Q1349369。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「水淹七军」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-fanchengqu",
+    "sgz-36"
+  ]
+}

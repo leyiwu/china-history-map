@@ -1,0 +1,47 @@
+{
+  "id": "maicheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "麦城",
+      "trad": "麥城",
+      "pinyin": "Maicheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.9265,
+          30.7003
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-maicheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北当阳市两河镇麦城村"
+  },
+  "notes": "据维基百科，在今湖北当阳市两河镇麦城村。建安二十四年（219 年）关羽「還當陽，西保麥城」（《三国志·吴主传》）。点位取两河镇坐标。 坐标依据：Wikidata Q10871489。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「败走麦城」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-maicheng",
+    "sgz-47"
+  ]
+}

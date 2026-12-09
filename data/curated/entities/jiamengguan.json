@@ -1,0 +1,49 @@
+{
+  "id": "jiamengguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "葭萌",
+      "trad": "葭萌",
+      "pinyin": "Jiameng",
+      "begin": 25,
+      "end": 280,
+      "level": "关/县"
+    },
+    {
+      "name": "葭萌关",
+      "trad": "葭萌關",
+      "pinyin": "Jiamengguan",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9604,
+          32.3248
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jiamengguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川广元市昭化区"
+  },
+  "notes": "据维基百科「葭萌关」条，在今广元市昭化区。点位取昭化区坐标。刘备入益州，「北到葭萌」（《三国志·先主传》）。 坐标依据：Wikidata Q1199829。",
+  "sources": [
+    "wikidata",
+    "zhwiki-jiamengguan"
+  ]
+}

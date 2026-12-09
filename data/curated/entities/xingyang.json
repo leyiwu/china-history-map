@@ -1,0 +1,38 @@
+{
+  "id": "xingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荥阳",
+      "trad": "滎陽",
+      "pinyin": "Xingyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5344,
+          34.8744
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南郑州市西北古荥镇"
+  },
+  "notes": "河南尹属县，洛阳以东的门户。 坐标依据：CHGIS SYS_ID 44385（荥阳县，-221–492）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

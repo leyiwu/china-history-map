@@ -1,0 +1,39 @@
+{
+  "id": "meixian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郿",
+      "trad": "郿",
+      "pinyin": "Mei",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8388,
+          34.2916
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西眉县东十五里渭水北"
+  },
+  "notes": "右扶风属县。董卓封郿侯（《三国志·董卓传》）。 坐标依据：CHGIS SYS_ID 70930（郿县，-763–385）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-6"
+  ]
+}

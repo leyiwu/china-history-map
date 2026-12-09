@@ -1,0 +1,45 @@
+{
+  "id": "huarong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "华容",
+      "trad": "華容",
+      "pinyin": "Huarong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7737,
+          30.2202
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北潜江市西南龙湾镇东"
+  },
+  "notes": "南郡属县。赤壁战败后，曹操「引軍從華容道步歸」（《三国志·武帝纪》裴注引《山阳公载记》）。 坐标依据：CHGIS SYS_ID 43711（华容县，193–556）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「关羽义释曹操」是小说情节，《三国志》中没有相应记载（待核）。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "sgz-1"
+  ]
+}

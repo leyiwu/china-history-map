@@ -1,0 +1,40 @@
+{
+  "id": "wulin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乌林",
+      "trad": "烏林",
+      "pinyin": "Wulin",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5957,
+          29.9172
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wulin"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北洪湖市乌林镇"
+  },
+  "notes": "据维基百科，在今湖北洪湖市，与长江南岸的赤壁隔江相望。曹军在赤壁战败后退据乌林。 坐标依据：Wikidata Q10878106。",
+  "sources": [
+    "wikidata",
+    "zhwiki-wulin"
+  ]
+}

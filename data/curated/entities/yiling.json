@@ -1,0 +1,39 @@
+{
+  "id": "yiling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "夷陵",
+      "trad": "夷陵",
+      "pinyin": "Yiling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.29,
+          30.6955
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北宜昌市东南"
+  },
+  "notes": "南郡属县。章武二年（222 年）刘备「連圍至夷陵界」，为陆逊所败（《三国志·陆逊传》）。 坐标依据：CHGIS SYS_ID 45796（夷陵县，131–221）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-58"
+  ]
+}

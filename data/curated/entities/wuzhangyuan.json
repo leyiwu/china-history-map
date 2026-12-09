@@ -1,0 +1,44 @@
+{
+  "id": "wuzhangyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "五丈原",
+      "trad": "五丈原",
+      "pinyin": "Wuzhangyuan",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6167,
+          34.2833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wuzhangyuan"
+      ]
+    }
+  ],
+  "notes": "据维基百科，在今陕西岐山县城南约 20 公里。建兴十二年（234 年）诸葛亮「據武功五丈原」，与司马懿对峙，同年病逝军中（《三国志·诸葛亮传》）。 坐标依据：Wikidata Q2714372。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「秋风五丈原」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-wuzhangyuan",
+    "sgz-35"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "mianzhu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绵竹",
+      "trad": "綿竹",
+      "pinyin": "Mianzhu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4185,
+          31.2429
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省德阳市北黄许镇"
+  },
+  "notes": "广汉郡属县。景耀六年（263 年）邓艾伐蜀，诸葛瞻退住绵竹，战败「臨陣死」（《三国志·诸葛亮传》附诸葛瞻）。 坐标依据：CHGIS SYS_ID 96137（绵竹县，-201–552）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-35"
+  ]
+}

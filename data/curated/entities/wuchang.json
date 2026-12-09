@@ -1,0 +1,62 @@
+{
+  "id": "wuchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鄂",
+      "trad": "鄂",
+      "pinyin": "E",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    },
+    {
+      "name": "武昌",
+      "trad": "武昌",
+      "pinyin": "Wuchang",
+      "begin": 221,
+      "end": 279,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8799,
+          30.4027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 221,
+      "end": 279,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8799,
+          30.4027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北鄂州市"
+  },
+  "notes": "江夏郡属县。黄初二年（221 年）孙权「自公安都鄂，改名武昌」（《三国志·吴主传》）。今武汉市的「武昌」与此不是一地。 坐标依据：CHGIS SYS_ID 43423（鄂县，-202–220）；CHGIS SYS_ID 43425（武昌县，221–1911）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-47"
+  ]
+}

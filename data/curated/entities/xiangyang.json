@@ -1,0 +1,39 @@
+{
+  "id": "xiangyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "襄阳",
+      "trad": "襄陽",
+      "pinyin": "Xiangyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1587,
+          32.0265
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北襄樊市汉水南襄城区"
+  },
+  "notes": "南郡属县，汉水南岸。刘表代王叡为荆州刺史，「合兵軍襄陽」（《三国志·刘表传》）。 坐标依据：CHGIS SYS_ID 45651（襄阳县，23–1911）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-6"
+  ]
+}

@@ -9,6 +9,15 @@
       "begin": 25,
       "end": 220,
       "level": "县"
+    },
+    {
+      "name": "洛阳",
+      "trad": "洛陽",
+      "pinyin": "Luoyang",
+      "alias": true,
+      "showOnMap": false,
+      "begin": 25,
+      "end": 280
     }
   ],
   "states": [
@@ -36,5 +45,11 @@
   "sources": [
     "chgis-cnty",
     "hhs-jgz1"
+  ],
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "小说写作「洛阳」。东汉官方写法是「雒阳」。"
+    }
   ]
 }

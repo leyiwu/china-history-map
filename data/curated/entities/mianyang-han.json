@@ -1,0 +1,38 @@
+{
+  "id": "mianyang-han",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沔阳",
+      "trad": "沔陽",
+      "pinyin": "Mianyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7052,
+          33.1475
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西勉县东旧州村"
+  },
+  "notes": "汉中郡属县。 坐标依据：CHGIS SYS_ID 71101（沔阳县，-201–582）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

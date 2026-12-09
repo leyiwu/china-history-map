@@ -1,0 +1,39 @@
+{
+  "id": "ye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "邺",
+      "trad": "鄴",
+      "pinyin": "Ye",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.412,
+          36.2724
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北临漳西南邺镇"
+  },
+  "notes": "魏郡首县。建安九年（204 年）曹操围邺，审配败死，「鄴定」（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82196（邺县，-421–312）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-1"
+  ]
+}

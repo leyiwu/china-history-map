@@ -1,0 +1,38 @@
+{
+  "id": "ruxukou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "濡须口",
+      "trad": "濡須口",
+      "pinyin": "Ruxukou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9567,
+          31.4869
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-ruxukou"
+      ]
+    }
+  ],
+  "notes": "据维基百科：裕溪河在濡须山（今含山县）与七宝山（今无为市）之间的水口。孙权闻曹操将来侵，「作濡須塢」（《三国志·吴主传》）。 坐标依据：Wikidata Q109412790。",
+  "sources": [
+    "wikidata",
+    "zhwiki-ruxukou",
+    "sgz-47"
+  ]
+}

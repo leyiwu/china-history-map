@@ -1,0 +1,38 @@
+{
+  "id": "dingjunshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定军山",
+      "trad": "定軍山",
+      "pinyin": "Dingjunshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6619,
+          33.1125
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-dingjunshan"
+      ]
+    }
+  ],
+  "notes": "据维基百科，在今陕西勉县城南。建安二十四年（219 年）黄忠「於漢中定軍山擊夏侯淵」（《三国志·黄忠传》）。 坐标依据：Wikidata Q838550。",
+  "sources": [
+    "wikidata",
+    "zhwiki-dingjunshan",
+    "sgz-36"
+  ]
+}

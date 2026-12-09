@@ -1,0 +1,40 @@
+{
+  "id": "baima",
+  "kind": "site",
+  "names": [
+    {
+      "name": "白马",
+      "trad": "白馬",
+      "pinyin": "Baima",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7091,
+          35.5351
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "sgz-1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南滑县东南白马墙"
+  },
+  "notes": "东郡属县，黄河南岸。建安五年（200 年）袁绍遣颜良攻白马，关羽斩颜良（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82320（白马县，-242–588）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-1"
+  ]
+}

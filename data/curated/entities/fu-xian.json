@@ -1,0 +1,39 @@
+{
+  "id": "fu-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "涪",
+      "trad": "涪",
+      "pinyin": "Fu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7602,
+          31.4763
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川绵阳市东一里涪江东岸开元场"
+  },
+  "notes": "广汉郡属县，今绵阳。刘备入益州，「至涪，璋自出迎」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 96113（涪县，23–281）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-32"
+  ]
+}

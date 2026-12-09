@@ -1,0 +1,39 @@
+{
+  "id": "chencang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陈仓",
+      "trad": "陳倉",
+      "pinyin": "Chencang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.2786,
+          34.3693
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西宝鸡市东二十里渭水北"
+  },
+  "notes": "右扶风属县。建兴六年（228 年）冬，诸葛亮「復出散關，圍陳倉」（《三国志·诸葛亮传》）。 坐标依据：CHGIS SYS_ID 70920（陈仓县，-221–315）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-35"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "wan-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "皖",
+      "trad": "皖",
+      "pinyin": "Wan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5672,
+          30.6303
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽潜山县治梅城镇"
+  },
+  "notes": "庐江郡属县。孙策、周瑜攻皖，拔之，「時得橋公兩女」（《三国志·周瑜传》）。 坐标依据：CHGIS SYS_ID 43000（皖县，-121–309）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-54"
+  ]
+}

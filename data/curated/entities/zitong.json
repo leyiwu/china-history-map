@@ -1,0 +1,38 @@
+{
+  "id": "zitong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "梓潼",
+      "trad": "梓潼",
+      "pinyin": "Zitong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.1574,
+          31.6374
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省梓潼县治"
+  },
+  "notes": "广汉郡属县。 坐标依据：CHGIS SYS_ID 96107（梓潼县，23–552）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

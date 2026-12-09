@@ -1,0 +1,38 @@
+{
+  "id": "panyu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "番禺",
+      "trad": "番禺",
+      "pinyin": "Panyu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2561,
+          23.1346
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省广州市"
+  },
+  "notes": "南海郡首县，今广州。 坐标依据：CHGIS SYS_ID 42193（番禺县，-214–589）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

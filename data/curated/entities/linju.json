@@ -1,0 +1,39 @@
+{
+  "id": "linju",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临沮",
+      "trad": "臨沮",
+      "pinyin": "Linju",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6911,
+          30.9154
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北当阳市西北界清溪场东沮水东岸"
+  },
+  "notes": "南郡属县。建安二十四年（219 年）孙权遣将「斬羽及子平於臨沮」（《三国志·关羽传》）。 坐标依据：CHGIS SYS_ID 45783（临沮县，193–588）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-36"
+  ]
+}

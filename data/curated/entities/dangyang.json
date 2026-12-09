@@ -1,0 +1,38 @@
+{
+  "id": "dangyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "当阳",
+      "trad": "當陽",
+      "pinyin": "Dangyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1875,
+          30.951
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北荆门市南"
+  },
+  "notes": "南郡属县。长坂在其境内。 坐标依据：CHGIS SYS_ID 45776（当阳县，-278–419）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

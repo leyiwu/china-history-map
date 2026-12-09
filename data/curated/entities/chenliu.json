@@ -1,0 +1,38 @@
+{
+  "id": "chenliu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陈留",
+      "trad": "陳留",
+      "pinyin": "Chenliu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5245,
+          34.6732
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南开封县东南陈留镇"
+  },
+  "notes": "陈留郡首县。 坐标依据：CHGIS SYS_ID 44324（陈留县，-221–265）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

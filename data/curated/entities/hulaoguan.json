@@ -1,0 +1,54 @@
+{
+  "id": "hulaoguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "虎牢",
+      "trad": "虎牢",
+      "pinyin": "Hulao",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "成皋",
+      "trad": "成皋",
+      "pinyin": "Chenggao",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.1909,
+          34.8517
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南荥阳西北虎牢关"
+  },
+  "notes": "成皋县，CHGIS 注其位置在今荥阳西北虎牢关。 坐标依据：CHGIS SYS_ID 82439（成皋县，-205–534）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「三英战吕布」是小说情节，《三国志》中没有相应记载（待核）。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty"
+  ]
+}

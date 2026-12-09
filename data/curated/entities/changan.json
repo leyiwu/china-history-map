@@ -1,0 +1,39 @@
+{
+  "id": "changan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长安",
+      "trad": "長安",
+      "pinyin": "Changan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9372,
+          34.318
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "西安市西北十二里未央、草滩一带"
+  },
+  "notes": "西汉都城，东汉京兆尹首县。初平元年（190 年）董卓「徙天子都長安」（《三国志·董卓传》）。 坐标依据：CHGIS SYS_ID 70623（长安县，23–582）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-6"
+  ]
+}

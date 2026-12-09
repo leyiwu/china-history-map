@@ -1,0 +1,40 @@
+{
+  "id": "tongguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "潼关",
+      "trad": "潼關",
+      "pinyin": "Tongguan",
+      "begin": 196,
+      "end": 280,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 196,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.286,
+          34.606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-tongguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西潼关县秦东镇北"
+  },
+  "notes": "据维基百科「潼关」条，始建于东汉建安元年（196 年）。建安十六年（211 年）马超、韩遂「屯潼關」，曹操西征（《三国志·武帝纪》）。 坐标依据：Wikidata Q6757995。",
+  "sources": [
+    "wikidata",
+    "zhwiki-tongguan"
+  ]
+}

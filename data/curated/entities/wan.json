@@ -1,0 +1,39 @@
+{
+  "id": "wan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宛",
+      "trad": "宛",
+      "pinyin": "Wan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5355,
+          33.0017
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南南阳市"
+  },
+  "notes": "南阳郡首县。建安二年（197 年）曹操到宛，张绣降而复叛，长子曹昂遇害（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82612（宛县，23–576）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-1"
+  ]
+}

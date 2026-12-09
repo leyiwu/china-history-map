@@ -1,0 +1,71 @@
+{
+  "id": "jianye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "秣陵",
+      "trad": "秣陵",
+      "pinyin": "Moling",
+      "begin": 25,
+      "end": 211,
+      "level": "县"
+    },
+    {
+      "name": "建业",
+      "trad": "建業",
+      "pinyin": "Jianye",
+      "begin": 212,
+      "end": 279,
+      "level": "县"
+    },
+    {
+      "name": "金陵",
+      "trad": "金陵",
+      "pinyin": "Jinling",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 211,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8273,
+          31.8426
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 212,
+      "end": 279,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.769,
+          32.0526
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏江宁县南秣陵镇"
+  },
+  "notes": "丹阳郡属县。建安十六年（211 年）孙权徙治秣陵，次年筑石头城，改秣陵为建业（《三国志·吴主传》）。CHGIS 记两处位置：秣陵在今江宁南秣陵镇，建业在今南京市区。 坐标依据：CHGIS SYS_ID 40520（秣陵县，30–211）；CHGIS SYS_ID 40523（建业县，212–279）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-47"
+  ]
+}

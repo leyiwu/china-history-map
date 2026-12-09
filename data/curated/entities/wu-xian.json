@@ -1,0 +1,38 @@
+{
+  "id": "wu-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吴",
+      "trad": "吳",
+      "pinyin": "Wu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6186,
+          31.3127
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏苏州市区"
+  },
+  "notes": "吴郡首县。 坐标依据：CHGIS SYS_ID 40404（吴县，23–590）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

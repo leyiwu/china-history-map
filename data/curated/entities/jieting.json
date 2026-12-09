@@ -1,0 +1,45 @@
+{
+  "id": "jieting",
+  "kind": "site",
+  "names": [
+    {
+      "name": "街亭",
+      "trad": "街亭",
+      "pinyin": "Jieting",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9806,
+          34.9987
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jieting"
+      ]
+    }
+  ],
+  "notes": "建兴六年（228 年）马谡与张郃「戰于街亭」，大败（《三国志·诸葛亮传》《马谡传》）。位置有争议：维基百科「街亭」条目重定向到今甘肃秦安县陇城镇（点位取此），另有他说，待考。 坐标依据：Wikidata Q13897274。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「失街亭」「挥泪斩马谡」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-jieting",
+    "sgz-35",
+    "sgz-39"
+  ]
+}

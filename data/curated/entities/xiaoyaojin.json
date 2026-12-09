@@ -1,0 +1,38 @@
+{
+  "id": "xiaoyaojin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "逍遥津",
+      "trad": "逍遙津",
+      "pinyin": "Xiaoyaojin",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2822,
+          31.8591
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-xiaoyaojinzhizhan"
+      ]
+    }
+  ],
+  "notes": "合肥城外的渡口。孙权率十万众围合肥，张辽出战，孙权「走登高冢」（《三国志·张辽传》）。《三国志》本传没有出现「逍遥津」三字；点位取今合肥逍遥津公园，古渡口确切位置待考。 坐标依据：Wikidata Q10550228。",
+  "sources": [
+    "wikidata",
+    "zhwiki-xiaoyaojinzhizhan",
+    "sgz-17"
+  ]
+}

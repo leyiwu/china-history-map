@@ -1,0 +1,55 @@
+{
+  "id": "xu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "许",
+      "trad": "許",
+      "pinyin": "Xu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "许都",
+      "trad": "許都",
+      "pinyin": "Xudou",
+      "begin": 196,
+      "end": 220,
+      "alias": true,
+      "showOnMap": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0097,
+          33.9919
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "sgz-1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南许昌东南张潘乡东古城"
+  },
+  "notes": "颍川郡属县。建安元年（196 年）董昭等劝曹操「都許」（《三国志·武帝纪》），此后称许都。 坐标依据：CHGIS SYS_ID 83011（许县，-230–220）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "《三国演义》多称「许都」。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "sgz-1"
+  ]
+}

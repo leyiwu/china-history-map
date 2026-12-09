@@ -1,0 +1,77 @@
+{
+  "id": "baidicheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鱼复",
+      "trad": "魚復",
+      "pinyin": "Yufu",
+      "begin": 25,
+      "end": 221,
+      "level": "县"
+    },
+    {
+      "name": "永安",
+      "trad": "永安",
+      "pinyin": "Yongan",
+      "begin": 222,
+      "end": 279,
+      "level": "县"
+    },
+    {
+      "name": "白帝城",
+      "trad": "白帝城",
+      "pinyin": "Baidicheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 221,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5663,
+          31.0491
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 222,
+      "end": 279,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5663,
+          31.0491
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川奉节县东白帝城"
+  },
+  "notes": "巴郡属县。章武二年（222 年）刘备自猇亭败还，「改魚复縣曰永安」；次年四月「先主殂於永安宮」（《三国志·先主传》）。CHGIS 注其位置在今奉节东白帝城。 坐标依据：CHGIS SYS_ID 44482（鱼复县，37–221）；CHGIS SYS_ID 44483（永安县，222–279）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「白帝城托孤」（223 年）。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "sgz-32"
+  ]
+}

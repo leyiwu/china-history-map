@@ -1,0 +1,28 @@
+{
+  "id": "jiangdong",
+  "kind": "region",
+  "names": [
+    {
+      "name": "江东",
+      "trad": "江東",
+      "pinyin": "Jiangdong",
+      "begin": 25,
+      "end": 280,
+      "level": "区域"
+    },
+    {
+      "name": "江左",
+      "trad": "江左",
+      "pinyin": "Jiangzuo",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false
+    }
+  ],
+  "states": [],
+  "notes": "据维基百科「江东」条：长江自九江至南京一段为西南—东北走向，江东指这段长江以东的地区。没有明确边界，地图上不画范围。",
+  "sources": [
+    "zhwiki-jiangdong"
+  ]
+}

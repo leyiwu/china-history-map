@@ -1,0 +1,41 @@
+{
+  "id": "wuchao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乌巢",
+      "trad": "烏巢",
+      "pinyin": "Wuchao",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1966,
+          35.1471
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-guanduzhizhan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南延津县东南"
+  },
+  "notes": "袁绍屯粮之地，「去紹軍四十里」（《三国志·袁绍传》）。据维基百科，在今河南延津县东南。点位取今延津县城，只表示大致位置。 坐标依据：Wikidata Q1198603。",
+  "sources": [
+    "wikidata",
+    "zhwiki-guanduzhizhan",
+    "sgz-6"
+  ]
+}

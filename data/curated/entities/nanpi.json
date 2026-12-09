@@ -1,0 +1,39 @@
+{
+  "id": "nanpi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南皮",
+      "trad": "南皮",
+      "pinyin": "Nanpi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7673,
+          38.1225
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北南皮县东北"
+  },
+  "notes": "勃海郡首县。董卓拜袁绍为勃海太守，「紹遂以勃海起兵」（《三国志·袁绍传》）。 坐标依据：CHGIS SYS_ID 87076（南皮县，23–549）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-6"
+  ]
+}

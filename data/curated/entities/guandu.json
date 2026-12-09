@@ -1,0 +1,41 @@
+{
+  "id": "guandu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "官渡",
+      "trad": "官渡",
+      "pinyin": "Guandu",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.084,
+          34.7334
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wuchaozhizhan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南中牟县东北"
+  },
+  "notes": "鸿沟上的渡口。据维基百科，在今河南中牟县东北。建安五年（200 年）曹操与袁绍在此对峙（官渡之战）。 坐标依据：Wikidata Q31850954。",
+  "sources": [
+    "wikidata",
+    "zhwiki-wuchaozhizhan",
+    "sgz-1"
+  ]
+}

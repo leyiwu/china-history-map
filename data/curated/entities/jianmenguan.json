@@ -1,0 +1,49 @@
+{
+  "id": "jianmenguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "剑阁",
+      "trad": "劍閣",
+      "pinyin": "Jiange",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "剑门关",
+      "trad": "劍門關",
+      "pinyin": "Jianmenguan",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.5633,
+          32.215
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jianmenguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川剑阁县剑门关镇"
+  },
+  "notes": "据维基百科「剑门关」条，三国时诸葛亮在此依山设关。此处标的是地点，设关年代待考。景耀六年（263 年）姜维「退保劍閣以拒會」（《三国志·姜维传》）。 坐标依据：Wikidata Q6191827。",
+  "sources": [
+    "wikidata",
+    "zhwiki-jianmenguan"
+  ]
+}

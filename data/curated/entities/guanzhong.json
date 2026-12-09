@@ -1,0 +1,19 @@
+{
+  "id": "guanzhong",
+  "kind": "region",
+  "names": [
+    {
+      "name": "关中",
+      "trad": "關中",
+      "pinyin": "Guanzhong",
+      "begin": 25,
+      "end": 280,
+      "level": "区域"
+    }
+  ],
+  "states": [],
+  "notes": "渭河平原，北为陕北高原，南为秦岭（维基百科「关中盆地」条）。没有明确边界，地图上不画范围。",
+  "sources": [
+    "zhwiki-guanzhongpendi"
+  ]
+}

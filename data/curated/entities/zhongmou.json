@@ -1,0 +1,38 @@
+{
+  "id": "zhongmou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中牟",
+      "trad": "中牟",
+      "pinyin": "Zhongmu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0587,
+          34.7316
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南中牟县东六里"
+  },
+  "notes": "河南尹属县。官渡在今中牟县东北。 坐标依据：CHGIS SYS_ID 44356（中牟县，-205–446）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

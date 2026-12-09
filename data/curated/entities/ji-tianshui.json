@@ -1,0 +1,39 @@
+{
+  "id": "ji-tianshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "冀",
+      "trad": "冀",
+      "pinyin": "Ji",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3888,
+          34.7384
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃甘谷县东"
+  },
+  "notes": "汉阳郡首县。姜维「天水冀人也」（《三国志·姜维传》）。 坐标依据：CHGIS SYS_ID 70040（冀县，23–316）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-44"
+  ]
+}

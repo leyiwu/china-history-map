@@ -1,0 +1,38 @@
+{
+  "id": "jiangling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江陵",
+      "trad": "江陵",
+      "pinyin": "Jiangling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1908,
+          30.3504
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北江陵县"
+  },
+  "notes": "南郡首县，荆州的重镇。 坐标依据：CHGIS SYS_ID 43676（江陵县，23–1911）。",
+  "sources": [
+    "chgis-cnty"
+  ]
+}

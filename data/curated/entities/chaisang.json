@@ -1,0 +1,39 @@
+{
+  "id": "chaisang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柴桑",
+      "trad": "柴桑",
+      "pinyin": "Chaisang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9437,
+          29.6416
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西九江市西南二十里"
+  },
+  "notes": "豫章郡属县。赤壁之战前「權擁軍在柴桑」，诸葛亮往见孙权（《三国志·诸葛亮传》）。 坐标依据：CHGIS SYS_ID 41145（柴桑县，23–588）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-35"
+  ]
+}

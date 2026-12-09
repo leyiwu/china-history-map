@@ -1,0 +1,57 @@
+{
+  "id": "changban",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长坂",
+      "trad": "長坂",
+      "pinyin": "Changban",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "长坂坡",
+      "trad": "長坂坡",
+      "pinyin": "Changbanpo",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "showOnMap": false
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1875,
+          30.951
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-cnty",
+        "zhwiki-changbanpozhizhan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北荆门市南"
+  },
+  "notes": "当阳县境内。建安十三年（208 年）曹操「及於當陽之長坂」（《三国志·先主传》）。确切位置待考，点位取当阳县治。 坐标依据：CHGIS SYS_ID 45776（当阳县，-278–419）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "赵云救阿斗、张飞据水断桥，《三国志》赵云传、张飞传都有记载（「雲身抱弱子」「飛據水斷橋」），小说加以渲染。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "zhwiki-changbanpozhizhan",
+    "sgz-32",
+    "sgz-36"
+  ]
+}
