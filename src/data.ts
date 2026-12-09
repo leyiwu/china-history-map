@@ -75,6 +75,17 @@ type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: s
 
 const t2cn = OpenCC.Converter({ from: "hk", to: "cn" });
 
+// 今地名匹配要落在地名的开头，避免「黄河南岸」被当成「河南」。
+// 允许的前一个字：开头、标点，或者省名、「省市县区旗」「在」「今」之后。
+const PROVINCES = ["北京", "天津", "上海", "重庆", "河北", "山西", "辽宁", "吉林", "黑龙江", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南", "湖北", "湖南", "广东", "广西", "海南", "四川", "贵州", "云南", "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆", "内蒙古", "台湾", "香港", "澳门"];
+function modernMatch(text: string, q: string) {
+  for (let i = text.indexOf(q); i >= 0; i = text.indexOf(q, i + 1)) {
+    const before = text.slice(0, i);
+    if (!before || /[^一-鿿]$/.test(before) || /[省市县区旗在今及与]$/.test(before) || PROVINCES.some((p) => before.endsWith(p))) return true;
+  }
+  return false;
+}
+
 /** 搜索：名称、繁体、拼音、别名；另外让「某地治所」也能被搜到（比如搜「徐州」出现郯）。 */
 export function buildSearch(entities: Entity[], year: number) {
   const docs: Doc[] = [];
@@ -149,6 +160,22 @@ export function buildSearch(entities: Entity[], year: number) {
           .filter(Boolean)
           .join(" · "),
       });
+    }
+    // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。
+    if (isCjk && q.length >= 2) {
+      for (const e of entities) {
+        const m = e.modern?.name;
+        if (!m || !modernMatch(m, q) || seen.has(`${e.id}|`)) continue;
+        seen.add(`${e.id}|`);
+        const n = nameAt(e, year);
+        const s = stateAt(e, year);
+        hits.push({
+          rank: 4,
+          entityId: e.id,
+          label: n.name,
+          sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
+        });
+      }
     }
     return hits
       .map((h, i) => ({ h, i }))

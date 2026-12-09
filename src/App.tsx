@@ -120,7 +120,7 @@ export default function App() {
         <div className="search">
           <input
             value={query}
-            placeholder="搜古地名：小沛、徐州、下邳…"
+            placeholder="搜古地名或今地名：小沛、下邳、南京…"
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => {
               if (e.key === "Enter" && hits[0]) {

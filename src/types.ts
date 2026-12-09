@@ -42,7 +42,7 @@ export type Entity = {
   kind: Kind;
   names: NameRecord[];
   states: GeoState[];
-  modern?: { name: string; province: string; note?: string };
+  modern?: { name: string; province?: string; note?: string };
   relations?: Relation[];
   notes?: string;
   novelNotes?: { book: string; note: string }[];
