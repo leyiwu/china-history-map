@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 280,
       "level": "部族"
+    },
+    {
+      "name": "弹汗山",
+      "trad": "彈汗山",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "部族",
+      "alias": true,
+      "note": "檀石槐王庭，位置待考"
     }
   ],
   "states": [

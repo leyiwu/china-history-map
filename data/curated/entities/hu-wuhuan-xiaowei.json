@@ -27,6 +27,26 @@
       "end": 220,
       "level": "官署",
       "alias": true
+    },
+    {
+      "name": "广宁",
+      "trad": "廣寧",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "官署",
+      "alias": true,
+      "note": "治所"
+    },
+    {
+      "name": "宁县",
+      "trad": "寧縣",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "官署",
+      "alias": true,
+      "note": "一说治所在宁县，待考"
     }
   ],
   "states": [

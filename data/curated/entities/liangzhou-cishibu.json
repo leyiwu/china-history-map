@@ -17,6 +17,16 @@
       "begin": 25,
       "end": 220,
       "level": "州（刺史部）"
+    },
+    {
+      "name": "西凉",
+      "trad": "西涼",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）",
+      "alias": true,
+      "note": "小说用语"
     }
   ],
   "states": [

@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "王国"
+    },
+    {
+      "name": "砀郡",
+      "trad": "碭郡",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "王国",
+      "alias": true,
+      "note": "CHGIS 坐标记录用此名，是否同一地待考"
     }
   ],
   "states": [

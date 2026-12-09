@@ -19,6 +19,26 @@
       "alias": true,
       "showOnMap": false,
       "level": "县"
+    },
+    {
+      "name": "虎牢关",
+      "trad": "虎牢關",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "关名"
+    },
+    {
+      "name": "汜水关",
+      "trad": "汜水關",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "虎牢关又称汜水关；小说误作另一关"
     }
   ],
   "states": [
@@ -45,10 +65,11 @@
   "novelNotes": [
     {
       "book": "三国演义",
-      "note": "「三英战吕布」是小说情节，《三国志》中没有相应记载（待核）。"
+      "note": "小说里的「三英战吕布」在虎牢关、「温酒斩华雄」在汜水关。据维基百科「虎牢关」条，《三国演义》把虎牢关和汜水关误作两关；历史上没有三英战吕布，斩华雄的是孙坚。"
     }
   ],
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "zhwiki-hulaoguan"
   ]
 }

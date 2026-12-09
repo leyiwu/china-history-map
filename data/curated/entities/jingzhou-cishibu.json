@@ -17,6 +17,16 @@
       "begin": 25,
       "end": 220,
       "level": "州（刺史部）"
+    },
+    {
+      "name": "荆襄",
+      "trad": "荊襄",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "州（刺史部）",
+      "alias": true,
+      "note": "小说用语，荆州与襄阳合称"
     }
   ],
   "states": [

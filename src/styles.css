@@ -131,7 +131,7 @@ html, body, #root { margin: 0; height: 100%; }
   .topbar { flex-wrap: wrap; gap: 6px; top: 6px; left: 6px; right: 6px; }
   .brand { font-size: 18px; padding: 4px 10px; }
   .search { flex: 1; width: auto; min-width: 0; }
-  .year { order: 3; width: 100%; padding: 4px 8px; }
+  .year { order: 3; width: 100%; flex-basis: 100%; max-width: none; padding: 4px 8px; }
   .year-note { display: none; }
   .panel { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 55vh; overflow-y: auto; border-radius: 12px 12px 0 0; z-index: 6; }
   .card { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 52vh; border-radius: 12px 12px 0 0; z-index: 7; }

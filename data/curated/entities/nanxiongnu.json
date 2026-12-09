@@ -18,6 +18,16 @@
       "end": 220,
       "level": "部族",
       "alias": true
+    },
+    {
+      "name": "南庭",
+      "trad": "南庭",
+      "pinyin": "",
+      "begin": 50,
+      "end": 220,
+      "level": "部族",
+      "alias": true,
+      "note": "南单于驻地，在西河美稷"
     }
   ],
   "states": [

@@ -10,6 +10,8 @@ export type NameRecord = {
   alias?: boolean;
   /** 在地图标签里括注这个别名，如「沛（小沛）」 */
   showOnMap?: boolean;
+  /** 这个名字的性质，搜索和详情里会显示，如「小说用语」「一说」「CHGIS 作此名，缘由待考」 */
+  note?: string;
   begin: number;
   end: number;
   level?: string;

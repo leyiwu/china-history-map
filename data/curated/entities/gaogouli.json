@@ -27,6 +27,16 @@
       "end": 280,
       "level": "国",
       "alias": true
+    },
+    {
+      "name": "丸都",
+      "trad": "丸都",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "都城"
     }
   ],
   "states": [

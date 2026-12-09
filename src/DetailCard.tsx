@@ -54,7 +54,7 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
       </h2>
       {aliases.length > 0 && (
         <div className="aliases">
-          又称：{aliases.map((a) => `${a.name}（${formatRange(a.begin, a.end)}）`).join("、")}
+          又称：{aliases.map((a) => `${a.name}（${a.note ? `${a.note}，` : ""}${formatRange(a.begin, a.end)}）`).join("、")}
         </div>
       )}
 

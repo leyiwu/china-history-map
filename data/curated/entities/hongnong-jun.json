@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
+    },
+    {
+      "name": "恒农郡",
+      "trad": "恆農郡",
+      "pinyin": "",
+      "begin": 169,
+      "end": 220,
+      "level": "郡",
+      "alias": true,
+      "note": "CHGIS 作此名，缘由待考"
     }
   ],
   "states": [

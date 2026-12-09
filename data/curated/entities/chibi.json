@@ -9,6 +9,36 @@
       "begin": 25,
       "end": 280,
       "level": "地名"
+    },
+    {
+      "name": "赤矶山",
+      "trad": "赤磯山",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "武昌说（《水经注》）"
+    },
+    {
+      "name": "赤鼻山",
+      "trad": "赤鼻山",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "黄州说（东坡赤壁）"
+    },
+    {
+      "name": "乌林峰",
+      "trad": "烏林峰",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "汉阳说（临漳山南峰），位置不明"
     }
   ],
   "states": [

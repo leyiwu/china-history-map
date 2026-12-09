@@ -9,6 +9,16 @@
       "begin": 25,
       "end": 280,
       "level": "渡口"
+    },
+    {
+      "name": "延津渡",
+      "trad": "延津渡",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "黄河渡口，位置待考"
     }
   ],
   "states": [],

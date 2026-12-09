@@ -71,7 +71,7 @@ export function snapshotFeatures(entities: Entity[], year: number): FeatureColle
 
 export type SearchHit = { entityId: string; label: string; sub: string };
 
-type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: string; label: string; via?: string };
+type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: string; label: string; via?: string; note?: string };
 
 const t2cn = OpenCC.Converter({ from: "hk", to: "cn" });
 
@@ -88,6 +88,7 @@ export function buildSearch(entities: Entity[], year: number) {
         trad: n.trad ?? "",
         pinyin: (n.pinyin ?? "").toLowerCase(),
         label: n.name,
+        note: n.note,
       }),
     );
     for (const r of e.relations ?? []) {
@@ -125,7 +126,7 @@ export function buildSearch(entities: Entity[], year: number) {
     const isCjk = /[一-鿿]/.test(q);
     const raw = ms.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined);
     const seen = new Set<string>();
-    const hits: SearchHit[] = [];
+    const hits: (SearchHit & { rank: number })[] = [];
     for (const r of raw) {
       const doc = docs.find((d) => d.id === r.id)!;
       // 中文：要求整个查询串出现在名称里，避免「沛」把所有含一个字的都带出来又排序混乱
@@ -137,14 +138,22 @@ export function buildSearch(entities: Entity[], year: number) {
       const s = stateAt(e, year);
       const n = nameAt(e, year);
       const precision = s ? s.precision : "";
+      // 排序：名字与搜索词完全一致的在前，其中主名在别名前
+      const exact = doc.name === q || doc.trad === query.trim();
+      const isAlias = e.names.find((x) => x.name === doc.name)?.alias || !!doc.via;
       hits.push({
+        rank: (exact ? 0 : 2) + (isAlias ? 1 : 0),
         entityId: e.id,
         label: doc.via ? doc.label : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
-        sub: [doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange(n.begin, n.end), precision && PRECISION_LABEL[precision].short]
+        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange(n.begin, n.end), precision && PRECISION_LABEL[precision].short]
           .filter(Boolean)
           .join(" · "),
       });
     }
-    return hits.slice(0, 12);
+    return hits
+      .map((h, i) => ({ h, i }))
+      .sort((a, b) => a.h.rank - b.h.rank || a.i - b.i)
+      .slice(0, 12)
+      .map(({ h: { rank: _rank, ...hit } }) => hit);
   };
 }
