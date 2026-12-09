@@ -148,7 +148,7 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 
 ## 需要你做的事
 
-1. ~~决定部署方式~~ → **已决定（2026-12-08）：(b) + (c) 并行**。公开版只放可公开数据，同时申请许可。规则见 PLAN.md §6「数据分层」，邮件草稿见 `docs/chgis-permission-request.md`。
+1. ~~决定部署方式~~ → **已决定（2026-12-08）：(b) + (c) 并行**。公开版只放可公开数据，同时申请许可。规则见 PLAN.md §6「数据分层」，邮件草稿只保存在本机 `private/` 文件夹，不公开。
 2. **下载 CHGIS**（下载即接受 EULA，所以要你本人操作）。在 https://dataverse.harvard.edu/dataverse/chgis_v6 下载以下文件（都选 `utf` + `wgs84` 版本），放到 `data/raw/chgis/`：
    - `v6_time_pref_pts_utf_wgs84.zip`（Time Series Prefecture Points）
    - `v6_time_cnty_pts_utf_wgs84.zip`（Time Series County Points）

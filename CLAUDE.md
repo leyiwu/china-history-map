@@ -19,7 +19,8 @@
 
 ```
 PLAN.md  PROMPTS.md  CLAUDE.md
-docs/                  # 申请邮件等文档
+docs/                  # 计划、核对清单、待办（公开）
+private/               # 私人文件，如申请邮件草稿（不进 git）
 data/raw/              # 下载的原始数据（不进 git，只保留说明文件）
 data/local/            # 由 CHGIS 批量生成的仅本地数据（不进 git、不部署）
 public/local/          # 前端加载的仅本地图层（不进 git、不部署）
