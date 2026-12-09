@@ -1,0 +1,23 @@
+name: 补充史料
+description: 给已有地点补充原文、他说或考证
+title: "[史料] "
+labels: ["补充史料"]
+body:
+  - type: input
+    id: entity
+    attributes:
+      label: 哪个地点
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: 原文
+      description: 请注明书名、卷次
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 说明了什么
+      description: 比如证实了某个位置、提出另一种说法、说明了改名的年份

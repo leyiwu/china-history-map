@@ -1,0 +1,19 @@
+name: 检查
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # 数据校验 → 类型检查 → 生产构建 → 检查没有混入仅本地数据
+      - run: npm run build

@@ -1,0 +1,41 @@
+name: 地名纠错
+description: 位置、名称、隶属、年代哪里不对
+title: "[纠错] "
+labels: ["纠错"]
+body:
+  - type: input
+    id: entity
+    attributes:
+      label: 哪个地点
+      description: 地点名称（从网站上点进来会自动填好）
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: 哪里不对
+      multiple: true
+      options:
+        - 位置
+        - 名称或别名
+        - 隶属关系（属于哪个州郡）
+        - 年代
+        - 说明文字
+        - 小说相关的提示
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 应该是什么
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据
+      description: 书名、卷次、原文；有维基文库或其他链接请附上。没有出处也可以提，我们会先标「待考」。
+      placeholder: 例：《三国志·魏书·武帝纪》：「……」
+    validations:
+      required: true

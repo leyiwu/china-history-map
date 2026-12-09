@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 网站
+    url: https://leyiwu.github.io/china-history-map/
+    about: 在地点详情卡上点「纠错 / 补充史料」，会自动填好是哪个地点

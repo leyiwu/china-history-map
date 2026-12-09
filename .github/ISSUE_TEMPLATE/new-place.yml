@@ -1,0 +1,31 @@
+name: 新增地名
+description: 小说或史书里出现、地图上还没有的地方
+title: "[新增] "
+labels: ["新增地名"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 地名
+      placeholder: 例：博望坡
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 在哪里读到的
+      description: 小说第几回，或史书哪一卷
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: 它在哪
+      description: 古代属于哪个郡县、今天在哪里，有争议的话列出几种说法
+  - type: textarea
+    id: source
+    attributes:
+      label: 依据
+      description: 书名、卷次、原文、链接
+    validations:
+      required: true
