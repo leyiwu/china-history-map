@@ -1,0 +1,63 @@
+{
+  "id": "kunming-yi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "昆明夷",
+      "trad": "昆明夷",
+      "pinyin": "Kunmingyi",
+      "begin": 25,
+      "end": 280,
+      "level": "部族"
+    },
+    {
+      "name": "昆明",
+      "trad": "昆明",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "部族",
+      "alias": true,
+      "note": "《后汉书》作「昆明」，是族名，不是今天的昆明市"
+    },
+    {
+      "name": "昆",
+      "trad": "昆",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "部族",
+      "alias": true,
+      "note": "《华阳国志》「夷人大種曰昆」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.1311,
+          25.8547
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-86",
+        "zhwiki-kunmingyi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南大理洱海一带（标点在楪榆故址）"
+  },
+  "notes": "只标大致活动中心，不画边界。《后汉书·西南夷传》：「其外又有巂、昆明諸落，西極同師，東北至葉楡，地方數千里。無君長，辮發，隨畜遷徙無常」；建武十八年（42）「夷渠帥棟蠶與姑復、楪楡、梇棟、連然、滇池、建伶、昆明諸種反叛」；章帝时「邪龍縣昆明夷鹵承等應募」，与诸郡兵在博南击破哀牢王类牢。《华阳国志》：「夷人大種曰昆，小種曰叟」。据维基百科，昆明夷主要分布在今云南楚雄、保山东北和大理洱海等地。标点取楪榆（今大理喜洲，CHGIS 45629），只是示意。注意：这里的「昆明」是族名，和今天在滇池边的昆明市不是一处。",
+  "sources": [
+    "hhs-86",
+    "hyz-4",
+    "zhwiki-kunmingyi",
+    "chgis-cnty"
+  ]
+}

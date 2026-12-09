@@ -1,0 +1,75 @@
+{
+  "id": "chenhan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "辰韩",
+      "trad": "辰韓",
+      "pinyin": "Chenhan",
+      "begin": 25,
+      "end": 280,
+      "level": "国家联盟"
+    },
+    {
+      "name": "秦韩",
+      "trad": "秦韓",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国家联盟",
+      "alias": true,
+      "note": "《后汉书》：辰韩耆老「自言秦之亡人」，「故或名之為秦韓」"
+    },
+    {
+      "name": "斯卢国",
+      "trad": "斯盧國",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "辰韩诸国之一（《三国志》）；在今庆州，是新罗的前身（据韩文维基百科「신라」）；标点取在这里"
+    },
+    {
+      "name": "新罗",
+      "trad": "新羅",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "后来的国名，由斯卢国发展而来（据韩文维基百科「신라」）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.2167,
+          35.85
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-85",
+        "sgz-30",
+        "kowiki-silla",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "韩国庆尚道洛东江以东一带（标点在庆州）"
+  },
+  "notes": "只标大致范围的中心，不画边界。《后汉书·东夷列传》：「辰韓在東，十有二國，其北與濊貊接」；辰韩耆老「自言秦之亡人，避苦役，适韓國，馬韓割東界地與之」。《三国志》说「弁、辰韓合二十四國」。据维基百科，辰韩在洛东江以东的庆尚道。辰韩诸国之一的斯卢国在今庆州，后来发展为新罗（据韩文维基百科「신라」）；标点取庆州（Wikidata Q42097），只是示意。",
+  "sources": [
+    "hhs-85",
+    "sgz-30",
+    "zhwiki-chenhan",
+    "kowiki-silla",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "bianhan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "弁韩",
+      "trad": "弁韓",
+      "pinyin": "Bianhan",
+      "begin": 25,
+      "end": 280,
+      "level": "国家联盟"
+    },
+    {
+      "name": "弁辰",
+      "trad": "弁辰",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国家联盟",
+      "alias": true,
+      "note": "《后汉书》作「弁辰」；《三国志》「弁韓」「弁辰」两种写法都有"
+    },
+    {
+      "name": "狗邪国",
+      "trad": "狗邪國",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "弁辰诸国之一，《三国志》作「弁辰狗邪國」；据维基百科，即后来的金官伽倻，在今金海；标点取在这里"
+    },
+    {
+      "name": "狗邪韩国",
+      "trad": "狗邪韓國",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "《三国志》倭人传：从带方郡去倭，「到其北岸狗邪韓國」"
+    },
+    {
+      "name": "拘邪韩国",
+      "trad": "拘邪韓國",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "《后汉书》倭条作「拘邪韓國」，说是倭的「西北界」"
+    },
+    {
+      "name": "金官伽倻",
+      "trad": "金官伽倻",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "后来的国名（据韩文维基百科「금관가야」）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.8811,
+          35.2342
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-85",
+        "sgz-30",
+        "kowiki-geumgwan-gaya",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "韩国庆尚南道（标点在金海）"
+  },
+  "notes": "只标大致范围的中心，不画边界。《后汉书·东夷列传》：「弁辰在辰韓之南，亦十有二國，其南亦與倭接」。《三国志》说「弁、辰韓合二十四國」，弁辰诸国之一是「弁辰狗邪國」；倭人传说从带方郡去倭，「循海岸水行，歷韓國，乍南乍東，到其北岸狗邪韓國」，再「始渡一海」到对马国。据维基百科，狗邪韩国即后来的金官伽倻，在今金海；标点取金海（Wikidata Q42082），只是示意。",
+  "sources": [
+    "hhs-85",
+    "sgz-30",
+    "zhwiki-bianhan",
+    "zhwiki-wo",
+    "kowiki-geumgwan-gaya",
+    "wikidata"
+  ]
+}

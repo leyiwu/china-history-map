@@ -1,0 +1,68 @@
+{
+  "id": "chaohu",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "巢湖",
+      "trad": "巢湖",
+      "pinyin": "Chaohu",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽"
+    },
+    {
+      "name": "漅湖",
+      "trad": "漅湖",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古称（据维基百科「巢湖」）"
+    },
+    {
+      "name": "焦湖",
+      "trad": "焦湖",
+      "pinyin": "",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "民间误写（据维基百科「巢湖」）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5227,
+          31.5282
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "sgz-54",
+        "sgz-18",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今湖面的位置（Wikidata Q1062495）；东汉时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今安徽巢湖",
+    "province": "安徽"
+  },
+  "notes": "《三国志》里多次出现巢湖。鲁肃投孙权之前，刘子扬写信给他，说「鄭寶者，今在巢湖，擁眾萬餘，處地肥饒，廬江間人多依就之」（卷五十四鲁肃传）。臧霸随曹操讨孙权，「先登，再入巢湖，攻居巢，破之」（卷十八）。孙亮建兴元年（252）冬，「太傅恪率軍遏巢湖，城東興」（卷四十八）。《后出师表》说曹操「四越巢湖不成」（卷三十五裴注引）。地图上只按今巢湖的位置标一个点（Wikidata Q1062495），当时的湖面范围待考。",
+  "sources": [
+    "sgz-54",
+    "sgz-18",
+    "sgz-48",
+    "sgz-35",
+    "zhwiki-chaohu",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "dianchi",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "滇池",
+      "trad": "滇池",
+      "pinyin": "Dianchi",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.6714,
+          24.8006
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-86",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今湖面的位置（Wikidata Q83640）；东汉时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今云南滇池",
+    "province": "云南"
+  },
+  "notes": "《后汉书·西南夷传》滇王条：益州郡「有池，周回二百餘裏，水源深廣，而末更淺狹，有似倒流，故謂之滇池」。益州郡治滇池县（CHGIS 45514，今晋宁晋城镇）。诸葛亮南征，《汉晋春秋》说七纵七禽之后「遂至滇池。南中平」（《三国志》卷三十五裴注引）。地图上只按今滇池的位置标一个点（Wikidata Q83640），当时的湖面范围待考。",
+  "sources": [
+    "hhs-86",
+    "sgz-35",
+    "wikidata",
+    "chgis-cnty"
+  ]
+}

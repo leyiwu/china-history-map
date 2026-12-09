@@ -730,5 +730,131 @@
     "title": "《三国志·魏书·王毌丘诸葛邓钟传》",
     "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B728",
     "citation": "陈寿《三国志》卷二十八。维基文库本。"
+  },
+  {
+    "id": "sgz-18",
+    "title": "《三国志·魏书·二李臧文吕许典二庞阎传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B718",
+    "citation": "陈寿《三国志》卷十八。维基文库本。"
+  },
+  {
+    "id": "sgz-31",
+    "title": "《三国志·蜀书·刘二牧传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B731",
+    "citation": "陈寿《三国志》卷三十一（含裴松之注）。维基文库本。"
+  },
+  {
+    "id": "sgz-33",
+    "title": "《三国志·蜀书·后主传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B733",
+    "citation": "陈寿《三国志》卷三十三（含裴松之注）。维基文库本。"
+  },
+  {
+    "id": "sgz-43",
+    "title": "《三国志·蜀书·黄李吕马王张传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B743",
+    "citation": "陈寿《三国志》卷四十三（含裴松之注）。维基文库本。"
+  },
+  {
+    "id": "sgz-48",
+    "title": "《三国志·吴书·三嗣主传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B748",
+    "citation": "陈寿《三国志》卷四十八（含裴松之注）。维基文库本。"
+  },
+  {
+    "id": "hyz-4",
+    "title": "《华阳国志·南中志》",
+    "url": "https://zh.wikisource.org/zh/%E8%8F%AF%E9%99%BD%E5%9C%8B%E5%BF%97/%E5%8D%B7%E5%9B%9B",
+    "citation": "常璩《华阳国志》卷四「南中志」（东晋）。维基文库本。"
+  },
+  {
+    "id": "zhwiki-chaohu",
+    "title": "维基百科「巢湖」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B7%A2%E6%B9%96",
+    "citation": "维基百科中文版「巢湖」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-kunmingyi",
+    "title": "维基百科「昆明夷」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%98%86%E6%98%8E%E5%A4%B7",
+    "citation": "维基百科中文版「昆明夷」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-mahan",
+    "title": "维基百科「马韩」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E9%9F%93",
+    "citation": "维基百科中文版「马韩」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-chenhan",
+    "title": "维基百科「辰韩」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%BE%B0%E9%9F%93",
+    "citation": "维基百科中文版「辰韩」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-bianhan",
+    "title": "维基百科「弁韩」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BC%81%E9%9F%93",
+    "citation": "维基百科中文版「弁韩」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wo",
+    "title": "维基百科「倭」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%80%AD",
+    "citation": "维基百科中文版「倭」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "kowiki-mokjiguk",
+    "title": "韩文维基百科「목지국」（目支国）",
+    "url": "https://ko.wikipedia.org/wiki/%EB%AA%A9%EC%A7%80%EA%B5%AD",
+    "citation": "维基百科韩文版「목지국」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "kowiki-silla",
+    "title": "韩文维基百科「신라」（新罗）",
+    "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%9D%BC",
+    "citation": "维基百科韩文版「신라」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "kowiki-geumgwan-gaya",
+    "title": "韩文维基百科「금관가야」（金官伽倻）",
+    "url": "https://ko.wikipedia.org/wiki/%EA%B8%88%EA%B4%80%EA%B0%80%EC%95%BC",
+    "citation": "维基百科韩文版「금관가야」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "jawiki-nakoku",
+    "title": "日文维基百科「奴国」",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%B4%E5%9B%BD",
+    "citation": "维基百科日文版「奴国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "jawiki-yamatai",
+    "title": "日文维基百科「邪馬台国」",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%AA%E9%A6%AC%E5%8F%B0%E5%9B%BD",
+    "citation": "维基百科日文版「邪馬台国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "sgyy-87",
+    "title": "《三国演义》第八十七回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC087%E5%9B%9E",
+    "citation": "《三国演义》第八十七回「征南寇丞相大興師 抗天兵蠻王初受執」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-88",
+    "title": "《三国演义》第八十八回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC088%E5%9B%9E",
+    "citation": "《三国演义》第八十八回「渡瀘水再縛番王 識詐降三擒孟獲」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-89",
+    "title": "《三国演义》第八十九回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC089%E5%9B%9E",
+    "citation": "《三国演义》第八十九回「武鄉侯四番用計 南蠻王五次遭擒」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-90",
+    "title": "《三国演义》第九十回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC090%E5%9B%9E",
+    "citation": "《三国演义》第九十回「驅巨獸六破蠻兵 燒藤甲七擒孟獲」。维基文库本（毛宗岗本）。小说，不是史料。"
   }
 ]
