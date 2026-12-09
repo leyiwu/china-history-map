@@ -1,0 +1,71 @@
+{
+  "id": "jianshui-han",
+  "kind": "river",
+  "names": [
+    {
+      "name": "涧水",
+      "trad": "澗水",
+      "pinyin": "Jianshui",
+      "begin": 25,
+      "end": 220,
+      "level": "河流"
+    },
+    {
+      "name": "涧河",
+      "trad": "澗河",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "河流",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "涧",
+      "trad": "澗",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "河流",
+      "alias": true,
+      "note": "史书中的称呼"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            112.1658,
+            34.7206
+          ],
+          [
+            112.42,
+            34.6221
+          ]
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "sjz-15",
+        "chgis-cnty",
+        "zhwiki-shuijing"
+      ],
+      "geometryChanges": "按经文「过某县北/南/东/西」把点从县城向该方向移约 5 公里；终点取洛水线上的一点，让两条线接上"
+    }
+  ],
+  "modern": {
+    "name": "今涧河",
+    "province": "河南"
+  },
+  "notes": "**推定示意**：按《水经》经文把河水经过的县城连成线，不是实测河道。涧水从新安南面东南流入洛。只有起点和终点两个点，中间的走向没有依据，线是直的。《水经》大约成书于三国时（据维基百科「水经」）。 经行顺序（经文 → 定位）：出新安縣南白石山（新安县在 CHGIS 里没有东汉记录，起点取本站「函谷关」记录的点，即东汉新安境内的函谷关）；東南入于洛（终点取洛水线上的一点，在河南县南）。",
+  "sources": [
+    "sjz-15",
+    "chgis-cnty",
+    "zhwiki-shuijing"
+  ]
+}
