@@ -38,6 +38,8 @@ export async function buildStyle(): Promise<StyleSpecification> {
     };
     // 去掉自带的晕渲/3D 建筑，换成我们的地形
     if (l.id === "natural_earth" || l.type === "fill-extrusion" || ("source" in l && l.source === "ne2_shaded")) continue;
+    // 公路编号牌（G3、S1 之类）对读史没用；而且下面把文字换成中文名后，没有中文名的路牌会变成空白方框
+    if (l.id.includes("shield") || l.id.startsWith("road_one_way")) continue;
     const sl = l["source-layer"];
     if (l.type === "background") l.paint["background-color"] = PALETTE.background;
     if (l.type === "fill") {
