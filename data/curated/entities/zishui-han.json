@@ -1,0 +1,81 @@
+{
+  "id": "zishui-han",
+  "kind": "river",
+  "names": [
+    {
+      "name": "资水",
+      "trad": "資水",
+      "pinyin": "Zishui",
+      "begin": 25,
+      "end": 220,
+      "level": "河流"
+    },
+    {
+      "name": "资江",
+      "trad": "資江",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "河流",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "资",
+      "trad": "資",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "河流",
+      "alias": true,
+      "note": "史书中的称呼"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.6475,
+            26.7387
+          ],
+          [
+            111.2849,
+            27.0059
+          ],
+          [
+            112.4874,
+            28.6853
+          ],
+          [
+            112.95,
+            29.3167
+          ]
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "sjz-38",
+        "chgis-cnty",
+        "wikidata",
+        "zhwiki-shuijing"
+      ],
+      "geometryChanges": "按经文「过某县北/南/东/西」把点从县城向该方向移约 5 公里；终点取今洞庭湖中心"
+    }
+  ],
+  "modern": {
+    "name": "大致是今资江，下游入洞庭湖",
+    "province": "湖南"
+  },
+  "notes": "**推定示意**：按《水经》经文把河水经过的县城连成线，不是实测河道。资水在沅水和湘水之间，向东北流入洞庭湖，和沅水「合于湖中」（《水经》）。《水经》大约成书于三国时（据维基百科「水经」）。 经行顺序（经文 → 定位）：出零陵都梁縣路山（都梁 42017，取县治为起点）；東北過夫夷縣（夫夷 42007，CHGIS 只有 9—22 年的记录，位置借用）；東北過邵陵縣之北（邵陵没有记录，未标）；過益陽縣北（益阳 41755）；又東與沅水合于湖中，東北入于江（终点取今洞庭湖中心，Wikidata Q216083；当时湖面的范围和今天不同，只是推定）。",
+  "sources": [
+    "sjz-38",
+    "chgis-cnty",
+    "wikidata",
+    "zhwiki-shuijing"
+  ]
+}

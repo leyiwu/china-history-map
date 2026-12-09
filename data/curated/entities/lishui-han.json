@@ -1,0 +1,81 @@
+{
+  "id": "lishui-han",
+  "kind": "river",
+  "names": [
+    {
+      "name": "澧水",
+      "trad": "澧水",
+      "pinyin": "Lishui",
+      "begin": 25,
+      "end": 220,
+      "level": "河流"
+    },
+    {
+      "name": "澧江",
+      "trad": "澧江",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "河流",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "澧",
+      "trad": "澧",
+      "pinyin": "",
+      "begin": 25,
+      "end": 220,
+      "level": "河流",
+      "alias": true,
+      "note": "史书中的称呼"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            110.1624,
+            29.3427
+          ],
+          [
+            111.143,
+            29.4841
+          ],
+          [
+            112.1965,
+            29.581
+          ],
+          [
+            112.95,
+            29.3167
+          ]
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "sjz-37",
+        "chgis-cnty",
+        "wikidata",
+        "zhwiki-shuijing"
+      ],
+      "geometryChanges": "按经文「过某县北/南/东/西」把点从县城向该方向移约 5 公里；终点取今洞庭湖中心"
+    }
+  ],
+  "modern": {
+    "name": "大致是今澧水，下游入洞庭湖",
+    "province": "湖南"
+  },
+  "notes": "**推定示意**：按《水经》经文把河水经过的县城连成线，不是实测河道。澧水是洞庭湖西北的一条河，出武陵郡西部的山里，往东流入洞庭一带。《水经》大约成书于三国时（据维基百科「水经」）。 经行顺序（经文 → 定位）：出武陵充縣西歷山，東過其縣南（充县 42073，今桑植；歷山不知所在）；東過零陽縣之北（零阳 41935，今慈利）；過作唐縣北（作唐 41950，今安乡北）；東至長沙下雋縣西北，東入于江（下隽县城远在今通城，不能用；终点取今洞庭湖中心，Wikidata Q216083，当时湖面和今天不同，只是推定）。",
+  "sources": [
+    "sjz-37",
+    "chgis-cnty",
+    "wikidata",
+    "zhwiki-shuijing"
+  ]
+}
