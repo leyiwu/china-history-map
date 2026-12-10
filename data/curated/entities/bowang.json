@@ -1,0 +1,69 @@
+{
+  "id": "bowang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "博望",
+      "trad": "博望",
+      "pinyin": "Bowang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "博望坡",
+      "trad": "博望坡",
+      "pinyin": "Bowangpo",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7176,
+          33.1689
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南方城县博望镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "南阳郡属县。刘表派刘备「拒夏侯惇、于禁等於博望」，刘备「設伏兵，一旦自燒屯偽遁，惇等追之，為伏兵所破」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 82632（博望县，23–452）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十九回「博望坡軍師初用兵」，写诸葛亮出山后第一仗就在这里火攻夏侯惇。《先主传》里设伏的是刘备自己，烧的是自己的营寨，记在建安十二年（207 年）之前；刘备见到诸葛亮是 207 年（裴松之据《出师表》推算，《诸葛亮传》注）。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-32",
+    "sgz-35",
+    "sgyy-39"
+  ]
+}

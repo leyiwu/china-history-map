@@ -1,0 +1,82 @@
+{
+  "id": "qu-e",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曲阿",
+      "trad": "曲阿",
+      "pinyin": "Que",
+      "begin": 28,
+      "end": 233,
+      "level": "县"
+    },
+    {
+      "name": "云阳",
+      "trad": "雲陽",
+      "pinyin": "Yunyang",
+      "begin": 234,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 28,
+      "end": 233,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5699,
+          31.9958
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 234,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5699,
+          31.9958
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏丹阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "吴郡属县。扬州的治所原在寿春，寿春被袁术占了，扬州刺史刘繇「乃渡江治曲阿」（《三国志·孙策传》）。嘉禾三年（234 年）孙权「詔復曲阿爲雲陽」（《吴主传》）。 坐标依据：CHGIS SYS_ID 40573（曲阿县，28–233）、40574（云阳县，234–280）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回孙策渡江打刘繇，刘繇就在曲阿。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-46",
+    "sgz-47",
+    "sgyy-15"
+  ]
+}

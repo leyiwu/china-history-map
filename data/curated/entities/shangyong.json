@@ -1,0 +1,59 @@
+{
+  "id": "shangyong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上庸",
+      "trad": "上庸",
+      "pinyin": "Shangyong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1054,
+          32.074
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北竹山县西南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hanzhong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "汉中郡属县，曹操得汉中后曾分置上庸郡（215 年，《三国志·武帝纪》）。建安二十四年（219 年）刘封、孟达来攻，「上庸太守申耽舉眾降」。关羽围樊城、襄阳，「連呼封、達，令發兵自助」，两人「辭以山郡初附，未可動搖，不承羽命」（《刘封传》）。 坐标依据：CHGIS SYS_ID 45934（上庸县，-611–553）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十六回：关羽困守麦城，廖化突围到上庸求救，刘封、孟达不肯发兵。《刘封传》只说关羽围樊城、襄阳时叫他们出兵，没有写廖化求救这件事。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-1",
+    "sgz-40",
+    "sgyy-76"
+  ]
+}

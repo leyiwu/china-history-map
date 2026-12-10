@@ -1,0 +1,58 @@
+{
+  "id": "juancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鄄城",
+      "trad": "鄄城",
+      "pinyin": "Juancheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5036,
+          35.6729
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东鄄城县旧城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiyin-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "济阴郡属县。兴平元年（194 年）曹操去打陶谦，张邈、陈宫迎吕布入兖州，只有三座城没丢：「荀彧、程昱保鄄城，范、東阿二縣固守」。吕布「攻鄄城不能下，西屯濮陽」（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 85065（鄄城县，23–434）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十一回也写了「鄄城、東阿、范縣三處」靠荀彧、程昱守住。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-1",
+    "sgyy-11"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "zigui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "秭归",
+      "trad": "秭歸",
+      "pinyin": "Zigui",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6942,
+          30.9996
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北秭归县归州镇附近"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "南郡属县。章武二年（222 年）刘备伐吴，「自秭歸率諸將進軍，緣山截嶺，於夷道猇亭駐營」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 45809（秭归县，-202–560）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-32"
+  ]
+}

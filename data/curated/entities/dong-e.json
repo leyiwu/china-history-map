@@ -1,0 +1,60 @@
+{
+  "id": "dong-e",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东阿",
+      "trad": "東阿",
+      "pinyin": "Donge",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0467,
+          36.1605
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东阳谷县阿城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "东郡属县，程昱的家乡（「東郡東阿人也」）。兴平元年（194 年）吕布入兖州，程昱赶回东阿，「東阿令棗祗已率厲吏民，拒城堅守」（《三国志·程昱传》）。 今东阿县城在别处，是 1947 年迁去的（维基百科「东阿县」）。 坐标依据：CHGIS SYS_ID 45303（东阿县，-221–974）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "见第十一回。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-1",
+    "sgz-14",
+    "sgyy-11",
+    "zhwiki-dong-e"
+  ]
+}

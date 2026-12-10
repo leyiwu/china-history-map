@@ -1,0 +1,62 @@
+{
+  "id": "dongcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东城",
+      "trad": "東城",
+      "pinyin": "Dongcheng",
+      "begin": 25,
+      "end": 212,
+      "level": "县"
+    },
+    {
+      "name": "东成",
+      "trad": "東成",
+      "pinyin": "Dongcheng",
+      "begin": 25,
+      "end": 212,
+      "level": "县",
+      "alias": true,
+      "note": "《郡国志》的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8313,
+          32.4188
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽定远县东南",
+    "note": "CHGIS：「安徽定远县仓镇东」"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xiapi-guo",
+      "begin": 25,
+      "end": 212,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "下邳国属县，《郡国志》作「東成」。鲁肃是「臨淮東城人」，袁术听说他的名声，「就署東城長」。鲁肃看袁术成不了事，带一百多人「南到居巢就瑜」，跟周瑜一起渡江（《三国志·鲁肃传》）。 坐标依据：CHGIS SYS_ID 43084（东城县，23–212）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-54"
+  ]
+}

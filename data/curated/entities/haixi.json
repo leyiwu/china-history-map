@@ -1,0 +1,51 @@
+{
+  "id": "haixi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海西",
+      "trad": "海西",
+      "pinyin": "Haixi",
+      "begin": 25,
+      "end": 265,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 265,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.444,
+          34.1566
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏灌南县东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangling-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "广陵郡属县。建安元年（196 年）刘备和袁术相持，「呂布乘虛襲下邳」，刘备失了徐州，「轉軍海西」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 42917（海西县，23–265）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-32"
+  ]
+}

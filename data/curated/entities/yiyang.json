@@ -1,0 +1,86 @@
+{
+  "id": "yiyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "益阳",
+      "trad": "益陽",
+      "pinyin": "Yiyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 221,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            112.4874,
+            28.6353
+          ],
+          [
+            112.3677,
+            28.5834
+          ]
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "chgis-cnty",
+        "tjhz-67",
+        "wikidata",
+        "zhwiki-tuzishan"
+      ]
+    },
+    {
+      "begin": 222,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3353,
+          28.5978
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南益阳市（东汉县城的具体位置有两说）"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changsha-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "长沙郡属县。建安二十年（215 年）孙权和刘备争荆州三郡，刘备「令關羽入益陽」（《三国志·先主传》）；鲁肃「住益陽，與羽相拒」，两人会面，「但諸將軍單刀俱會」（《鲁肃传》），这就是「单刀赴会」。 东汉县城的位置有两说：① CHGIS 标在今益阳城区以东；胡三省注引杜佑「漢故城在今縣東」（《资治通鉴》卷六十七）。② 今益阳市赫山区的兔子山遗址，出土了东周到孙吴时期益阳县衙的简牍（维基百科「兔子山遗址」），点位取赫山区坐标。222 年以后 CHGIS 标在今益阳城区。 坐标依据：CHGIS SYS_ID 41755（益阳县，-202–221）、41756（益阳县，222–645）；Wikidata Q1338571（赫山区）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十六回「關雲長單刀赴會」，小说把地点写在「陸口寨外臨江亭」。《鲁肃传》里两军是在益阳对峙时会面的。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "wikidata",
+    "hhs-jgz4",
+    "sgz-32",
+    "sgz-54",
+    "tjhz-67",
+    "zhwiki-tuzishan",
+    "sgyy-66"
+  ]
+}

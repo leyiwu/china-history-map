@@ -1,0 +1,69 @@
+{
+  "id": "fan-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "范",
+      "trad": "范",
+      "pinyin": "Fan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "范县",
+      "trad": "范縣",
+      "pinyin": "Fanxian",
+      "begin": 25,
+      "end": 280,
+      "level": "县",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0529,
+          35.8459
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东梁山县寿张集镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "东郡属县。兴平元年（194 年）吕布入兖州，范、东阿、鄄城三城没丢。程昱路过范县，「說其令靳允」守城，又派人「絕倉亭津」，陈宫的兵过不了河（《三国志·程昱传》）。 今河南范县和它同名，但不在一处。 坐标依据：CHGIS SYS_ID 85103（范县，23–555）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "见第十一回，小说写作「范縣」。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-1",
+    "sgz-14",
+    "sgyy-11",
+    "zhwiki-fan-xian"
+  ]
+}

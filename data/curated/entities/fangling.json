@@ -1,0 +1,51 @@
+{
+  "id": "fangling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "房陵",
+      "trad": "房陵",
+      "pinyin": "Fangling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.7271,
+          32.059
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北房县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hanzhong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "汉中郡属县。建安二十四年（219 年）刘备命孟达「從秭歸北攻房陵，房陵太守蒯祺為達兵所害」（《三国志·刘封传》）。 坐标依据：CHGIS SYS_ID 45921（房陵县，-312–562）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-40"
+  ]
+}

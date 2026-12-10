@@ -435,13 +435,13 @@
     "id": "sjz-04",
     "title": "《水经注》卷四（河水）",
     "url": "https://zh.wikisource.org/zh/%E6%B0%B4%E7%B6%93%E6%B3%A8/04",
-    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。这里只用「经」文（《水经》原文）。"
+    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。河道只用「经」文（《水经》原文）。"
   },
   {
     "id": "sjz-05",
     "title": "《水经注》卷五（河水）",
     "url": "https://zh.wikisource.org/zh/%E6%B0%B4%E7%B6%93%E6%B3%A8/05",
-    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。这里只用「经」文（《水经》原文）。"
+    "citation": "郦道元《水经注》，北魏（约 515 年）。维基文库本。河道只用「经」文（《水经》原文）。"
   },
   {
     "id": "zhwiki-huanghe-gaidao",
@@ -898,5 +898,89 @@
     "title": "维基百科「朔方郡」",
     "url": "https://zh.wikipedia.org/wiki/%E6%9C%94%E6%96%B9%E9%83%A1",
     "citation": "维基百科中文版「朔方郡」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "sgz-14",
+    "title": "《三国志·魏书·程郭董刘蒋刘传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B714",
+    "citation": "陈寿《三国志》卷十四。维基文库本。"
+  },
+  {
+    "id": "sgz-40",
+    "title": "《三国志·蜀书·刘彭廖李刘魏杨传》",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E5%BF%97/%E5%8D%B740",
+    "citation": "陈寿《三国志》卷四十。维基文库本。"
+  },
+  {
+    "id": "tjhz-67",
+    "title": "《资治通鉴》卷六十七（胡三省注）",
+    "url": "https://zh.wikisource.org/zh/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%92_%28%E8%83%A1%E4%B8%89%E7%9C%81%E9%9F%B3%E6%B3%A8%29/%E5%8D%B7067",
+    "citation": "司马光《资治通鉴》（北宋）卷六十七，胡三省音注（元）。维基文库本。"
+  },
+  {
+    "id": "tjhz-68",
+    "title": "《资治通鉴》卷六十八（胡三省注）",
+    "url": "https://zh.wikisource.org/zh/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%92_%28%E8%83%A1%E4%B8%89%E7%9C%81%E9%9F%B3%E6%B3%A8%29/%E5%8D%B7068",
+    "citation": "司马光《资治通鉴》（北宋）卷六十八，胡三省音注（元）。维基文库本。"
+  },
+  {
+    "id": "sgyy-11",
+    "title": "《三国演义》第十一回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC011%E5%9B%9E",
+    "citation": "《三国演义》第十一回「劉皇叔北海救孔融 呂溫侯濮陽破曹操」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-15",
+    "title": "《三国演义》第十五回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC015%E5%9B%9E",
+    "citation": "《三国演义》第十五回「太史慈酣鬥小霸王 孫伯符大戰嚴白虎」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-39",
+    "title": "《三国演义》第三十九回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC039%E5%9B%9E",
+    "citation": "《三国演义》第三十九回「荊州城公子三求計 博望坡軍師初用兵」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-66",
+    "title": "《三国演义》第六十六回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC066%E5%9B%9E",
+    "citation": "《三国演义》第六十六回「關雲長單刀赴會 伏皇后為國捐生」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-76",
+    "title": "《三国演义》第七十六回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC076%E5%9B%9E",
+    "citation": "《三国演义》第七十六回「徐公明大戰沔水 關雲長敗走麥城」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "sgyy-95",
+    "title": "《三国演义》第九十五回",
+    "url": "https://zh.wikisource.org/zh/%E4%B8%89%E5%9C%8B%E6%BC%94%E7%BE%A9/%E7%AC%AC095%E5%9B%9E",
+    "citation": "《三国演义》第九十五回「馬謖拒諫失街亭 武侯彈琴退仲達」。维基文库本（毛宗岗本）。小说，不是史料。"
+  },
+  {
+    "id": "zhwiki-yidu",
+    "title": "维基百科「宜都市」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%9C%E9%83%BD%E5%B8%82",
+    "citation": "维基百科中文版「宜都市」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-tuzishan",
+    "title": "维基百科「兔子山遗址」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%94%E5%AD%90%E5%B1%B1%E9%81%97%E5%9D%80",
+    "citation": "维基百科中文版「兔子山遗址」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-fan-xian",
+    "title": "维基百科「范县」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8C%83%E5%8E%BF",
+    "citation": "维基百科中文版「范县」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-dong-e",
+    "title": "维基百科「东阿县」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%98%BF%E5%8E%BF",
+    "citation": "维基百科中文版「东阿县」条目（2026-12 查阅）。二手资料。"
   }
 ]

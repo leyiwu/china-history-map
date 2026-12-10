@@ -1,0 +1,52 @@
+{
+  "id": "liyang-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黎阳",
+      "trad": "黎陽",
+      "pinyin": "Liyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5969,
+          35.6843
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南浚县东郊"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "魏郡属县，在黄河边上：《水经》说河水「東北過黎陽縣南」。建安四年（199 年）曹操「進軍黎陽」；第二年袁绍派颜良攻白马，自己「引兵至黎陽，將渡河」（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82316（黎阳县，23–421）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-1",
+    "sjz-05"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "xicheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西城",
+      "trad": "西城",
+      "pinyin": "Xicheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.017,
+          32.7046
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西安康市汉滨区汉江北岸"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hanzhong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "汉中郡属县。建安二十年（215 年）曹操得汉中，「分漢中之安陽、西城爲西城郡」（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 200069（西城县，-312–538）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十五回的空城计发生在「西城縣」，小说说它是「南安、天水、安定三郡總路」，和这里（今安康）对不上。街亭败后诸葛亮「拔西縣千余家，還于漢中」（《诸葛亮传》），西县属汉阳郡；小说的西城是不是指西县，**待考**。空城计的故事出自裴松之注引郭冲《三事》，地点是阳平，裴松之认为不可信（「故知此書舉引皆虛」）。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-1",
+    "sgz-35",
+    "sgyy-95"
+  ]
+}

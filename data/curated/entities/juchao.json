@@ -1,0 +1,63 @@
+{
+  "id": "juchao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "居巢",
+      "trad": "居巢",
+      "pinyin": "Juchao",
+      "begin": 25,
+      "end": 239,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 239,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            117.0125,
+            30.8545
+          ],
+          [
+            117.9167,
+            31.3
+          ]
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "chgis-cnty",
+        "tjhz-68",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "有两说：安徽桐城市南，或安徽无为市一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "庐江郡属县，《郡国志》作侯国。周瑜看袁术成不了事，「求為居巢長，欲假塗東歸」（《三国志·周瑜传》）。建安二十二年（217 年）曹操「軍居巢」，进攻濡须口；退兵时留夏侯惇、曹仁、张辽等「屯居巢」（《武帝纪》）。 位置有两说：① CHGIS 标在今桐城市南六十里。② 今无为市一带：胡三省注引宋白，无为军「臨濡須水上壖地，秦、漢爲居巢」（《资治通鉴》卷六十八）。《三国志》里的居巢常和巢湖、濡须口连在一起，如臧霸「再入巢湖，攻居巢」（《臧霸传》）。 坐标依据：CHGIS SYS_ID 43031（居巢侯国，58–150）、43032（居巢县，151–239）；Wikidata Q1198193（无为市）。",
+  "sources": [
+    "chgis-cnty",
+    "wikidata",
+    "hhs-jgz4",
+    "sgz-1",
+    "sgz-18",
+    "sgz-54",
+    "tjhz-68"
+  ]
+}

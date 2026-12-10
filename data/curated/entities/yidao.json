@@ -1,0 +1,56 @@
+{
+  "id": "yidao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "夷道",
+      "trad": "夷道",
+      "pinyin": "Yidao",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4579,
+          30.3924
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北宜都市",
+    "formerly": [
+      "湖北枝城市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "南郡属县。章武二年（222 年）刘备伐吴，猇亭就在夷道境内（「於夷道猇亭駐營」，《三国志·先主传》）。孙桓「別討備前鋒於夷道，為備所圍」，陆逊认为「城牢糧足」，没有分兵去救（《陆逊传》）。 坐标依据：CHGIS SYS_ID 43730（夷道县，23–367）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-32",
+    "sgz-58",
+    "zhwiki-yidu"
+  ]
+}
