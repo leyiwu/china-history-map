@@ -1,0 +1,72 @@
+{
+  "id": "baishuiguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "白水关",
+      "trad": "白水關",
+      "pinyin": "Baishuiguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "关头",
+      "trad": "關頭",
+      "pinyin": "Guantou",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "《三国志·庞统传》的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            105.4824,
+            32.6774
+          ],
+          [
+            106.0327,
+            33.0101
+          ]
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-baishuijun",
+        "hyz-2",
+        "tjhz-66",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "有两说：四川广元市青川县沙州镇，或陕西汉中市宁强县"
+  },
+  "notes": "刘璋在北面设的关口，守将是杨怀、高沛。刘璋让刘备「督白水軍」；建安十七年（212 年）刘备斩了杨怀，带兵进关，再南下占了涪（《三国志·先主传》）。 位置有两说：① 在广汉郡白水县（《资治通鉴》卷六十六胡三省注）；《华阳国志》也说「白水縣有關尉」。白水县在今青川县沙州镇（维基百科「白水郡」），点位取沙州镇。② 胡三省又引杜佑：「梁州金牛縣，漢葭萌縣地，縣南有故白水關」，点位取唐代金牛县治，关在它以南。 坐标依据：Wikidata Q11139957（沙州镇）；CHGIS SYS_ID 71091（金牛县，730–824）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十一、六十二回，杨怀、高沛守的是涪水关；《三国志》里他们是白水关的守将。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "chgis-cnty",
+    "zhwiki-baishuijun",
+    "sgz-32",
+    "sgz-37",
+    "hyz-2",
+    "tjhz-66",
+    "sgyy-61",
+    "sgyy-62"
+  ]
+}

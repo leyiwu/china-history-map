@@ -9,6 +9,17 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "柴桑口",
+      "trad": "柴桑口",
+      "pinyin": "Chaisangkou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语",
+      "nearby": true
     }
   ],
   "states": [
@@ -32,8 +43,15 @@
     "name": "江西九江市西南二十里"
   },
   "notes": "豫章郡属县。赤壁之战前「權擁軍在柴桑」，诸葛亮往见孙权（《三国志·诸葛亮传》）。 坐标依据：CHGIS SYS_ID 41145（柴桑县，23–588）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十七回「柴桑口臥龍弔喪」，诸葛亮来这里吊周瑜。"
+    }
+  ],
   "sources": [
     "chgis-cnty",
-    "sgz-35"
+    "sgz-35",
+    "sgyy-57"
   ]
 }

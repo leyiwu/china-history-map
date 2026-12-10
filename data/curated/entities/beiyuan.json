@@ -1,0 +1,62 @@
+{
+  "id": "beiyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "北原",
+      "trad": "北原",
+      "pinyin": "Beiyuan",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "积石原",
+      "trad": "積石原",
+      "pinyin": "Jishiyuan",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "《水经注》的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5978,
+          34.3268
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "yhjx-2",
+        "sjz-17"
+      ],
+      "inferred": true,
+      "geometryChanges": "点位是推定的：《元和郡县图志》说积石原在唐代郿县西北二十五里，《水经注》说渭水先经过这里，再到五丈原北；本站取这一带渭水北岸的今蔡家坡镇"
+    }
+  ],
+  "modern": {
+    "name": "陕西宝鸡市岐山县蔡家坡镇一带"
+  },
+  "notes": "渭水北岸的高地，离五丈原不远。234 年诸葛亮出斜谷，郭淮料定他「必爭北原」，抢先占住，挡住了蜀军（《三国志·郭淮传》）。《水经注》：「渭水又東逕積石原，即北原也」；《元和郡县图志》说积石原在唐代郿县「西北二十五里」。 确切位置**待考**，点位是推定的。 坐标依据：Wikidata Q13695957（蔡家坡镇）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百二回「司馬懿占北原渭橋」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "sgz-26",
+    "sjz-17",
+    "yhjx-2",
+    "sgyy-102"
+  ]
+}

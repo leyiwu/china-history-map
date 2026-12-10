@@ -9,6 +9,28 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "涪水关",
+      "trad": "涪水關",
+      "pinyin": "Fushuiguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "小说用语",
+      "nearby": true
+    },
+    {
+      "name": "涪关",
+      "trad": "涪關",
+      "pinyin": "Fuguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "小说用语，就是涪水关",
+      "nearby": true
     }
   ],
   "states": [
@@ -32,8 +54,16 @@
     "name": "四川绵阳市东一里涪江东岸开元场"
   },
   "notes": "广汉郡属县，今绵阳。刘备入益州，「至涪，璋自出迎」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 96113（涪县，23–281）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十二回「取涪關楊高授首」：杨怀、高沛守涪水关，想行刺刘备，反被斩了。《三国志》里没有涪水关，他们是白水关的守将。"
+    }
+  ],
   "sources": [
     "chgis-cnty",
-    "sgz-32"
+    "sgz-32",
+    "sgyy-61",
+    "sgyy-62"
   ]
 }

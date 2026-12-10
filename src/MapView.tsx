@@ -272,6 +272,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": RIVER_YELLOW, "line-width": 3.5, "line-dasharray": dash(3.5) },
   });
+  const isDisputed = ["==", ["get", "precision"], "disputed"];
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
   map.addLayer({
     id: "hist-site-approx",
@@ -281,7 +282,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     paint: {
       "circle-radius": siteR(7) as never,
       "circle-color": PAPER,
-      "circle-stroke-color": ["case", ["==", ["get", "precision"], "disputed"], DISPUTED, INK] as never,
+      "circle-stroke-color": ["case", isDisputed, DISPUTED, INK] as never,
       "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 4, 1.5, 8, 2.5],
     },
   });
@@ -297,7 +298,13 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     type: "circle",
     source: "hist",
     filter: ["==", ["get", "kind"], "pass"],
-    paint: { "circle-radius": siteR(6.5) as never, "circle-color": PASS, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
+    // 有争议的关隘（几个候选点）和有争议的城址画法一样
+    paint: {
+      "circle-radius": siteR(6.5) as never,
+      "circle-color": ["case", isDisputed, PAPER, PASS] as never,
+      "circle-stroke-color": ["case", isDisputed, DISPUTED, PAPER] as never,
+      "circle-stroke-width": 2,
+    },
   });
   // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
   // 旗杆底端落在标点上；旗帜永远显示（不会被挤掉），但占位，名字会避开旗帜，放不下时才隐藏。
@@ -335,7 +342,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "text-anchor": "top",
     },
     paint: {
-      "text-color": ["match", ["get", "kind"], "pass", PASS, ["case", ["==", ["get", "precision"], "disputed"], DISPUTED, INK]] as never,
+      "text-color": ["case", isDisputed, DISPUTED, ["==", ["get", "kind"], "pass"], PASS, INK] as never,
       "text-halo-color": PAPER,
       "text-halo-width": 2,
     },

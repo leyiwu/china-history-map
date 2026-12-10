@@ -18,6 +18,27 @@
       "end": 280,
       "alias": true,
       "showOnMap": false
+    },
+    {
+      "name": "长阪",
+      "trad": "長阪",
+      "pinyin": "Changban",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "《三国志》两种写法都有"
+    },
+    {
+      "name": "长阪桥",
+      "trad": "長阪橋",
+      "pinyin": "Changbanqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "桥",
+      "alias": true,
+      "note": "小说用语",
+      "nearby": true
     }
   ],
   "states": [
@@ -45,13 +66,14 @@
   "novelNotes": [
     {
       "book": "三国演义",
-      "note": "赵云救阿斗、张飞据水断桥，《三国志》赵云传、张飞传都有记载（「雲身抱弱子」「飛據水斷橋」），小说加以渲染。"
+      "note": "赵云救阿斗、张飞据水断桥，《三国志》赵云传、张飞传都有记载（「雲身抱弱子」「飛據水斷橋」），小说加以渲染。第四十二回「張翼德大鬧長阪橋」，桥名是小说里的。"
     }
   ],
   "sources": [
     "chgis-cnty",
     "zhwiki-changbanpozhizhan",
     "sgz-32",
-    "sgz-36"
+    "sgz-36",
+    "sgyy-42"
   ]
 }

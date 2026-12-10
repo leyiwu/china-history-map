@@ -18,6 +18,11 @@ export type NameRecord = {
    * 治所城已有单独的城址记录时，改用 seat_of 关系。
    */
   seat?: boolean;
+  /**
+   * 这一带的小地点（如下邳的白门楼、许的许田）：自己没有单独的记录，挂在所在地的记录上，这样能搜到。
+   * 它不是所在地的别名，详情卡单独列成「这一带还有」。和 alias 一起用。
+   */
+  nearby?: boolean;
   begin: number;
   end: number;
   level?: string;

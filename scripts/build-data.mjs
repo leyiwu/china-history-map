@@ -57,6 +57,7 @@ for (const e of entities) {
   };
   e.names.forEach((n, i) => checkYears(n, `names[${i}]`));
   for (const [i, n] of e.names.entries()) {
+    if (n.nearby && !n.alias) fail(w, `names[${i}] 是附近的小地点，要同时标 alias`);
     if (!n.seat) continue;
     if (e.kind !== "admin") fail(w, `names[${i}] 是治所县名，但记录不是行政辖区`);
     if (i === 0) fail(w, "主名不能是治所县名");

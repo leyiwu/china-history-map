@@ -13,11 +13,22 @@
     {
       "name": "许都",
       "trad": "許都",
-      "pinyin": "Xudou",
+      "pinyin": "Xudu",
       "begin": 196,
       "end": 220,
       "alias": true,
       "showOnMap": true
+    },
+    {
+      "name": "许田",
+      "trad": "許田",
+      "pinyin": "Xutian",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语，天子打猎的地方",
+      "nearby": true
     }
   ],
   "states": [
@@ -45,11 +56,13 @@
   "novelNotes": [
     {
       "book": "三国演义",
-      "note": "《三国演义》多称「许都」。"
+      "note": "《三国演义》多称「许都」。第二十回「曹阿瞞許田打圍」：《三国志》里没有许田，只有裴松之注引《蜀记》说刘备「在許，與曹公共獵」（《关羽传》注）。"
     }
   ],
   "sources": [
     "chgis-cnty",
-    "sgz-1"
+    "sgz-1",
+    "sgz-36",
+    "sgyy-20"
   ]
 }

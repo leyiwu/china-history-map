@@ -1,0 +1,94 @@
+{
+  "id": "nanan-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "南安郡",
+      "trad": "南安郡",
+      "pinyin": "Nanan",
+      "begin": 188,
+      "end": 214,
+      "level": "郡"
+    },
+    {
+      "name": "豲道",
+      "trad": "豲道",
+      "pinyin": "Huandao",
+      "begin": 188,
+      "end": 214,
+      "level": "县",
+      "seat": true,
+      "note": "据维基百科「南安郡 (东汉)」"
+    },
+    {
+      "name": "狟道",
+      "trad": "狟道",
+      "pinyin": "Huandao",
+      "begin": 188,
+      "end": 214,
+      "level": "县",
+      "seat": true,
+      "note": "豲道在《三国志·庞德传》里的写法"
+    },
+    {
+      "name": "獂道",
+      "trad": "獂道",
+      "pinyin": "Huandao",
+      "begin": 188,
+      "end": 214,
+      "level": "县",
+      "seat": true,
+      "note": "豲道在《水经注》里的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 188,
+      "end": 214,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.636,
+          35.006
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-nananjun",
+        "sjz-17"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在甘肃陇西县东南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liangzhou-cishibu",
+      "begin": 188,
+      "end": 214,
+      "sourceIds": [
+        "tjhz-64"
+      ]
+    }
+  ],
+  "notes": "属**凉州**。《郡国志》里没有这个郡：中平五年（188 年）才「分漢陽置南安郡，領豲道、新興、中陶三縣」（《资治通鉴》卷六十四胡三省注引《秦川记》；卷七十一的注说是中平四年）。庞德是南安人（《三国志·庞德传》）。建安十九年（214 年）并入陇西郡，曹魏时又设（维基百科「南安郡 (东汉)」）。 地图上的点是郡治，不是郡的范围。《水经注》说渭水流过襄武以后，「又東南逕獂道縣故城西」，点位取今陇西县城，郡治在它东南。CHGIS 把郡治标在今武山县四门镇附近（SYS_ID 211788，188–213），比这里偏东南约 55 公里，两说不同。 坐标依据：Wikidata Q1201581（陇西县）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十二、九十三回，诸葛亮先后取下安定、南安、天水三郡。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-nananjun",
+    "sgz-18",
+    "sjz-17",
+    "tjhz-64",
+    "tjhz-71",
+    "sgyy-92",
+    "sgyy-93"
+  ]
+}

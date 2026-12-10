@@ -9,6 +9,28 @@
       "begin": 25,
       "end": 280,
       "level": "地名"
+    },
+    {
+      "name": "上方谷",
+      "trad": "上方谷",
+      "pinyin": "Shangfanggu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷",
+      "alias": true,
+      "note": "小说用语",
+      "nearby": true
+    },
+    {
+      "name": "葫芦谷",
+      "trad": "葫蘆谷",
+      "pinyin": "Hulugu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷",
+      "alias": true,
+      "note": "小说用语，就是上方谷",
+      "nearby": true
     }
   ],
   "states": [
@@ -29,19 +51,21 @@
       ]
     }
   ],
+  "modern": {
+    "name": "陕西宝鸡市岐山县城南约 20 公里"
+  },
   "notes": "据维基百科，在今陕西岐山县城南约 20 公里。建兴十二年（234 年）诸葛亮「據武功五丈原」，与司马懿对峙，同年病逝军中（《三国志·诸葛亮传》）。 坐标依据：Wikidata Q2714372。",
   "novelNotes": [
     {
       "book": "三国演义",
-      "note": "「秋风五丈原」。"
+      "note": "「秋风五丈原」。第一百三回「上方谷司馬受困」，诸葛亮火烧司马懿，是**小说情节**：《三国志》里没有上方谷（又名葫芦谷），位置也不明。"
     }
   ],
   "sources": [
     "wikidata",
     "zhwiki-wuzhangyuan",
-    "sgz-35"
-  ],
-  "modern": {
-    "name": "陕西宝鸡市岐山县城南约 20 公里"
-  }
+    "sgz-35",
+    "sgyy-102",
+    "sgyy-103"
+  ]
 }

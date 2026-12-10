@@ -9,6 +9,28 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "铜雀台",
+      "trad": "銅雀臺",
+      "pinyin": "Tongquetai",
+      "begin": 210,
+      "end": 280,
+      "level": "高台",
+      "alias": true,
+      "note": "建安十五年（210 年）曹操建",
+      "nearby": true
+    },
+    {
+      "name": "铜爵台",
+      "trad": "銅爵臺",
+      "pinyin": "Tongjuetai",
+      "begin": 210,
+      "end": 280,
+      "level": "高台",
+      "alias": true,
+      "note": "铜雀台在《三国志》里的写法",
+      "nearby": true
     }
   ],
   "states": [
@@ -31,9 +53,17 @@
   "modern": {
     "name": "河北临漳西南邺镇"
   },
-  "notes": "魏郡首县。建安九年（204 年）曹操围邺，审配败死，「鄴定」（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82196（邺县，-421–312）。",
+  "notes": "魏郡首县。建安九年（204 年）曹操围邺，审配败死，「鄴定」（《三国志·武帝纪》）。建安十五年（210 年）冬「作銅爵臺」（《武帝纪》），就是铜雀台；《水经注》说在邺城西北角，三座台里居中。 坐标依据：CHGIS SYS_ID 82196（邺县，-421–312）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十六回「曹操大宴銅雀臺」。"
+    }
+  ],
   "sources": [
     "chgis-cnty",
-    "sgz-1"
+    "sgz-1",
+    "sjz-10",
+    "sgyy-56"
   ]
 }

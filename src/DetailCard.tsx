@@ -32,7 +32,9 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
   const year = SNAPSHOT.year;
   const s = stateAt(e, year);
   const n = nameAt(e, year);
-  const aliases = e.names.filter((x) => x !== n && !x.seat);
+  const aliases = e.names.filter((x) => x !== n && !x.seat && !x.nearby);
+  // 这一带的小地点，不是别名（见 types.ts）
+  const nearby = e.names.filter((x) => x.nearby);
   // 治所县名：没有单独城址记录的治所，名字挂在郡国记录上（见 types.ts）
   const seats = e.names.filter((x) => x.seat);
   // 反向关系：哪些辖区以这里为治所 / 哪些地方隶属于这里
@@ -58,6 +60,9 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
         <div className="aliases">
           又称：{aliases.map((a) => `${a.name}（${a.note ? `${a.note}，` : ""}${formatRange(a.begin, a.end)}）`).join("、")}
         </div>
+      )}
+      {nearby.length > 0 && (
+        <div className="aliases">这一带还有：{nearby.map((a) => (a.note ? `${a.name}（${a.note}）` : a.name)).join("、")}</div>
       )}
 
       <dl className="facts">

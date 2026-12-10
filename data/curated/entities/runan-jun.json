@@ -19,6 +19,17 @@
       "level": "县",
       "seat": true,
       "note": "《郡国志》首县"
+    },
+    {
+      "name": "古城",
+      "trad": "古城",
+      "pinyin": "Gucheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城",
+      "alias": true,
+      "note": "小说用语，在去汝南的路上，位置不明",
+      "nearby": true
     }
   ],
   "states": [
@@ -54,8 +65,15 @@
     }
   ],
   "notes": "属**豫州**。《郡国志》首县平舆。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210811（汝南郡，79–327）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二十八回「會古城主臣聚義」：关羽往汝南去，走了几天，在古城遇到张飞。《三国志》里没有这座城，也没有古城相会。"
+    }
+  ],
   "sources": [
     "hhs-jgz2",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgyy-28"
   ]
 }
