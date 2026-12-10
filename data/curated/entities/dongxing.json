@@ -1,0 +1,71 @@
+{
+  "id": "dongxing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东兴",
+      "trad": "東興",
+      "pinyin": "Dongxing",
+      "begin": 230,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "东兴堤",
+      "trad": "東興隄",
+      "pinyin": "Dongxingdi",
+      "begin": 230,
+      "end": 280,
+      "level": "堤",
+      "alias": true,
+      "note": "孙权筑的堤，拦住巢湖水"
+    },
+    {
+      "name": "东关",
+      "trad": "東關",
+      "pinyin": "Dongguan",
+      "begin": 228,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "胡三省说就是濡须口"
+    }
+  ],
+  "states": [
+    {
+      "begin": 230,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9567,
+          31.4869
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-ruxukou",
+        "tjhz-71"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽含山县与无为市之间"
+  },
+  "notes": "孙吴挡住巢湖一路魏军的堤和城，在濡须口一带。胡三省说东关「卽濡須口」，诸葛恪在那里修的大堤「謂之東興堤，卽其地也」（《资治通鉴》卷七十一注）。黄龙二年（230 年）孙权「築東興堤遏湖水」，后来废了；建兴元年（252 年）诸葛恪重修大堤，在两边山上各筑一座城（《三国志·诸葛恪传》），同年十二月「大破魏軍」（《三嗣主传》）。 点位和濡须口相同，堤和城的确切位置**待考**。 坐标依据：Wikidata Q109412790（濡须口）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百八回「丁奉雪中奮短兵」打的就是这一仗。小说里写成「東興郡」，《三国志》里没有这个郡。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-ruxukou",
+    "sgz-48",
+    "sgz-64",
+    "tjhz-71",
+    "sgyy-108"
+  ]
+}

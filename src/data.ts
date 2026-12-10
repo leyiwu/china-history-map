@@ -14,8 +14,22 @@ const within = (o: { begin: number; end: number }, year: number) => o.begin <= y
 
 export const stateAt = (e: Entity, year: number): GeoState | undefined => e.states.find((s) => within(s, year));
 
+const mainNames = (e: Entity) => e.names.filter((n) => !n.alias && !n.seat);
+
+/** 这一年还没有、以后才有的地方：主名都从这一年以后开始 */
+export const notYet = (e: Entity, year: number) => {
+  const main = mainNames(e);
+  return main.length > 0 && main.every((n) => n.begin > year);
+};
+
+/** 飞过去、画圈、显示坐标用的位置：当年的位置；以后才有的地方，取它最早的位置 */
+export const placeAt = (e: Entity, year: number): GeoState | undefined =>
+  stateAt(e, year) ?? (notYet(e, year) ? [...e.states].sort((a, b) => a.begin - b.begin)[0] : undefined);
+
 export const nameAt = (e: Entity, year: number): NameRecord =>
-  e.names.find((n) => !n.alias && !n.seat && within(n, year)) ?? e.names.find((n) => !n.seat && within(n, year)) ?? e.names[0];
+  mainNames(e).find((n) => within(n, year)) ??
+  (notYet(e, year) ? mainNames(e)[0] : e.names.find((n) => !n.seat && !n.nearby && within(n, year))) ??
+  e.names[0];
 
 export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
 export const formatRange = (b: number, e: number) => `${formatYear(b)}–${formatYear(e)}`;
@@ -34,14 +48,21 @@ export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
   return /州|司隶/.test(level) ? "zhou" : "jun";
 };
 
-/** 当前断面上的历史要素，供地图渲染。 */
+/**
+ * 当前断面上的历史要素，供地图渲染。
+ * 以后才有的地方也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
+ */
 export function snapshotFeatures(entities: Entity[], year: number): FeatureCollection<Geometry> {
   const features: Feature<Geometry>[] = [];
   // 州的配色序号：按 id 排序后依次取色，相邻的州尽量不同色由调色板顺序决定
   const zhouIds = entities.filter((e) => adminTier(e, year) === "zhou").map((e) => e.id).sort();
   for (const e of entities) {
-    const s = stateAt(e, year);
+    const s = placeAt(e, year);
     if (!s) continue;
+    if (notYet(e, year)) {
+      features.push({ type: "Feature", id: e.id, properties: { id: e.id, kind: "later", tier: "later" }, geometry: s.geometry });
+      continue;
+    }
     const tier = adminTier(e, year);
     const name = mapLabel(e, year);
     features.push({
@@ -95,6 +116,7 @@ function modernMatch(text: string, q: string): number {
 export function buildSearch(entities: Entity[], year: number) {
   const docs: Doc[] = [];
   const byId = new Map(entities.map((e) => [e.id, e]));
+  const laterHint = (e: Entity) => notYet(e, year) && `${formatYear(year)} 年时还没有`;
   for (const e of entities) {
     e.names.forEach((n, i) =>
       docs.push({
@@ -152,20 +174,20 @@ export function buildSearch(entities: Entity[], year: number) {
       if (seen.has(key)) continue;
       seen.add(key);
       const e = byId.get(doc.entityId)!;
-      const s = stateAt(e, year);
+      const s = placeAt(e, year);
       const n = nameAt(e, year);
       const precision = s ? s.precision : "";
-      // 排序：名字与搜索词完全一致的在前，其中主名在别名前
+      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前
       const exact = doc.name === q || doc.trad === query.trim();
       const rec = doc.via ? undefined : e.names.find((x) => x.name === doc.name);
       // 治所县名（如辽东郡记录上的「襄平」）：显示成「襄平（辽东郡治所）」，年代取这个治所的年代
       const seat = rec?.seat ? rec : undefined;
       const isAlias = rec?.alias || !!seat || !!doc.via;
       hits.push({
-        rank: (exact ? 0 : 2) + (isAlias ? 1 : 0),
+        rank: (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) ? 0.5 : 0),
         entityId: e.id,
         label: doc.via ? doc.label : seat ? `${doc.name}（${n.name}治所）` : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
-        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), precision && PRECISION_LABEL[precision].short]
+        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), laterHint(e), precision && PRECISION_LABEL[precision].short]
           .filter(Boolean)
           .join(" · "),
       });
@@ -180,12 +202,12 @@ export function buildSearch(entities: Entity[], year: number) {
         if (!scores.length) continue;
         seen.add(`${e.id}|`);
         const n = nameAt(e, year);
-        const s = stateAt(e, year);
+        const s = placeAt(e, year);
         hits.push({
           rank: 4 + Math.min(...scores),
           entityId: e.id,
           label: n.name,
-          sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
+          sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, laterHint(e), s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
         });
       }
     }

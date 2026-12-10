@@ -5,7 +5,7 @@ import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./
 import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
-import { buildSearch, loadDataset, nameAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { buildSearch, loadDataset, nameAt, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { INITIAL_VIEW, PRECISION_LABEL, SNAPSHOT } from "./config";
 import type { Dataset, Entity, Source } from "./types";
 
@@ -66,7 +66,7 @@ export default function App() {
       setSelectedId(id);
       writeUrl(id, viewRef.current);
       const e = id ? byId.get(id) : null;
-      const s = e ? stateAt(e, SNAPSHOT.year) : null;
+      const s = e ? placeAt(e, SNAPSHOT.year) : null;
       if (fly && map && s) flyToGeometry(map, s.geometry);
       if (id && NARROW) setPanelOpen(false);
     },
@@ -85,7 +85,7 @@ export default function App() {
   useEffect(() => {
     setElevation(null);
     if (!selected) return;
-    const s = stateAt(selected, SNAPSHOT.year);
+    const s = placeAt(selected, SNAPSHOT.year);
     if (!s || s.geometry.type !== "Point") return;
     const [lng, lat] = s.geometry.coordinates as [number, number];
     let alive = true;

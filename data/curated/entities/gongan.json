@@ -1,0 +1,65 @@
+{
+  "id": "gongan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "公安",
+      "trad": "公安",
+      "pinyin": "Gongan",
+      "begin": 209,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "油江口",
+      "trad": "油江口",
+      "pinyin": "Youjiangkou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "油水流入长江的地方，刘备在这里立营，改名公安",
+      "nearby": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 209,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2265,
+          30.0636
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-gongan",
+        "sgz-32"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北荆州市公安县斗湖堤镇"
+  },
+  "notes": "赤壁之战后，周瑜把长江南岸的地方分给刘备，「備別立營於油江口，改名為公安」（《三国志·先主传》裴松之注引《江表传》），时间在建安十四年（209 年，维基百科「公安县」）。关羽北上打樊城时，「將軍士仁屯公安」（《关羽传》）。 另一种说法是孱陵县改的名：《魏氏春秋》在孱陵下写「劉備在荊州所都，改曰公安」（《郡国志》刘昭注引），维基百科也这样说。本站按《江表传》：《水经注》说油水「自孱陵縣之東北逕公安縣西」，是两个地方。 坐标依据：Wikidata Q11080519（斗湖堤镇）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十一回刘备「移兵屯油江口」，第五十三回「改油江口為公安」。第七十五回，傅士仁献公安投降东吴；《三国志》里他叫士仁。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-gongan",
+    "sgz-32",
+    "sgz-36",
+    "hhs-jgz4",
+    "sjz-37",
+    "sgyy-51",
+    "sgyy-53",
+    "sgyy-75"
+  ]
+}

@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
-import type { Entity, Source } from "./types";
+import type { Entity, Kind, Source } from "./types";
 import { KIND_LABEL, PRECISION_LABEL, REPO_URL, SNAPSHOT } from "./config";
-import { formatRange, nameAt, stateAt } from "./data";
+import { formatRange, formatYear, nameAt, notYet, placeAt } from "./data";
 
 type Props = {
   entity: Entity;
@@ -15,6 +15,12 @@ type Props = {
 /** 把 **粗体** 转成 <strong>，其他保持纯文本。 */
 const rich = (s: string): ReactNode[] =>
   s.split(/(\*\*[^*]+\*\*)/).map((part, i) => (part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part));
+
+/** 没有画在地图上的原因，按类型；其他类型是位置待考 */
+const NOT_DRAWN: Partial<Record<Kind, string>> = {
+  region: "区域称谓没有明确边界，地图上不画范围。",
+  river: "河道还没有画在地图上。",
+};
 
 const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者" } as const;
 
@@ -30,7 +36,7 @@ const issueUrl = (e: Entity, name: string) => {
 
 export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onClose }: Props) {
   const year = SNAPSHOT.year;
-  const s = stateAt(e, year);
+  const s = placeAt(e, year);
   const n = nameAt(e, year);
   const aliases = e.names.filter((x) => x !== n && !x.seat && !x.nearby);
   // 这一带的小地点，不是别名（见 types.ts）
@@ -63,6 +69,12 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
       )}
       {nearby.length > 0 && (
         <div className="aliases">这一带还有：{nearby.map((a) => (a.note ? `${a.name}（${a.note}）` : a.name)).join("、")}</div>
+      )}
+      {notYet(e, year) && (
+        <p className="later">
+          {formatYear(year)} 年时还没有这个{n.level ?? "地方"}，{formatYear(n.begin)} 年起才有。
+          {s && "地图上平时不画，圈出来的是它后来的位置。"}
+        </p>
       )}
 
       <dl className="facts">
@@ -139,9 +151,7 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
         </section>
       ) : null}
 
-      {!s && (
-        <p className="hint">{e.kind === "region" ? "区域称谓没有明确边界，地图上不画范围。" : "位置待考，地图上暂不显示。"}</p>
-      )}
+      {!s && <p className="hint">{NOT_DRAWN[e.kind] ?? "位置待考，地图上暂不显示。"}</p>}
       {e.notes && (
         <section>
           <h3>说明</h3>

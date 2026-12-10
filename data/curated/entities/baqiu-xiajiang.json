@@ -1,0 +1,49 @@
+{
+  "id": "baqiu-xiajiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "巴丘",
+      "trad": "巴丘",
+      "pinyin": "Baqiu",
+      "begin": 200,
+      "end": 280,
+      "level": "县",
+      "note": "今江西峡江，周瑜早年驻守的地方"
+    }
+  ],
+  "states": [
+    {
+      "begin": 200,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1473,
+          27.5537
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "zhwiki-xiajiang"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西吉安市峡江县巴邱镇"
+  },
+  "notes": "孙策「還定豫章、廬陵，留鎮巴丘」，让周瑜驻守这里；裴松之说「瑜之所鎮，應在今巴丘縣也」（《三国志·周瑜传》和注）。当时可能已经有这个地名，这里记的是设县以后。设县的年份有两说：CHGIS 从 200 年记起，维基百科「峡江县」说是 267 年。 周瑜后来病逝的巴丘在今湖南岳阳，是另一个地方。 坐标依据：CHGIS SYS_ID 40957（巴丘县，200–590）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二十九回，孙策去世，周瑜「自巴丘提兵回吳」。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "zhwiki-xiajiang",
+    "sgz-54",
+    "sgyy-29"
+  ]
+}
