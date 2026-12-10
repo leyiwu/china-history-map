@@ -1,0 +1,42 @@
+{
+  "id": "luogu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "骆谷",
+      "trad": "駱谷",
+      "pinyin": "Luogu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1047,
+          34.0867
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-shudao"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西西安市周至县骆峪镇一带"
+  },
+  "notes": "傥骆道的北口一带：傥骆道从洋县翻过秦岭，「出骆峪到达周至」（维基百科「蜀道」）。244 年曹爽攻汉中，「前鋒已在駱谷」（《三国志·王平传》）；263 年钟会伐蜀，「分從斜谷、駱谷入」（《钟会传》）。 点位取今骆峪镇，只作示意。 坐标依据：Wikidata Q13684509（骆峪镇）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-shudao",
+    "sgz-28",
+    "sgz-43"
+  ]
+}

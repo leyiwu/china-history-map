@@ -1,0 +1,52 @@
+{
+  "id": "lukou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陆口",
+      "trad": "陸口",
+      "pinyin": "Lukou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.68,
+          29.91
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-lukou",
+        "sjz-35"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北咸宁市嘉鱼县陆溪镇"
+  },
+  "notes": "陆水流入长江的地方，孙吴在荆州的前线：「江之右岸得蒲磯口，即陸口也」（《水经注》卷三十五）。建安十五年（210 年）孙权分长沙置汉昌郡，「以魯肅爲太守，屯陸口」（《三国志·吴主传》）；后来吕蒙、陆逊先后接替。 坐标依据：Wikidata Q106591740。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十六回把「单刀赴会」写在陆口，《鲁肃传》里是在益阳。第七十五回，吕蒙、陆逊从陆口谋取荆州。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-lukou",
+    "sgz-47",
+    "sjz-35",
+    "tjhz-68",
+    "sgyy-66",
+    "sgyy-75"
+  ]
+}

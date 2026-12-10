@@ -1,0 +1,71 @@
+{
+  "id": "longzhong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "隆中",
+      "trad": "隆中",
+      "pinyin": "Longzhong",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "卧龙冈",
+      "trad": "臥龍岡",
+      "pinyin": "Wolonggang",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语"
+    },
+    {
+      "name": "卧龙岗",
+      "trad": "臥龍崗",
+      "pinyin": "Wolonggang",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "今写法；南阳也有一处卧龙岗"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.027,
+          31.9941
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-longzhong",
+        "sgz-35"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北襄阳市襄城区古隆中"
+  },
+  "notes": "诸葛亮出山前住的地方。裴松之注引《汉晋春秋》：「亮家于南陽之鄧縣，在襄陽城西二十里，號曰隆中」（《三国志·诸葛亮传》注）；《水经注》说沔水「東逕隆中，歷孔明舊宅北」。 河南南阳的卧龙岗也自称诸葛亮故居（维基百科「隆中」），这里按上面两条记载标在襄阳。 坐标依据：Wikidata Q130891。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "「三顾茅庐」在第三十七、三十八回，《隆中对》也在这里。小说里的卧龙冈就在隆中。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-longzhong",
+    "sgz-35",
+    "sjz-28",
+    "sgyy-37",
+    "sgyy-38"
+  ]
+}

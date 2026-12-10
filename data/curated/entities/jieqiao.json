@@ -1,0 +1,72 @@
+{
+  "id": "jieqiao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "界桥",
+      "trad": "界橋",
+      "pinyin": "Jieqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "界城桥",
+      "trad": "界城橋",
+      "pinyin": "Jiechengqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "《水经注》的写法"
+    },
+    {
+      "name": "磐河",
+      "trad": "磐河",
+      "pinyin": "Panhe",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说把界桥之战写在磐河；史书里磐河是另一处"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5356,
+          36.9552
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-9",
+        "chgis-cnty",
+        "sjz-09"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北邢台市威县东一带"
+  },
+  "notes": "初平三年（192 年）正月，「袁紹及公孫瓉戰于界橋」，公孙瓒大败（《后汉书·孝献帝纪》；维基百科「界桥之战」作 191 年冬）。唐李贤注：「今貝州宗城縣東有古界城，近枯漳水，則界橋在此也」。点位取唐代宗城县治，桥在它东边，确切位置**待考**。 坐标依据：CHGIS SYS_ID 44855（宗城县，601–905）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七回「袁紹磐河戰公孫」，把磐河和界桥写成一个战场。史书里公孙瓒先「出軍屯磐河」，后来才「進軍界橋」（《三国志·公孙瓒传》）；磐河在般县一带（《资治通鉴》卷六十胡三省注），离界桥一百多公里。"
+    }
+  ],
+  "sources": [
+    "hhs-9",
+    "chgis-cnty",
+    "zhwiki-jieqiao",
+    "sgz-8",
+    "sjz-09",
+    "tjhz-60",
+    "sgyy-7"
+  ]
+}

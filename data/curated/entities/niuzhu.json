@@ -1,0 +1,68 @@
+{
+  "id": "niuzhu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "牛渚",
+      "trad": "牛渚",
+      "pinyin": "Niuzhu",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "牛渚矶",
+      "trad": "牛渚磯",
+      "pinyin": "Niuzhuji",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true
+    },
+    {
+      "name": "采石矶",
+      "trad": "采石磯",
+      "pinyin": "Caishiji",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "后来的名字"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.44,
+          31.7
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-caishiji"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽马鞍山市采石矶"
+  },
+  "notes": "长江东岸伸入江中的石矶，重要渡口。兴平二年（195 年）孙策「渡江攻繇牛渚營，盡得邸閣糧穀、戰具」（《三国志·孙策传》裴松之注引《江表传》）。 坐标依据：Wikidata Q15943627（采石矶）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回，孙策在牛渚滩打败张英。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-caishiji",
+    "sgz-46",
+    "sjz-29",
+    "sgyy-15"
+  ]
+}

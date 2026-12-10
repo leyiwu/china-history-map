@@ -1,0 +1,48 @@
+{
+  "id": "liucheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柳城",
+      "trad": "柳城",
+      "pinyin": "Liucheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4142,
+          41.5367
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-liucheng-sanguo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁朝阳市朝阳县柳城街道"
+  },
+  "notes": "乌桓蹋顿的据点。建安十二年（207 年）曹操出卢龙塞，「東指柳城」，在白狼山打败蹋顿（《三国志·武帝纪》）。《郡国志》里没有柳城县。 坐标依据：Wikidata Q11109541。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十三回，田畴带曹军从卢龙口直取柳城。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-liucheng-sanguo",
+    "sgz-1",
+    "sgyy-33"
+  ]
+}

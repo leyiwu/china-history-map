@@ -1,0 +1,70 @@
+{
+  "id": "lulongsai",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "卢龙塞",
+      "trad": "盧龍塞",
+      "pinyin": "Lulongsai",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "卢龙口",
+      "trad": "盧龍口",
+      "pinyin": "Lulongkou",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "《田畴传》和小说的写法"
+    },
+    {
+      "name": "喜峰口",
+      "trad": "喜峰口",
+      "pinyin": "Xifengkou",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "后来的名字"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2889,
+          40.4167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-xifengkou"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北唐山市迁西县与承德市宽城县交界，已淹在潘家口水库里"
+  },
+  "notes": "燕山东段的关口，从河北平原出塞的一条路。建安十二年（207 年）曹操「引軍出盧龍塞，塞外道絕不通，乃壍山堙谷五百餘里」，绕到乌桓背后（《三国志·武帝纪》）。《水经注》：塞道从无终县向东，过濡水。 今地据维基百科「喜峰口」。 坐标依据：Wikidata Q2598217（喜峰口）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十三回写作「盧龍口」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-xifengkou",
+    "sgz-1",
+    "sgz-11",
+    "sjz-14",
+    "sgyy-33"
+  ]
+}

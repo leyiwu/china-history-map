@@ -1,0 +1,54 @@
+{
+  "id": "wuzhong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "无终",
+      "trad": "無終",
+      "pinyin": "Wuzhong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.419,
+          40.0329
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wuzhong"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "天津市蓟州区渔阳镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "youbeiping-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "右北平郡属县，田畴的家乡（「右北平無終人也」，《三国志·田畴传》）。建安十二年（207 年）曹操北征乌桓，「夏五月，至無終」；七月大水，沿海的路不通，田畴做向导，改走卢龙塞（《武帝纪》）。 坐标依据：Wikidata Q13686303（渔阳镇）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-wuzhong",
+    "hhs-jgz5",
+    "sgz-1",
+    "sgz-11"
+  ]
+}

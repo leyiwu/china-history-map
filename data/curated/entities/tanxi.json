@@ -1,0 +1,50 @@
+{
+  "id": "tanxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "檀溪",
+      "trad": "檀溪",
+      "pinyin": "Tanxi",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.11,
+          32.0093
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-tanxi",
+        "sgz-32"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北襄阳市襄城区檀溪街道"
+  },
+  "notes": "襄阳城西的溪水。裴松之注引《世语》：刘备从刘表的宴席上脱身，骑的卢马「墮襄陽城西檀溪水中」，马一跃三丈，得以过溪；裴松之又引孙盛的话，认为这件事不可信（「此皆世俗妄說，非事實也」，《三国志·先主传》注）。 点位取今檀溪街道，溪水在哪里**待考**。 坐标依据：Wikidata Q11122374（檀溪街道）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十四回「劉皇叔躍馬過檀溪」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-tanxi",
+    "sgz-32",
+    "sjz-28",
+    "sgyy-34"
+  ]
+}

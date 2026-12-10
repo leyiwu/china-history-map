@@ -1,0 +1,59 @@
+{
+  "id": "yijing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "易京",
+      "trad": "易京",
+      "pinyin": "Yijing",
+      "begin": 25,
+      "end": 280,
+      "level": "城"
+    },
+    {
+      "name": "易京楼",
+      "trad": "易京樓",
+      "pinyin": "Yijinglou",
+      "begin": 25,
+      "end": 280,
+      "level": "城",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0674,
+          38.9959
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-cnty",
+        "sjz-11",
+        "zhwiki-yijing"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北雄县西北"
+  },
+  "notes": "公孙瓒最后固守的地方：「瓚軍數敗，乃走還易京固守」（《三国志·公孙瓒传》）。建安四年（199 年）被袁绍攻破（维基百科「易京」）。《水经注》说易京城「在易城西四五里」，点位取易县治。 坐标依据：CHGIS SYS_ID 87296（易县，-221–219）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二十一回，满宠向曹操、刘备讲公孙瓒败亡的经过，提到「易京樓」。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "zhwiki-yijing",
+    "sgz-8",
+    "sjz-11",
+    "sgyy-21"
+  ]
+}

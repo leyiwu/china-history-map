@@ -1,0 +1,49 @@
+{
+  "id": "ziwugu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "子午谷",
+      "trad": "子午谷",
+      "pinyin": "Ziwugu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1281,
+          33.2442
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-ziwugu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西西安市长安区西南到安康市石泉县"
+  },
+  "notes": "从汉中穿过秦岭到长安的一条山谷，全长三百多公里（维基百科「子午谷」）。韩遂、马超起兵时，「關西民從子午谷奔之者數万家」，投奔汉中的张鲁（《三国志·张鲁传》）。魏延向诸葛亮提议带精兵五千「當子午而北，不過十日可到長安」，诸葛亮没有采用（《魏延传》裴松之注引《魏略》）。 点位在山谷南段，只作示意。 坐标依据：Wikidata Q10104163。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十二回，魏延献计走子午谷，诸葛亮不用。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-ziwugu",
+    "sgz-8",
+    "sgz-40",
+    "sgyy-92"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "bailangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "白狼山",
+      "trad": "白狼山",
+      "pinyin": "Bailangshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山"
+    },
+    {
+      "name": "白鹿山",
+      "trad": "白鹿山",
+      "pinyin": "Bailushan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true
+    },
+    {
+      "name": "白狼堆",
+      "trad": "白狼堆",
+      "pinyin": "Bailangdui",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.8703,
+          40.8294
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-bailangshan",
+        "sjz-14"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁葫芦岛市建昌县东"
+  },
+  "notes": "建安十二年（207 年）曹操「登白狼山，卒與虜遇」，以张辽为先锋，大败乌桓，斩了蹋顿（《三国志·武帝纪》）。《水经注》：「白鹿山西，即白狼山也」。 坐标依据：Wikidata Q109346947。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "见第三十三回。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-bailangshan",
+    "sgz-1",
+    "sjz-14",
+    "sgyy-33"
+  ]
+}

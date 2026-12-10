@@ -1,0 +1,67 @@
+{
+  "id": "wakou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "瓦口",
+      "trad": "瓦口",
+      "pinyin": "Wakou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "瓦口隘",
+      "trad": "瓦口隘",
+      "pinyin": "Wakouai",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "小说用语"
+    },
+    {
+      "name": "瓦口关",
+      "trad": "瓦口關",
+      "pinyin": "Wakouguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "小说用语"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0627,
+          31.0038
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-cnty",
+        "sgz-32"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川达州市渠县一带"
+  },
+  "notes": "建安二十年（215 年）张郃南下巴地，刘备「令張飛進兵宕渠，與郃等戰於瓦口，破郃等」（《三国志·先主传》）。 瓦口的确切位置**待考**，点位取当时的宕渠县治。 坐标依据：CHGIS SYS_ID 200197（宕渠县，-314–302）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十回「猛張飛智取瓦口隘」。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "sgz-32",
+    "sgyy-70"
+  ]
+}

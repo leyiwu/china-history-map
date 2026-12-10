@@ -1,0 +1,70 @@
+{
+  "id": "pubanjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒲阪津",
+      "trad": "蒲阪津",
+      "pinyin": "Pubanjin",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口"
+    },
+    {
+      "name": "蒲坂津",
+      "trad": "蒲坂津",
+      "pinyin": "Pubanjin",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true
+    },
+    {
+      "name": "蒲津渡",
+      "trad": "蒲津渡",
+      "pinyin": "Pujindu",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "后来的名字"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3323,
+          34.8351
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-cnty",
+        "tjhz-66",
+        "zhwiki-pujindu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西运城市永济市蒲州镇西"
+  },
+  "notes": "黄河渡口，「在蒲阪縣西」（《资治通鉴》卷六十六胡三省注）。建安十六年（211 年）曹操和马超在潼关对峙，「潛遣徐晃、朱靈等夜渡蒲阪津，據河西爲營」（《三国志·武帝纪》），这是徐晃出的主意（《徐晃传》）。 点位取蒲坂县治，渡口在它西边的河上。 坐标依据：CHGIS SYS_ID 95495（蒲坂县，23–595）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十八回，徐晃、朱灵渡蒲阪津。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "zhwiki-pujindu",
+    "sgz-1",
+    "sgz-17",
+    "tjhz-66",
+    "sgyy-58"
+  ]
+}

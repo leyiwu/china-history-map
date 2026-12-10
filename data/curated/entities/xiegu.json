@@ -1,0 +1,52 @@
+{
+  "id": "xiegu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "斜谷",
+      "trad": "斜谷",
+      "pinyin": "Xiegu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.664,
+          34.1817
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-xiegu",
+        "sjz-18"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西宝鸡市眉县斜谷村"
+  },
+  "notes": "从汉中穿过秦岭到关中的褒斜道，北口就在这里。《水经注》说斜水「北歷斜谷，逕五丈原東」。建安二十四年（219 年）曹操「自長安出斜谷」去救汉中（《三国志·武帝纪》）；234 年诸葛亮「出斜谷，屯渭南」（《明帝纪》）。 胡三省给「斜」字注的音是「余遮翻」（《资治通鉴》卷六十七），按反切读 yé。 坐标依据：Wikidata Q109412944。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十二回「曹阿瞞兵退斜谷」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-xiegu",
+    "sgz-1",
+    "sgz-3",
+    "sjz-18",
+    "tjhz-67",
+    "sgyy-72"
+  ]
+}

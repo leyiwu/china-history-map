@@ -1,0 +1,58 @@
+{
+  "id": "cangting",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仓亭",
+      "trad": "倉亭",
+      "pinyin": "Cangting",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口"
+    },
+    {
+      "name": "仓亭津",
+      "trad": "倉亭津",
+      "pinyin": "Cangtingjin",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.783,
+          36.0893
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "sjz-05"
+      ],
+      "inferred": true,
+      "geometryChanges": "点位是推算的：取本站河水线上，从东阿往上游约六十里（约 25 公里）的地方；这一点离东武阳约 28 公里，和「七十里」的说法也相合"
+    }
+  ],
+  "modern": {
+    "name": "山东聊城市阳谷县、莘县一带"
+  },
+  "notes": "黄河渡口，在范县境内，「去東阿六十里」，「在武陽縣東北七十里」（《水经注》卷五引《述征记》《魏土地记》）。兴平元年（194 年）程昱派兵「絕倉亭津」，挡住陈宫（《三国志·程昱传》）；建安六年（201 年）曹操「擊紹倉亭軍，破之」（《武帝纪》）。 确切位置**待考**，点位是推算的。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十一回「曹操倉亭破本初」。"
+    }
+  ],
+  "sources": [
+    "sgz-1",
+    "sgz-14",
+    "sjz-05",
+    "sgyy-31"
+  ]
+}

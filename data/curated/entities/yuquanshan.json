@@ -1,0 +1,47 @@
+{
+  "id": "yuquanshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "玉泉山",
+      "trad": "玉泉山",
+      "pinyin": "Yuquanshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.681,
+          30.7896
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yuquansi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北宜昌市当阳市玉泉寺一带"
+  },
+  "notes": "当阳境内的山，山下有玉泉寺。寺始建于南朝梁，「玉泉」的名字是隋代才有的（维基百科「玉泉寺」），三国时山叫什么**待考**。《三国志》里没有玉泉山。 坐标依据：Wikidata Q15929262（玉泉寺）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十七回「玉泉山關公顯聖」，说山在「當陽縣」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-yuquansi",
+    "sgyy-77"
+  ]
+}

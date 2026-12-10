@@ -1,0 +1,59 @@
+{
+  "id": "hanjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汉津",
+      "trad": "漢津",
+      "pinyin": "Hanjin",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口"
+    },
+    {
+      "name": "汉津口",
+      "trad": "漢津口",
+      "pinyin": "Hanjinkou",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "小说用语"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5801,
+          30.7002
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-hanjin"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北荆门市沙洋县汉江边"
+  },
+  "notes": "汉水上的渡口。建安十三年（208 年）刘备在长坂战败，「斜趨漢津，適與羽船會，得濟沔」，再到夏口（《三国志·先主传》）。点位取今沙洋县（据维基百科「汉津」）；《水经注》把刘备渡河的地方写在扬口，也在汉水边。 地图上的沔水线是按县城连出来的，这一段比今天的汉江偏东很多，所以点不在线上，原因见「沔水」的说明。 坐标依据：Wikidata Q132436（沙洋县）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第四十二回「劉豫州敗走漢津口」。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-hanjin",
+    "sgz-32",
+    "sjz-28",
+    "sgyy-42"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "jigu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "箕谷",
+      "trad": "箕谷",
+      "pinyin": "Jigu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            107.3906,
+            34.0522
+          ],
+          [
+            106.9386,
+            33.1894
+          ]
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jigu",
+        "tjhz-71",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "有两说：陕西宝鸡市太白县，或陕西汉中市北"
+  },
+  "notes": "建兴六年（228 年）诸葛亮扬言走斜谷道，派赵云、邓芝「為疑軍，據箕谷」，自己去攻祁山（《三国志·诸葛亮传》）。赵云、邓芝兵力弱，「失利於箕谷」（《赵云传》）。 位置有两说：① 今太白县（维基百科「箕谷」）。② 胡三省注：「今興元府褒縣北十五里有箕山……趙雲、鄧芝所據，卽此谷也」（《资治通鉴》卷七十一），点位取古褒城县治，实际在它以北。 坐标依据：Wikidata Q109412948；CHGIS SYS_ID 200399（褒城县）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十五回，赵云、邓芝在箕谷做疑兵。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "chgis-cnty",
+    "zhwiki-jigu",
+    "sgz-35",
+    "sgz-36",
+    "tjhz-71",
+    "sgyy-95"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "tiandangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "天荡山",
+      "trad": "天蕩山",
+      "pinyin": "Tiandangshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6608,
+          33.1896
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-tiandangshan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西汉中市勉县"
+  },
+  "notes": "勉县境内的山，和定军山隔汉水相对（维基百科「天荡山」）。 《三国志》里没有出现这个名字。 坐标依据：Wikidata Q109412789。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十回「老黃忠計奪天蕩山」是**小说情节**：《三国志》全书（含裴松之注）没有提到天荡山，黄忠传只写了定军山之战。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-tiandangshan",
+    "sgyy-70"
+  ]
+}

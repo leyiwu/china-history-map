@@ -1,0 +1,52 @@
+{
+  "id": "sanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "散关",
+      "trad": "散關",
+      "pinyin": "Sanguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "大散关",
+      "trad": "大散關",
+      "pinyin": "Dasanguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.01,
+          34.2717
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-dasanguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西宝鸡市西南约 17 公里"
+  },
+  "notes": "关中通往汉中、武都的关口。建安二十年（215 年）曹操打张鲁，「自陳倉以出散關，至河池」（《三国志·武帝纪》）；228 年冬诸葛亮「復出散關，圍陳倉，糧盡退」（《后主传》）。《水经注》已经写作「大散關」。 坐标依据：Wikidata Q25112772（大散关）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-dasanguan",
+    "sgz-1",
+    "sgz-33",
+    "sjz-17"
+  ]
+}
