@@ -60,6 +60,11 @@ export type Entity = {
   novelNotes?: { book: string; note: string }[];
   /** 线状要素在地图上的特别颜色（传统舆图把河水画成黄色）；不写就用默认的水色 */
   lineColor?: "yellow";
+  /**
+   * 次要的地名：缩小时只画点、不写名字，放大后才写；和旁边的地名重叠时让位（如北原让五丈原、博望让宛）。
+   * 只影响地图上的名字，搜索和详情不受影响。
+   */
+  minorLabel?: boolean;
   sources: string[];
 };
 

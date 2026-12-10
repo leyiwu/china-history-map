@@ -41,6 +41,8 @@ const INK = "#7a2e12";
 const PAPER = "#f6efdf";
 const PASS = "#3d5a2a";
 const DISPUTED = "#7d2a6b";
+/** 次要的地名放大到这一级才写名字（过滤条件里的缩放级别只按整数算） */
+const MINOR_LABEL_ZOOM = 7;
 // 周边政权与民族：近黑的深紫色旗帜和名字，和水系的蓝、汉郡县的赭红分开
 const FRONTIER = "#2b1d3a";
 const FRONTIER_FLAG = "#4a3366";
@@ -328,13 +330,16 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     },
     paint: { "text-color": FRONTIER, "text-halo-color": PAPER, "text-halo-width": 2.5 },
   });
+  // 次要的地名（数据里的 minorLabel）放大后才写名字，和旁边的地名重叠时让位
+  const isMinor = ["boolean", ["get", "minor"], false];
   map.addLayer({
     id: "hist-site-label",
     type: "symbol",
     source: "hist",
     minzoom: 4.8,
-    filter: ["in", ["get", "kind"], ["literal", ["site", "pass"]]] as never,
+    filter: ["all", ["in", ["get", "kind"], ["literal", ["site", "pass"]]], ["any", ["!", isMinor], [">=", ["zoom"], MINOR_LABEL_ZOOM]]] as never,
     layout: {
+      "symbol-sort-key": ["case", isMinor, 1, 0] as never,
       "text-field": ["get", "name"],
       "text-font": font,
       "text-size": ["interpolate", ["linear"], ["zoom"], 5, 12, 9, 15],

@@ -77,6 +77,7 @@ export function snapshotFeatures(entities: Entity[], year: number): FeatureColle
         inferred: !!s.inferred,
         color: Math.max(0, zhouIds.indexOf(e.id)),
         lineColor: e.lineColor ?? "",
+        minor: !!e.minorLabel,
       },
       geometry: s.geometry,
     });

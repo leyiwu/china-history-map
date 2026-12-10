@@ -44,6 +44,7 @@ for (const e of entities) {
   if (!KINDS.has(e.kind)) fail(w, `kind 不合法：${e.kind}`);
   if (!e.names?.length) fail(w, "没有名称");
   if (e.lineColor !== undefined && !LINE_COLORS.has(e.lineColor)) fail(w, `lineColor 不合法：${e.lineColor}`);
+  if (e.minorLabel !== undefined && (e.minorLabel !== true || !["site", "pass"].includes(e.kind))) fail(w, "minorLabel 只能写 true，而且只用于 site、pass");
   e.states ??= []; // 位置待考的记录可以没有 states
   e.relations ??= [];
   if (!e.sources?.length) fail(w, "没有来源");
