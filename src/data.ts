@@ -1,7 +1,7 @@
 import MiniSearch from "minisearch";
 import * as OpenCC from "opencc-js/t2cn";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
-import type { Dataset, Entity, GeoState, NameRecord } from "./types";
+import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
 import { KIND_LABEL, PRECISION_LABEL } from "./config";
 
 export async function loadDataset(): Promise<Dataset> {
@@ -51,9 +51,16 @@ export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
 /**
  * 当前断面上的历史要素，供地图渲染。
  * 以后才有的地方也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
+ * 界线（kind 写成 border）：政权的外缘带上这个政权的颜色（color）。
  */
-export function snapshotFeatures(entities: Entity[], year: number): FeatureCollection<Geometry> {
+export function snapshotFeatures(entities: Entity[], year: number, borders: Border[] = []): FeatureCollection<Geometry> {
   const features: Feature<Geometry>[] = [];
+  const byId = new Map(entities.map((e) => [e.id, e]));
+  for (const b of borders) {
+    if (!within(b, year)) continue;
+    const color = b.level === "regime" ? (byId.get(b.between[0])?.color ?? "") : "";
+    features.push({ type: "Feature", properties: { id: b.id, kind: "border", level: b.level, color }, geometry: b.geometry });
+  }
   for (const e of entities) {
     const s = placeAt(e, year);
     if (!s) continue;
@@ -74,16 +81,16 @@ export function snapshotFeatures(entities: Entity[], year: number): FeatureColle
         precision: s.precision,
         inferred: !!s.inferred,
         lineColor: e.lineColor ?? "",
-        fillColor: e.fillColor ?? "",
+        color: e.color ?? "",
         minor: !!e.minorLabel,
       },
       geometry: s.geometry,
     });
-    // 州名、铺底色的政权名单独放一个点，避免多块多边形重复标注
-    if ((tier === "zhou" || e.fillColor) && s.labelPoint)
+    // 州名、有颜色的政权名单独放一个点，避免多块多边形重复标注
+    if ((tier === "zhou" || e.color) && s.labelPoint)
       features.push({
         type: "Feature",
-        properties: { id: e.id, kind: "label", tier: tier ?? e.kind, name, fillColor: e.fillColor ?? "" },
+        properties: { id: e.id, kind: "label", tier: tier ?? e.kind, name, color: e.color ?? "" },
         geometry: { type: "Point", coordinates: s.labelPoint },
       });
   }

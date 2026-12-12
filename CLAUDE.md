@@ -83,7 +83,7 @@ npm run build:data              # 只校验并生成 public/data/entities.json
 npm run typecheck               # 类型检查
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt   # 数据脚本环境
 .venv/bin/python scripts/extract_chgis.py   # 从 CHGIS 摘取指定的少量记录（需要先下载 CHGIS）
-.venv/bin/python scripts/build_zhou_voronoi.py   # 由郡国治所重新生成十三州约略范围（需要 Natural Earth，见 data/raw/natural-earth/README.md）
+.venv/bin/python scripts/build_zhou_voronoi.py   # 由郡国治所重新生成十三州约略范围和陆上的州界（需要 Natural Earth，见 data/raw/natural-earth/README.md）
 .venv/bin/python scripts/build_han_extent.py    # 只把现有的十三州合并成「汉」的范围（上一条结尾会自动跑）
 ```
 

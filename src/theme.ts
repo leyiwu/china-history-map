@@ -1,4 +1,5 @@
-// 地图的配色和字体。现在只有一套「墨线舆图」：宣纸底、淡墨山影、墨色海岸、海面鱼鳞波、朱色郡国治所。
+// 地图的配色和字体。现在只有一套「墨线舆图」：宣纸底、淡墨山影、墨色海岸、海面鱼鳞波、朱色郡国治所、
+// 墨色点划线的州界、朱红的汉的外缘。
 // 以后要加别的风格（青绿山水、现代地图集），再加一个同样结构的对象，并做切换（见 docs/todo.md）。
 
 export type MapTheme = {
@@ -39,11 +40,28 @@ export type MapTheme = {
   jun: string;
   junLine: string;
   junLabel: string;
+  /** 州界：推算的约略界线，海岸不画。缩放 3 级和 8 级时的线宽；dash 以线宽为单位 */
+  zhouBorder: { color: string; width: [number, number]; opacity: number; dash: number[] };
   /**
-   * 政权的底色（数据里的 fillColor 决定用哪一种）：底色在缩放 3、6、9 级时的不透明度，
-   * 以及写在范围中间的大字（缩小看全国时显示，放大到郡县一级淡出）
+   * 政权的颜色（数据里的 color 决定用哪一种，如汉的火德红）：
+   * 外缘界线（缩放 3 级和 8 级时的线宽）和它内侧的一条淡色边带；
+   * 底色（缩放 3、6、9 级时的不透明度，全是 0 就不铺）；写在范围中间的大字（不透明度为 0 就不写）
    */
-  regimeFill: Record<"red", { fill: string; opacity: [number, number, number]; label: string; labelOpacity: number }>;
+  regime: Record<
+    "red",
+    {
+      line: string;
+      lineWidth: [number, number];
+      lineOpacity: number;
+      band: string;
+      bandWidth: [number, number];
+      bandOpacity: number;
+      fill: string;
+      fillOpacity: [number, number, number];
+      label: string;
+      labelOpacity: number;
+    }
+  >;
   selected: string;
 };
 
@@ -57,7 +75,9 @@ export function applyThemeToCss(root: HTMLElement) {
     "--river": THEME.river,
     "--river-yellow": THEME.riverYellow,
     "--river-yellow-edge": THEME.riverYellowEdge,
-    "--han-red": THEME.regimeFill.red.fill,
+    "--zhou-border": THEME.zhouBorder.color,
+    "--han-line": THEME.regime.red.line,
+    "--han-band": THEME.regime.red.band,
   };
   for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
 }
@@ -104,6 +124,21 @@ export const THEME: MapTheme = {
   jun: "#a8382a",
   junLine: "#9c5b2e",
   junLabel: "#7a3420",
-  regimeFill: { red: { fill: "#c0503a", opacity: [0.14, 0.12, 0.08], label: "#a8382a", labelOpacity: 0.3 } },
+  zhouBorder: { color: "#4a3828", width: [1.2, 2.4], opacity: 0.85, dash: [6, 2, 1.2, 2] },
+  regime: {
+    red: {
+      line: "#a8382a",
+      lineWidth: [1.4, 2.8],
+      lineOpacity: 0.85,
+      band: "#c0503a",
+      bandWidth: [5, 12],
+      bandOpacity: 0.2,
+      // 墨线舆图只画外缘，不铺底色、不写大字（2026-12-12 试过整片淡红和大字「汉」，不好看）
+      fill: "#c0503a",
+      fillOpacity: [0, 0, 0],
+      label: "#a8382a",
+      labelOpacity: 0,
+    },
+  },
   selected: "#c0392b",
 };

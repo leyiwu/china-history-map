@@ -65,7 +65,7 @@ export default function App() {
 
   const byId = useMemo(() => new Map<string, Entity>((data?.entities ?? []).map((e) => [e.id, e])), [data]);
   const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
-  const features = useMemo(() => snapshotFeatures(data?.entities ?? [], SNAPSHOT.year), [data]);
+  const features = useMemo(() => snapshotFeatures(data?.entities ?? [], SNAPSHOT.year, data?.borders), [data]);
   const search = useMemo(() => (data ? buildSearch(data.entities, SNAPSHOT.year) : null), [data]);
   const selected = selectedId ? byId.get(selectedId) ?? null : null;
 
@@ -249,8 +249,11 @@ export default function App() {
           <li><span className="sw sw-pass" />关隘</li>
           <li><span className="sw sw-jun" />郡国治所</li>
           <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>
-          {(data?.entities ?? []).filter((e) => e.fillColor && stateAt(e, year)).map((e) => (
-            <li key={e.id}><span className={`sw sw-fill sw-fill-${e.fillColor}`} />{nameAt(e, year).name}（约略范围）</li>
+          {(data?.borders ?? []).some((b) => b.level === "zhou" && b.begin <= year && year <= b.end) && (
+            <li><span className="sw sw-border-zhou" />州界（推算的约略界线）</li>
+          )}
+          {(data?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
+            <li key={e.id}><span className={`sw sw-border-${e.color}`} />{nameAt(e, year).name}的外缘（推算的约略界线）</li>
           ))}
           <li><span className="sw sw-river" />河道（推定示意）</li>
           {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (

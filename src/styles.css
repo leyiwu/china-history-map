@@ -16,7 +16,9 @@
   --river: #40606e;
   --river-yellow: #c99a2e;
   --river-yellow-edge: #7d5a12;
-  --han-red: #c0503a;
+  --zhou-border: #5b4636;
+  --han-line: #a8382a;
+  --han-band: #c0503a;
   --bar-h: 56px;
   --font-song: "Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
   font-family: var(--font-song);
@@ -108,7 +110,9 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .sw-pass { border-radius: 50%; background: var(--pass); border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--pass); width: 12px; height: 12px; margin: 2px; }
 /* 郡国治所：方框套方框，和地图上的符号一样 */
 .sw-jun { width: 11px; height: 11px; margin: 2.5px; background: var(--paper); box-shadow: inset 0 0 0 2px var(--jun), inset 0 0 0 4px var(--paper), inset 0 0 0 6px var(--jun); }
-.sw-fill-red { width: 18px; height: 13px; background: color-mix(in srgb, var(--han-red) 26%, var(--paper)); border: 1px solid color-mix(in srgb, var(--han-red) 40%, var(--paper)); }
+/* 州界：点划线；汉的外缘：朱红线，下面（里边）一条淡红边带 */
+.sw-border-zhou { height: 2px; background: repeating-linear-gradient(90deg, var(--zhou-border) 0 7px, transparent 7px 9px, var(--zhou-border) 9px 10.5px, transparent 10.5px 12.5px); }
+.sw-border-red { height: 8px; margin-top: 6px; background: linear-gradient(var(--han-line) 0 2.5px, color-mix(in srgb, var(--han-band) 30%, transparent) 2.5px 8px); }
 .sw-river { height: 0; border-top: 3px dashed var(--river); }
 .sw-river-yellow { border-top: 4px dashed var(--river-yellow); box-shadow: 0 -1px 0 color-mix(in srgb, var(--river-yellow-edge) 60%, transparent), 0 1px 0 color-mix(in srgb, var(--river-yellow-edge) 60%, transparent) inset; }
 .sw-lake { width: 20px; height: 14px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'><ellipse cx='14' cy='10' rx='13' ry='9' fill='%23c9dde2' stroke='%232f6f82'/><path d='M6 8q2-2 4 0t4 0 4 0 4 0M5 12q2-2 4 0t4 0 4 0 4 0 4 0M8 16q2-2 4 0t4 0 4 0' fill='none' stroke='%232f6f82' stroke-width='1.3'/></svg>") center / contain no-repeat; }

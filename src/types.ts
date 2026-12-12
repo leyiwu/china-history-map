@@ -61,10 +61,10 @@ export type Entity = {
   /** 线状要素在地图上的特别颜色（传统舆图把河水画成黄色）；不写就用默认的水色 */
   lineColor?: "yellow";
   /**
-   * 政权范围在地图上铺的底色（如东汉以火德自居、色尚赤，铺淡红）；颜色深浅由风格决定。
-   * 不写就不铺底色。理由和出处写在 notes 里。
+   * 政权在地图上的颜色（如东汉以火德自居、色尚赤，用红）：画它的外缘界线；风格也可以用它铺底色。
+   * 具体的色调由风格决定（src/theme.ts）。理由和出处写在 notes 里。
    */
-  fillColor?: "red";
+  color?: "red";
   /**
    * 次要的地名：缩小时只画点、不写名字，放大后才写；和旁边的地名重叠时让位（如北原让五丈原、博望让宛）。
    * 只影响地图上的名字，搜索和详情不受影响。
@@ -75,4 +75,22 @@ export type Entity = {
 
 export type Source = { id: string; title: string; url?: string; citation?: string };
 
-export type Dataset = { entities: Entity[]; sources: Source[] };
+/**
+ * 界线：本站从约略范围算出来的陆上界线（州与州之间、政权与外面之间），海岸不算。
+ * 不是史料记载的界线；年代和来源都跟着它两边的范围走（scripts/build-data.mjs 里算好）。
+ */
+export type Border = {
+  id: string;
+  /** zhou：州与州之间；regime：政权与外面之间 */
+  level: "zhou" | "regime";
+  confidence?: "documented" | "approximate" | "contested";
+  /** 界线两边的记录（政权的外缘只有这个政权自己） */
+  between: string[];
+  begin: number;
+  end: number;
+  sourceIds: string[];
+  changes?: string;
+  geometry: Geometry;
+};
+
+export type Dataset = { entities: Entity[]; sources: Source[]; borders: Border[] };

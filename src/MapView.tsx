@@ -54,8 +54,8 @@ const RIVER_YELLOW = THEME.riverYellow;
 const RIVER_YELLOW_EDGE = THEME.riverYellowEdge;
 const RIVER_YELLOW_LABEL = THEME.riverYellowLabel;
 const HIST_LAYERS = {
-  // 「汉」的底色由十三州合并而来，和州名一起开关
-  histZhou: ["regime-fill", "regime-label", "zhou-fill", "zhou-label"],
+  // 州界、「汉」的外缘和底色都由十三州而来，和州名一起开关
+  histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
   histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-river-label", "lake-dot"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
@@ -188,47 +188,106 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   const isPoint = ["==", ["geometry-type"], "Point"];
   const tier = (t: string) => ["==", ["get", "tier"], t];
   const zhouPoly = ["all", tier("zhou"), ["==", ["get", "kind"], "admin"], isPolygon];
-  // 政权的底色（如汉的淡红）：铺在晕渲之下、水面之下，海岸由底图的海面盖齐；不响应点击
-  const fills = Object.entries(THEME.regimeFill);
-  const byFill = (pick: (f: (typeof fills)[number][1]) => string | number, other: string | number) =>
-    ["match", ["get", "fillColor"], ...fills.flatMap(([k, f]) => [k, pick(f)]), other];
+  // 政权的颜色（数据里的 color，如汉的火德红）决定外缘界线、边带、底色和大字的颜色，具体色调由风格决定
+  const regimes = Object.entries(THEME.regime);
+  type RegimeStyle = (typeof regimes)[number][1];
+  const byRegime = (pick: (r: RegimeStyle) => string | number, other: string | number) =>
+    ["match", ["get", "color"], ...regimes.flatMap(([k, r]) => [k, pick(r)]), other];
+  const hasColor = ["!=", ["get", "color"], ""];
+  // 底色：铺在晕渲之下、水面之下，海岸由底图的海面盖齐；风格里不透明度都是 0 就不铺
+  if (regimes.some(([, r]) => r.fillOpacity.some((o) => o > 0)))
+    map.addLayer(
+      {
+        id: "regime-fill",
+        type: "fill",
+        source: "hist",
+        filter: ["all", ["==", ["get", "kind"], "regime"], hasColor, isPolygon] as never,
+        paint: {
+          "fill-color": byRegime((r) => r.fill, "rgba(0,0,0,0)") as never,
+          "fill-opacity": ["interpolate", ["linear"], ["zoom"], 3, byRegime((r) => r.fillOpacity[0], 0), 6, byRegime((r) => r.fillOpacity[1], 0), 9, byRegime((r) => r.fillOpacity[2], 0)] as never,
+        },
+      },
+      map.getLayer("hillshade") ? "hillshade" : undefined,
+    );
+  // 界线：本站从约略范围推算的陆上界线（州与州之间、汉与外面之间），海岸不画。
+  // 画在晕渲之上、海面之下：界线碰到海岸的一头多伸进海里一点，由底图的海面盖齐，两份海岸线对不齐也不留缺口
+  const belowSea = map.getLayer("water") ? "water" : undefined;
+  const isBorder = (level: string) => ["all", ["==", ["get", "kind"], "border"], ["==", ["get", "level"], level]];
+  const byZoom = (z3: unknown, z8: unknown) => ["interpolate", ["linear"], ["zoom"], 3, z3, 8, z8];
+  // 政权外缘内侧的淡色边带：沿着界线走，政权在左手边，所以往左偏（负值）
   map.addLayer(
     {
-      id: "regime-fill",
-      type: "fill",
+      id: "regime-border-band",
+      type: "line",
       source: "hist",
-      filter: ["all", ["==", ["get", "kind"], "regime"], ["!=", ["get", "fillColor"], ""], isPolygon] as never,
+      filter: isBorder("regime") as never,
+      layout: { "line-join": "round" },
       paint: {
-        "fill-color": byFill((f) => f.fill, "rgba(0,0,0,0)") as never,
-        "fill-opacity": ["interpolate", ["linear"], ["zoom"], 3, byFill((f) => f.opacity[0], 0), 6, byFill((f) => f.opacity[1], 0), 9, byFill((f) => f.opacity[2], 0)] as never,
+        "line-color": byRegime((r) => r.band, "rgba(0,0,0,0)") as never,
+        "line-width": byZoom(byRegime((r) => r.bandWidth[0], 0), byRegime((r) => r.bandWidth[1], 0)) as never,
+        "line-offset": byZoom(byRegime((r) => -(r.bandWidth[0] + r.lineWidth[0]) / 2, 0), byRegime((r) => -(r.bandWidth[1] + r.lineWidth[1]) / 2, 0)) as never,
+        "line-opacity": byRegime((r) => r.bandOpacity, 0) as never,
       },
     },
-    map.getLayer("hillshade") ? "hillshade" : undefined,
+    belowSea,
   );
-  // 十三州：范围是约略的，现在不画州界，只留一层看不见的面，点州内的空白处打开州的卡片
+  map.addLayer(
+    {
+      id: "zhou-border",
+      type: "line",
+      source: "hist",
+      filter: isBorder("zhou") as never,
+      layout: { "line-join": "round" },
+      paint: {
+        "line-color": THEME.zhouBorder.color,
+        "line-width": byZoom(THEME.zhouBorder.width[0], THEME.zhouBorder.width[1]) as never,
+        "line-opacity": THEME.zhouBorder.opacity,
+        "line-dasharray": THEME.zhouBorder.dash,
+      },
+    },
+    belowSea,
+  );
+  map.addLayer(
+    {
+      id: "regime-border",
+      type: "line",
+      source: "hist",
+      filter: isBorder("regime") as never,
+      layout: { "line-join": "round" },
+      paint: {
+        "line-color": byRegime((r) => r.line, "rgba(0,0,0,0)") as never,
+        "line-width": byZoom(byRegime((r) => r.lineWidth[0], 0), byRegime((r) => r.lineWidth[1], 0)) as never,
+        "line-opacity": byRegime((r) => r.lineOpacity, 0) as never,
+      },
+    },
+    belowSea,
+  );
+  // 十三州：留一层看不见的面，点州内的空白处打开州的卡片
   map.addLayer({ id: "zhou-fill", type: "fill", source: "hist", filter: zhouPoly as never, paint: { "fill-color": "#000", "fill-opacity": 0 } });
-  // 政权名：写在范围中间的大字，像印在纸上（随地图转动、倾斜）；缩小看全国时显示，放大到郡县一级淡出，不挡别的名字
-  map.addLayer({
-    id: "regime-label",
-    type: "symbol",
-    source: "hist",
-    maxzoom: 6,
-    filter: ["all", ["==", ["get", "kind"], "label"], ["!=", ["get", "fillColor"], ""]] as never,
-    layout: {
-      "text-field": ["get", "name"],
-      "text-font": THEME.boldFont,
-      // 字号跟着地图一起放大，像印在纸上；MapLibre 的字号最大约 255，再放大就不变了
-      "text-size": ["interpolate", ["exponential", 2], ["zoom"], 3, 110, 4.2, 250, 6, 254] as never,
-      "text-allow-overlap": true,
-      "text-ignore-placement": true,
-      "text-rotation-alignment": "map",
-      "text-pitch-alignment": "map",
-    },
-    paint: {
-      "text-color": byFill((f) => f.label, "#000") as never,
-      "text-opacity": ["interpolate", ["linear"], ["zoom"], 3, byFill((f) => f.labelOpacity, 0), 4.8, byFill((f) => f.labelOpacity, 0), 5.8, 0] as never,
-    },
-  });
+  // 政权名：写在范围中间的大字，像印在纸上（随地图转动、倾斜）；缩小看全国时显示，放大到郡县一级淡出，不挡别的名字。
+  // 风格里不透明度为 0 就不写
+  if (regimes.some(([, r]) => r.labelOpacity > 0))
+    map.addLayer({
+      id: "regime-label",
+      type: "symbol",
+      source: "hist",
+      maxzoom: 6,
+      filter: ["all", ["==", ["get", "kind"], "label"], hasColor] as never,
+      layout: {
+        "text-field": ["get", "name"],
+        "text-font": THEME.boldFont,
+        // 字号跟着地图一起放大，像印在纸上；MapLibre 的字号最大约 255，再放大就不变了
+        "text-size": ["interpolate", ["exponential", 2], ["zoom"], 3, 110, 4.2, 250, 6, 254] as never,
+        "text-allow-overlap": true,
+        "text-ignore-placement": true,
+        "text-rotation-alignment": "map",
+        "text-pitch-alignment": "map",
+      },
+      paint: {
+        "text-color": byRegime((r) => r.label, "#000") as never,
+        "text-opacity": ["interpolate", ["linear"], ["zoom"], 3, byRegime((r) => r.labelOpacity, 0), 4.8, byRegime((r) => r.labelOpacity, 0), 5.8, 0] as never,
+      },
+    });
   // 郡国：有多边形的（徐州一带，CHGIS）画细线；其他只画治所点
   const junPoly = ["all", tier("jun"), isPolygon];
   map.addLayer({ id: "jun-fill", type: "fill", source: "hist", minzoom: 6, filter: junPoly as never, paint: { "fill-color": THEME.junLine, "fill-opacity": 0.05 } });
@@ -329,7 +388,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   });
   // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
   // 旗杆底端落在标点上；旗帜永远显示（不会被挤掉），但占位，名字会避开旗帜，放不下时才隐藏。
-  // 有范围（多边形）的政权不插旗，铺底色（见 han-fill）
+  // 有范围（多边形）的政权不插旗，画外缘（见 regime-border）
   const isRegime = ["all", ["==", ["get", "kind"], "regime"], isPoint];
   if (!map.hasImage("banner")) map.addImage("banner", bannerIcon(), { pixelRatio: 2 });
   const font = THEME.siteFont;

@@ -1,4 +1,5 @@
 // 把 data/curated/ 里的手工数据校验后，生成前端用的 public/data/entities.json。
+// 另外带上本站生成的界线（data/curated/generated/ 里 properties.border 有值的要素，如州界）。
 // 规则（见 CLAUDE.md）：每条历史数据必须有来源；精度必须标注；年份是整数，不能是 0。
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -11,7 +12,9 @@ const OUT = join(ROOT, "public/data");
 const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle"]);
 const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
 const LINE_COLORS = new Set(["yellow"]);
-const FILL_COLORS = new Set(["red"]);
+const REGIME_COLORS = new Set(["red"]);
+const BORDER_LEVELS = new Set(["zhou", "regime"]);
+const CONFIDENCES = new Set(["documented", "approximate", "contested"]);
 
 const errors = [];
 const fail = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -37,6 +40,8 @@ for (const f of readdirSync(join(CUR, "entities")).filter((f) => f.endsWith(".js
   }
 }
 const ids = new Set();
+// 每个几何引用被哪条记录的哪一段用到：界线要跟着它两边的范围走
+const refUsers = new Map();
 for (const e of entities) {
   const w = e.id ?? "(无 id)";
   if (!e.id) fail(w, "缺少 id");
@@ -45,7 +50,7 @@ for (const e of entities) {
   if (!KINDS.has(e.kind)) fail(w, `kind 不合法：${e.kind}`);
   if (!e.names?.length) fail(w, "没有名称");
   if (e.lineColor !== undefined && !LINE_COLORS.has(e.lineColor)) fail(w, `lineColor 不合法：${e.lineColor}`);
-  if (e.fillColor !== undefined && (!FILL_COLORS.has(e.fillColor) || e.kind !== "regime")) fail(w, `fillColor 不合法：${e.fillColor}（只用于政权）`);
+  if (e.color !== undefined && (!REGIME_COLORS.has(e.color) || e.kind !== "regime")) fail(w, `color 不合法：${e.color}（只用于政权）`);
   if (e.minorLabel !== undefined && (e.minorLabel !== true || !["site", "pass"].includes(e.kind))) fail(w, "minorLabel 只能写 true，而且只用于 site、pass");
   e.states ??= []; // 位置待考的记录可以没有 states
   e.relations ??= [];
@@ -72,6 +77,7 @@ for (const e of entities) {
     if (!s.sourceIds?.length) fail(w, `states[${i}] 没有来源`);
     for (const id of s.sourceIds ?? []) if (!sourceIds.has(id)) fail(w, `states[${i}] 未知来源 ${id}`);
     if (s.geometry?.ref) {
+      refUsers.set(s.geometry.ref, [...(refUsers.get(s.geometry.ref) ?? []), { id: e.id, begin: s.begin, end: s.end, sourceIds: s.sourceIds ?? [] }]);
       const feat = extracts[s.geometry.ref];
       if (!feat) fail(w, `找不到几何引用 ${s.geometry.ref}`);
       else {
@@ -87,11 +93,44 @@ for (const e of entities) {
 for (const e of entities)
   for (const r of e.relations ?? []) if (!ids.has(r.target)) fail(e.id, `关系指向不存在的 ${r.target}`);
 
+// 界线：本站从约略范围算出来的（州与州之间、政权与外面之间），refs 写明它是哪几块范围的边。
+// 哪几年画，取两边记录年代的交集；来源取两边的来源
+const borders = [];
+for (const [key, feat] of Object.entries(extracts)) {
+  const level = feat.properties?.border;
+  if (level === undefined) continue;
+  if (!BORDER_LEVELS.has(level)) fail(key, `border 不合法：${level}`);
+  const conf = feat.properties.confidence;
+  if (conf !== undefined && !CONFIDENCES.has(conf)) fail(key, `confidence 不合法：${conf}`);
+  const refs = feat.properties.refs ?? [];
+  if (!refs.length) fail(key, "界线没有写 refs（它是哪几块范围的边）");
+  const sides = refs.map((r) => {
+    const users = refUsers.get(r) ?? [];
+    if (users.length !== 1) fail(key, `界线引用的 ${r} 应该恰好有一条记录用到，现在有 ${users.length} 条`);
+    return users[0];
+  });
+  if (!sides.length || sides.some((x) => !x)) continue;
+  const begin = Math.max(...sides.map((x) => x.begin));
+  const end = Math.min(...sides.map((x) => x.end));
+  if (begin > end) fail(key, "界线两边的范围年代不重叠");
+  borders.push({
+    id: key,
+    level,
+    confidence: conf,
+    between: sides.map((x) => x.id),
+    begin,
+    end,
+    sourceIds: [...new Set(sides.flatMap((x) => x.sourceIds))],
+    changes: feat.properties.changes,
+    geometry: feat.geometry,
+  });
+}
+
 if (errors.length) {
   console.error("数据校验失败：\n  " + errors.join("\n  "));
   process.exit(1);
 }
 
 mkdirSync(OUT, { recursive: true });
-writeFileSync(join(OUT, "entities.json"), JSON.stringify({ entities, sources }));
-console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源 → public/data/entities.json`);
+writeFileSync(join(OUT, "entities.json"), JSON.stringify({ entities, sources, borders }));
+console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源，${borders.length} 条界线 → public/data/entities.json`);
