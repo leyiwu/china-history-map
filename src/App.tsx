@@ -31,6 +31,14 @@ function writeUrl(sel: string | null, v: ViewState | null) {
 const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
 const NARROW = window.innerWidth < 720;
 
+/** 放大镜图标 */
+const SearchIcon = () => (
+  <svg className="search-icon" viewBox="0 0 20 20" aria-hidden="true">
+    <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+    <path d="M12.8 12.8 17 17" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+  </svg>
+);
+
 export default function App() {
   const initial = useRef(readUrl()).current;
   const [data, setData] = useState<Dataset | null>(null);
@@ -45,7 +53,9 @@ export default function App() {
   const [hits, setHits] = useState<SearchHit[]>([]);
   const [elevation, setElevation] = useState<number | null>(null);
   const [map, setMap] = useState<MLMap | null>(null);
-  const [panelOpen, setPanelOpen] = useState(!NARROW);
+  // 电脑上默认显示图例、收起图层；手机上都收起（从菜单打开，在底部弹出）
+  const [panelOpen, setPanelOpen] = useState(false);
+  const [legendOpen, setLegendOpen] = useState(!NARROW);
   const [aboutOpen, setAboutOpen] = useState(false);
   const viewRef = useRef<ViewState>(initial.view);
 
@@ -68,7 +78,10 @@ export default function App() {
       const e = id ? byId.get(id) : null;
       const s = e ? placeAt(e, SNAPSHOT.year) : null;
       if (fly && map && s) flyToGeometry(map, s.geometry);
-      if (id && NARROW) setPanelOpen(false);
+      if (id && NARROW) {
+        setPanelOpen(false);
+        setLegendOpen(false);
+      }
     },
     [byId, map],
   );
@@ -112,12 +125,34 @@ export default function App() {
 
   const km = measurePoints.length === 2 ? distance(measurePoints[0], measurePoints[1], { units: "kilometers" }) : null;
   const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
+  const toggleMeasure = () => {
+    setMeasuring((m) => !m);
+    setMeasurePoints([]);
+    setMeasureLabels([]);
+  };
+  // 手机上底部只放一个面板：打开一个就收起另一个
+  const togglePanel = () => {
+    setPanelOpen((o) => !o);
+    if (NARROW) setLegendOpen(false);
+  };
+  const toggleLegend = () => {
+    setLegendOpen((o) => !o);
+    if (NARROW) setPanelOpen(false);
+  };
+  const year = SNAPSHOT.year;
 
   return (
     <div className="app">
-      <header className="topbar">
-        <div className="brand">舆图</div>
+      <header className="menubar">
+        <div className="brand">
+          <span className="seal" aria-hidden="true">舆图</span>
+          <span className="brand-text">
+            <b>舆图</b>
+            <small>历史小说地理图谱</small>
+          </span>
+        </div>
         <div className="search">
+          <SearchIcon />
           <input
             value={query}
             placeholder="搜古地名或今地名：小沛、下邳、南京…"
@@ -153,16 +188,19 @@ export default function App() {
             </div>
           )}
         </div>
-        <div className="year" title={SNAPSHOT.note}>
-          <span className="year-label">{SNAPSHOT.label}</span>
-          <span className="year-note">{SNAPSHOT.note}</span>
+        <div className="era" title={SNAPSHOT.note}>
+          <span className="era-main">
+            {SNAPSHOT.label}
+            <em>{SNAPSHOT.era}</em>
+          </span>
+          <span className="era-note">{SNAPSHOT.note}</span>
         </div>
-        <div className="top-actions">
-          <button onClick={() => setPanelOpen((o) => !o)} className={panelOpen ? "active" : ""}>
-            图层
-          </button>
+        <nav className="menu">
+          <button onClick={togglePanel} className={panelOpen ? "on" : ""} aria-pressed={panelOpen}>图层</button>
+          <button onClick={toggleLegend} className={legendOpen ? "on" : ""} aria-pressed={legendOpen}>图例</button>
+          <button onClick={toggleMeasure} className={measuring ? "on" : ""} aria-pressed={measuring}>测距</button>
           <button onClick={() => setAboutOpen(true)}>关于</button>
-        </div>
+        </nav>
       </header>
 
       {error && <div className="error">{error}</div>}
@@ -181,7 +219,9 @@ export default function App() {
         onMapReady={setMap}
       />
 
+      <div className="dock">
       <div className={`panel${panelOpen ? "" : " hidden"}`}>
+        <button className="close" onClick={() => setPanelOpen(false)} aria-label="收起图层">×</button>
         <h3>图层</h3>
         <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
         <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖（海始终显示）</label>
@@ -197,27 +237,10 @@ export default function App() {
         </label>
         <button onClick={() => map?.easeTo({ pitch: 0, bearing: 0, duration: 800 })}>切回俯视</button>
         <button onClick={() => map?.easeTo({ pitch: 55, duration: 800 })}>倾斜 3D</button>
-        <h3>测距</h3>
-        <button
-          className={measuring ? "active" : ""}
-          onClick={() => {
-            setMeasuring((m) => !m);
-            setMeasurePoints([]);
-            setMeasureLabels([]);
-          }}
-        >
-          {measuring ? "结束测距" : "开始测距"}
-        </button>
-        {measuring && measurePoints.length < 2 && (
-          <div className="hint">在地图上点{measurePoints.length === 0 ? "起点" : "终点"}（点在城址附近会自动对准城址）</div>
-        )}
-        {km !== null && (
-          <div className="measure-result">
-            <div>{measureLabels.map((l) => l ?? "地图上的点").join(" → ")}</div>
-            <strong>{km.toFixed(1)} 公里</strong>
-            <div className="hint">直线距离（两点间的大圆距离），不是实际行程。</div>
-          </div>
-        )}
+      </div>
+
+      <div className={`legend-box${legendOpen ? "" : " hidden"}`}>
+        <button className="close" onClick={() => setLegendOpen(false)} aria-label="收起图例">×</button>
         <h3>图例</h3>
         <ul className="legend">
           <li><span className="sw sw-exact" />{PRECISION_LABEL.exact.short}</li>
@@ -226,14 +249,34 @@ export default function App() {
           <li><span className="sw sw-pass" />关隘</li>
           <li><span className="sw sw-jun" />郡国治所</li>
           <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>
-          <li><span className="sw sw-area" />州（推算的约略范围）</li>
+          {(data?.entities ?? []).filter((e) => e.fillColor && stateAt(e, year)).map((e) => (
+            <li key={e.id}><span className={`sw sw-fill sw-fill-${e.fillColor}`} />{nameAt(e, year).name}（约略范围）</li>
+          ))}
           <li><span className="sw sw-river" />河道（推定示意）</li>
-          {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, SNAPSHOT.year)).map((e) => (
-            <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, SNAPSHOT.year).name}（推定示意）</li>
+          {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
+            <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
           ))}
           <li><span className="sw sw-lake" />湖泽（只标位置）</li>
         </ul>
       </div>
+      </div>
+
+      {measuring && (
+        <div className="measure-box">
+          <button className="close" onClick={toggleMeasure} aria-label="结束测距">×</button>
+          <b>测距</b>
+          {measurePoints.length < 2 && (
+            <div className="hint">在地图上点{measurePoints.length === 0 ? "起点" : "终点"}（点在城址附近会自动对准城址）</div>
+          )}
+          {km !== null && (
+            <div className="measure-result">
+              <div>{measureLabels.map((l) => l ?? "地图上的点").join(" → ")}</div>
+              <strong>{km.toFixed(1)} 公里</strong>
+              <div className="hint">直线距离（两点间的大圆距离），不是实际行程。再点一下重新量。</div>
+            </div>
+          )}
+        </div>
+      )}
 
       {aboutOpen && <About onClose={() => setAboutOpen(false)} />}
 

@@ -47,6 +47,21 @@ export type MapTheme = {
   selected: string;
 };
 
+/** 图例里和地图一致的颜色，写成 CSS 变量（styles.css 里用），免得两边各写一份 */
+export function applyThemeToCss(root: HTMLElement) {
+  const vars: Record<string, string> = {
+    "--site": THEME.ink,
+    "--pass": THEME.pass,
+    "--disputed": THEME.disputed,
+    "--jun": THEME.jun,
+    "--river": THEME.river,
+    "--river-yellow": THEME.riverYellow,
+    "--river-yellow-edge": THEME.riverYellowEdge,
+    "--han-red": THEME.regimeFill.red.fill,
+  };
+  for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
+}
+
 const SONG = "'Songti SC', 'STSong', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif";
 
 export const THEME: MapTheme = {
