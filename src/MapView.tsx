@@ -310,7 +310,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   });
   // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
   // 旗杆底端落在标点上；旗帜永远显示（不会被挤掉），但占位，名字会避开旗帜，放不下时才隐藏。
-  const isRegime = ["==", ["get", "kind"], "regime"];
+  // 有范围（多边形）的政权不插旗，铺底色（见 han-fill）
+  const isRegime = ["all", ["==", ["get", "kind"], "regime"], isPoint];
   if (!map.hasImage("banner")) map.addImage("banner", bannerIcon(), { pixelRatio: 2 });
   const font = ["Noto Sans Regular"];
   map.addLayer({
@@ -366,7 +367,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     type: "symbol",
     source: "hist",
     maxzoom: 7.5,
-    filter: ["==", ["get", "kind"], "label"],
+    filter: ["all", ["==", ["get", "kind"], "label"], tier("zhou")] as never,
     layout: {
       "text-field": ["get", "name"],
       "text-font": font,

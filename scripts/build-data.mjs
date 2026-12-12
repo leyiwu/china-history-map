@@ -11,6 +11,7 @@ const OUT = join(ROOT, "public/data");
 const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle"]);
 const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
 const LINE_COLORS = new Set(["yellow"]);
+const FILL_COLORS = new Set(["red"]);
 
 const errors = [];
 const fail = (where, msg) => errors.push(`${where}: ${msg}`);
@@ -44,6 +45,7 @@ for (const e of entities) {
   if (!KINDS.has(e.kind)) fail(w, `kind 不合法：${e.kind}`);
   if (!e.names?.length) fail(w, "没有名称");
   if (e.lineColor !== undefined && !LINE_COLORS.has(e.lineColor)) fail(w, `lineColor 不合法：${e.lineColor}`);
+  if (e.fillColor !== undefined && (!FILL_COLORS.has(e.fillColor) || e.kind !== "regime")) fail(w, `fillColor 不合法：${e.fillColor}（只用于政权）`);
   if (e.minorLabel !== undefined && (e.minorLabel !== true || !["site", "pass"].includes(e.kind))) fail(w, "minorLabel 只能写 true，而且只用于 site、pass");
   e.states ??= []; // 位置待考的记录可以没有 states
   e.relations ??= [];

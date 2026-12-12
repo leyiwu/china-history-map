@@ -6,6 +6,7 @@
   - data/raw/natural-earth/ne_10m_land.zip：海岸线（公有领域，见该目录 README）
 输出：
   - data/curated/generated/zhou-voronoi-196.geojson
+  - data/curated/generated/han-196.geojson（结尾调用 build_han_extent.py，把十三州合并成「汉」）
 
 方法：
   1. 每个郡国取 196 年的治所点；郡国本身是多边形的，取它 seat_of 关系指向的城址点
@@ -129,3 +130,8 @@ for z, cs in by_zhou.items():
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False))
 print(f"{len(features)} 个州 → {OUT.relative_to(ROOT)}（{OUT.stat().st_size // 1024} KB）")
+
+# 十三州变了，「汉」的范围跟着重新合并
+import build_han_extent  # noqa: E402（同一目录下的脚本）
+
+build_han_extent.main()

@@ -77,15 +77,16 @@ export function snapshotFeatures(entities: Entity[], year: number): FeatureColle
         inferred: !!s.inferred,
         color: Math.max(0, zhouIds.indexOf(e.id)),
         lineColor: e.lineColor ?? "",
+        fillColor: e.fillColor ?? "",
         minor: !!e.minorLabel,
       },
       geometry: s.geometry,
     });
-    // 州名单独放一个点，避免多块多边形重复标注
-    if (tier === "zhou" && s.labelPoint)
+    // 州名、铺底色的政权名单独放一个点，避免多块多边形重复标注
+    if ((tier === "zhou" || e.fillColor) && s.labelPoint)
       features.push({
         type: "Feature",
-        properties: { id: e.id, kind: "label", tier: "zhou", name },
+        properties: { id: e.id, kind: "label", tier: tier ?? e.kind, name, fillColor: e.fillColor ?? "" },
         geometry: { type: "Point", coordinates: s.labelPoint },
       });
   }

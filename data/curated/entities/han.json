@@ -1,0 +1,61 @@
+{
+  "id": "han",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "汉",
+      "trad": "漢",
+      "pinyin": "Han",
+      "begin": 25,
+      "end": 220,
+      "level": "王朝"
+    },
+    {
+      "name": "东汉",
+      "trad": "東漢",
+      "pinyin": "Donghan",
+      "begin": 25,
+      "end": 220,
+      "level": "王朝",
+      "alias": true,
+      "note": "后世的叫法，和西汉区分；当时只称汉"
+    },
+    {
+      "name": "后汉",
+      "trad": "後漢",
+      "pinyin": "Houhan",
+      "begin": 25,
+      "end": 220,
+      "level": "王朝",
+      "alias": true,
+      "note": "后世的叫法，如范晔《后汉书》"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "ref": "han-196#han"
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz1",
+        "hhs-jgz2",
+        "hhs-jgz3",
+        "hhs-jgz4",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "fillColor": "red",
+  "notes": "范围是**约略**的：由十三州的约略范围合并而成，不是史料记载的疆界；西域等没有设州的地方不在其中。底色用淡红，因为东汉以火德自居：《后汉书·光武帝纪上》建武二年（26 年）「始正火德，色尚赤」。",
+  "sources": [
+    "hhs-jgz1",
+    "hhs-jgz2",
+    "hhs-jgz3",
+    "hhs-jgz4",
+    "hhs-jgz5",
+    "hhs-1a"
+  ]
+}
