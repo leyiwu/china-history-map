@@ -54,8 +54,6 @@ export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
  */
 export function snapshotFeatures(entities: Entity[], year: number): FeatureCollection<Geometry> {
   const features: Feature<Geometry>[] = [];
-  // 州的配色序号：按 id 排序后依次取色，相邻的州尽量不同色由调色板顺序决定
-  const zhouIds = entities.filter((e) => adminTier(e, year) === "zhou").map((e) => e.id).sort();
   for (const e of entities) {
     const s = placeAt(e, year);
     if (!s) continue;
@@ -75,7 +73,6 @@ export function snapshotFeatures(entities: Entity[], year: number): FeatureColle
         name,
         precision: s.precision,
         inferred: !!s.inferred,
-        color: Math.max(0, zhouIds.indexOf(e.id)),
         lineColor: e.lineColor ?? "",
         fillColor: e.fillColor ?? "",
         minor: !!e.minorLabel,

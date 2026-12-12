@@ -1,0 +1,94 @@
+// 地图的配色和字体。现在只有一套「墨线舆图」：宣纸底、淡墨山影、墨色海岸、海面鱼鳞波、朱色郡国治所。
+// 以后要加别的风格（青绿山水、现代地图集），再加一个同样结构的对象，并做切换（见 docs/todo.md）。
+
+export type MapTheme = {
+  name: string;
+  /** 地图上的汉字用本机字体画（MapLibre 的 localIdeographFontFamily） */
+  labelFont: string;
+  /** 字体栈名里的 Bold / Regular 决定本机字体的粗细 */
+  siteFont: string[];
+  boldFont: string[];
+  base: { background: string; water: string; waterLine: string; road: string; roadMajor: string; building: string; boundary: string; text: string; textHalo: string };
+  hillshade: { shadow: string; highlight: string; accent: string; exaggeration: number; method: string };
+  /** 按海拔上色：[海拔（米）, 颜色]；null 表示不上色 */
+  relief: [number, string][] | null;
+  /** 海面花纹：waves 是传统舆图画海用的鱼鳞波 */
+  seaPattern: { id: "waves"; stroke: string } | null;
+  coast: { color: string; width: number; opacity: number }[];
+  ink: string; // 城址点
+  siteLabel: string;
+  paper: string; // 点的描边、文字光晕
+  pass: string;
+  disputed: string;
+  frontier: string;
+  frontierFlag: string;
+  lake: string;
+  lakeLabel: string;
+  river: string;
+  riverLabel: string;
+  riverWidth: number;
+  riverDash: number[];
+  riverYellow: string;
+  riverYellowEdge: string;
+  riverYellowLabel: string;
+  zhouLabel: string;
+  zhouLabelOpacity: number;
+  zhouLabelSpacing: number;
+  /** 缩放 3 级和 6 级时的州名字号 */
+  zhouLabelSize: [number, number];
+  jun: string;
+  junLine: string;
+  junLabel: string;
+  /**
+   * 政权的底色（数据里的 fillColor 决定用哪一种）：底色在缩放 3、6、9 级时的不透明度，
+   * 以及写在范围中间的大字（缩小看全国时显示，放大到郡县一级淡出）
+   */
+  regimeFill: Record<"red", { fill: string; opacity: [number, number, number]; label: string; labelOpacity: number }>;
+  selected: string;
+};
+
+const SONG = "'Songti SC', 'STSong', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif";
+
+export const THEME: MapTheme = {
+  name: "墨线舆图",
+  labelFont: SONG,
+  siteFont: ["Noto Sans Regular"],
+  boldFont: ["Noto Sans Bold"],
+  base: { background: "#eee6d1", water: "#d3d9cf", waterLine: "#8d9b95", road: "#d8cbb0", roadMajor: "#cdb98f", building: "#e2d6bc", boundary: "#9a8a72", text: "#3a2f24", textHalo: "#f3ecdc" },
+  hillshade: { shadow: "#4f4434", highlight: "#fbf7ec", accent: "#3e352a", exaggeration: 0.42, method: "igor" },
+  relief: [
+    [-1, "rgba(0,0,0,0)"],
+    [0, "rgba(238,230,209,0)"],
+    [400, "rgba(110,92,64,0.05)"],
+    [1500, "rgba(90,75,55,0.13)"],
+    [3000, "rgba(70,60,45,0.2)"],
+    [5000, "rgba(60,52,40,0.26)"],
+  ],
+  seaPattern: { id: "waves", stroke: "rgba(70, 92, 88, 0.32)" },
+  coast: [{ color: "#4d5a55", width: 0.9, opacity: 0.8 }],
+  ink: "#2e241b",
+  siteLabel: "#2e241b",
+  paper: "#f3ecdc",
+  pass: "#46593a",
+  disputed: "#6e3a62",
+  frontier: "#2b1d3a",
+  frontierFlag: "#4a3366",
+  lake: "#5b7f86",
+  lakeLabel: "#2c4f57",
+  river: "#40606e",
+  riverLabel: "#2c4a56",
+  riverWidth: 2.2,
+  riverDash: [2, 1.5],
+  riverYellow: "#c99a2e",
+  riverYellowEdge: "#7d5a12",
+  riverYellowLabel: "#6b4c0c",
+  zhouLabel: "#3b2a1c",
+  zhouLabelOpacity: 0.72,
+  zhouLabelSpacing: 0.6,
+  zhouLabelSize: [15, 25],
+  jun: "#a8382a",
+  junLine: "#9c5b2e",
+  junLabel: "#7a3420",
+  regimeFill: { red: { fill: "#c0503a", opacity: [0.14, 0.12, 0.08], label: "#a8382a", labelOpacity: 0.3 } },
+  selected: "#c0392b",
+};

@@ -8,6 +8,7 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { CHGIS_CITATION } from "./config";
+import { THEME } from "./theme";
 
 export type LayerVisibility = {
   modernBase: boolean;
@@ -37,31 +38,31 @@ type Props = {
 
 maplibregl.setWorkerUrl(workerUrl);
 
-const INK = "#7a2e12";
-const PAPER = "#f6efdf";
-const PASS = "#3d5a2a";
-const DISPUTED = "#7d2a6b";
+// 颜色和字体来自风格（src/theme.ts）
+const INK = THEME.ink;
+const PAPER = THEME.paper;
+const PASS = THEME.pass;
+const DISPUTED = THEME.disputed;
 /** 次要的地名放大到这一级才写名字（过滤条件里的缩放级别只按整数算） */
 const MINOR_LABEL_ZOOM = 7;
-// 周边政权与民族：近黑的深紫色旗帜和名字，和水系的蓝、汉郡县的赭红分开
-const FRONTIER = "#2b1d3a";
-const FRONTIER_FLAG = "#4a3366";
-const LAKE = "#4f8fa3";
+// 周边政权与民族：近黑的深紫色旗帜和名字，和水系的蓝、汉郡县的朱红分开
+const FRONTIER = THEME.frontier;
+const FRONTIER_FLAG = THEME.frontierFlag;
+const LAKE = THEME.lake;
 // 传统舆图把河水（黄河）画成黄色；哪条河用黄色由数据里的 lineColor 决定
-const RIVER_YELLOW = "#e0a611";
-const RIVER_YELLOW_EDGE = "#9a6a06";
-const RIVER_YELLOW_LABEL = "#7d5604";
-// 十三州的底色：低饱和、相邻差异明显
-const ZHOU_PALETTE = ["#c9a26b", "#9fb08a", "#c98f7a", "#a8a3c4", "#d4b97a", "#8fb3b0", "#c7a0a8", "#b5b07a", "#a3bcd0", "#d1a585", "#9fc2a0", "#c2a2c9", "#bfae94"];
+const RIVER_YELLOW = THEME.riverYellow;
+const RIVER_YELLOW_EDGE = THEME.riverYellowEdge;
+const RIVER_YELLOW_LABEL = THEME.riverYellowLabel;
 const HIST_LAYERS = {
-  histZhou: ["zhou-fill", "zhou-line", "zhou-label"],
+  // 「汉」的底色由十三州合并而来，和州名一起开关
+  histZhou: ["regime-fill", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", "jun-point", "jun-label"],
   histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-river-label", "lake-dot"],
   histSites: ["hist-site-approx", "hist-site-exact", "hist-pass", "hist-site-label"],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = ["hist-site-exact", "hist-site-approx", "hist-pass"];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "hist-river-yellow", "lake-dot", "jun-fill", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", "jun-point", "hist-river", "hist-river-yellow", "lake-dot", "jun-fill", "regime-label", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -86,6 +87,11 @@ export function MapView(props: Props) {
         maxPitch: 80,
         attributionControl: false,
         hash: false,
+        localIdeographFontFamily: THEME.labelFont,
+      });
+      // 海面花纹（底图样式里引用，第一次用到时才画）
+      map.on("styleimagemissing", (e) => {
+        if (THEME.seaPattern && e.id === THEME.seaPattern.id && !map.hasImage(e.id)) map.addImage(e.id, wavesIcon(THEME.base.water, THEME.seaPattern.stroke), { pixelRatio: 2 });
       });
       mapRef.current = map;
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
@@ -182,54 +188,67 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   const isPoint = ["==", ["geometry-type"], "Point"];
   const tier = (t: string) => ["==", ["get", "tier"], t];
   const zhouPoly = ["all", tier("zhou"), ["==", ["get", "kind"], "admin"], isPolygon];
-  // 十三州：底色 + 虚线边界（范围是约略的）
-  map.addLayer({
-    id: "zhou-fill",
-    type: "fill",
-    source: "hist",
-    filter: zhouPoly as never,
-    paint: {
-      "fill-color": ["to-color", ["at", ["%", ["get", "color"], ZHOU_PALETTE.length], ["literal", ZHOU_PALETTE]]] as never,
-      "fill-opacity": ["interpolate", ["linear"], ["zoom"], 3, 0.32, 6, 0.2, 9, 0.08],
+  // 政权的底色（如汉的淡红）：铺在晕渲之下、水面之下，海岸由底图的海面盖齐；不响应点击
+  const fills = Object.entries(THEME.regimeFill);
+  const byFill = (pick: (f: (typeof fills)[number][1]) => string | number, other: string | number) =>
+    ["match", ["get", "fillColor"], ...fills.flatMap(([k, f]) => [k, pick(f)]), other];
+  map.addLayer(
+    {
+      id: "regime-fill",
+      type: "fill",
+      source: "hist",
+      filter: ["all", ["==", ["get", "kind"], "regime"], ["!=", ["get", "fillColor"], ""], isPolygon] as never,
+      paint: {
+        "fill-color": byFill((f) => f.fill, "rgba(0,0,0,0)") as never,
+        "fill-opacity": ["interpolate", ["linear"], ["zoom"], 3, byFill((f) => f.opacity[0], 0), 6, byFill((f) => f.opacity[1], 0), 9, byFill((f) => f.opacity[2], 0)] as never,
+      },
     },
-  });
+    map.getLayer("hillshade") ? "hillshade" : undefined,
+  );
+  // 十三州：范围是约略的，现在不画州界，只留一层看不见的面，点州内的空白处打开州的卡片
+  map.addLayer({ id: "zhou-fill", type: "fill", source: "hist", filter: zhouPoly as never, paint: { "fill-color": "#000", "fill-opacity": 0 } });
+  // 政权名：写在范围中间的大字，像印在纸上（随地图转动、倾斜）；缩小看全国时显示，放大到郡县一级淡出，不挡别的名字
   map.addLayer({
-    id: "zhou-line",
-    type: "line",
+    id: "regime-label",
+    type: "symbol",
     source: "hist",
-    filter: zhouPoly as never,
-    layout: { "line-join": "round" },
+    maxzoom: 6,
+    filter: ["all", ["==", ["get", "kind"], "label"], ["!=", ["get", "fillColor"], ""]] as never,
+    layout: {
+      "text-field": ["get", "name"],
+      "text-font": THEME.boldFont,
+      // 字号跟着地图一起放大，像印在纸上；MapLibre 的字号最大约 255，再放大就不变了
+      "text-size": ["interpolate", ["exponential", 2], ["zoom"], 3, 110, 4.2, 250, 6, 254] as never,
+      "text-allow-overlap": true,
+      "text-ignore-placement": true,
+      "text-rotation-alignment": "map",
+      "text-pitch-alignment": "map",
+    },
     paint: {
-      "line-color": "#8b3a1a",
-      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 1.2, 7, 2.6],
-      "line-dasharray": [3, 1.5],
-      "line-opacity": 0.75,
+      "text-color": byFill((f) => f.label, "#000") as never,
+      "text-opacity": ["interpolate", ["linear"], ["zoom"], 3, byFill((f) => f.labelOpacity, 0), 4.8, byFill((f) => f.labelOpacity, 0), 5.8, 0] as never,
     },
   });
   // 郡国：有多边形的（徐州一带，CHGIS）画细线；其他只画治所点
   const junPoly = ["all", tier("jun"), isPolygon];
-  map.addLayer({ id: "jun-fill", type: "fill", source: "hist", minzoom: 6, filter: junPoly as never, paint: { "fill-color": "#c08040", "fill-opacity": 0.06 } });
+  map.addLayer({ id: "jun-fill", type: "fill", source: "hist", minzoom: 6, filter: junPoly as never, paint: { "fill-color": THEME.junLine, "fill-opacity": 0.05 } });
   map.addLayer({
     id: "jun-line",
     type: "line",
     source: "hist",
     minzoom: 6,
     filter: junPoly as never,
-    paint: { "line-color": "#9c5b2e", "line-width": 1, "line-opacity": 0.7 },
+    paint: { "line-color": THEME.junLine, "line-width": 1, "line-opacity": 0.7 },
   });
+  // 郡国治所用方框（传统舆图里府州画方框），和县城的圆点分开
+  if (!map.hasImage("jun-square")) map.addImage("jun-square", squareIcon(THEME.jun, PAPER), { pixelRatio: 2 });
   map.addLayer({
     id: "jun-point",
-    type: "circle",
+    type: "symbol",
     source: "hist",
     minzoom: 4.5,
     filter: ["all", tier("jun"), isPoint] as never,
-    paint: {
-      "circle-radius": ["interpolate", ["linear"], ["zoom"], 4.5, 2.5, 8, 5],
-      "circle-color": "#8b4a22",
-      "circle-opacity": 0.55,
-      "circle-stroke-color": PAPER,
-      "circle-stroke-width": 1,
-    },
+    layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95] as never, "icon-allow-overlap": true },
   });
   // 湖泽：只知所在县和方位，画一团淡水色示意，不画岸线
   const isLake = ["==", ["get", "kind"], "lake"];
@@ -252,7 +271,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     source: "hist",
     filter: ["all", ["==", ["get", "kind"], "river"], ["!=", ["get", "lineColor"], "yellow"]] as never,
     layout: { "line-cap": "round", "line-join": "round" },
-    paint: { "line-color": "#3f7482", "line-width": 3, "line-dasharray": [1.5, 1.2], "line-opacity": 0.85 },
+    paint: { "line-color": THEME.river, "line-width": THEME.riverWidth, "line-dasharray": THEME.riverDash, "line-opacity": 0.9 },
   });
   // 黄色的河：底下一条细的深色描边，让黄色压在米色纸面和州色上也看得清；
   // 两层的虚线按像素对齐（line-dasharray 以线宽为单位，所以要按各自线宽换算）
@@ -313,7 +332,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   // 有范围（多边形）的政权不插旗，铺底色（见 han-fill）
   const isRegime = ["all", ["==", ["get", "kind"], "regime"], isPoint];
   if (!map.hasImage("banner")) map.addImage("banner", bannerIcon(), { pixelRatio: 2 });
-  const font = ["Noto Sans Regular"];
+  const font = THEME.siteFont;
   map.addLayer({
     id: "frontier-label",
     type: "symbol",
@@ -348,7 +367,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "text-anchor": "top",
     },
     paint: {
-      "text-color": ["case", isDisputed, DISPUTED, ["==", ["get", "kind"], "pass"], PASS, INK] as never,
+      "text-color": ["case", isDisputed, DISPUTED, ["==", ["get", "kind"], "pass"], PASS, THEME.siteLabel] as never,
       "text-halo-color": PAPER,
       "text-halo-width": 2,
     },
@@ -360,7 +379,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     minzoom: 6,
     filter: ["all", tier("jun"), isPoint] as never,
     layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, 0.6], "text-anchor": "top" },
-    paint: { "text-color": "#8b4a22", "text-halo-color": PAPER, "text-halo-width": 1.5 },
+    paint: { "text-color": THEME.junLabel, "text-halo-color": PAPER, "text-halo-width": 1.5 },
   });
   map.addLayer({
     id: "zhou-label",
@@ -370,12 +389,12 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     filter: ["all", ["==", ["get", "kind"], "label"], tier("zhou")] as never,
     layout: {
       "text-field": ["get", "name"],
-      "text-font": font,
-      "text-size": ["interpolate", ["linear"], ["zoom"], 3, 14, 6, 22],
-      "text-letter-spacing": 0.3,
+      "text-font": THEME.boldFont,
+      "text-size": ["interpolate", ["linear"], ["zoom"], 3, THEME.zhouLabelSize[0], 6, THEME.zhouLabelSize[1]],
+      "text-letter-spacing": THEME.zhouLabelSpacing,
       "text-allow-overlap": true,
     },
-    paint: { "text-color": "#6b2a10", "text-opacity": 0.85, "text-halo-color": PAPER, "text-halo-width": 2.5 },
+    paint: { "text-color": THEME.zhouLabel, "text-opacity": THEME.zhouLabelOpacity, "text-halo-color": PAPER, "text-halo-width": 2.5 },
   });
   // 旗帜画在州名上面，免得被州名盖住（如扬州名下的山越）
   map.addLayer({
@@ -399,8 +418,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     filter: ["==", ["get", "kind"], "river"],
     layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 13 },
     paint: {
-      "text-color": ["match", ["get", "lineColor"], "yellow", RIVER_YELLOW_LABEL, "#2f5c68"] as never,
-      "text-halo-color": "#f6efdf",
+      "text-color": ["match", ["get", "lineColor"], "yellow", RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
+      "text-halo-color": PAPER,
       "text-halo-width": 2,
     },
   });
@@ -423,7 +442,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "text-radial-offset": 1,
       "text-optional": true,
     },
-    paint: { "text-color": "#1f5566", "text-halo-color": "#f6efdf", "text-halo-width": 2 },
+    paint: { "text-color": THEME.lakeLabel, "text-halo-color": PAPER, "text-halo-width": 2 },
   });
   // 选中高亮
   map.addLayer({
@@ -431,14 +450,14 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     type: "line",
     source: "hist",
     filter: ["==", ["get", "id"], ""],
-    paint: { "line-color": "#d9480f", "line-width": 4, "line-opacity": 0.9 },
+    paint: { "line-color": THEME.selected, "line-width": 4, "line-opacity": 0.9 },
   });
   map.addLayer({
     id: "hist-selected-point",
     type: "circle",
     source: "hist",
     filter: ["all", ["==", ["get", "id"], ""], ["==", ["geometry-type"], "Point"]],
-    paint: { "circle-radius": 14, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": "#d9480f", "circle-stroke-width": 3 },
+    paint: { "circle-radius": 14, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": THEME.selected, "circle-stroke-width": 3 },
   });
   // 测距
   map.addLayer({
@@ -616,5 +635,42 @@ function bannerIcon(): ImageData {
   g.globalAlpha = 0.35;
   g.fillRect(x + 0.8, 4, 1.6, 8.8);
   g.globalAlpha = 1;
+  return g.getImageData(0, 0, w, h);
+}
+
+/** 郡国治所的方块符号：色框、纸色心、中间一点（2 倍像素） */
+function squareIcon(color: string, paper: string): ImageData {
+  const S = 2, n = 12 * S;
+  const c = document.createElement("canvas");
+  c.width = n;
+  c.height = n;
+  const g = c.getContext("2d")!;
+  g.fillStyle = paper;
+  g.fillRect(0, 0, n, n);
+  g.fillStyle = color;
+  g.fillRect(1 * S, 1 * S, 10 * S, 10 * S);
+  g.fillStyle = paper;
+  g.fillRect(3.2 * S, 3.2 * S, 5.6 * S, 5.6 * S);
+  g.fillStyle = color;
+  g.fillRect(5 * S, 5 * S, 2 * S, 2 * S);
+  return g.getImageData(0, 0, n, n);
+}
+
+/** 海面的鱼鳞波（传统舆图画海的画法）：海色底 + 细弧线，2 倍像素，可平铺 */
+function wavesIcon(water: string, stroke: string): ImageData {
+  const w = 48, h = 24;
+  const c = document.createElement("canvas");
+  c.width = w;
+  c.height = h;
+  const g = c.getContext("2d")!;
+  g.fillStyle = water;
+  g.fillRect(0, 0, w, h);
+  g.strokeStyle = stroke;
+  g.lineWidth = 1.2;
+  for (const [x, y] of [[12, 14], [36, 14], [0, 26], [24, 26], [48, 26]]) {
+    g.beginPath();
+    g.arc(x, y, 10, Math.PI * 1.15, Math.PI * 1.85);
+    g.stroke();
+  }
   return g.getImageData(0, 0, w, h);
 }

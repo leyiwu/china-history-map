@@ -1,28 +1,18 @@
 import type { StyleSpecification, LayerSpecification } from "maplibre-gl";
+import { THEME } from "./theme";
 
 const BASE_STYLE = "https://tiles.openfreemap.org/styles/liberty";
 export const TERRARIUM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
 const TERRAIN_ATTRIBUTION =
   '地形：<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank">SRTM、GMTED2010、ETOPO1 等（Mapzen Joerd / AWS Terrain Tiles）</a>';
 
-// 古地图式配色：米黄纸底、淡墨水色、浅褐道路
-const PALETTE = {
-  background: "#f1e9d6",
-  land: "#efe6d0",
-  water: "#b9cbc8",
-  waterLine: "#8fa9a6",
-  road: "#d9c8a6",
-  roadMajor: "#cdb489",
-  building: "#e3d6bb",
-  boundary: "#9a8a72",
-  text: "#4b3f2f",
-  textHalo: "#f6efdf",
-};
+// 底图配色来自风格（src/theme.ts）
+const PALETTE = { ...THEME.base, land: THEME.base.background };
 
 /** 现代底图图层分组：现代河湖单独一组，其余是现代底图。 */
 export type ModernGroup = "modern-water" | "modern-base";
 export const modernGroupOf = (layer: LayerSpecification): ModernGroup | null => {
-  if (!("source" in layer) || layer.source !== "openmaptiles") return null;
+  if (!("source" in layer) || layer.source !== "openmaptiles" || layer.id.startsWith("coast-")) return null;
   const sl = (layer as { "source-layer"?: string })["source-layer"];
   return sl === "water" || sl === "waterway" ? "modern-water" : "modern-base";
 };
@@ -43,7 +33,10 @@ export async function buildStyle(): Promise<StyleSpecification> {
     const sl = l["source-layer"];
     if (l.type === "background") l.paint["background-color"] = PALETTE.background;
     if (l.type === "fill") {
-      if (sl === "water") l.paint["fill-color"] = PALETTE.water;
+      if (sl === "water") {
+        l.paint["fill-color"] = PALETTE.water;
+        if (THEME.seaPattern) l.paint["fill-pattern"] = THEME.seaPattern.id; // 图案在 MapView 里按需画（styleimagemissing）
+      }
       else if (sl === "building") l.paint["fill-color"] = PALETTE.building;
       else if (sl === "landcover" || sl === "landuse" || sl === "park") {
         l.paint["fill-color"] = PALETTE.land;
@@ -70,18 +63,39 @@ export async function buildStyle(): Promise<StyleSpecification> {
     "dem-hillshade": { type: "raster-dem", tiles: [TERRARIUM], encoding: "terrarium", tileSize: 256, maxzoom: 14 },
   };
   delete (style.sources as Record<string, unknown>)["ne2_shaded"];
-  // 晕渲放在第一个水体图层之后、道路和文字之前
+  // 按海拔上色和晕渲放在第一个线图层之前（水面、道路和文字之下）；政权底色插在两者之间（见 MapView）
   const firstLine = style.layers.findIndex((l) => l.type === "line");
-  style.layers.splice(firstLine < 0 ? 1 : firstLine, 0, {
+  const ground: LayerSpecification[] = [];
+  if (THEME.relief)
+    ground.push({
+      id: "relief",
+      type: "color-relief",
+      source: "dem-hillshade",
+      paint: { "color-relief-color": ["interpolate", ["linear"], ["elevation"], ...THEME.relief.flat()] as never },
+    } as LayerSpecification);
+  ground.push({
     id: "hillshade",
     type: "hillshade",
     source: "dem-hillshade",
     paint: {
-      "hillshade-shadow-color": "#5b4a32",
-      "hillshade-highlight-color": "#fffaf0",
-      "hillshade-accent-color": "#7a6648",
-      "hillshade-exaggeration": 0.45,
-    },
+      "hillshade-shadow-color": THEME.hillshade.shadow,
+      "hillshade-highlight-color": THEME.hillshade.highlight,
+      "hillshade-accent-color": THEME.hillshade.accent,
+      "hillshade-exaggeration": THEME.hillshade.exaggeration,
+      "hillshade-method": THEME.hillshade.method,
+    } as never,
   });
+  style.layers.splice(firstLine < 0 ? 1 : firstLine, 0, ...ground);
+  // 海岸线：画在海面之上（只取海，不取湖）。它不属于现代底图，关掉现代底图也照样显示
+  const waterIdx = style.layers.findIndex((l) => l.id === "water");
+  const coast = THEME.coast.map((c, i) => ({
+    id: `coast-${i}`,
+    type: "line",
+    source: "openmaptiles",
+    "source-layer": "water",
+    filter: ["in", ["get", "class"], ["literal", ["ocean", "sea"]]],
+    paint: { "line-color": c.color, "line-width": c.width, "line-opacity": c.opacity },
+  })) as LayerSpecification[];
+  style.layers.splice(waterIdx + 1, 0, ...coast);
   return style;
 }
