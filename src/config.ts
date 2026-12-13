@@ -12,31 +12,38 @@ export const SNAPSHOT = {
 export const ENABLE_LOCAL_LAYERS = import.meta.env.VITE_ENABLE_LOCAL_LAYERS === "true";
 
 const NARROW = typeof window !== "undefined" && window.innerWidth < 720;
+/**
+ * 打开时的视角。电脑上把今天的中国（不含南海诸岛）整个放进画面、大致居中，好拿汉的范围和今天比
+ * （2026-12-13 用户的意见；原来是 4.2 级、以中原为中心，只看得到汉）。在 1280–1512 像素宽的笔记本屏幕上南北都留一点边。
+ * 用 3.55 级而不是 3.5 级：按「+」每次放大一整级，落在 4.55、5.55……，不会正好卡在某一档的起点上。
+ * 手机屏幕窄，放不下，仍以中原为中心。
+ */
 export const INITIAL_VIEW = NARROW
   ? { center: [111.5, 32.5] as [number, number], zoom: 3.2, pitch: 0, bearing: 0 }
-  : { center: [110.5, 33.0] as [number, number], zoom: 4.2, pitch: 25, bearing: 0 };
+  : { center: [103.5, 35.5] as [number, number], zoom: 3.55, pitch: 25, bearing: 0 };
 
 /**
  * 地名放大到哪一级才画，像网络地图那样越放大越多。
- * 电脑打开时是 4.2 级，手机 3.2 级；每放大一级，看到的范围缩小一半。
+ * 电脑打开时是 3.55 级，手机 3.2 级；每放大一级，看到的范围缩小一半。
  * 打开时只有州名、州界、外缘和都城；河道、湖泽一直画，只是名字放大才写。
  * 这些级别用作图层的起始级别，可以是小数，整屏同时出现。
  * 2026-12-13 先定为整数（州治 5、郡国 6、河湖名 6、其余 7、次要地名 8），同一天改成六档、每档提前；
- * 又把县城从 6 级提前到 5.5 级，和河湖的名字同一级出现（用户觉得县城出得太晚）。
+ * 又把县城从 6 级提前到 5.5 级，和河湖的名字同一级出现（用户觉得县城出得太晚）；
+ * 电脑打开时改成看得到整个中国以后，各档再整体提前半级。
  */
 export const SHOW_FROM_ZOOM = {
   /** 州治 */
-  zhouSeat: 4.5,
+  zhouSeat: 4,
   /** 郡国：方框、名字和治所 */
-  junSeat: 5,
+  junSeat: 4.5,
   /** 河名、湖泽名 */
-  waterName: 5.5,
+  waterName: 5,
   /** 县城、关隘等（名称类别见 TOWN_LEVELS） */
-  town: 5.5,
+  town: 5,
   /** 山、谷、渡口、战场等其余地名 */
-  place: 6.5,
+  place: 6,
   /** 次要地名（数据里的 minorLabel）的名字；它们的点和同一档的地名一起出现 */
-  minorName: 7.5,
+  minorName: 7,
 };
 
 /**
