@@ -124,13 +124,14 @@ export const THEME: MapTheme = {
   jun: "#a8382a",
   junLine: "#9c5b2e",
   junLabel: "#7a3420",
-  zhouBorder: { color: "#4a3828", width: [1.2, 2.4], opacity: 0.85, dash: [6, 2, 1.2, 2] },
+  // 2026-12-13 加深：原来州界 #4a3828、透明度 0.85、线宽 1.2–2.4，汉的外缘 #a8382a、透明度 0.85，看着太浅
+  zhouBorder: { color: "#2e2219", width: [1.4, 2.6], opacity: 0.95, dash: [6, 2, 1.2, 2] },
   regime: {
     red: {
-      line: "#a8382a",
+      line: "#8a2a1c",
       lineWidth: [1.4, 2.8],
-      lineOpacity: 0.85,
-      band: "#c0503a",
+      lineOpacity: 1,
+      band: "#a3372a",
       bandWidth: [5, 12],
       bandOpacity: 0.2,
       // 墨线舆图只画外缘，不铺底色、不写大字（2026-12-12 试过整片淡红和大字「汉」，不好看）

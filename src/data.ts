@@ -32,7 +32,7 @@ export const nameAt = (e: Entity, year: number): NameRecord =>
   e.names[0];
 
 export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
-export const formatRange = (b: number, e: number) => `${formatYear(b)}–${formatYear(e)}`;
+export const formatRange = (b: number, e: number) => (b === e ? formatYear(b) : `${formatYear(b)}–${formatYear(e)}`);
 
 /** 地图标签：主名称，加上要括注的别名，如「沛（小沛）」 */
 const mapLabel = (e: Entity, year: number) => {
@@ -48,6 +48,28 @@ export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
   return /州|司隶/.test(level) ? "zhou" : "jun";
 };
 
+/** 这一年这个政权在不在（按主名的年份） */
+const existsAt = (e: Entity, year: number) => mainNames(e).some((n) => within(n, year));
+
+/**
+ * 城邑在地图上的等级，决定放大到哪一级才画（见 config.ts 的 SHOW_FROM_ZOOM）。只看数据里的关系，不写地名：
+ * 0 = 都城：到这一年为止，做过这一年还在的政权的都城（capital_of）；
+ * 1 = 州治、2 = 郡国治所：这一年是某个州、郡国的治所（seat_of）；
+ * 3 = 其他。一处有几种身份的，取最高的。
+ */
+function siteRanks(entities: Entity[], year: number, byId: Map<string, Entity>): Map<string, number> {
+  const rank = new Map<string, number>();
+  const raise = (id: string, r: number) => rank.set(id, Math.min(rank.get(id) ?? 3, r));
+  for (const e of entities)
+    for (const r of e.relations ?? []) {
+      if (r.type === "capital_of") {
+        const regime = byId.get(r.target);
+        if (r.begin <= year && regime && existsAt(regime, year)) raise(e.id, 0);
+      } else if (r.type === "seat_of" && within(r, year)) raise(r.target, adminTier(e, year) === "zhou" ? 1 : 2);
+    }
+  return rank;
+}
+
 /**
  * 当前断面上的历史要素，供地图渲染。
  * 以后才有的地方也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
@@ -56,6 +78,7 @@ export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
 export function snapshotFeatures(entities: Entity[], year: number, borders: Border[] = []): FeatureCollection<Geometry> {
   const features: Feature<Geometry>[] = [];
   const byId = new Map(entities.map((e) => [e.id, e]));
+  const ranks = siteRanks(entities, year, byId);
   for (const b of borders) {
     if (!within(b, year)) continue;
     const color = b.level === "regime" ? (byId.get(b.between[0])?.color ?? "") : "";
@@ -83,6 +106,7 @@ export function snapshotFeatures(entities: Entity[], year: number, borders: Bord
         lineColor: e.lineColor ?? "",
         color: e.color ?? "",
         minor: !!e.minorLabel,
+        rank: ranks.get(e.id) ?? 3,
       },
       geometry: s.geometry,
     });

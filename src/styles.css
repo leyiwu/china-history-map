@@ -16,9 +16,9 @@
   --river: #40606e;
   --river-yellow: #c99a2e;
   --river-yellow-edge: #7d5a12;
-  --zhou-border: #5b4636;
-  --han-line: #a8382a;
-  --han-band: #c0503a;
+  --zhou-border: #2e2219;
+  --han-line: #8a2a1c;
+  --han-band: #a3372a;
   --bar-h: 56px;
   --font-song: "Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
   font-family: var(--font-song);
@@ -103,6 +103,7 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 /* ---- 图例 ---- */
 .legend { list-style: none; margin: 0; padding: 0; }
 .legend li { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+.legend-note { margin: 6px 0 0; color: var(--ink-soft); font-size: 11.5px; line-height: 1.5; }
 .sw { display: inline-block; width: 16px; height: 16px; flex: none; }
 .sw-exact { border-radius: 50%; background: var(--site); border: 2px solid var(--paper); box-shadow: 0 0 0 1px var(--site); width: 12px; height: 12px; margin: 2px; }
 .sw-approx { border-radius: 50%; background: var(--paper); border: 2.5px solid var(--site); width: 13px; height: 13px; margin: 1px; }

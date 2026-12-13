@@ -28,7 +28,8 @@ function writeUrl(sel: string | null, v: ViewState | null) {
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
 
-const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: true };
+// 周边政权与民族默认关着（地图上字太多），在「图层」里打开
+const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: false };
 const NARROW = window.innerWidth < 720;
 
 /** 放大镜图标 */
@@ -243,24 +244,34 @@ export default function App() {
         <button className="close" onClick={() => setLegendOpen(false)} aria-label="收起图例">×</button>
         <h3>图例</h3>
         <ul className="legend">
-          <li><span className="sw sw-exact" />{PRECISION_LABEL.exact.short}</li>
-          <li><span className="sw sw-approx" />{PRECISION_LABEL.approx.short} / {PRECISION_LABEL.area.short}</li>
-          <li><span className="sw sw-disputed" />{PRECISION_LABEL.disputed.short}（几个候选点）</li>
-          <li><span className="sw sw-pass" />关隘</li>
-          <li><span className="sw sw-jun" />郡国治所</li>
-          <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>
-          {(data?.borders ?? []).some((b) => b.level === "zhou" && b.begin <= year && year <= b.end) && (
+          {/* 只列地图上正开着的图层 */}
+          {visibility.histSites && (
+            <>
+              <li><span className="sw sw-exact" />{PRECISION_LABEL.exact.short}</li>
+              <li><span className="sw sw-approx" />{PRECISION_LABEL.approx.short} / {PRECISION_LABEL.area.short}</li>
+              <li><span className="sw sw-disputed" />{PRECISION_LABEL.disputed.short}（几个候选点）</li>
+              <li><span className="sw sw-pass" />关隘</li>
+            </>
+          )}
+          {visibility.histJun && <li><span className="sw sw-jun" />郡国治所</li>}
+          {visibility.histFrontier && <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>}
+          {visibility.histZhou && (data?.borders ?? []).some((b) => b.level === "zhou" && b.begin <= year && year <= b.end) && (
             <li><span className="sw sw-border-zhou" />州界（推算的约略界线）</li>
           )}
-          {(data?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
+          {visibility.histZhou && (data?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
             <li key={e.id}><span className={`sw sw-border-${e.color}`} />{nameAt(e, year).name}的外缘（推算的约略界线）</li>
           ))}
-          <li><span className="sw sw-river" />河道（推定示意）</li>
-          {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
-            <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
-          ))}
-          <li><span className="sw sw-lake" />湖泽（只标位置）</li>
+          {visibility.histRivers && (
+            <>
+              <li><span className="sw sw-river" />河道（推定示意）</li>
+              {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
+                <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
+              ))}
+              <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>
+            </>
+          )}
         </ul>
+        <p className="legend-note">打开时只画州和都城；放大后，州治、郡国治所、河湖的名字、其余城邑依次出现。</p>
       </div>
       </div>
 

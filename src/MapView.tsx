@@ -7,7 +7,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
-import { CHGIS_CITATION } from "./config";
+import { CHGIS_CITATION, SHOW_FROM_ZOOM } from "./config";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -43,8 +43,7 @@ const INK = THEME.ink;
 const PAPER = THEME.paper;
 const PASS = THEME.pass;
 const DISPUTED = THEME.disputed;
-/** 次要的地名放大到这一级才写名字（过滤条件里的缩放级别只按整数算） */
-const MINOR_LABEL_ZOOM = 7;
+const Z = SHOW_FROM_ZOOM;
 // 周边政权与民族：近黑的深紫色旗帜和名字，和水系的蓝、汉郡县的朱红分开
 const FRONTIER = THEME.frontier;
 const FRONTIER_FLAG = THEME.frontierFlag;
@@ -181,6 +180,37 @@ export function MapView(props: Props) {
   return <div ref={container} className="map" />;
 }
 
+/**
+ * 城邑、关隘、郡国治所按等级逐级出现：都城一直画，州治、郡国治所、其余依次放大才画
+ * （等级由数据里的都城、治所关系算出，见 data.ts 的 siteRanks；级别见 config.ts 的 SHOW_FROM_ZOOM）。
+ * 选中的那一个不管放大到哪一级都画。过滤条件里的缩放级别只按整数算。
+ */
+const rankShown = [
+  "any",
+  ["==", ["get", "rank"], 0],
+  ["all", ["==", ["get", "rank"], 1], [">=", ["zoom"], Z.zhouSeat]],
+  ["all", ["==", ["get", "rank"], 2], [">=", ["zoom"], Z.junSeat]],
+  [">=", ["zoom"], Z.otherSite],
+];
+const isMinor = ["boolean", ["get", "minor"], false];
+const isCapital = ["==", ["get", "rank"], 0];
+const isJunPoint = ["all", ["==", ["get", "tier"], "jun"], ["==", ["geometry-type"], "Point"]];
+/** 各图层画哪类要素（base），以及放大到哪一级才画（shown） */
+const TIERED: Record<string, { base: unknown[]; shown: unknown[] }> = {
+  "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"]], shown: rankShown },
+  "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"]], shown: rankShown },
+  "hist-pass": { base: ["==", ["get", "kind"], "pass"], shown: rankShown },
+  // 次要的地名（数据里的 minorLabel）：点和其余城邑一起出现，名字再放大才写
+  "hist-site-label": {
+    base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]],
+    shown: ["all", rankShown, ["any", ["!", isMinor], [">=", ["zoom"], Z.minorName]]],
+  },
+  "jun-point": { base: isJunPoint, shown: [">=", ["zoom"], Z.junSeat] },
+  "jun-label": { base: isJunPoint, shown: [">=", ["zoom"], Z.junSeat] },
+};
+const tieredFilter = (layer: string, selectedId: string | null) =>
+  ["all", TIERED[layer].base, ["any", ["==", ["get", "id"], selectedId ?? ""], TIERED[layer].shown]] as never;
+
 function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   map.addSource("hist", { type: "geojson", data, promoteId: "id" });
   map.addSource("measure", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
@@ -305,8 +335,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     id: "jun-point",
     type: "symbol",
     source: "hist",
-    minzoom: 4.5,
-    filter: ["all", tier("jun"), isPoint] as never,
+    filter: tieredFilter("jun-point", null),
     layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95] as never, "icon-allow-overlap": true },
   });
   // 湖泽：只知所在县和方位，画一团淡水色示意，不画岸线
@@ -358,7 +387,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     id: "hist-site-approx",
     type: "circle",
     source: "hist",
-    filter: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"]] as never,
+    filter: tieredFilter("hist-site-approx", null),
     paint: {
       "circle-radius": siteR(7) as never,
       "circle-color": PAPER,
@@ -370,14 +399,14 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     id: "hist-site-exact",
     type: "circle",
     source: "hist",
-    filter: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"]] as never,
+    filter: tieredFilter("hist-site-exact", null),
     paint: { "circle-radius": siteR(6.5) as never, "circle-color": INK, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
   map.addLayer({
     id: "hist-pass",
     type: "circle",
     source: "hist",
-    filter: ["==", ["get", "kind"], "pass"],
+    filter: tieredFilter("hist-pass", null),
     // 有争议的关隘（几个候选点）和有争议的城址画法一样
     paint: {
       "circle-radius": siteR(6.5) as never,
@@ -385,6 +414,29 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "circle-stroke-color": ["case", isDisputed, DISPUTED, PAPER] as never,
       "circle-stroke-width": 2,
     },
+  });
+  // 湖泽符号：传统舆图的「水波 + 芦苇」，图标代替圆点，范围仍只用底下的光晕示意。
+  // 符号一直画、不挡别的名字（打开时许的名字曾被圃田泽的符号挤掉），而且画在城名底下；名字和河名一起，放大才写
+  if (!map.hasImage("marsh")) map.addImage("marsh", marshIcon(), { pixelRatio: 2 });
+  map.addLayer({
+    id: "lake-dot",
+    type: "symbol",
+    source: "hist",
+    filter: isLake as never,
+    layout: {
+      "icon-image": "marsh",
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.6, 6, 0.9, 9, 1.2] as never,
+      "icon-allow-overlap": true,
+      "icon-ignore-placement": true,
+      "text-field": ["step", ["zoom"], "", Z.waterName, ["get", "name"]] as never,
+      "text-font": ["Noto Sans Regular"],
+      "text-size": ["interpolate", ["linear"], ["zoom"], 3, 11, 7, 14] as never,
+      "text-letter-spacing": 0.1,
+      "text-variable-anchor": ["top", "bottom", "left", "right"],
+      "text-radial-offset": 1,
+      "text-optional": true,
+    },
+    paint: { "text-color": THEME.lakeLabel, "text-halo-color": PAPER, "text-halo-width": 2 },
   });
   // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
   // 旗杆底端落在标点上；旗帜永远显示（不会被挤掉），但占位，名字会避开旗帜，放不下时才隐藏。
@@ -409,21 +461,21 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     },
     paint: { "text-color": FRONTIER, "text-halo-color": PAPER, "text-halo-width": 2.5 },
   });
-  // 次要的地名（数据里的 minorLabel）放大后才写名字，和旁边的地名重叠时让位
-  const isMinor = ["boolean", ["get", "minor"], false];
   map.addLayer({
     id: "hist-site-label",
     type: "symbol",
     source: "hist",
-    minzoom: 4.8,
-    filter: ["all", ["in", ["get", "kind"], ["literal", ["site", "pass"]]], ["any", ["!", isMinor], [">=", ["zoom"], MINOR_LABEL_ZOOM]]] as never,
+    filter: tieredFilter("hist-site-label", null),
     layout: {
-      "symbol-sort-key": ["case", isMinor, 1, 0] as never,
+      // 等级高的先摆（都城、州治、郡国治所、其他），次要的地名排在最后，重叠时让位
+      "symbol-sort-key": ["+", ["get", "rank"], ["case", isMinor, 0.5, 0]] as never,
       "text-field": ["get", "name"],
       "text-font": font,
-      "text-size": ["interpolate", ["linear"], ["zoom"], 5, 12, 9, 15],
-      "text-offset": [0, 0.8],
-      "text-anchor": "top",
+      // 都城的名字大一号
+      "text-size": ["interpolate", ["linear"], ["zoom"], 4, ["case", isCapital, 14, 11], 5, ["case", isCapital, 15, 12], 9, ["case", isCapital, 17, 15]] as never,
+      // 名字默认在点的下方；放不下时换到点的上方、两边或斜角（打开时许的名字要绕开豫州）
+      "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "top-left", "bottom-right", "bottom-left"],
+      "text-radial-offset": 0.7,
     },
     paint: {
       "text-color": ["case", isDisputed, DISPUTED, ["==", ["get", "kind"], "pass"], PASS, THEME.siteLabel] as never,
@@ -435,8 +487,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     id: "jun-label",
     type: "symbol",
     source: "hist",
-    minzoom: 6,
-    filter: ["all", tier("jun"), isPoint] as never,
+    filter: tieredFilter("jun-label", null),
     layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, 0.6], "text-anchor": "top" },
     paint: { "text-color": THEME.junLabel, "text-halo-color": PAPER, "text-halo-width": 1.5 },
   });
@@ -475,33 +526,18 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     type: "symbol",
     source: "hist",
     filter: ["==", ["get", "kind"], "river"],
-    layout: { "symbol-placement": "line", "text-field": ["get", "name"], "text-font": ["Noto Sans Regular"], "text-size": 13 },
+    // 河道一直画，河名放大到大约一个州占半屏才写
+    layout: {
+      "symbol-placement": "line",
+      "text-field": ["step", ["zoom"], "", Z.waterName, ["get", "name"]] as never,
+      "text-font": ["Noto Sans Regular"],
+      "text-size": 13,
+    },
     paint: {
       "text-color": ["match", ["get", "lineColor"], "yellow", RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
       "text-halo-color": PAPER,
       "text-halo-width": 2,
     },
-  });
-  // 湖泽符号：传统舆图的「水波 + 芦苇」，图标代替圆点，范围仍只用底下的光晕示意
-  if (!map.hasImage("marsh")) map.addImage("marsh", marshIcon(), { pixelRatio: 2 });
-  map.addLayer({
-    id: "lake-dot",
-    type: "symbol",
-    source: "hist",
-    filter: isLake as never,
-    layout: {
-      "icon-image": "marsh",
-      "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.6, 6, 0.9, 9, 1.2] as never,
-      "icon-allow-overlap": true,
-      "text-field": ["get", "name"],
-      "text-font": ["Noto Sans Regular"],
-      "text-size": ["interpolate", ["linear"], ["zoom"], 3, 11, 7, 14] as never,
-      "text-letter-spacing": 0.1,
-      "text-variable-anchor": ["top", "bottom", "left", "right"],
-      "text-radial-offset": 1,
-      "text-optional": true,
-    },
-    paint: { "text-color": THEME.lakeLabel, "text-halo-color": PAPER, "text-halo-width": 2 },
   });
   // 选中高亮
   map.addLayer({
@@ -561,6 +597,8 @@ function applyVisibility(map: MLMap, v: LayerVisibility) {
 }
 
 function applySelection(map: MLMap, id: string | null) {
+  // 选中的城邑、郡国治所不管放大到哪一级都画
+  for (const layer of Object.keys(TIERED)) if (map.getLayer(layer)) map.setFilter(layer, tieredFilter(layer, id));
   map.setFilter("hist-selected-line", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]]);
   map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["!=", ["get", "kind"], "label"], ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]);
 }

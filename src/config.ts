@@ -16,6 +16,25 @@ export const INITIAL_VIEW = NARROW
   ? { center: [111.5, 32.5] as [number, number], zoom: 3.2, pitch: 0, bearing: 0 }
   : { center: [110.5, 33.0] as [number, number], zoom: 4.2, pitch: 25, bearing: 0 };
 
+/**
+ * 地名放大到哪一级才画，像网络地图那样越放大越多（2026-12-13 定）。
+ * 电脑打开时是 4.2 级，手机 3.2 级；每放大一级，看到的范围缩小一半。
+ * 打开时只有州名、州界、外缘和都城；河道、湖泽一直画，只是名字放大才写。
+ * 过滤条件里的缩放级别只按整数算，所以都用整数；实际出现时前后会差半级左右（倾斜时近处用的是高一级的瓦片）。
+ */
+export const SHOW_FROM_ZOOM = {
+  /** 州治 */
+  zhouSeat: 5,
+  /** 郡国治所（城址和郡国的方框） */
+  junSeat: 6,
+  /** 其余城邑、关隘 */
+  otherSite: 7,
+  /** 次要地名（数据里的 minorLabel）的名字；它们的点和其余城邑一起出现 */
+  minorName: 8,
+  /** 河名、湖泽名，大约一个州占半屏的时候 */
+  waterName: 6,
+};
+
 // 开源仓库：纠错、补充史料都在这里提 issue
 export const REPO_URL = "https://github.com/leyiwu/china-history-map";
 
