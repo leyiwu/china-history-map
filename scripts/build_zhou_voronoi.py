@@ -3,6 +3,7 @@
 输入（都是 public 层数据，不直接读 CHGIS 原始文件）：
   - data/curated/entities/*.json：郡国（part_of → 州）及其治所坐标
   - data/curated/extracts/chgis-xuzhou-196.geojson：徐州四郡国的 CHGIS 多边形（单条引用）
+  - data/curated/extracts/chgis-south-196.geojson：会稽、豫章、庐陵、南海四郡的 CHGIS 多边形（单条引用，补空白用）
   - data/raw/natural-earth/ne_10m_land.zip：海岸线（公有领域，见该目录 README）
 输出：
   - data/curated/generated/zhou-voronoi-196.geojson：十三州的约略范围
@@ -15,6 +16,8 @@
   3. 裁剪：陆地 ∩ 各治所点外扩约 200 公里（再把相邻的空隙连起来）的范围
   4. 徐州：并入 CHGIS 多边形，其他州扣除这块
   5. 隔着海分到对岸、又和对岸别的州连在一起的一块，并给对岸那个州（泰森多边形不管海）
+  5½. 补空白：被汉的范围和海围住、离每个郡治又都超过约 200 公里、所以不在任何州里的陆地（福建、粤东、赣南、浙南，
+     还有成山头、雷州半岛南端、舟山的几小块），CHGIS 南边四郡盖住的分给郡所属的州（按《郡国志》），其余按最近的治所
   6. 十三州放在一起简化（coverage simplify），相邻两州的公共边简化后仍然重合，不会出现缝或重叠
   7. 界线：两州的公共边是州界；十三州合起来的外缘里，落在「外扩约 200 公里」那条线上的是汉与外面之间的界线，
      落在海岸上的不要。界线碰到海岸的一头再往海里伸约 5 公里：地图把界线画在海面之下，由底图的海岸盖齐，
@@ -153,6 +156,65 @@ for z, o, part in moves:
     x0, y0, x1, y1 = part.bounds
     print(f"  {z} 隔海的一块（东经 {x0:.1f}–{x1:.1f}、北纬 {y0:.1f}–{y1:.1f}，{part.area:.2f} 平方度）并入 {o}")
 
+# 补空白：福建、粤东、赣南、浙南离每个郡治都超过约 200 公里，上面的裁剪后不在任何州里，州界在那里断开。
+# 这些地方有汉县（《郡国志》：会稽郡有章安、永宁、东部侯国，豫章郡有赣、雩都、南野，南海郡有龙川、揭阳），
+# 只是方法只看郡治。被汉的范围和海围住的空白：CHGIS 南边四郡（会稽、豫章、庐陵、南海）盖住的，分给郡所属的州；
+# 这几块里 CHGIS 没盖到的碎边（两份海岸线对不齐），给离它最近的郡所属的州；不在这四郡里、又挨着州的小块
+# （成山头、雷州半岛南端、舟山等），按最近的治所。大半落在这四郡里的近岸小岛（厦门、平潭、南澳等）也一起补上
+polity_points = [Point(st["geometry"]["coordinates"]) for e in entities.values()
+                 if e["kind"] == "regime" and (st := state_at(e)) and st["geometry"].get("type") == "Point"]
+south = json.loads((ROOT / "data/curated/extracts/chgis-south-196.geojson").read_text(encoding="utf-8"))
+south_zone, south_all = {}, None
+for z in sorted({f["properties"]["zhou"] for f in south["features"]}):
+    g = unary_union([shape(f["geometry"]) for f in south["features"] if f["properties"]["zhou"] == z])
+    if south_all is not None:
+        g = g.difference(south_all)  # 两州的郡多边形在交界处重叠的细边，只给一个州
+    south_zone[z] = g
+    south_all = g if south_all is None else unary_union([south_all, g])
+
+
+def polygons(g):
+    """几何里的面（相交的结果可能夹带线和点）"""
+    return [p for q in getattr(g, "geoms", [g]) for p in getattr(q, "geoms", [q]) if p.geom_type == "Polygon" and p.area > 0]
+
+
+cell_owner = [(cell, z) for cell in cells.geoms for p, z, _ in seeds if cell.contains(p)]
+covered = unary_union(list(raw.values()))
+touching = covered.boundary.buffer(1e-7)
+fill = {z: [] for z in raw}
+how_filled = {z: set() for z in raw}
+small = 0
+for c in polygons(land.difference(covered)):
+    if c.intersects(frame.exterior.buffer(0.01)) or any(c.contains(pt) for pt in polity_points):
+        continue  # 和框外相连，或者有周边政权：是真的「外面」
+    if c.intersection(south_all).area >= 0.5 * c.area:
+        for z, g in south_zone.items():
+            for p in polygons(c.intersection(g)):
+                fill[z].append(p)
+                how_filled[z].add("chgis")
+        for q in polygons(c.difference(south_all)):
+            z = min(south_zone, key=lambda k: south_zone[k].distance(q))
+            fill[z].append(q)
+            how_filled[z].add("chgis")
+        how = "按 CHGIS 的郡"
+    elif c.boundary.intersection(touching).length > 0.01:
+        for cell, z in cell_owner:
+            for p in polygons(c.intersection(cell)):
+                fill[z].append(p)
+                how_filled[z].add("nearest")
+        how = "按最近的治所"
+    else:
+        continue
+    if c.area < 0.05:
+        small += 1
+        continue
+    x0, y0, x1, y1 = c.bounds
+    print(f"  补空白：东经 {x0:.1f}–{x1:.1f}、北纬 {y0:.1f}–{y1:.1f}，{c.area:.2f} 平方度，{how}")
+print(f"  补空白：另有 {small} 小块（近岸小岛、成山头、雷州半岛南端、舟山等）")
+for z, ps in fill.items():
+    if ps:
+        raw[z] = unary_union([raw[z], *ps])
+
 # 十三州放在一起简化：要求相邻两州的公共边逐点一致（先把坐标对齐到很细的格子上）
 ids = list(raw)
 coverage = shapely.set_precision([raw[z] for z in ids], GRID_DEG / 1000)
@@ -173,7 +235,11 @@ for z, g in zip(ids, zhou_geoms):
             "labelPoint": [round(lp.x, 3), round(lp.y, 3)],
             "changes": "约略范围，本站生成：按郡国治所点做泰森多边形，按《郡国志》隶属关系合并为州，"
                        "用 Natural Earth 海岸线和治所外扩约 200 公里的范围裁剪；隔着海分到对岸、又和对岸别的州相连的小块，并给对岸那个州"
-                       + ("；并入 CHGIS 徐州四郡国多边形（伸到海面上的部分按海岸裁掉）。" if z == "xuzhou-cishibu" else "。"),
+                       + ("；并入 CHGIS 徐州四郡国多边形（伸到海面上的部分按海岸裁掉）" if z == "xuzhou-cishibu" else "")
+                       + ("；离郡治超过约 200 公里、被汉和海围住的空白，按 CHGIS 196 年会稽、豫章、庐陵、南海四郡的范围补给所属的州"
+                          "（郡属哪个州按《郡国志》）" if "chgis" in how_filled.get(z, ()) else "")
+                       + ("；离郡治超过约 200 公里、被汉和海围住的小块，按最近的治所补上" if "nearest" in how_filled.get(z, ()) else "")
+                       + "。",
         },
         "geometry": mapping(g),
     })
@@ -279,10 +345,8 @@ for (za, ga), (zb, gb) in [(a, b) for i, a in enumerate(zip(ids, zhou_geoms)) fo
     })
 
 # 汉以外的陆地，分成一块一块：和框外相连的（北边草原、西边高原、南边中南半岛），或者里面有周边政权与民族的点（如朝鲜半岛南部的三韩），
-# 是真的「外面」，这一段外缘画成汉与外面之间的界线；被汉的范围和海围住、里面又没有别的政权的小块（如福建沿海），
-# 只是离治所超过 200 公里、方法没覆盖到，不画界线，列出来待定
-polity_points = [Point(st["geometry"]["coordinates"]) for e in entities.values()
-                 if e["kind"] == "regime" and (st := state_at(e)) and st["geometry"].get("type") == "Point"]
+# 是真的「外面」，这一段外缘画成汉与外面之间的界线；被汉的范围和海围住、里面又没有别的政权的小块，上面「补空白」已经分给各州，
+# 万一还剩（比如以后加了新的郡国），不画界线，列出来待定
 outside = land.difference(unary_union(coverage))
 pockets = [c for c in getattr(outside, "geoms", [outside])
            if not c.intersects(frame.exterior.buffer(0.01)) and not any(c.contains(pt) for pt in polity_points)]
