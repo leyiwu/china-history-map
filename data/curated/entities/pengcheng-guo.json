@@ -16,11 +16,17 @@
       "begin": 88,
       "end": 219,
       "geometry": {
-        "ref": "chgis-xuzhou-196#pengcheng-guo"
+        "type": "Point",
+        "coordinates": [
+          117.1877,
+          34.2696
+        ]
       },
-      "precision": "approx",
+      "precision": "area",
       "sourceIds": [
-        "chgis-pref-pgn"
+        "hhs-jgz3",
+        "chgis-pref-pgn",
+        "chgis-cnty"
       ]
     }
   ],
@@ -48,9 +54,10 @@
       ]
     }
   ],
-  "notes": "《郡国志》：「髙祖置爲楚，章帝改」，八城，首县彭城。CHGIS 类型标为「侯国」，待核实。",
+  "notes": "《郡国志》：「髙祖置爲楚，章帝改」，八城，首县彭城。CHGIS 类型标为「侯国」，待核实。年代据 CHGIS 的郡国多边形记录（88–219 年）。地图上只在治所彭城标出大致位置，辖区范围待考。",
   "sources": [
     "hhs-jgz3",
-    "chgis-pref-pgn"
+    "chgis-pref-pgn",
+    "chgis-cnty"
   ]
 }

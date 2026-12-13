@@ -16,11 +16,17 @@
       "begin": 126,
       "end": 205,
       "geometry": {
-        "ref": "chgis-xuzhou-196#xiapi-guo"
+        "type": "Point",
+        "coordinates": [
+          117.8869,
+          34.1183
+        ]
       },
-      "precision": "approx",
+      "precision": "area",
       "sourceIds": [
-        "chgis-pref-pgn"
+        "hhs-jgz3",
+        "chgis-pref-pgn",
+        "chgis-cnty"
       ]
     }
   ],
@@ -49,10 +55,11 @@
       ]
     }
   ],
-  "notes": "《郡国志》：「武帝置爲臨淮郡，永平十五年更爲下邳國」，十七城，首县下邳。CHGIS 把这一级的类型标为「侯国」，与一般认为的王国不同，待核实。206 年改为下邳郡（CHGIS）。",
+  "notes": "《郡国志》：「武帝置爲臨淮郡，永平十五年更爲下邳國」，十七城，首县下邳。CHGIS 把这一级的类型标为「侯国」，与一般认为的王国不同，待核实。206 年改为下邳郡（CHGIS）。年代据 CHGIS 的郡国多边形记录（126–205 年）。地图上只在治所下邳标出大致位置，辖区范围待考。",
   "sources": [
     "hhs-jgz3",
     "chgis-pref-pgn",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "chgis-cnty"
   ]
 }

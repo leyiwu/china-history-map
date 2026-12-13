@@ -59,9 +59,9 @@ export const REPO_URL = "https://github.com/leyiwu/china-history-map";
 export const CHGIS_CITATION =
   '"CHGIS Version 6." (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016.';
 
-// 用 CHGIS 推算出来的结果，引用之外还要简短说明推算方法，取自 CHGIS 的范围要说明改了什么（CHGIS 回信，见 data/SOURCES.md §1）
+// 用 CHGIS 推算出来的结果，引用之外还要简短说明推算方法（CHGIS 回信，见 data/SOURCES.md §1）
 export const CHGIS_METHOD =
-  "州的范围由 CHGIS 的县治点等按泰森多边形法推算；画出范围的几个郡国取自 CHGIS 的郡国多边形，几何简化过，去掉了原始属性。";
+  "州的范围由 CHGIS 的县治点等按泰森多边形法推算。";
 
 export const KIND_LABEL: Record<string, string> = {
   site: "地点",

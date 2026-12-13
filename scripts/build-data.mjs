@@ -1,7 +1,7 @@
 // 把 data/curated/ 里的手工数据校验后，生成前端用的 public/data/entities.json。
 // 另外带上本站生成的界线（data/curated/generated/ 里 properties.border 有值的要素，如州界）。
 // 规则（见 CLAUDE.md）：每条历史数据必须有来源；精度必须标注；年份是整数，不能是 0。
-import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -24,10 +24,10 @@ const fail = (where, msg) => errors.push(`${where}: ${msg}`);
 const sources = JSON.parse(readFileSync(join(CUR, "sources.json"), "utf8"));
 const sourceIds = new Set(sources.map((s) => s.id));
 
-// 已摘取的 CHGIS 几何（只含指定记录，见 scripts/extract_chgis.py）
+// 按编号摘出的 CHGIS 几何（data/curated/extracts/，现在没有，见该目录的 README）
 const extracts = {};
 // 以及本站生成的几何（data/curated/generated/，如十三州约略范围）
-for (const dir of ["extracts", "generated"].map((d) => join(CUR, d))) for (const f of readdirSync(dir).filter((f) => f.endsWith(".geojson"))) {
+for (const dir of ["extracts", "generated"].map((d) => join(CUR, d)).filter((d) => existsSync(d))) for (const f of readdirSync(dir).filter((f) => f.endsWith(".geojson"))) {
   const fc = JSON.parse(readFileSync(join(dir, f), "utf8"));
   const name = f.replace(/\.geojson$/, "");
   for (const feat of fc.features) extracts[`${name}#${feat.id}`] = feat;

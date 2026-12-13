@@ -63,7 +63,7 @@ src/                   # 前端代码
   - 前端由 `VITE_ENABLE_LOCAL_LAYERS` 控制是否加载这些图层，生产构建默认关闭；`npm run check:public` 必须通过；
   - 可以写脚本用 CHGIS 的点**推算**新的结果（如用县治点做泰森多边形，推算州的约略范围），推算结果可以公开；推算用的点留在本机；
   - public 数据里的记录（Entity）仍然逐条整理，可以引用 CHGIS 坐标作为依据，但**禁止写脚本把 CHGIS 整批转成 public 记录**；
-  - 按编号摘出的 CHGIS 多边形（`data/curated/extracts/`）要去掉 CHGIS 的原始属性，并在 data/SOURCES.md 里写明来源。回信说这类派生数据可以留在「local service」里，是否包括公开网站和公开仓库还没问清；问清以前，不再增加公开的摘录；
+  - 按编号摘出的 CHGIS 多边形（`data/curated/extracts/`）要去掉 CHGIS 的原始属性，并在 data/SOURCES.md 里写明来源。回信说这类派生数据可以留在「local service」里，是否包括公开网站和公开仓库还没问清；问清以前不放公开的摘录（2026-12-13 起地图上的郡国只画治所，现在一个摘录也没有）；
   - 用到 CHGIS 的地方，界面上必须显示规定的引用文字（见 data/SOURCES.md §1），并说明我们做了哪些修改；推算出来的结果，还要简短说明推算方法；
   - CHGIS 不保证每个时期、每个地区都完整，推算结果的质量由我们把关：和史料核对，对不上的列出来。
 - **historical-basemaps 不用于中国疆域**（实测有错，见 data/SOURCES.md §2）。
@@ -85,14 +85,13 @@ npm run build                   # 生成数据 → 类型检查 → 生产构建
 npm run build:data              # 只校验并生成 public/data/entities.json
 npm run typecheck               # 类型检查
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt   # 数据脚本环境
-.venv/bin/python scripts/extract_chgis.py   # 从 CHGIS 按编号摘取少量多边形，去掉原始属性（需要先下载 CHGIS）
 node scripts/jgz_counties.mjs   # 整理《续汉书·郡国志》的县名表（第一次运行从维基文库下载原文到 data/raw/wikisource/）→ data/local/
 .venv/bin/python scripts/build_county_seeds.py   # 给《郡国志》的县找 CHGIS 196 年的县治点 → data/local/（只留本机）
 .venv/bin/python scripts/build_zhou_voronoi.py   # 由治所点（郡国治所、县城、上一步的县治点）重新生成十三州约略范围和陆上的州界（还需要 Natural Earth，见 data/raw/natural-earth/README.md）
 .venv/bin/python scripts/build_han_extent.py    # 只把现有的十三州合并成「汉」的范围（上一条结尾会自动跑）
 ```
 
-- 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的少量 CHGIS 多边形，已去掉原始属性，属于 public 层）、`data/curated/generated/`（本站生成的几何，如十三州范围）
+- 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的 CHGIS 多边形，属于 public 层；现在没有，见该目录 README）、`data/curated/generated/`（本站生成的几何，如十三州范围）
 - 部署：push 到 main 后 GitHub Actions 自动构建并发布到 GitHub Pages（`.github/workflows/deploy.yml`）
 - `public/data/` 是生成的，不进 git
 - 开发模式下地图对象挂在 `window.__map`，只用于调试

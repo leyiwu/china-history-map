@@ -343,7 +343,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
         "text-opacity": ["interpolate", ["linear"], ["zoom"], 3, byRegime((r) => r.labelOpacity, 0), 4.8, byRegime((r) => r.labelOpacity, 0), 5.8, 0] as never,
       },
     });
-  // 郡国：有多边形的（徐州一带，CHGIS）画细线；其他只画治所点
+  // 郡国：数据里有多边形的画细线（现在没有）；只有点的画治所方框
   const junPoly = ["all", tier("jun"), isPolygon];
   map.addLayer({ id: "jun-fill", type: "fill", source: "hist", minzoom: 6, filter: junPoly as never, paint: { "fill-color": THEME.junLine, "fill-opacity": 0.05 } });
   map.addLayer({

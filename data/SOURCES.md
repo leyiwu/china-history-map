@@ -86,16 +86,15 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 
 ### 本站的 CHGIS 派生数据
 
-按回信第 2、3 点整理（2026-12-13）：
+按回信第 2、3 点整理（2026-12-13）。现在公开的只有推算结果，没有从 CHGIS 摘出的多边形：
 
 | 数据 | 文件 | 公开吗 | 来源和修改 |
 |---|---|---|---|
-| 三个郡国的范围（地图上画出边界的郡国） | `data/curated/extracts/chgis-xuzhou-196.geojson` | 公开（网站、仓库） | V6 Time Series Prefecture Polygons 里按编号摘出 3 条：东海郡 91297（81–197 年）、彭城国 91231（88–219 年）、下邳国 91280（126–205 年）。几何简化（容差 0.002°，约 200 米），去掉了 CHGIS 的原始属性。由 `scripts/extract_chgis.py` 生成 |
 | 十三州的约略范围、州界、汉的范围 | `data/curated/generated/zhou-voronoi-196.geojson`、`zhou-borders-196.geojson`、`han-196.geojson` | 公开 | 推算结果（回信第 2 点：不算 CHGIS 数据）。用治所点做泰森多边形，按《续汉书·郡国志》的隶属合并成州；治所点是本站录的郡国治所和县城，加上下一行的县治点。方法写在「关于」、地图的引用文字和每个州的详情卡里。由 `scripts/build_zhou_voronoi.py` 生成 |
 | 《郡国志》各县的 CHGIS 县治点 | `data/local/county-seeds-196.geojson` | 不公开，只在本机 | V6 Time Series County Points 里和《郡国志》县名对得上、140 年（不行再找 196 年）有效的记录的坐标，取 X_COOR、Y_COOR 字段（见下）。1181 个县对上 871 个。由 `scripts/build_county_seeds.py` 生成，只用来推算上一行 |
 
 以前用过、现在不用的：
-- 徐州的范围原来由东海、广陵（91330）、彭城、下邳四个多边形合并（Phase 1 起）。2026-12-13 起和别的州一样推算，合并出的范围和广陵郡的多边形都从摘录里删掉了；
+- 东海 91297、广陵 91330、彭城 91231、下邳 91280 四个郡国的多边形（`data/curated/extracts/chgis-xuzhou-196.geojson`，Phase 1 起公开）：合并成徐州的范围，东海、彭城、下邳三个还在地图上画成郡国的范围。2026-12-13 起徐州和别的州一样推算，郡国一律只画治所，这个摘录和生成它的 `scripts/extract_chgis.py` 都删了，仍留在 git 历史里；
 - 南边会稽 90462、豫章 97191、庐陵 97185、南海 92252 四个郡的多边形，曾用来定南边的州界，地图上不画（`data/curated/extracts/chgis-south-196.geojson`，2026-12-13 的提交 `dcefee1` 加入）。同一天改为推算后删掉，仍留在 git 历史里。
 
 **核对 CHGIS 时发现的问题**（回信第 4 点：质量由我们把关）：

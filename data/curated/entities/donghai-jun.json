@@ -16,11 +16,17 @@
       "begin": 81,
       "end": 197,
       "geometry": {
-        "ref": "chgis-xuzhou-196#donghai-jun"
+        "type": "Point",
+        "coordinates": [
+          118.3346,
+          34.6211
+        ]
       },
-      "precision": "approx",
+      "precision": "area",
       "sourceIds": [
-        "chgis-pref-pgn"
+        "hhs-jgz3",
+        "chgis-pref-pgn",
+        "chgis-cnty"
       ]
     }
   ],
@@ -48,9 +54,10 @@
       ]
     }
   ],
-  "notes": "《郡国志》：东海郡，十三城，首县郯（「本國，刺史治」）。CHGIS 这条多边形的有效期为 81–197 年。",
+  "notes": "《郡国志》：东海郡，十三城，首县郯（「本國，刺史治」）。年代据 CHGIS 的郡国多边形记录（81–197 年）。地图上只在治所郯标出大致位置，辖区范围待考。",
   "sources": [
     "hhs-jgz3",
-    "chgis-pref-pgn"
+    "chgis-pref-pgn",
+    "chgis-cnty"
   ]
 }
