@@ -33,3 +33,6 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
+      # 部署后核对线上文件和本次构建是否一致：2026-12-13 有一次部署报告成功，线上的数据文件却是 0 字节
+      - name: 核对线上文件
+        run: node scripts/check-live.mjs "${{ steps.deployment.outputs.page_url }}"
