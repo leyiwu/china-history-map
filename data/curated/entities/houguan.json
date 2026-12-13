@@ -1,0 +1,102 @@
+{
+  "id": "houguan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "侯官",
+      "trad": "侯官",
+      "pinyin": "Houguan",
+      "begin": 30,
+      "end": 259,
+      "level": "县"
+    },
+    {
+      "name": "东部侯官",
+      "trad": "東部侯官",
+      "pinyin": "Dongbuhouguan",
+      "begin": 30,
+      "end": 259,
+      "level": "县",
+      "alias": true,
+      "note": "CHGIS 作此名"
+    },
+    {
+      "name": "东侯官",
+      "trad": "東侯官",
+      "pinyin": "Donghouguan",
+      "begin": 30,
+      "end": 259,
+      "level": "县",
+      "alias": true,
+      "note": "《郡国志》点校本校勘记引胡三省《通鉴》注引洪适《隶释》作此名"
+    },
+    {
+      "name": "东部",
+      "trad": "東部",
+      "pinyin": "Dongbu",
+      "begin": 30,
+      "end": 259,
+      "level": "县",
+      "alias": true,
+      "note": "《郡国志》会稽郡末有「東部，侯國」；CHGIS 作东部侯官县，点校本校勘记引胡三省注认为这四字是衍文"
+    },
+    {
+      "name": "东冶",
+      "trad": "東冶",
+      "pinyin": "Dongye",
+      "begin": 30,
+      "end": 259,
+      "level": "地名",
+      "alias": true,
+      "note": "《三国志》贺齐传、王朗传作此名（196 年王朗「奔東冶」）；CHGIS 记前 222–前 111 年此地名东冶县"
+    },
+    {
+      "name": "冶",
+      "trad": "冶",
+      "pinyin": "Ye",
+      "begin": 25,
+      "end": 29,
+      "level": "县",
+      "alias": true,
+      "note": "CHGIS 记前 85–29 年此地名冶县；《郡国志》原文把「故冶」记在章安下，两说见「章安」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 30,
+      "end": 259,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3216,
+          26.074
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建福州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuaiji-jun",
+      "begin": 30,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "会稽郡属县，在今福州。《郡国志》会稽郡末作「東部，侯國」；点校本校勘记引胡三省《通鉴》注引洪适《隶释》，认为原文有脱文，应作「東侯官故冶，閩越地，光武更名」，「東部侯國」四字是衍文。CHGIS 作东部侯官县，记此地前 85–29 年名冶县（SYS_ID 40164），前 222–前 111 年名东冶县（SYS_ID 40163）。《三国志·贺齐传》：建安元年（196 年）孙策到会稽，「時王朗奔東冶，侯官長商升為朗起兵」，孙策派永宁长韩晏领南部都尉去讨伐，又以贺齐为永宁长；王朗与孙策交战兵败，「浮海至東冶」（《三国志·王朗传》）。坐标依据：CHGIS SYS_ID 40165（东部侯官县，30–259）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-13",
+    "sgz-60"
+  ]
+}

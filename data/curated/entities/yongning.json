@@ -1,0 +1,61 @@
+{
+  "id": "yongning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "begin": 138,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "东瓯",
+      "trad": "東甌",
+      "pinyin": "Dongou",
+      "begin": 138,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "《郡国志》：永宁「以章安縣東甌鄉爲縣」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 138,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6532,
+          28.0183
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江温州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuaiji-jun",
+      "begin": 138,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "会稽郡属县。《郡国志》：「永寧，永和三年以章安縣東甌鄉爲縣」（永和三年即 138 年）。建安元年（196 年）孙策派永宁长韩晏领南部都尉去讨侯官，以贺齐为永宁长；韩晏兵败，贺齐又代他领都尉事（《三国志·贺齐传》）。坐标依据：CHGIS SYS_ID 40697（永宁县，138–322）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-60"
+  ]
+}

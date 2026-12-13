@@ -1,0 +1,50 @@
+{
+  "id": "longchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙川",
+      "trad": "龍川",
+      "pinyin": "Longchuan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1862,
+          24.06
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东龙川县佗城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanhai-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "南海郡属县（《郡国志》）。秦时赵佗任龙川令，在此筑城，所以叫佗城（维基百科「佗城镇」）。坐标依据：CHGIS SYS_ID 42184（龙川县，-214–590）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5"
+  ]
+}

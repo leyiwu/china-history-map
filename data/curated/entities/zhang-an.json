@@ -1,0 +1,73 @@
+{
+  "id": "zhang-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "章安",
+      "trad": "章安",
+      "pinyin": "Zhangan",
+      "begin": 87,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "回浦",
+      "trad": "回浦",
+      "pinyin": "Huipu",
+      "begin": 25,
+      "end": 86,
+      "level": "县",
+      "alias": true,
+      "note": "CHGIS 记 87 年以前此地名回浦县；《郡国志》刘昭注引《晋太康记》：本鄞县南之回浦乡，章和元年（87 年）立县"
+    },
+    {
+      "name": "冶",
+      "trad": "冶",
+      "pinyin": "Ye",
+      "begin": 25,
+      "end": 57,
+      "level": "县",
+      "alias": true,
+      "note": "一说：《郡国志》原文作章安「故冶……光武更名」，即光武帝时由冶改名；胡三省《通鉴》注引洪适《隶释》认为这里有脱文，冶是侯官的旧名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 87,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4188,
+          28.7139
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江台州市椒江区章安街道",
+    "formerly": [
+      "浙江椒江市西北章安镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuaiji-jun",
+      "begin": 87,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "会稽郡属县。《郡国志》：「章安，故冶，閩越地，光武更名」（点校本据殿本改「治」为「冶」）；刘昭注引《晋太康记》说它本是鄞县南边的回浦乡，章帝章和元年（87 年）立县。点校本校勘记引胡三省《通鉴》注引洪适《隶释》，认为原文应作「章安故回浦，章帝更名；東侯官故冶……」，冶是侯官的旧名。CHGIS 与胡注相合：此地 87 年以前名回浦县（SYS_ID 40654），冶县在今福州（见「侯官」）。《郡国志》原文与胡注、CHGIS 不一致，待考。坐标依据：CHGIS SYS_ID 40655（章安县，87–588）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4"
+  ]
+}

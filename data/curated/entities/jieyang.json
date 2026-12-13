@@ -1,0 +1,53 @@
+{
+  "id": "jieyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "揭阳",
+      "trad": "揭陽",
+      "pinyin": "Jieyang",
+      "begin": 25,
+      "end": 264,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 264,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.228,
+          23.6879
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东揭阳市揭东区玉湖镇",
+    "formerly": [
+      "广东揭阳县西北玉湖镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanhai-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "南海郡属县（《郡国志》）。在粤东，离南海郡治番禺约 300 公里。坐标依据：CHGIS SYS_ID 42147（揭阳县，-111–264）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5"
+  ]
+}

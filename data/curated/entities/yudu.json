@@ -1,0 +1,51 @@
+{
+  "id": "yudu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "雩都",
+      "trad": "雩都",
+      "pinyin": "Yudu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4291,
+          25.9634
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西于都县东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuzhang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "豫章郡属县（《郡国志》）。CHGIS 记 191 年起这一带属新设的庐陵郡；本站的郡国按《郡国志》（约 140 年），196 年实际属哪个郡待考。坐标依据：CHGIS SYS_ID 40835（雩都县，-201–556）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "chgis-pref-pgn"
+  ]
+}

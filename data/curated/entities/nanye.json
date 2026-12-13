@@ -1,0 +1,54 @@
+{
+  "id": "nanye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南野",
+      "trad": "南野",
+      "pinyin": "Nanye",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7133,
+          25.5781
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西赣州市南康区西南、章水南岸",
+    "formerly": [
+      "江西南康县西南章水南岸"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuzhang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "豫章郡属县，《郡国志》：「南野，有臺領山」。CHGIS 记 191 年起这一带属新设的庐陵郡；本站的郡国按《郡国志》（约 140 年），196 年实际属哪个郡待考。地图上落在荆州一侧，是推算的误差（见「赣」）。坐标依据：CHGIS SYS_ID 40878（南野县，-201–588）。",
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "chgis-pref-pgn"
+  ]
+}
