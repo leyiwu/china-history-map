@@ -271,7 +271,7 @@ export default function App() {
             </>
           )}
         </ul>
-        <p className="legend-note">打开时只画州和都城；放大后依次出现州治、郡国、河湖的名字、县城和关隘、山谷渡口等地名。</p>
+        <p className="legend-note">打开时只画州和都城；放大后依次出现州治、郡国、县城关隘和河湖的名字、山谷渡口等地名。</p>
       </div>
       </div>
 
