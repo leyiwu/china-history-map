@@ -198,7 +198,7 @@ type GeoState = {
   sourceIds: string[];
 };
 type Relation = {
-  type: "seat_of" | "part_of" | "controlled_by";  // 治所 / 隶属 / 被某政权控制
+  type: "seat_of" | "part_of" | "controlled_by" | "capital_of";  // 治所 / 隶属 / 被某政权控制 / 做过某政权的都城（写在城上，target 是政权）
   target: string;                // 另一个 Entity id
   begin: number; end: number;
   sourceIds: string[];
@@ -207,6 +207,8 @@ type Source = { id: string; title: string; url?: string; citation?: string };
 ```
 
 > 这个结构的关键：**城址迁移 = 同一个 Entity 有多个 GeoState**；**「徐州」辖区和它的治所城是两个 Entity，用 `seat_of` 关系连起来**，而且关系也带年代（治所会变）。以后扩充县、村、驿站、渡口都沿用这套。
+>
+> 地图上城邑按等级逐级出现（都城 → 州治 → 郡国治所 → 其他），等级由 `capital_of`、`seat_of` 关系算出，界面代码里不写地名。
 
 ### 数据分层（公开 vs 仅本地）
 

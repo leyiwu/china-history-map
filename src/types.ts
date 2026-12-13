@@ -41,7 +41,12 @@ export type GeoState = {
 };
 
 export type Relation = {
-  type: "seat_of" | "part_of" | "controlled_by";
+  /**
+   * seat_of：治所（写在辖区的记录上，target 是治所城）；part_of：隶属；controlled_by：被某政权控制；
+   * capital_of：做过某政权的都城（写在城的记录上，target 是政权）。
+   * 地图上城邑按等级逐级出现，等级就是由 capital_of、seat_of 算出来的（见 data.ts 的 siteRanks）。
+   */
+  type: "seat_of" | "part_of" | "controlled_by" | "capital_of";
   target: string;
   begin: number;
   end: number;

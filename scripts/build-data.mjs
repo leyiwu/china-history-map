@@ -14,6 +14,8 @@ const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
 const LINE_COLORS = new Set(["yellow"]);
 const REGIME_COLORS = new Set(["red"]);
 const BORDER_LEVELS = new Set(["zhou", "regime"]);
+// 治所 / 隶属 / 被某政权控制 / 做过某政权的都城
+const RELATION_TYPES = new Set(["seat_of", "part_of", "controlled_by", "capital_of"]);
 const CONFIDENCES = new Set(["documented", "approximate", "contested"]);
 
 const errors = [];
@@ -88,10 +90,27 @@ for (const e of entities) {
       }
     }
   }
-  for (const r of e.relations ?? []) checkYears(r, `relation→${r.target}`);
+  for (const r of e.relations ?? []) {
+    const label = `relation→${r.target}`;
+    checkYears(r, label);
+    if (!RELATION_TYPES.has(r.type)) fail(w, `${label} 的 type 不合法：${r.type}`);
+    if (!r.sourceIds?.length) fail(w, `${label} 没有来源`);
+    for (const id of r.sourceIds ?? []) if (!sourceIds.has(id)) fail(w, `${label} 未知来源 ${id}`);
+    if (r.type === "capital_of" && e.kind !== "site") fail(w, "capital_of（做过都城）只能写在城址记录上");
+  }
 }
+const entityById = new Map(entities.map((e) => [e.id, e]));
 for (const e of entities)
-  for (const r of e.relations ?? []) if (!ids.has(r.target)) fail(e.id, `关系指向不存在的 ${r.target}`);
+  for (const r of e.relations ?? []) {
+    const t = entityById.get(r.target);
+    if (!t) fail(e.id, `关系指向不存在的 ${r.target}`);
+    else if (r.type === "capital_of") {
+      // 做过都城：target 是政权，年份要落在这个政权存在的年份里
+      if (t.kind !== "regime") fail(e.id, `capital_of 要指向政权，${r.target} 不是`);
+      else if (!t.names.some((n) => !n.alias && n.begin <= r.begin && r.end <= n.end))
+        fail(e.id, `做都城的年份 ${r.begin}–${r.end} 超出了 ${r.target} 存在的年份`);
+    }
+  }
 
 // 界线：本站从约略范围算出来的（州与州之间、政权与外面之间），refs 写明它是哪几块范围的边。
 // 哪几年画，取两边记录年代的交集；来源取两边的来源

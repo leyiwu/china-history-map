@@ -22,7 +22,7 @@ const NOT_DRAWN: Partial<Record<Kind, string>> = {
   river: "河道还没有画在地图上。",
 };
 
-const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者" } as const;
+const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者", capital_of: "都城" } as const;
 
 /** 打开预填好的 GitHub issue（表单定义见 .github/ISSUE_TEMPLATE/correction.yml） */
 const issueUrl = (e: Entity, name: string) => {
@@ -43,10 +43,10 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
   const nearby = e.names.filter((x) => x.nearby);
   // 治所县名：没有单独城址记录的治所，名字挂在郡国记录上（见 types.ts）
   const seats = e.names.filter((x) => x.seat);
-  // 反向关系：哪些辖区以这里为治所 / 哪些地方隶属于这里
-  const incoming = [...byId.values()].flatMap((o) =>
-    (o.relations ?? []).filter((r) => r.target === e.id).map((r) => ({ from: o, r })),
-  );
+  // 反向关系：哪些辖区以这里为治所 / 哪些地方隶属于这里 / 哪些城做过这里的都城；按年份排
+  const incoming = [...byId.values()]
+    .flatMap((o) => (o.relations ?? []).filter((r) => r.target === e.id).map((r) => ({ from: o, r })))
+    .sort((a, b) => a.r.begin - b.r.begin);
   const coord = s?.geometry.type === "Point" ? (s.geometry.coordinates as number[]) : null;
 
   return (
@@ -130,17 +130,19 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
               if (!t) return null;
               return (
                 <li key={`o${i}`}>
-                  {REL_LABEL[r.type]}：
+                  {/* 做过都城的写成「汉的都城」，其他写成「隶属：某州」 */}
+                  {r.type !== "capital_of" && `${REL_LABEL[r.type]}：`}
                   <button className="link" onClick={() => onSelect(t.id)}>
                     {nameAt(t, year).name}
                   </button>
+                  {r.type === "capital_of" && "的都城"}
                   <span className="muted">（{formatRange(r.begin, r.end)}）</span>
                 </li>
               );
             })}
             {incoming.map(({ from, r }, i) => (
               <li key={`i${i}`}>
-                {r.type === "seat_of" ? "作为治所 → " : "下辖："}
+                {r.type === "seat_of" ? "作为治所 → " : r.type === "capital_of" ? "都城：" : "下辖："}
                 <button className="link" onClick={() => onSelect(from.id)}>
                   {nameAt(from, year).name}
                 </button>
