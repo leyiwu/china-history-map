@@ -28,6 +28,7 @@ __pycache__/
 .idea/
 .vscode/
 /public/data/
+/src/generated/
 data/raw/natural-earth/_unzipped/
 
 # 私人文件（邮件草稿等），只留在本机

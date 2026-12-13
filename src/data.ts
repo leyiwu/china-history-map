@@ -3,11 +3,25 @@ import * as OpenCC from "opencc-js/t2cn";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
 import { KIND_LABEL, PRECISION_LABEL, TOWN_LEVELS } from "./config";
+// 数据文件由 scripts/build-data.mjs 生成。用 ?url 引入，构建时 Vite 把它输出成带内容指纹的 assets/entities-<指纹>.json，
+// 数据一改地址就变（2026-12-13 线上固定地址的 data/entities.json 被 GitHub Pages 发成 0 字节，重新部署也换不掉）
+import DATA_URL from "./generated/entities.json?url";
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+/** 读数据。拿到空文件、坏文件或网络出错时，绕过浏览器缓存再试两次；还不行就给读者一句中文提示 */
 export async function loadDataset(): Promise<Dataset> {
-  const res = await fetch(`${import.meta.env.BASE_URL}data/entities.json`);
-  if (!res.ok) throw new Error(`加载数据失败：${res.status}`);
-  return res.json();
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt) await sleep(1500 * attempt);
+    try {
+      const res = await fetch(DATA_URL, attempt ? { cache: "reload" } : undefined);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return JSON.parse(await res.text()) as Dataset;
+    } catch (e) {
+      console.error(`加载数据失败（第 ${attempt + 1} 次）`, e);
+    }
+  }
+  throw new Error("数据没有加载完整，可能是网站刚更新。请过几分钟再刷新。");
 }
 
 const within = (o: { begin: number; end: number }, year: number) => o.begin <= year && year <= o.end;

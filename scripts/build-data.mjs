@@ -1,4 +1,6 @@
-// 把 data/curated/ 里的手工数据校验后，生成前端用的 public/data/entities.json。
+// 把 data/curated/ 里的手工数据校验后，生成前端用的 src/generated/entities.json。
+// 前端用 ?url 引入它（src/data.ts），构建时 Vite 输出成带内容指纹的 assets/entities-<指纹>.json：
+// 数据一改地址就变，浏览器和 CDN 不会拿旧的缓存。
 // 另外带上本站生成的界线（data/curated/generated/ 里 properties.border 有值的要素，如州界）。
 // 规则（见 CLAUDE.md）：每条历史数据必须有来源；精度必须标注；年份是整数，不能是 0。
 import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
@@ -7,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CUR = join(ROOT, "data/curated");
-const OUT = join(ROOT, "public/data");
+const OUT = join(ROOT, "src/generated");
 
 const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle"]);
 const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
@@ -152,4 +154,4 @@ if (errors.length) {
 
 mkdirSync(OUT, { recursive: true });
 writeFileSync(join(OUT, "entities.json"), JSON.stringify({ entities, sources, borders }));
-console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源，${borders.length} 条界线 → public/data/entities.json`);
+console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源，${borders.length} 条界线 → src/generated/entities.json`);

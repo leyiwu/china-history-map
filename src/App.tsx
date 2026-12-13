@@ -61,7 +61,7 @@ export default function App() {
   const viewRef = useRef<ViewState>(initial.view);
 
   useEffect(() => {
-    loadDataset().then(setData).catch((e) => setError(String(e)));
+    loadDataset().then(setData).catch((e) => setError(e instanceof Error ? e.message : String(e)));
   }, []);
 
   const byId = useMemo(() => new Map<string, Entity>((data?.entities ?? []).map((e) => [e.id, e])), [data]);
