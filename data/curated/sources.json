@@ -39,7 +39,7 @@
     "id": "chgis-pref-pgn",
     "title": "CHGIS V6 Time Series Prefecture Polygons",
     "url": "https://doi.org/10.7910/DVN/I0Q7SM",
-    "citation": "\"CHGIS Version 6.\" (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016. 本站修改：几何简化（约 200 米），多个郡国合并为州。"
+    "citation": "\"CHGIS Version 6.\" (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016. 本站修改：几何简化（约 200 米），去掉了原始属性。"
   },
   {
     "id": "hhs-jgz1",
