@@ -7,7 +7,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
-import { CHGIS_CITATION, SHOW_FROM_ZOOM } from "./config";
+import { CHGIS_CITATION, CHGIS_METHOD, SHOW_FROM_ZOOM } from "./config";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -130,7 +130,7 @@ export function MapView(props: Props) {
       map.addControl(
         new maplibregl.AttributionControl({
           compact: true,
-          customAttribution: [`历史数据部分引自 CHGIS：${CHGIS_CITATION}`, "史料：《后汉书》《三国志》《华阳国志》《水经注》《元和郡县图志》《资治通鉴》胡三省注（维基文库）"],
+          customAttribution: [`历史数据部分引自 CHGIS：${CHGIS_CITATION} ${CHGIS_METHOD}`, "史料：《后汉书》《三国志》《华阳国志》《水经注》《元和郡县图志》《资治通鉴》胡三省注（维基文库）"],
         }),
         "bottom-right",
       );
