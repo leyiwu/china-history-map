@@ -2,7 +2,7 @@ import MiniSearch from "minisearch";
 import * as OpenCC from "opencc-js/t2cn";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
-import { KIND_LABEL, PRECISION_LABEL } from "./config";
+import { KIND_LABEL, PRECISION_LABEL, TOWN_LEVELS } from "./config";
 
 export async function loadDataset(): Promise<Dataset> {
   const res = await fetch(`${import.meta.env.BASE_URL}data/entities.json`);
@@ -52,14 +52,15 @@ export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
 const existsAt = (e: Entity, year: number) => mainNames(e).some((n) => within(n, year));
 
 /**
- * 城邑在地图上的等级，决定放大到哪一级才画（见 config.ts 的 SHOW_FROM_ZOOM）。只看数据里的关系，不写地名：
+ * 城邑在地图上的等级，决定放大到哪一级才画（见 config.ts 的 SHOW_FROM_ZOOM）。只看数据里的关系和名称类别，不写地名：
  * 0 = 都城：到这一年为止，做过这一年还在的政权的都城（capital_of）；
  * 1 = 州治、2 = 郡国治所：这一年是某个州、郡国的治所（seat_of）；
- * 3 = 其他。一处有几种身份的，取最高的。
+ * 3 = 县城、关隘等，4 = 山、谷、渡口、战场等其余地名（见 otherRank）。
+ * 一处有几种身份的，取最高的。这里只算 0–2。
  */
 function siteRanks(entities: Entity[], year: number, byId: Map<string, Entity>): Map<string, number> {
   const rank = new Map<string, number>();
-  const raise = (id: string, r: number) => rank.set(id, Math.min(rank.get(id) ?? 3, r));
+  const raise = (id: string, r: number) => rank.set(id, Math.min(rank.get(id) ?? r, r));
   for (const e of entities)
     for (const r of e.relations ?? []) {
       if (r.type === "capital_of") {
@@ -69,6 +70,10 @@ function siteRanks(entities: Entity[], year: number, byId: Map<string, Entity>):
     }
   return rank;
 }
+
+/** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4 */
+const otherRank = (e: Entity, year: number) =>
+  e.kind === "pass" || (nameAt(e, year).level ?? "").split("/").some((l) => TOWN_LEVELS.includes(l)) ? 3 : 4;
 
 /**
  * 当前断面上的历史要素，供地图渲染。
@@ -106,7 +111,7 @@ export function snapshotFeatures(entities: Entity[], year: number, borders: Bord
         lineColor: e.lineColor ?? "",
         color: e.color ?? "",
         minor: !!e.minorLabel,
-        rank: ranks.get(e.id) ?? 3,
+        rank: ranks.get(e.id) ?? otherRank(e, year),
       },
       geometry: s.geometry,
     });
