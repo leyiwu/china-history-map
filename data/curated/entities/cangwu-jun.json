@@ -9,16 +9,6 @@
       "begin": 25,
       "end": 220,
       "level": "郡"
-    },
-    {
-      "name": "广信",
-      "trad": "廣信",
-      "pinyin": "Guangxin",
-      "begin": 25,
-      "end": 220,
-      "level": "县",
-      "seat": true,
-      "note": "《郡国志》首县"
     }
   ],
   "states": [
@@ -44,6 +34,15 @@
   },
   "relations": [
     {
+      "type": "seat_of",
+      "target": "guangxin",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
+    {
       "type": "part_of",
       "target": "jiaozhou-cishibu",
       "begin": 25,
@@ -53,7 +52,7 @@
       ]
     }
   ],
-  "notes": "属**交州**。《郡国志》首县广信。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 34207（苍梧郡，23–589）。",
+  "notes": "属**交州**。《郡国志》首县广信。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 34207（苍梧郡，23–589）。广信另有城址记录，一说也是东汉交趾刺史（交州）的治所，见交州条。",
   "sources": [
     "hhs-jgz5",
     "chgis-pref-pts"

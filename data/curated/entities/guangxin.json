@@ -1,0 +1,54 @@
+{
+  "id": "guangxin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广信",
+      "trad": "廣信",
+      "pinyin": "Guangxin",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.3086,
+          23.4869
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西梧州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "cangwu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "苍梧郡治所（《郡国志》首县）。地图上也把它画成东汉交趾刺史（后称交州）的治所，这一说出自后代书：越南《钦定越史通鉴纲目》的按语和清《大清一统志》都说元封五年（前 106 年）起交趾刺史治广信，建安十五年（210 年）移番禺；北宋《舆地广记》则说建安八年（203 年）立交州时治龙编，十五年才迁广信。详见交州条。坐标取 CHGIS SYS_ID 44147（广信县，23–589），和 CHGIS 苍梧郡治所点是同一个位置。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-cnty",
+    "yueshi-qianbian-2",
+    "daqing-yitongzhi-362",
+    "yudi-guangji-38"
+  ]
+}
