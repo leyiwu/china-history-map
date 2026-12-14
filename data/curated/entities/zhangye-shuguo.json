@@ -26,14 +26,26 @@
       "type": "part_of",
       "target": "liangzhou-cishibu",
       "begin": 25,
-      "end": 220,
+      "end": 193,
       "sourceIds": [
         "hhs-jgz5"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "yongzhou-cishibu",
+      "begin": 194,
+      "end": 220,
+      "sourceIds": [
+        "hhs-9",
+        "jinshu-14"
+      ]
     }
   ],
-  "notes": "属**凉州**。《郡国志》首县候官。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。",
+  "notes": "原属**凉州**。《郡国志》说它是武帝设的属国都尉，「以主蛮夷降者」，安帝时「别领五城」。兴平元年（194 年）分出河西四郡为雍州，史料没说属国归哪个州，本站推定随张掖郡属**雍州**（见雍州条）。《郡国志》首县候官。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。",
   "sources": [
-    "hhs-jgz5"
+    "hhs-jgz5",
+    "hhs-9",
+    "jinshu-14"
   ]
 }

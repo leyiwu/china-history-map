@@ -1,0 +1,53 @@
+{
+  "id": "guzang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "姑臧",
+      "trad": "姑臧",
+      "pinyin": "Guzang",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.6324,
+          37.9267
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃武威市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuwei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "武威郡治所（《郡国志》首县）。兴平元年（194 年）从凉州分出雍州，胡三省注《资治通鉴》说「時置雍州，治武威」，《三国志·庞淯传》裴注引《典略》说雍州刺史邯郸商的治所和武威太守张猛的郡府「側近」，所以也算作雍州的治所，到 206 年为止：《后汉书·孝献帝纪》说这年张猛杀了邯郸商（《典略》说是 209 年），这以后刺史驻在哪里，待考。CHGIS 的县治点里没有姑臧，坐标取 CHGIS 武威郡治所点，SYS_ID 211764（武威郡，-121–582；CHGIS 注「今甘肃省武威市市治」）。",
+  "sources": [
+    "hhs-jgz5",
+    "chgis-pref-pts",
+    "tjhz-61",
+    "sgz-18"
+  ]
+}

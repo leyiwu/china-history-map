@@ -1,15 +1,15 @@
-"""把十三州的约略范围合并成「汉」的约略范围，地图用它铺一层底色。
+"""把各州的约略范围合并成「汉」的约略范围，地图用它铺一层底色。
 
 输入：data/curated/generated/zhou-voronoi-196.geojson（scripts/build_zhou_voronoi.py 生成）
 输出：data/curated/generated/han-196.geojson（一个要素，id 为 han）
 
 合并方法：
-  1. 十三州各自简化过，相邻两州的边不完全重合，先各向外扩约 1 公里再合并、再缩回，把细缝补上
+  1. 各州各自简化过，相邻两州的边不完全重合，先各向外扩约 1 公里再合并、再缩回，把细缝补上
   2. 去掉面积很小的洞（缝补完剩下的碎片），陆地上的大洞保留；去掉很小的岛（底色铺在海面下，看不出来）
   3. 坐标取到千分之一度（约 100 米），够底色用
   4. 标签位置取最大一块的「离边界最远点」（polylabel）
 
-重新生成十三州以后，要再跑一次这个脚本（build_zhou_voronoi.py 结尾会自动调用）。
+重新生成各州以后，要再跑一次这个脚本（build_zhou_voronoi.py 结尾会自动调用）。
 """
 
 import json
@@ -46,7 +46,7 @@ def main():
         "id": "han",
         "properties": {
             "labelPoint": [round(lp.x, 3), round(lp.y, 3)],
-            "changes": "约略范围，本站生成：由十三州的约略范围合并而成（十三州的做法见各州记录）。",
+            "changes": "约略范围，本站生成：由各州的约略范围合并而成（做法见各州记录）。",
         },
         "geometry": mapping(merged),
     }

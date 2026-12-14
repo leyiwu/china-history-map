@@ -1,24 +1,24 @@
-"""按治所点推算十三州的约略范围（泰森多边形法）。
+"""按治所点推算各州的约略范围（泰森多边形法）。
 
 输入：
   - data/curated/entities/*.json：郡国（part_of → 州）及其治所坐标；隶属某个郡国的县城等记录
   - data/local/county-seeds-196.geojson：《郡国志》各县在 CHGIS V6 里的县治点（scripts/build_county_seeds.py 生成，只留本机）
   - data/raw/natural-earth/ne_10m_land.zip：海岸线（公有领域，见该目录 README）
 输出（推算结果，可以公开；按 CHGIS 回信，用 CHGIS 的点推算出来的结果不算 CHGIS 数据，见 data/SOURCES.md §1）：
-  - data/curated/generated/zhou-voronoi-196.geojson：十三州的约略范围
+  - data/curated/generated/zhou-voronoi-196.geojson：各州的约略范围
   - data/curated/generated/zhou-borders-196.geojson：陆上的界线（州与州之间、汉与外面之间；海岸不算）
-  - data/curated/generated/han-196.geojson（结尾调用 build_han_extent.py，把十三州合并成「汉」）
+  - data/curated/generated/han-196.geojson（结尾调用 build_han_extent.py，把各州合并成「汉」）
 
 方法：
   1. 治所点：每个郡国 196 年的治所（郡国本身是多边形的，取它 seat_of 关系指向的城址点）；本站录的、隶属某个郡国的县城；
-     《郡国志》各县在 CHGIS 里的县治点。每个点归它所属郡国的州（按《郡国志》）
+     《郡国志》各县在 CHGIS 里的县治点。每个点归它所属郡国在 196 年属的州（大体同《郡国志》，196 年以前查得到的改动按改动后的算）
   2. 对全部治所点做泰森多边形，每块归入点所属的州，再按州合并
   3. 裁剪：陆地 ∩「郡国治所外扩约 200 公里、县城外扩约 50 公里」（再把相邻的空隙连起来）的范围；没有治所点的大岛（海南岛、台湾岛等，
      约 1 万平方公里以上）不分给任何州，免得对岸的州按距离延伸过去（海南岛属不属交州待定，见 docs/todo.md）
   4. 隔着海分到对岸、又和对岸别的州连在一起的一块，并给对岸那个州（泰森多边形不管海）
   5. 补空白：被汉的范围和海围住、在上一步的外扩范围以外、不在任何州里的陆地，按最近的治所补上
-  6. 十三州放在一起简化（coverage simplify），相邻两州的公共边简化后仍然重合，不会出现缝或重叠
-  7. 界线：两州的公共边是州界；十三州合起来的外缘里，落在外扩范围边上的是汉与外面之间的界线，
+  6. 各州放在一起简化（coverage simplify），相邻两州的公共边简化后仍然重合，不会出现缝或重叠
+  7. 界线：两州的公共边是州界；各州合起来的外缘里，落在外扩范围边上的是汉与外面之间的界线，
      落在海岸上的不要。界线碰到海岸的一头再往海里伸约 5 公里：地图把界线画在海面之下，由底图的海岸盖齐，
      免得两份海岸线对不齐时留下缺口
   8. 核对：每个治所点应当落在它所属的州里；落错的、和州的主体不相连的「飞地」，都打印出来
@@ -228,16 +228,16 @@ for z, ps in fill.items():
     if ps:
         raw[z] = unary_union([raw[z], *ps])
 
-# 十三州放在一起简化：要求相邻两州的公共边逐点一致（先把坐标对齐到很细的格子上）
+# 各州放在一起简化：要求相邻两州的公共边逐点一致（先把坐标对齐到很细的格子上）
 ids = list(raw)
 coverage = shapely.set_precision([raw[z] for z in ids], GRID_DEG / 1000)
 # 上面各步各自切割、合并，相邻两州的公共边上，有的顶点只在一边有：整理一遍，让公共边逐点一致（不补缝）
 coverage = shapely.coverage_clean(coverage)
 if not shapely.coverage_is_valid(coverage):
-    raise SystemExit("十三州的范围有重叠，或者公共边对不齐，没法一起简化")
+    raise SystemExit("各州的范围有重叠，或者公共边对不齐，没法一起简化")
 zhou_geoms = shapely.set_precision(shapely.coverage_simplify(coverage, SIMPLIFY_DEG), GRID_DEG)
 if not shapely.coverage_is_valid(zhou_geoms):
-    raise SystemExit("简化以后十三州的范围有重叠，或者公共边对不齐")
+    raise SystemExit("简化以后各州的范围有重叠，或者公共边对不齐")
 
 # 核对：每个治所点应当落在它所属的州里（简化以后州界会挪动约 1 公里，离州界很近的点可能落到邻州）；
 # 和州的主体不相连、又挨着别的州的「飞地」，列出里面的治所点
@@ -277,7 +277,7 @@ for z, g in zip(ids, zhou_geoms):
         "properties": {
             "labelPoint": [round(lp.x, 3), round(lp.y, 3)],
             "changes": "约略范围，本站生成：用治所点做泰森多边形，治所点是各郡国的治所、本站录的县城，以及《郡国志》各县"
-                       "在 CHGIS V6 里的县治点（坐标取自 CHGIS，只用来推算，不在地图上画）；每块按《郡国志》的隶属归州，再按州合并，"
+                       "在 CHGIS V6 里的县治点（坐标取自 CHGIS，只用来推算，不在地图上画）；每块按所属郡国 196 年的隶属归州（大体同《郡国志》），再按州合并，"
                        "用 Natural Earth 海岸线和「郡国治所外扩约 200 公里、县城外扩约 50 公里」的范围裁剪；"
                        "隔着海分到对岸、又和对岸别的州相连的小块，并给对岸那个州"
                        + ("；被汉和海围住、在外扩范围以外的空白，按最近的治所补上" if z in filled else "")
@@ -417,7 +417,7 @@ borders.append({
         "border": "regime",
         "confidence": "approximate",
         "refs": ["han-196#han"],
-        "changes": "本站生成：十三州合起来的外缘在陆上的部分（郡国治所外扩约 200 公里、县城外扩约 50 公里的线），海岸不算；"
+        "changes": "本站生成：各州合起来的外缘在陆上的部分（郡国治所外扩约 200 公里、县城外扩约 50 公里的线），海岸不算；"
                    "是推算的，不是史料记载的界线。沿着线走，汉在左手边。",
     },
     "geometry": as_lines(frontier),
@@ -426,7 +426,7 @@ OUT_BORDERS.write_text(json.dumps({"type": "FeatureCollection", "features": bord
 n_zhou = sum(1 for b in borders if b["properties"]["border"] == "zhou")
 print(f"界线：州与州之间 {n_zhou} 条，汉与外面之间 {len(frontier)} 段 → {OUT_BORDERS.relative_to(ROOT)}（{OUT_BORDERS.stat().st_size // 1024} KB）")
 
-# 十三州变了，「汉」的范围跟着重新合并
+# 州的范围变了，「汉」的范围跟着重新合并
 import build_han_extent  # noqa: E402（同一目录下的脚本）
 
 build_han_extent.main()

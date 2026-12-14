@@ -50,16 +50,28 @@
       "type": "part_of",
       "target": "liangzhou-cishibu",
       "begin": 25,
-      "end": 220,
+      "end": 193,
       "sourceIds": [
         "hhs-jgz5"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "yongzhou-cishibu",
+      "begin": 194,
+      "end": 220,
+      "sourceIds": [
+        "hhs-9",
+        "jinshu-14"
+      ]
     }
   ],
-  "notes": "属**凉州**。《郡国志》首县敦煌。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211893（敦煌郡，-111–582）。",
+  "notes": "原属**凉州**，兴平元年（194 年）起属**雍州**（见雍州条）。《郡国志》首县敦煌。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211893（敦煌郡，-111–582）。",
   "sources": [
     "hhs-jgz5",
     "chgis-pref-pts",
-    "wikidata"
+    "wikidata",
+    "hhs-9",
+    "jinshu-14"
   ]
 }
