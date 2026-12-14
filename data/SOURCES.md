@@ -90,7 +90,7 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 
 | 数据 | 文件 | 公开吗 | 来源和修改 |
 |---|---|---|---|
-| 十三州的约略范围、州界、汉的范围 | `data/curated/generated/zhou-voronoi-196.geojson`、`zhou-borders-196.geojson`、`han-196.geojson` | 公开 | 推算结果（回信第 2 点：不算 CHGIS 数据）。用治所点做泰森多边形，按《续汉书·郡国志》的隶属合并成州；治所点是本站录的郡国治所和县城，加上下一行的县治点。方法写在「关于」、地图的引用文字和每个州的详情卡里。由 `scripts/build_zhou_voronoi.py` 生成 |
+| 各州的约略范围、州界、汉的范围 | `data/curated/generated/zhou-voronoi-196.geojson`、`zhou-borders-196.geojson`、`han-196.geojson` | 公开 | 推算结果（回信第 2 点：不算 CHGIS 数据）。用治所点做泰森多边形，按 196 年的隶属合并成州（大体同《续汉书·郡国志》）；治所点是本站录的郡国治所和县城，加上下一行的县治点。方法写在「关于」、地图的引用文字和每个州的详情卡里。由 `scripts/build_zhou_voronoi.py` 生成 |
 | 《郡国志》各县的 CHGIS 县治点 | `data/local/county-seeds-196.geojson` | 不公开，只在本机 | V6 Time Series County Points 里和《郡国志》县名对得上、140 年（不行再找 196 年）有效的记录的坐标，取 X_COOR、Y_COOR 字段（见下）。1181 个县对上 871 个。由 `scripts/build_county_seeds.py` 生成，只用来推算上一行 |
 
 以前用过、现在不用的：

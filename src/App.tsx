@@ -185,7 +185,7 @@ export default function App() {
           )}
           {query && hits.length === 0 && search && (
             <div className="hits empty">
-              没有找到「{query}」。目前收录了东汉十三州、105 个郡国和《三国演义》常见地名；缺的地方欢迎在 GitHub 上提出。
+              没有找到「{query}」。目前收录了东汉末各州、《郡国志》的 105 个郡国和《三国演义》常见地名；缺的地方欢迎在 GitHub 上提出。
             </div>
           )}
         </div>
@@ -226,7 +226,7 @@ export default function App() {
         <h3>图层</h3>
         <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
         <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖（海始终显示）</label>
-        <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> 十三州（约略范围）</label>
+        <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> 州（约略范围）</label>
         <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> 郡国治所</label>
         <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
         <label><input type="checkbox" checked={visibility.histFrontier} onChange={() => toggleVis("histFrontier")} /> 周边政权与民族</label>

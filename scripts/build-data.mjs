@@ -28,7 +28,7 @@ const sourceIds = new Set(sources.map((s) => s.id));
 
 // 按编号摘出的 CHGIS 几何（data/curated/extracts/，现在没有，见该目录的 README）
 const extracts = {};
-// 以及本站生成的几何（data/curated/generated/，如十三州约略范围）
+// 以及本站生成的几何（data/curated/generated/，如各州约略范围）
 for (const dir of ["extracts", "generated"].map((d) => join(CUR, d)).filter((d) => existsSync(d))) for (const f of readdirSync(dir).filter((f) => f.endsWith(".geojson"))) {
   const fc = JSON.parse(readFileSync(join(dir, f), "utf8"));
   const name = f.replace(/\.geojson$/, "");

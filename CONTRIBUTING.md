@@ -63,7 +63,7 @@ npm run build        # 完整构建（CI 也会跑这一步）
 
 ### 改了郡国的治所坐标？
 
-十三州的范围是用郡国治所算出来的，需要重新生成（见 README「本地运行」），把 `data/curated/generated/zhou-voronoi-196.geojson` 一起提交。
+各州的范围是用郡国治所算出来的，需要重新生成（见 README「本地运行」），把 `data/curated/generated/zhou-voronoi-196.geojson` 一起提交。
 
 ## 致谢
 

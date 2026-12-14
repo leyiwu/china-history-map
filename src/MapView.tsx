@@ -85,7 +85,7 @@ const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
 const selFilter = (g: string, selectedId: string | null) => ["all", GROUPS[g].base, ["==", ["get", "id"], selectedId ?? ""]] as never;
 
 const HIST_LAYERS = {
-  // 州界、「汉」的外缘和底色都由十三州而来，和州名一起开关
+  // 州界、「汉」的外缘和底色都由各州而来，和州名一起开关
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
   histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-river-label", "lake-dot", "lake-label"],
@@ -317,7 +317,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
     },
     belowSea,
   );
-  // 十三州：留一层看不见的面，点州内的空白处打开州的卡片
+  // 各州：留一层看不见的面，点州内的空白处打开州的卡片
   map.addLayer({ id: "zhou-fill", type: "fill", source: "hist", filter: zhouPoly as never, paint: { "fill-color": "#000", "fill-opacity": 0 } });
   // 政权名：写在范围中间的大字，像印在纸上（随地图转动、倾斜）；缩小看全国时显示，放大到郡县一级淡出，不挡别的名字。
   // 风格里不透明度为 0 就不写

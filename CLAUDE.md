@@ -88,11 +88,11 @@ node scripts/check-live.mjs https://leyiwu.me/china-history-map/   # 核对线�
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt   # 数据脚本环境
 node scripts/jgz_counties.mjs   # 整理《续汉书·郡国志》的县名表（第一次运行从维基文库下载原文到 data/raw/wikisource/）→ data/local/
 .venv/bin/python scripts/build_county_seeds.py   # 给《郡国志》的县找 CHGIS 196 年的县治点 → data/local/（只留本机）
-.venv/bin/python scripts/build_zhou_voronoi.py   # 由治所点（郡国治所、县城、上一步的县治点）重新生成十三州约略范围和陆上的州界（还需要 Natural Earth，见 data/raw/natural-earth/README.md）
-.venv/bin/python scripts/build_han_extent.py    # 只把现有的十三州合并成「汉」的范围（上一条结尾会自动跑）
+.venv/bin/python scripts/build_zhou_voronoi.py   # 由治所点（郡国治所、县城、上一步的县治点）重新生成各州约略范围和陆上的州界（还需要 Natural Earth，见 data/raw/natural-earth/README.md）
+.venv/bin/python scripts/build_han_extent.py    # 只把现有的各州合并成「汉」的范围（上一条结尾会自动跑）
 ```
 
-- 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的 CHGIS 多边形，属于 public 层；现在没有，见该目录 README）、`data/curated/generated/`（本站生成的几何，如十三州范围）
+- 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的 CHGIS 多边形，属于 public 层；现在没有，见该目录 README）、`data/curated/generated/`（本站生成的几何，如各州范围）
 - 部署：push 到 main 后 GitHub Actions 自动构建并发布到 GitHub Pages（`.github/workflows/deploy.yml`）。最后一步用 `scripts/check-live.mjs` 核对线上每个文件和本次构建是否一致，对不上就让工作流失败
 - `src/generated/` 是生成的数据文件，不进 git。前端用 `?url` 引入它，构建后文件名带内容指纹。不要放回 `public/` 的固定地址：GitHub Pages 的 CDN 不认查询参数，2026-12-13 固定地址的 `data/entities.json` 被发成 0 字节，用同一个提交重新部署也没换掉
 - 开发模式下地图对象挂在 `window.__map`，只用于调试
