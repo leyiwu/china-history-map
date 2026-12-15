@@ -31,7 +31,7 @@ input, button { font-family: inherit; }
 .map { position: absolute; inset: var(--bar-h) 0 0 0; }
 
 /* 面板的外框：一道墨线，里面再一道淡线 */
-.panel, .legend-box, .measure-box, .card, .hits {
+.panel, .legend-box, .measure-box, .card, .hits, .era-list {
   background: rgba(243, 236, 220, 0.97); border: 1px solid var(--rule); border-radius: 2px;
   box-shadow: inset 0 0 0 3px rgba(243, 236, 220, 0.97), inset 0 0 0 4px rgba(59, 47, 34, 0.4), 0 4px 14px rgba(40, 28, 12, 0.12);
 }
@@ -73,6 +73,25 @@ input, button { font-family: inherit; }
 .era-main { font-weight: 700; font-size: 16px; letter-spacing: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .era-main em { font-style: normal; font-weight: 400; margin-left: 10px; color: var(--ink-soft); }
 .era-note { font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* 有几个年代时，年代是个按钮，点开是年代列表（src/PeriodPicker.tsx） */
+.era-picker { position: relative; overflow: visible; }
+.era-button {
+  display: flex; flex-direction: column; align-items: flex-start; align-self: flex-start; min-width: 0; max-width: calc(100% + 16px);
+  margin: -3px -8px; padding: 3px 8px; border: 0; border-radius: 2px; background: none; color: inherit; text-align: left; line-height: 1.3; cursor: pointer;
+}
+.era-button .era-main, .era-button .era-note { max-width: 100%; }
+.era-button:hover, .era-button[aria-expanded="true"] { background: var(--paper-2); }
+.era-caret { margin-left: 6px; font-size: 12px; font-weight: 400; color: var(--ink-soft); }
+.era-list { position: absolute; top: calc(100% + 10px); left: -8px; width: 380px; max-width: calc(100vw - 20px); margin: 0; padding: 6px; list-style: none; }
+.era-list button {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 7px 9px 7px 28px;
+  border: 0; background: none; color: var(--ink); text-align: left; cursor: pointer;
+}
+.era-list button:hover { background: var(--paper-2); }
+.era-list button[aria-current="true"]::before { content: "✓"; position: absolute; left: 9px; top: 7px; color: var(--accent); font-weight: 700; }
+.era-row-main { font-size: 15px; font-weight: 600; letter-spacing: 1px; }
+.era-row-main em { font-style: normal; font-weight: 400; margin-left: 8px; letter-spacing: 0; color: var(--ink-soft); }
+.era-row-note { margin-top: 2px; font-size: 12px; line-height: 1.5; color: var(--ink-soft); }
 .menu { display: flex; margin-left: auto; flex: none; }
 .menu button { border: 0; background: none; cursor: pointer; color: var(--ink); font-size: 15px; letter-spacing: 3px; padding: 6px 10px; white-space: nowrap; }
 .menu button + button::before { content: "·"; margin: 0 10px 0 -10px; color: var(--ink-soft); }
@@ -206,6 +225,7 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .search { grid-area: search; width: auto; min-width: 0; }
   .hits { top: 42px; left: -44px; right: 0; }
   .era { grid-area: era; }
+  .era-list { left: 0; width: calc(100vw - 20px); }
   .era-main { font-size: 14px; }
   .era-note { display: none; }
   .menu { grid-area: menu; }

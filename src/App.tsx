@@ -5,20 +5,23 @@ import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./
 import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
-import { buildSearch, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { PeriodPicker } from "./PeriodPicker";
+import { buildSearch, existsAt, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
-import { DEFAULT_PERIOD, PERIODS, periodLabel } from "./periods";
+import { PERIODS, periodFor, type Period } from "./periods";
 import type { Dataset, Entity, Source } from "./types";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
-function readUrl(): { sel: string | null; view: ViewState } {
+// y 是年代：没有 y 的（以前分享出去的链接都没有）进默认年代，配置里没有的年份进最近的年代（见 periods.ts 的 periodFor）
+function readUrl(): { y: number | null; sel: string | null; view: ViewState } {
   const q = new URLSearchParams(location.search);
   const c = q.get("c")?.split(",").map(Number);
   const view =
     c && c.length === 5 && c.every(Number.isFinite)
       ? { center: [c[0], c[1]] as [number, number], zoom: c[2], pitch: c[3], bearing: c[4] }
       : INITIAL_VIEW;
-  return { sel: q.get("sel"), view };
+  const y = q.get("y")?.trim();
+  return { y: y ? Number(y) : null, sel: q.get("sel"), view };
 }
 function writeUrl(sel: string | null, v: ViewState | null, year: number) {
   const q = new URLSearchParams(location.search);
@@ -43,7 +46,7 @@ const SearchIcon = () => (
 
 export default function App() {
   const initial = useRef(readUrl()).current;
-  const period = DEFAULT_PERIOD;
+  const [period, setPeriod] = useState(() => periodFor(initial.y));
   const year = period.year;
   const [data, setData] = useState<Dataset | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -65,6 +68,8 @@ export default function App() {
 
   useEffect(() => {
     loadDataset().then(setData).catch((e) => setError(e instanceof Error ? e.message : String(e)));
+    // 网址里的年份配置里没有的，进了最近的年代：网址也改成那个年代
+    if (initial.y !== null && initial.y !== period.year) writeUrl(initial.sel, null, period.year);
   }, []);
 
   // 这个年代看得到的数据：本站生成的范围和界线只用这个年代自己的（periods.ts 的 generated）
@@ -91,6 +96,37 @@ export default function App() {
     },
     [byId, map, year],
   );
+
+  /**
+   * 换年代：地图视角不动，好看同一块地方在别的年代是什么样。
+   * 选中的地方在新年代也有就留着，没有就关掉详情卡；给了 sel 就换成选中它，等新年代的数据算好再飞过去（见下面 flyNext）。
+   */
+  const flyNext = useRef<string | null>(null);
+  const switchPeriod = useCallback(
+    (p: Period, sel?: string) => {
+      const cur = selectedId ? byId.get(selectedId) : undefined;
+      const keep = sel ?? (cur && existsAt(cur, p.year) ? cur.id : null);
+      setPeriod(p);
+      setSelectedId(keep);
+      writeUrl(keep, viewRef.current, p.year);
+      if (sel) {
+        flyNext.current = sel;
+        if (NARROW) {
+          setPanelOpen(false);
+          setLegendOpen(false);
+        }
+      }
+    },
+    [byId, selectedId],
+  );
+  useEffect(() => {
+    const id = flyNext.current;
+    if (!id || !map) return;
+    flyNext.current = null;
+    const e = byId.get(id);
+    const s = e ? placeAt(e, year) : null;
+    if (s) flyToGeometry(map, s.geometry);
+  }, [byId, map, year]);
 
   // 从 URL 打开时，地图就绪后飞到选中的地点
   const flewInitial = useRef(false);
@@ -193,13 +229,7 @@ export default function App() {
             </div>
           )}
         </div>
-        <div className="era" title={period.note}>
-          <span className="era-main">
-            {periodLabel(period)}
-            <em>{period.era}</em>
-          </span>
-          <span className="era-note">{period.note}</span>
-        </div>
+        <PeriodPicker period={period} onChange={(p) => switchPeriod(p)} />
         <nav className="menu">
           <button onClick={togglePanel} className={panelOpen ? "on" : ""} aria-pressed={panelOpen}>图层</button>
           <button onClick={toggleLegend} className={legendOpen ? "on" : ""} aria-pressed={legendOpen}>图例</button>
