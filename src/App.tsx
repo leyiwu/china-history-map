@@ -6,7 +6,7 @@ import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
-import { buildSearch, existsAt, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { buildSearch, checkPeriodFiles, existsAt, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Dataset, Entity, Source } from "./types";
@@ -67,7 +67,13 @@ export default function App() {
   const viewRef = useRef<ViewState>(initial.view);
 
   useEffect(() => {
-    loadDataset().then(setData).catch((e) => setError(e instanceof Error ? e.message : String(e)));
+    loadDataset()
+      .then((d) => {
+        // 开发时提醒：年代配置的 generated 和生成的几何对不上（漏列的文件哪个年代都不画）
+        if (import.meta.env.DEV) for (const w of checkPeriodFiles(d, PERIODS)) console.warn(w);
+        setData(d);
+      })
+      .catch((e) => setError(e instanceof Error ? e.message : String(e)));
     // 网址里的年份配置里没有的，进了最近的年代：网址也改成那个年代
     if (initial.y !== null && initial.y !== period.year) writeUrl(initial.sel, null, period.year);
   }, []);

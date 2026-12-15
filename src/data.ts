@@ -40,6 +40,21 @@ export function periodData(data: Dataset, p: Period): Dataset {
   };
 }
 
+/**
+ * 开发时检查：年代配置里列出的生成文件，数据里都要有；数据里生成的几何，也都要列进某个年代（没列的哪个年代都不画）。
+ * 返回要提醒的话，没有问题时是空的。
+ */
+export function checkPeriodFiles(data: Dataset, periods: Period[]): string[] {
+  const used = new Set<string>();
+  for (const e of data.entities) for (const s of e.states) if (s.generatedFile) used.add(s.generatedFile);
+  for (const b of data.borders) if (b.generatedFile) used.add(b.generatedFile);
+  const listed = new Set(periods.flatMap((p) => p.generated));
+  return [
+    ...[...listed].filter((f) => !used.has(f)).map((f) => `periods.ts 的 generated 列了 ${f}，但数据里没有这个文件生成的几何`),
+    ...[...used].filter((f) => !listed.has(f)).map((f) => `生成的几何 ${f} 没有列进任何年代的 generated，地图上不会画`),
+  ];
+}
+
 export const stateAt = (e: Entity, year: number): GeoState | undefined => e.states.find((s) => within(s, year));
 
 const mainNames = (e: Entity) => e.names.filter((n) => !n.alias && !n.seat);
