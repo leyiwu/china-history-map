@@ -23,7 +23,7 @@ export function About({ period: p, onClose }: { period: Period; onClose: () => v
         {many ? (
           <>
             <p>
-              现在有 {PERIODS.length} 个时间断面，在顶栏的年代那里切换。下面只属于某个年代的说明，说的都是现在看的<strong>{periodLabel(p)}</strong>。
+              现在有 {PERIODS.length} 个时间断面，在顶栏的年代那里切换。下面只属于某个年代的说明，说的都是现在看的这一个：<strong>{periodLabel(p)}</strong>。
             </p>
             <ul>
               {PERIODS.map((x) => (
@@ -49,8 +49,10 @@ export function About({ period: p, onClose }: { period: Period; onClose: () => v
           ))}
         </ul>
         <p className="hint">
-          没有可靠依据的，宁可不画，在详情里写「待考」。{formatYear(p.year)} 年以后才有的地方，平时也不画；搜到后点开，会用圈标出来，并写明从哪一年起才有。
-          {many && "别的年代的地方也搜得到，结果后面标着年代，点了就切到那个年代。"}
+          没有可靠依据的，宁可不画，在详情里写「待考」。
+          {many
+            ? `${formatYear(p.year)} 年时还没有、或者已经没有了的地方，平时也不画；搜到后点开，会用圈标出来，并写明年份。别的年代的地方也搜得到，排在当前年代的后面，标着年代，点了就切到那个年代。`
+            : `${formatYear(p.year)} 年以后才有的地方，平时也不画；搜到后点开，会用圈标出来，并写明从哪一年起才有。`}
         </p>
 
         <h3>放大才看得到更多</h3>
