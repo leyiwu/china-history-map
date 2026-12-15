@@ -18,9 +18,35 @@
       "end": 220,
       "level": "县",
       "seat": true,
-      "note": "《郡国志》首县；治所位置待考"
+      "note": "《郡国志》首县"
     }
   ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.3455,
+          40.5247
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "hhs-jgz5",
+        "zhwiki-yunzhong-jun-zhao",
+        "zhwiki-chanyu-duhufu",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在内蒙古呼和浩特市托克托县古城镇",
+    "formerly": [
+      "治所在内蒙古呼和浩特市托克托县古城乡"
+    ]
+  },
   "relations": [
     {
       "type": "part_of",
@@ -32,8 +58,13 @@
       ]
     }
   ],
-  "notes": "属**并州**。《郡国志》首县云中。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。东汉末北边诸郡已多半废弃，196 年的实际状况待考。",
+  "notes": "属**并州**。《郡国志》首县云中。维基百科「云中郡 (赵国)」说云中县在今托克托县东北，「单于都护府」条说云中故城在今托克托县古城乡（今古城镇）。地图上的点是郡国治所，不是郡国范围。点位取今地 Wikidata Q10913204（古城镇）的坐标，只表示大致位置。《晋书·地理志》说灵帝末「羌胡大擾，定襄、雲中、五原、朔方、上郡等五郡並流徙分散」，196 年的实际状况待考；建安二十年（215 年）「省雲中、定襄、五原、朔方郡」（《三国志·武帝纪》）。",
   "sources": [
-    "hhs-jgz5"
+    "hhs-jgz5",
+    "zhwiki-yunzhong-jun-zhao",
+    "zhwiki-chanyu-duhufu",
+    "wikidata",
+    "jinshu-14",
+    "sgz-1"
   ]
 }

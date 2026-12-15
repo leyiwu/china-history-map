@@ -1576,5 +1576,59 @@
     "title": "《晋书·地理志上》",
     "url": "https://zh.wikisource.org/zh/%E6%99%89%E6%9B%B8/%E5%8D%B7014",
     "citation": "房玄龄等《晋书》卷十四，唐初官修。维基文库本。"
+  },
+  {
+    "id": "hhs-6",
+    "title": "《后汉书·孝顺孝冲孝质帝纪》",
+    "url": "https://zh.wikisource.org/zh/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B76",
+    "citation": "范晔《后汉书》卷六（含唐李贤等注）。维基文库本。"
+  },
+  {
+    "id": "zhwiki-liaodong-shuguo",
+    "title": "维基百科「辽东属国」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E4%B8%9C%E5%B1%9E%E5%9B%BD",
+    "citation": "维基百科中文版「辽东属国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-yi-xian",
+    "title": "维基百科「义县」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%89%E5%8E%BF",
+    "citation": "维基百科中文版「义县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-linrong-xian",
+    "title": "维基百科「临戎县」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%B4%E6%88%8E%E5%8E%BF",
+    "citation": "维基百科中文版「临戎县」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-yunzhong-jun-zhao",
+    "title": "维基百科「云中郡 (赵国)」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E4%B8%AD%E9%83%A1_%28%E8%B5%B5%E5%9B%BD%29",
+    "citation": "维基百科中文版「云中郡 (赵国)」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-chanyu-duhufu",
+    "title": "维基百科「单于都护府」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%95%E4%BA%8E%E9%83%BD%E6%8A%A4%E5%BA%9C",
+    "citation": "维基百科中文版「单于都护府」条目（2026-12 查阅）。二手资料，只用于确定云中故城的大致位置。"
+  },
+  {
+    "id": "zhwiki-long-xian-han",
+    "title": "维基百科「陇县 (汉朝)」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%99%87%E5%8E%BF_%28%E6%B1%89%E6%9C%9D%29",
+    "citation": "维基百科中文版「陇县 (汉朝)」条目（2026-12 查阅）。二手资料，只用于确定大致位置。"
+  },
+  {
+    "id": "zhwiki-zhangye-shuguo",
+    "title": "维基百科「张掖属国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%8E%96%E5%B1%9E%E5%9B%BD",
+    "citation": "维基百科中文版「张掖属国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zhuwu-xian",
+    "title": "维基百科「朱吾县」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%90%BE%E5%8E%BF",
+    "citation": "维基百科中文版「朱吾县」条目（2026-12 查阅）。二手资料。"
   }
 ]

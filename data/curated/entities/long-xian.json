@@ -11,8 +11,43 @@
       "level": "县"
     }
   ],
-  "notes": "《郡国志》汉阳郡：「陇，刺史治。有大坂名陇坻」（凉州刺史治所）。CHGIS 中没有东汉陇县记录。 位置**待考**。",
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2119,
+          34.9962
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "hhs-jgz5",
+        "zhwiki-long-xian-han",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃张家川回族自治县张家川镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "《郡国志》汉阳郡：「陇，刺史治。有大坂名陇坻」（凉州刺史治所）。维基百科「陇县 (汉朝)」说县城在今张家川回族自治县张家川镇；点位取今地 Wikidata Q11066856（张家川镇）的坐标，只表示大致位置。CHGIS 中没有东汉陇县记录。196 年凉州刺史是否还驻在这里，待考（见凉州条）。",
   "sources": [
-    "hhs-jgz5"
+    "hhs-jgz5",
+    "zhwiki-long-xian-han",
+    "wikidata"
   ]
 }

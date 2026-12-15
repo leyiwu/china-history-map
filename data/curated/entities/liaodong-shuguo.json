@@ -18,9 +18,42 @@
       "end": 220,
       "level": "县",
       "seat": true,
-      "note": "《郡国志》首县；治所位置待考"
+      "note": "《郡国志》首县"
+    },
+    {
+      "name": "昌黎",
+      "trad": "昌黎",
+      "pinyin": "Changli",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "即昌辽：点校本校勘记引惠栋说「昌辽」当作「昌黎」"
     }
   ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2349,
+          41.5325
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-jgz5",
+        "zhwiki-liaodong-shuguo",
+        "zhwiki-yi-xian",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在辽宁义县"
+  },
   "relations": [
     {
       "type": "part_of",
@@ -32,8 +65,11 @@
       ]
     }
   ],
-  "notes": "属**幽州**。《郡国志》首县昌辽。地图上的点是郡国治所，不是郡国范围。治所位置**待考**。",
+  "notes": "属**幽州**。《郡国志》说辽东属国「故邯乡，西部都尉，安帝时以为属国都尉，别领六城」，首县昌辽，「故天辽，属辽西」。点校本校勘记引《集解》所载惠栋说：阚骃《十三州志》云「遼東屬國都尉治昌黎道」，所以「昌辽」当作「昌黎」，「天辽」当作西汉辽西郡的「交黎」。维基百科「辽东属国」说治所在昌黎县，「义县」条说义县西汉为交黎县、东汉以后称昌黎县。地图上的点是郡国治所，不是郡国范围。点位取今地 Wikidata Q1331458（义县）的坐标，只表示大致位置。",
   "sources": [
-    "hhs-jgz5"
+    "hhs-jgz5",
+    "zhwiki-liaodong-shuguo",
+    "zhwiki-yi-xian",
+    "wikidata"
   ]
 }
