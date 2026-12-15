@@ -38,6 +38,8 @@ export type GeoState = {
   geometryChanges?: string;
   /** 多边形的标签位置（生成几何时算好） */
   labelPoint?: [number, number];
+  /** 几何是本站生成的（data/curated/generated/ 里的文件名，不带 .geojson）：只在把这个文件列进配置的年代画，见 periods.ts */
+  generatedFile?: string;
 };
 
 export type Relation = {
@@ -95,6 +97,8 @@ export type Border = {
   end: number;
   sourceIds: string[];
   changes?: string;
+  /** 来自哪个本站生成的文件（不带 .geojson）：只在把这个文件列进配置的年代画，见 periods.ts */
+  generatedFile?: string;
   geometry: Geometry;
 };
 

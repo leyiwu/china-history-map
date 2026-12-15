@@ -28,11 +28,19 @@ const sourceIds = new Set(sources.map((s) => s.id));
 
 // 按编号摘出的 CHGIS 几何（data/curated/extracts/，现在没有，见该目录的 README）
 const extracts = {};
-// 以及本站生成的几何（data/curated/generated/，如各州约略范围）
-for (const dir of ["extracts", "generated"].map((d) => join(CUR, d)).filter((d) => existsSync(d))) for (const f of readdirSync(dir).filter((f) => f.endsWith(".geojson"))) {
-  const fc = JSON.parse(readFileSync(join(dir, f), "utf8"));
-  const name = f.replace(/\.geojson$/, "");
-  for (const feat of fc.features) extracts[`${name}#${feat.id}`] = feat;
+// 以及本站生成的几何（data/curated/generated/，如各州约略范围）。记下文件名：前端只在把这个文件列进配置的年代画它（src/periods.ts）
+const generatedFileOf = {};
+for (const d of ["extracts", "generated"]) {
+  const dir = join(CUR, d);
+  if (!existsSync(dir)) continue;
+  for (const f of readdirSync(dir).filter((f) => f.endsWith(".geojson"))) {
+    const fc = JSON.parse(readFileSync(join(dir, f), "utf8"));
+    const name = f.replace(/\.geojson$/, "");
+    for (const feat of fc.features) {
+      extracts[`${name}#${feat.id}`] = feat;
+      if (d === "generated") generatedFileOf[`${name}#${feat.id}`] = name;
+    }
+  }
 }
 
 const entities = [];
@@ -88,6 +96,7 @@ for (const e of entities) {
         s.geometryChanges = feat.properties.changes;
         // 记录里手写的 labelPoint 优先（比如自动算的位置被别的符号挡住）
         if (feat.properties.labelPoint && !s.labelPoint) s.labelPoint = feat.properties.labelPoint;
+        if (generatedFileOf[s.geometry.ref]) s.generatedFile = generatedFileOf[s.geometry.ref];
         s.geometry = feat.geometry;
       }
     }
@@ -143,6 +152,7 @@ for (const [key, feat] of Object.entries(extracts)) {
     end,
     sourceIds: [...new Set(sides.flatMap((x) => x.sourceIds))],
     changes: feat.properties.changes,
+    generatedFile: generatedFileOf[key],
     geometry: feat.geometry,
   });
 }

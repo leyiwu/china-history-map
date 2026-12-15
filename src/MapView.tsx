@@ -7,7 +7,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
-import { CHGIS_CITATION, CHGIS_METHOD, SHOW_FROM_ZOOM } from "./config";
+import { SHOW_FROM_ZOOM } from "./config";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -22,9 +22,15 @@ export type LayerVisibility = {
 
 export type ViewState = { center: [number, number]; zoom: number; pitch: number; bearing: number };
 
+/** 一级、二级政区的治所（196 年是州治、郡国）放大到哪一级才画：随年代变，见 periods.ts */
+export type SeatFrom = { top: number; second: number };
+
 type Props = {
   initialView: ViewState;
   features: FeatureCollection<Geometry>;
+  seatFrom: SeatFrom;
+  /** 地图署名里的历史数据部分（引用文字、推算方法、史料）：随年代变 */
+  attribution: string[];
   selectedId: string | null;
   visibility: LayerVisibility;
   exaggeration: number;
@@ -55,18 +61,19 @@ const RIVER_YELLOW_LABEL = THEME.riverYellowLabel;
 
 /**
  * 城邑、关隘、郡国按等级逐级出现：都城一直画，州治、郡国、县城和关隘、其余地名依次放大才画
- * （等级由数据里的都城、治所关系和名称类别算出，见 data.ts 的 siteRanks；级别见 config.ts 的 SHOW_FROM_ZOOM）。
+ * （等级由数据里的都城、治所关系和名称类别算出，见 data.ts 的 siteRanks；级别见 config.ts 的 SHOW_FROM_ZOOM，
+ * 州治、郡国两档随年代变，见 periods.ts）。
  * 同一种画法按等级拆成几层，每层用自己的起始级别：图层的起始级别可以是小数，而且整屏同时出现
  * （过滤条件里的缩放级别只按整数算，倾斜时近处还会早半级，所以不用它）。等级高的层在上面，名字也先摆。
  * 每种画法另有一层（后缀 -sel）只画选中的那一个，不管放大到哪一级；分档的层就不画它，免得名字写两遍。
  */
-type Tier = { key: string; from: number; filter: unknown };
-const RANK_FROM = [0, Z.zhouSeat, Z.junSeat, Z.town, Z.place];
+type Tier = { key: string; from: (s: SeatFrom) => number; filter: unknown };
+const rankFrom = (s: SeatFrom) => [0, s.top, s.second, Z.town, Z.place];
 const isMinor = ["boolean", ["get", "minor"], false];
 const isCapital = ["==", ["get", "rank"], 0];
 const isJunPoint = ["all", ["==", ["get", "tier"], "jun"], ["==", ["geometry-type"], "Point"]];
 /** 每个等级一层，从下往上加：等级低的在下面 */
-const byRank: Tier[] = [4, 3, 2, 1, 0].map((r) => ({ key: `r${r}`, from: RANK_FROM[r], filter: ["==", ["get", "rank"], r] }));
+const byRank: Tier[] = [4, 3, 2, 1, 0].map((r) => ({ key: `r${r}`, from: (s) => rankFrom(s)[r], filter: ["==", ["get", "rank"], r] }));
 const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"]], tiers: byRank },
   "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"]], tiers: byRank },
@@ -74,10 +81,10 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   // 次要的地名（数据里的 minorLabel）：点和同一档的地名一起出现，名字单独一层，再放大才写，挤的时候最后摆
   "hist-site-label": {
     base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]],
-    tiers: [{ key: "minor", from: Z.minorName, filter: isMinor }, ...byRank.map((t) => ({ ...t, filter: ["all", t.filter, ["!", isMinor]] }))],
+    tiers: [{ key: "minor", from: () => Z.minorName, filter: isMinor }, ...byRank.map((t) => ({ ...t, filter: ["all", t.filter, ["!", isMinor]] }))],
   },
-  "jun-point": { base: isJunPoint, tiers: [{ key: "all", from: Z.junSeat, filter: true }] },
-  "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: Z.junSeat, filter: true }] },
+  "jun-point": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
+  "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
 };
 const groupIds = (g: string) => [...GROUPS[g].tiers.map((t) => `${g}-${t.key}`), `${g}-sel`];
 const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
@@ -99,6 +106,7 @@ export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const readyRef = useRef(false);
+  const attribRef = useRef<maplibregl.AttributionControl | null>(null);
   const propsRef = useRef(props);
   propsRef.current = props;
 
@@ -127,19 +135,14 @@ export function MapView(props: Props) {
       mapRef.current = map;
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
       map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
-      map.addControl(
-        new maplibregl.AttributionControl({
-          compact: true,
-          customAttribution: [`历史数据部分引自 CHGIS：${CHGIS_CITATION} ${CHGIS_METHOD}`, "史料：《后汉书》《三国志》《华阳国志》《水经注》《元和郡县图志》《资治通鉴》胡三省注（维基文库）"],
-        }),
-        "bottom-right",
-      );
+      attribRef.current = new maplibregl.AttributionControl({ compact: true, customAttribution: propsRef.current.attribution });
+      map.addControl(attribRef.current, "bottom-right");
       if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map; // 仅开发调试用
       map.on("load", () => {
         // 署名默认收起（点 ⓘ 展开）
         container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
         map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
-        addHistoricalLayers(map, propsRef.current.features);
+        addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
         readyRef.current = true;
         applyVisibility(map, propsRef.current.visibility);
         applySelection(map, propsRef.current.selectedId);
@@ -195,6 +198,21 @@ export function MapView(props: Props) {
     const map = mapRef.current;
     if (map && readyRef.current) (map.getSource("hist") as GeoJSONSource).setData(props.features);
   }, [props.features]);
+  // 换年代：州治、郡国两档的起始级别和地图署名跟着换
+  const { top, second } = props.seatFrom;
+  useEffect(() => {
+    if (mapRef.current && readyRef.current) applySeatFrom(mapRef.current, { top, second });
+  }, [top, second]);
+  const attribution = props.attribution.join("\n");
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !readyRef.current || !attribRef.current) return;
+    map.removeControl(attribRef.current);
+    attribRef.current = new maplibregl.AttributionControl({ compact: true, customAttribution: attribution.split("\n") });
+    map.addControl(attribRef.current, "bottom-right");
+    // 和打开时一样收起（点 ⓘ 展开）
+    container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
+  }, [attribution]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) applyVisibility(mapRef.current, props.visibility);
   }, [props.visibility]);
@@ -229,14 +247,24 @@ function hitsAt(map: MLMap, where: PointLike | [PointLike, PointLike], layers: s
  * 加一组分档的图层（见 GROUPS）：每档一层，从下往上；最上面再加只画选中的那一层（sel）。
  * 给了 keys 就只加其中几层，用来把一组拆开、中间插别的层
  */
-function addGroup(map: MLMap, g: string, spec: Record<string, unknown>, keys?: string[]) {
+function addGroup(map: MLMap, seat: SeatFrom, g: string, spec: Record<string, unknown>, keys?: string[]) {
   const want = (k: string) => !keys || keys.includes(k);
   for (const t of GROUPS[g].tiers)
-    if (want(t.key)) map.addLayer({ ...spec, id: `${g}-${t.key}`, minzoom: t.from, filter: tierFilter(g, t, null) } as never);
+    if (want(t.key)) map.addLayer({ ...spec, id: `${g}-${t.key}`, minzoom: t.from(seat), filter: tierFilter(g, t, null) } as never);
   if (want("sel")) map.addLayer({ ...spec, id: `${g}-sel`, filter: selFilter(g, null) } as never);
 }
 
-function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
+/** 换年代时，分档的层按新年代的州治、郡国两档重设起始级别 */
+function applySeatFrom(map: MLMap, seat: SeatFrom) {
+  for (const [g, { tiers }] of Object.entries(GROUPS))
+    for (const t of tiers) {
+      const id = `${g}-${t.key}`;
+      const layer = map.getLayer(id);
+      if (layer && layer.minzoom !== t.from(seat)) map.setLayerZoomRange(id, t.from(seat), layer.maxzoom ?? 24);
+    }
+}
+
+function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat: SeatFrom) {
   map.addSource("hist", { type: "geojson", data, promoteId: "id" });
   map.addSource("measure", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   const isPolygon = ["in", ["geometry-type"], ["literal", ["Polygon", "MultiPolygon"]]];
@@ -356,7 +384,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   });
   // 郡国治所用方框（传统舆图里府州画方框），和县城的圆点分开
   if (!map.hasImage("jun-square")) map.addImage("jun-square", squareIcon(THEME.jun, PAPER), { pixelRatio: 2 });
-  addGroup(map, "jun-point", {
+  addGroup(map, seat, "jun-point", {
     type: "symbol",
     source: "hist",
     layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95], "icon-allow-overlap": true },
@@ -406,7 +434,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
   });
   const isDisputed = ["==", ["get", "precision"], "disputed"];
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
-  addGroup(map, "hist-site-approx", {
+  addGroup(map, seat, "hist-site-approx", {
     type: "circle",
     source: "hist",
     paint: {
@@ -416,12 +444,12 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 4, 1.5, 8, 2.5],
     },
   });
-  addGroup(map, "hist-site-exact", {
+  addGroup(map, seat, "hist-site-exact", {
     type: "circle",
     source: "hist",
     paint: { "circle-radius": siteR(6.5), "circle-color": INK, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
-  addGroup(map, "hist-pass", {
+  addGroup(map, seat, "hist-pass", {
     type: "circle",
     source: "hist",
     // 有争议的关隘（几个候选点）和有争议的城址画法一样
@@ -509,14 +537,14 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>) {
       "text-halo-width": 2,
     },
   };
-  addGroup(map, "hist-site-label", siteLabel, ["minor", "r4", "r3", "r2"]);
-  addGroup(map, "jun-label", {
+  addGroup(map, seat, "hist-site-label", siteLabel, ["minor", "r4", "r3", "r2"]);
+  addGroup(map, seat, "jun-label", {
     type: "symbol",
     source: "hist",
     layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, 0.6], "text-anchor": "top" },
     paint: { "text-color": THEME.junLabel, "text-halo-color": PAPER, "text-halo-width": 1.5 },
   });
-  addGroup(map, "hist-site-label", siteLabel, ["r1", "r0", "sel"]);
+  addGroup(map, seat, "hist-site-label", siteLabel, ["r1", "r0", "sel"]);
   map.addLayer({
     id: "zhou-label",
     type: "symbol",

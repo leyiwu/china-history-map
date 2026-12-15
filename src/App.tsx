@@ -5,8 +5,9 @@ import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./
 import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
-import { buildSearch, loadDataset, nameAt, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
-import { INITIAL_VIEW, PRECISION_LABEL, SNAPSHOT } from "./config";
+import { buildSearch, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
+import { DEFAULT_PERIOD, PERIODS, periodLabel } from "./periods";
 import type { Dataset, Entity, Source } from "./types";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
@@ -19,9 +20,9 @@ function readUrl(): { sel: string | null; view: ViewState } {
       : INITIAL_VIEW;
   return { sel: q.get("sel"), view };
 }
-function writeUrl(sel: string | null, v: ViewState | null) {
+function writeUrl(sel: string | null, v: ViewState | null, year: number) {
   const q = new URLSearchParams(location.search);
-  q.set("y", String(SNAPSHOT.year));
+  q.set("y", String(year));
   if (sel) q.set("sel", sel);
   else q.delete("sel");
   if (v) q.set("c", [v.center[0].toFixed(4), v.center[1].toFixed(4), v.zoom.toFixed(2), v.pitch.toFixed(0), v.bearing.toFixed(0)].join(","));
@@ -42,6 +43,8 @@ const SearchIcon = () => (
 
 export default function App() {
   const initial = useRef(readUrl()).current;
+  const period = DEFAULT_PERIOD;
+  const year = period.year;
   const [data, setData] = useState<Dataset | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(initial.sel);
@@ -64,10 +67,12 @@ export default function App() {
     loadDataset().then(setData).catch((e) => setError(e instanceof Error ? e.message : String(e)));
   }, []);
 
-  const byId = useMemo(() => new Map<string, Entity>((data?.entities ?? []).map((e) => [e.id, e])), [data]);
+  // 这个年代看得到的数据：本站生成的范围和界线只用这个年代自己的（periods.ts 的 generated）
+  const view = useMemo(() => (data ? periodData(data, period) : null), [data, period]);
+  const byId = useMemo(() => new Map<string, Entity>((view?.entities ?? []).map((e) => [e.id, e])), [view]);
   const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
-  const features = useMemo(() => snapshotFeatures(data?.entities ?? [], SNAPSHOT.year, data?.borders), [data]);
-  const search = useMemo(() => (data ? buildSearch(data.entities, SNAPSHOT.year) : null), [data]);
+  const features = useMemo(() => snapshotFeatures(view?.entities ?? [], period, view?.borders), [view, period]);
+  const search = useMemo(() => (view ? buildSearch(view.entities, year) : null), [view, year]);
   const selected = selectedId ? byId.get(selectedId) ?? null : null;
 
   useEffect(() => setHits(search && query ? search(query) : []), [query, search]);
@@ -75,16 +80,16 @@ export default function App() {
   const select = useCallback(
     (id: string | null, fly = true) => {
       setSelectedId(id);
-      writeUrl(id, viewRef.current);
+      writeUrl(id, viewRef.current, year);
       const e = id ? byId.get(id) : null;
-      const s = e ? placeAt(e, SNAPSHOT.year) : null;
+      const s = e ? placeAt(e, year) : null;
       if (fly && map && s) flyToGeometry(map, s.geometry);
       if (id && NARROW) {
         setPanelOpen(false);
         setLegendOpen(false);
       }
     },
-    [byId, map],
+    [byId, map, year],
   );
 
   // 从 URL 打开时，地图就绪后飞到选中的地点
@@ -99,7 +104,7 @@ export default function App() {
   useEffect(() => {
     setElevation(null);
     if (!selected) return;
-    const s = placeAt(selected, SNAPSHOT.year);
+    const s = placeAt(selected, year);
     if (!s || s.geometry.type !== "Point") return;
     const [lng, lat] = s.geometry.coordinates as [number, number];
     let alive = true;
@@ -109,14 +114,14 @@ export default function App() {
     return () => {
       alive = false;
     };
-  }, [selected]);
+  }, [selected, year]);
 
   const onViewChange = useCallback(
     (v: ViewState) => {
       viewRef.current = v;
-      writeUrl(selectedId, v);
+      writeUrl(selectedId, v, year);
     },
-    [selectedId],
+    [selectedId, year],
   );
 
   const onMeasureClick = useCallback((p: [number, number], label?: string) => {
@@ -140,7 +145,6 @@ export default function App() {
     setLegendOpen((o) => !o);
     if (NARROW) setPanelOpen(false);
   };
-  const year = SNAPSHOT.year;
 
   return (
     <div className="app">
@@ -185,16 +189,16 @@ export default function App() {
           )}
           {query && hits.length === 0 && search && (
             <div className="hits empty">
-              没有找到「{query}」。目前收录了东汉末各州、《郡国志》的 105 个郡国和《三国演义》常见地名；缺的地方欢迎在 GitHub 上提出。
+              没有找到「{query}」。目前收录了{PERIODS.map((p) => p.coverage).join("；")}；缺的地方欢迎在 GitHub 上提出。
             </div>
           )}
         </div>
-        <div className="era" title={SNAPSHOT.note}>
+        <div className="era" title={period.note}>
           <span className="era-main">
-            {SNAPSHOT.label}
-            <em>{SNAPSHOT.era}</em>
+            {periodLabel(period)}
+            <em>{period.era}</em>
           </span>
-          <span className="era-note">{SNAPSHOT.note}</span>
+          <span className="era-note">{period.note}</span>
         </div>
         <nav className="menu">
           <button onClick={togglePanel} className={panelOpen ? "on" : ""} aria-pressed={panelOpen}>图层</button>
@@ -209,6 +213,8 @@ export default function App() {
       <MapView
         initialView={initial.view}
         features={features}
+        seatFrom={{ top: period.admin.topSeatFrom, second: period.admin.secondSeatFrom }}
+        attribution={[`历史数据部分引自 CHGIS：${CHGIS_CITATION} ${period.chgisMethod}`, period.texts]}
         selectedId={selectedId}
         visibility={visibility}
         exaggeration={exaggeration}
@@ -226,11 +232,11 @@ export default function App() {
         <h3>图层</h3>
         <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
         <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖（海始终显示）</label>
-        <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> 州（约略范围）</label>
-        <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> 郡国治所</label>
+        <label><input type="checkbox" checked={visibility.histZhou} onChange={() => toggleVis("histZhou")} /> {period.labels.topLayer}</label>
+        <label><input type="checkbox" checked={visibility.histJun} onChange={() => toggleVis("histJun")} /> {period.labels.secondSeat}</label>
         <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
         <label><input type="checkbox" checked={visibility.histFrontier} onChange={() => toggleVis("histFrontier")} /> 周边政权与民族</label>
-        <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> 东汉河道与湖泽（推定）</label>
+        <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> {period.labels.water}</label>
         <h3>地形</h3>
         <label className="range">
           夸张 {exaggeration.toFixed(1)}×
@@ -253,25 +259,25 @@ export default function App() {
               <li><span className="sw sw-pass" />关隘</li>
             </>
           )}
-          {visibility.histJun && <li><span className="sw sw-jun" />郡国治所</li>}
+          {visibility.histJun && <li><span className="sw sw-jun" />{period.labels.secondSeat}</li>}
           {visibility.histFrontier && <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>}
-          {visibility.histZhou && (data?.borders ?? []).some((b) => b.level === "zhou" && b.begin <= year && year <= b.end) && (
-            <li><span className="sw sw-border-zhou" />州界（推算的约略界线）</li>
+          {visibility.histZhou && (view?.borders ?? []).some((b) => b.level === "zhou" && b.begin <= year && year <= b.end) && (
+            <li><span className="sw sw-border-zhou" />{period.labels.topBorder}</li>
           )}
-          {visibility.histZhou && (data?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
+          {visibility.histZhou && (view?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
             <li key={e.id}><span className={`sw sw-border-${e.color}`} />{nameAt(e, year).name}的外缘（推算的约略界线）</li>
           ))}
           {visibility.histRivers && (
             <>
               <li><span className="sw sw-river" />河道（推定示意）</li>
-              {(data?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
+              {(view?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
                 <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
               ))}
               <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>
             </>
           )}
         </ul>
-        <p className="legend-note">打开时只画州和都城；放大后依次出现州治、郡国、县城关隘和河湖的名字、山谷渡口等地名。</p>
+        <p className="legend-note">{period.labels.zoomHint}</p>
       </div>
       </div>
 
@@ -292,11 +298,12 @@ export default function App() {
         </div>
       )}
 
-      {aboutOpen && <About onClose={() => setAboutOpen(false)} />}
+      {aboutOpen && <About period={period} onClose={() => setAboutOpen(false)} />}
 
       {selected && (
         <DetailCard
           entity={selected}
+          period={period}
           byId={byId}
           sources={sources}
           elevation={elevation}

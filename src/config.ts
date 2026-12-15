@@ -1,11 +1,4 @@
-// 当前唯一的历史断面（v0.1）。以后由时间轴控制。
-export const SNAPSHOT = {
-  year: 196,
-  label: "196 · 东汉末",
-  // 《后汉书·孝献帝纪》：「建安元年春正月癸酉……改元建安。」
-  era: "建安元年",
-  note: "政区大体按《续汉书·郡国志》（反映约 140 年前后的制度）；州治和新分出的州已按 196 年改过，郡国的划分仍可能有出入。",
-};
+// 年代（地图断面）的列表和只属于某个年代的说明在 periods.ts
 
 // 仅本地图层开关（完整 CHGIS 图层等）。生产构建必须为关闭状态，见 PLAN.md §6「数据分层」。
 // Phase 1 还没有仅本地图层，这里先留出开关。
@@ -30,13 +23,10 @@ export const INITIAL_VIEW = NARROW
  * 这些级别用作图层的起始级别，可以是小数，整屏同时出现。
  * 2026-12-13 先定为整数（州治 5、郡国 6、河湖名 6、其余 7、次要地名 8），同一天改成六档、每档提前；
  * 又把县城从 6 级提前到 5.5 级，和河湖的名字同一级出现（用户觉得县城出得太晚）；
- * 电脑打开时改成看得到整个中国以后，各档再整体提前半级。
+ * 电脑打开时改成看得到整个中国以后，各档再整体提前半级（州治 4、郡国 4.5，以下各档如下）。
+ * 一级、二级政区的治所（196 年是州治、郡国）两档各年代不同，写在 periods.ts 里各年代的 admin。
  */
 export const SHOW_FROM_ZOOM = {
-  /** 州治 */
-  zhouSeat: 4,
-  /** 郡国：方框、名字和治所 */
-  junSeat: 4.5,
   /** 河名、湖泽名 */
   waterName: 5,
   /** 县城、关隘等（名称类别见 TOWN_LEVELS） */
@@ -59,9 +49,7 @@ export const REPO_URL = "https://github.com/leyiwu/china-history-map";
 export const CHGIS_CITATION =
   '"CHGIS Version 6." (c) Fairbank Center for Chinese Studies and the Institute for Chinese Historical Geography at Fudan University, Dec 2016.';
 
-// 用 CHGIS 推算出来的结果，引用之外还要简短说明推算方法（CHGIS 回信，见 data/SOURCES.md §1）
-export const CHGIS_METHOD =
-  "州的范围由 CHGIS 的县治点等按泰森多边形法推算。";
+// 用 CHGIS 推算出来的结果，引用之外还要简短说明推算方法（CHGIS 回信，见 data/SOURCES.md §1）：方法各年代不同，见 periods.ts 的 chgisMethod
 
 export const KIND_LABEL: Record<string, string> = {
   site: "地点",

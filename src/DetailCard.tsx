@@ -1,20 +1,19 @@
-import type { ReactNode } from "react";
 import type { Entity, Kind, Source } from "./types";
-import { KIND_LABEL, PRECISION_LABEL, REPO_URL, SNAPSHOT } from "./config";
-import { formatRange, formatYear, nameAt, notYet, placeAt } from "./data";
+import { KIND_LABEL, PRECISION_LABEL, REPO_URL } from "./config";
+import { formatRange, formatYear, gone, nameAt, notYet, placeAt } from "./data";
+import { placeUrl, type Period } from "./periods";
+import { rich } from "./rich";
 
 type Props = {
   entity: Entity;
+  /** 当前年代：名字、位置、关系都按这一年 */
+  period: Period;
   byId: Map<string, Entity>;
   sources: Map<string, Source>;
   elevation: number | null;
   onSelect: (id: string) => void;
   onClose: () => void;
 };
-
-/** 把 **粗体** 转成 <strong>，其他保持纯文本。 */
-const rich = (s: string): ReactNode[] =>
-  s.split(/(\*\*[^*]+\*\*)/).map((part, i) => (part.startsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part));
 
 /** 没有画在地图上的原因，按类型；其他类型是位置待考 */
 const NOT_DRAWN: Partial<Record<Kind, string>> = {
@@ -25,17 +24,17 @@ const NOT_DRAWN: Partial<Record<Kind, string>> = {
 const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者", capital_of: "都城" } as const;
 
 /** 打开预填好的 GitHub issue（表单定义见 .github/ISSUE_TEMPLATE/correction.yml） */
-const issueUrl = (e: Entity, name: string) => {
+const issueUrl = (e: Entity, name: string, p: Period) => {
   const q = new URLSearchParams({
     template: "correction.yml",
     title: `[纠错/补充] ${name}（${e.id}）`,
-    entity: `${name}（${e.id}） ${location.origin}${location.pathname}?sel=${e.id}`,
+    entity: `${name}（${e.id}） ${placeUrl(e.id, p)}`,
   });
   return `${REPO_URL}/issues/new?${q}`;
 };
 
-export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onClose }: Props) {
-  const year = SNAPSHOT.year;
+export function DetailCard({ entity: e, period, byId, sources, elevation, onSelect, onClose }: Props) {
+  const year = period.year;
   const s = placeAt(e, year);
   const n = nameAt(e, year);
   const aliases = e.names.filter((x) => x !== n && !x.seat && !x.nearby);
@@ -74,6 +73,12 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
         <p className="later">
           {formatYear(year)} 年时还没有这个{n.level ?? "地方"}，{formatYear(n.begin)} 年起才有。
           {s && "地图上平时不画，圈出来的是它后来的位置。"}
+        </p>
+      )}
+      {gone(e, year) && (
+        <p className="later">
+          这个{n.level ?? "地方"}只到 {formatYear(n.end)} 年，{formatYear(year)} 年时已经没有了。
+          {s && "地图上平时不画，圈出来的是它原来的位置。"}
         </p>
       )}
 
@@ -117,7 +122,7 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
 
       {(e.relations?.length || incoming.length || seats.length) ? (
         <section>
-          <h3>关系（{year} 年前后）</h3>
+          <h3>关系（{formatYear(year)} 年前后）</h3>
           <ul className="rels">
             {seats.map((x, i) => (
               <li key={`s${i}`}>
@@ -196,13 +201,13 @@ export function DetailCard({ entity: e, byId, sources, elevation, onSelect, onCl
       </section>
 
       <div className="card-actions">
-        <a className="btn" href={issueUrl(e, n.name)} target="_blank" rel="noreferrer">
+        <a className="btn" href={issueUrl(e, n.name, period)} target="_blank" rel="noreferrer">
           纠错 / 补充史料
         </a>
         <button
           className="btn"
           onClick={() => {
-            const url = `${location.origin}${location.pathname}?sel=${e.id}`;
+            const url = placeUrl(e.id, period);
             if (navigator.share) navigator.share({ title: `${n.name} · 舆图`, url }).catch(() => {});
             else navigator.clipboard?.writeText(url).then(() => alert("链接已复制"));
           }}

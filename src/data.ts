@@ -2,6 +2,7 @@ import MiniSearch from "minisearch";
 import * as OpenCC from "opencc-js/t2cn";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
+import type { Period } from "./periods";
 import { KIND_LABEL, PRECISION_LABEL, TOWN_LEVELS } from "./config";
 // 数据文件由 scripts/build-data.mjs 生成。用 ?url 引入，构建时 Vite 把它输出成带内容指纹的 assets/entities-<指纹>.json，
 // 数据一改地址就变（2026-12-13 线上固定地址的 data/entities.json 被 GitHub Pages 发成 0 字节，重新部署也换不掉）
@@ -26,6 +27,19 @@ export async function loadDataset(): Promise<Dataset> {
 
 const within = (o: { begin: number; end: number }, year: number) => o.begin <= year && year <= o.end;
 
+/**
+ * 一个年代看得到的数据：本站生成的几何（各级政区的约略范围、界线）只用这个年代配置里列出的文件（periods.ts 的 generated），
+ * 别的年代的文件不画，哪怕年份对得上。列出的文件都在时，原样返回。
+ */
+export function periodData(data: Dataset, p: Period): Dataset {
+  const ok = (file?: string) => !file || p.generated.includes(file);
+  return {
+    ...data,
+    entities: data.entities.map((e) => (e.states.every((s) => ok(s.generatedFile)) ? e : { ...e, states: e.states.filter((s) => ok(s.generatedFile)) })),
+    borders: data.borders.filter((b) => ok(b.generatedFile)),
+  };
+}
+
 export const stateAt = (e: Entity, year: number): GeoState | undefined => e.states.find((s) => within(s, year));
 
 const mainNames = (e: Entity) => e.names.filter((n) => !n.alias && !n.seat);
@@ -36,13 +50,27 @@ export const notYet = (e: Entity, year: number) => {
   return main.length > 0 && main.every((n) => n.begin > year);
 };
 
-/** 飞过去、画圈、显示坐标用的位置：当年的位置；以后才有的地方，取它最早的位置 */
+/** 这一年已经没有的地方：主名到这一年以前都结束了 */
+export const gone = (e: Entity, year: number) => {
+  const main = mainNames(e);
+  return main.length > 0 && main.every((n) => n.end < year);
+};
+
+/** 这一年在不在（按主名的年份） */
+export const existsAt = (e: Entity, year: number) => mainNames(e).some((n) => within(n, year));
+
+/** 飞过去、画圈、显示坐标用的位置：当年的位置；以后才有的地方，取它最早的位置；已经没有的，取它最后的位置 */
 export const placeAt = (e: Entity, year: number): GeoState | undefined =>
-  stateAt(e, year) ?? (notYet(e, year) ? [...e.states].sort((a, b) => a.begin - b.begin)[0] : undefined);
+  stateAt(e, year) ??
+  (notYet(e, year) ? [...e.states].sort((a, b) => a.begin - b.begin)[0] : gone(e, year) ? [...e.states].sort((a, b) => b.end - a.end)[0] : undefined);
 
 export const nameAt = (e: Entity, year: number): NameRecord =>
   mainNames(e).find((n) => within(n, year)) ??
-  (notYet(e, year) ? mainNames(e)[0] : e.names.find((n) => !n.seat && !n.nearby && within(n, year))) ??
+  (notYet(e, year)
+    ? mainNames(e)[0]
+    : gone(e, year)
+      ? [...mainNames(e)].sort((a, b) => b.end - a.end)[0]
+      : e.names.find((n) => !n.seat && !n.nearby && within(n, year))) ??
   e.names[0];
 
 export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
@@ -55,24 +83,25 @@ const mapLabel = (e: Entity, year: number) => {
   return extra ? `${n.name}（${extra.name}）` : n.name;
 };
 
-/** 行政辖区的层级：州（含司隶校尉部）或郡国。按名称记录里的 level 判断。 */
-export const adminTier = (e: Entity, year: number): "zhou" | "jun" | null => {
+/**
+ * 行政辖区的层级：一级或二级政区，按名称记录里的类别（level）和年代配置判断（196 年是州、郡国）。
+ * 两级的名字 zhou、jun 沿用 196 年的叫法，地图图层的名字也是。
+ */
+export const adminTier = (e: Entity, p: Period): "zhou" | "jun" | null => {
   if (e.kind !== "admin") return null;
-  const level = nameAt(e, year).level ?? "";
-  return /州|司隶/.test(level) ? "zhou" : "jun";
+  const level = nameAt(e, p.year).level ?? "";
+  return p.admin.top.test(level) ? "zhou" : "jun";
 };
 
-/** 这一年这个政权在不在（按主名的年份） */
-const existsAt = (e: Entity, year: number) => mainNames(e).some((n) => within(n, year));
-
 /**
- * 城邑在地图上的等级，决定放大到哪一级才画（见 config.ts 的 SHOW_FROM_ZOOM）。只看数据里的关系和名称类别，不写地名：
+ * 城邑在地图上的等级，决定放大到哪一级才画（见 config.ts 的 SHOW_FROM_ZOOM 和 periods.ts）。只看数据里的关系和名称类别，不写地名：
  * 0 = 都城：到这一年为止，做过这一年还在的政权的都城（capital_of）；
- * 1 = 州治、2 = 郡国治所：这一年是某个州、郡国的治所（seat_of）；
+ * 1、2 = 一级、二级政区的治所（196 年是州治、郡国治所）：这一年是某个辖区的治所（seat_of）；
  * 3 = 县城、关隘等，4 = 山、谷、渡口、战场等其余地名（见 otherRank）。
  * 一处有几种身份的，取最高的。这里只算 0–2。
  */
-function siteRanks(entities: Entity[], year: number, byId: Map<string, Entity>): Map<string, number> {
+function siteRanks(entities: Entity[], p: Period, byId: Map<string, Entity>): Map<string, number> {
+  const year = p.year;
   const rank = new Map<string, number>();
   const raise = (id: string, r: number) => rank.set(id, Math.min(rank.get(id) ?? r, r));
   for (const e of entities)
@@ -80,7 +109,7 @@ function siteRanks(entities: Entity[], year: number, byId: Map<string, Entity>):
       if (r.type === "capital_of") {
         const regime = byId.get(r.target);
         if (r.begin <= year && regime && existsAt(regime, year)) raise(e.id, 0);
-      } else if (r.type === "seat_of" && within(r, year)) raise(r.target, adminTier(e, year) === "zhou" ? 1 : 2);
+      } else if (r.type === "seat_of" && within(r, year)) raise(r.target, adminTier(e, p) === "zhou" ? 1 : 2);
     }
   return rank;
 }
@@ -91,13 +120,14 @@ const otherRank = (e: Entity, year: number) =>
 
 /**
  * 当前断面上的历史要素，供地图渲染。
- * 以后才有的地方也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
+ * 这一年没有的地方（以后才有的、已经没有了的）也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
  * 界线（kind 写成 border）：政权的外缘带上这个政权的颜色（color）。
  */
-export function snapshotFeatures(entities: Entity[], year: number, borders: Border[] = []): FeatureCollection<Geometry> {
+export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[] = []): FeatureCollection<Geometry> {
+  const year = p.year;
   const features: Feature<Geometry>[] = [];
   const byId = new Map(entities.map((e) => [e.id, e]));
-  const ranks = siteRanks(entities, year, byId);
+  const ranks = siteRanks(entities, p, byId);
   for (const b of borders) {
     if (!within(b, year)) continue;
     const color = b.level === "regime" ? (byId.get(b.between[0])?.color ?? "") : "";
@@ -106,11 +136,11 @@ export function snapshotFeatures(entities: Entity[], year: number, borders: Bord
   for (const e of entities) {
     const s = placeAt(e, year);
     if (!s) continue;
-    if (notYet(e, year)) {
+    if (notYet(e, year) || gone(e, year)) {
       features.push({ type: "Feature", id: e.id, properties: { id: e.id, kind: "later", tier: "later" }, geometry: s.geometry });
       continue;
     }
-    const tier = adminTier(e, year);
+    const tier = adminTier(e, p);
     const name = mapLabel(e, year);
     features.push({
       type: "Feature",
