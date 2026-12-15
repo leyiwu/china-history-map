@@ -73,6 +73,20 @@ export const nameAt = (e: Entity, year: number): NameRecord =>
       : e.names.find((n) => !n.seat && !n.nearby && within(n, year))) ??
   e.names[0];
 
+/** 离当前年代最近的年代；一样近的取早的 */
+export const nearestPeriod = (ps: Period[], current: Period) =>
+  [...ps].sort((a, b) => Math.abs(a.year - current.year) - Math.abs(b.year - current.year) || a.year - b.year)[0];
+
+/**
+ * 一段年份（一个名字、一条关系）归哪个年代：离这段年份最近的年代，在这段年份里的算零距离。
+ * 当前年代也一样近，就归当前年代；不然一样近的几个里取离当前年代近的。
+ */
+export function periodOfSpan(span: { begin: number; end: number }, current: Period, periods: Period[]): Period {
+  const dist = (p: Period) => (p.year < span.begin ? span.begin - p.year : p.year > span.end ? p.year - span.end : 0);
+  const best = Math.min(...periods.map(dist));
+  return dist(current) === best ? current : nearestPeriod(periods.filter((p) => dist(p) === best), current);
+}
+
 export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
 export const formatRange = (b: number, e: number) => (b === e ? formatYear(b) : `${formatYear(b)}–${formatYear(e)}`);
 
@@ -170,9 +184,11 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
   return { type: "FeatureCollection", features };
 }
 
-export type SearchHit = { entityId: string; label: string; sub: string };
+/** 一条搜索结果。period 是它归的年代：当前年代以外的，点了要先换到那个年代 */
+export type SearchHit = { entityId: string; label: string; sub: string; period: Period };
 
-type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: string; label: string; via?: string; note?: string };
+/** seat：「某地治所」这类结果对应的治所关系的年份 */
+type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: string; label: string; via?: string; note?: string; seat?: { begin: number; end: number } };
 
 const t2cn = OpenCC.Converter({ from: "hk", to: "cn" });
 
@@ -191,11 +207,22 @@ function modernMatch(text: string, q: string): number {
   return found;
 }
 
-/** 搜索：名称、繁体、拼音、别名；另外让「某地治所」也能被搜到（比如搜「徐州」出现郯）。 */
-export function buildSearch(entities: Entity[], year: number) {
-  const docs: Doc[] = [];
+/** 搜索结果里的年代提示：这一年还没有的、已经没有的 */
+const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(year)} 年时还没有` : gone(e, year) ? `${formatYear(year)} 年时已经没有` : "");
+
+/**
+ * 搜索：名称、繁体、拼音、别名；另外让「某地治所」也能被搜到（比如搜「徐州」出现下邳）。
+ * 所有年代的名字都能搜到（设计原则 8）。每条结果归到一个年代：当前年代有这个地方，就归当前年代；
+ * 没有的，归最近的、有这个地方的年代；哪个年代都没有的，归离它的年份最近的年代（如巴丘 200–280 归 196，算「以后才有」）。
+ * 结果的名字、精度和年代提示都按它归的那个年代算。别的年代的结果排在当前年代的后面。
+ */
+export function buildSearch(data: Dataset, periods: Period[]) {
+  const entities = data.entities;
   const byId = new Map(entities.map((e) => [e.id, e]));
-  const laterHint = (e: Entity) => notYet(e, year) && `${formatYear(year)} 年时还没有`;
+  // 每个年代看得到的记录（本站生成的几何只用这个年代自己的，见 periodData）
+  const views = new Map(periods.map((p) => [p, new Map(periodData(data, p).entities.map((e) => [e.id, e]))]));
+  const inPeriod = (id: string, p: Period) => views.get(p)!.get(id)!;
+  const docs: Doc[] = [];
   for (const e of entities) {
     e.names.forEach((n, i) =>
       docs.push({
@@ -208,24 +235,27 @@ export function buildSearch(entities: Entity[], year: number) {
         note: n.note,
       }),
     );
-    for (const r of e.relations ?? []) {
-      if (r.type !== "seat_of" || year < r.begin || year > r.end) continue;
+    (e.relations ?? []).forEach((r, ri) => {
+      // 哪个年代都不在这段年份里的治所关系，搜不出来，不进索引
+      if (r.type !== "seat_of" || !periods.some((p) => within(r, p.year))) return;
       const target = byId.get(r.target);
-      if (!target) continue;
+      if (!target) return;
       e.names.forEach((n, i) =>
         !n.seat &&
         docs.push({
-          id: `${e.id}:seat:${r.target}:${i}`,
+          id: `${e.id}:seat:${r.target}:${ri}:${i}`,
           entityId: target.id,
           name: n.name,
           trad: n.trad ?? "",
           pinyin: (n.pinyin ?? "").toLowerCase(),
-          label: `${nameAt(target, year).name}（${nameAt(e, year).name}治所）`,
+          label: "",
           via: e.id,
+          seat: { begin: r.begin, end: r.end },
         }),
       );
-    }
+    });
   }
+  const docById = new Map(docs.map((d) => [d.id, d]));
   const ms = new MiniSearch<Doc>({
     fields: ["name", "trad", "pinyin"],
     storeFields: ["entityId", "label", "via"],
@@ -238,55 +268,73 @@ export function buildSearch(entities: Entity[], year: number) {
   });
   ms.addAll(docs);
 
-  return (query: string): SearchHit[] => {
+  return (query: string, current: Period): SearchHit[] => {
     const q = t2cn(query.trim());
     if (!q) return [];
+    /** 这个地方归哪个年代 */
+    const home = (e: Entity): Period => {
+      if (existsAt(e, current.year)) return current;
+      const present = periods.filter((p) => existsAt(e, p.year));
+      if (present.length) return nearestPeriod(present, current);
+      const main = mainNames(e);
+      if (!main.length) return current;
+      return periodOfSpan({ begin: Math.min(...main.map((n) => n.begin)), end: Math.max(...main.map((n) => n.end)) }, current, periods);
+    };
+
     const isCjk = /[一-鿿]/.test(q);
     const raw = ms.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined);
     const seen = new Set<string>();
     const hits: (SearchHit & { rank: number })[] = [];
     for (const r of raw) {
-      const doc = docs.find((d) => d.id === r.id)!;
+      const doc = docById.get(String(r.id))!;
       // 中文：要求整个查询串出现在名称里，避免「沛」把所有含一个字的都带出来又排序混乱
       if (isCjk && !(doc.name.includes(q) || doc.trad.includes(query.trim()))) continue;
-      const key = `${doc.entityId}|${doc.via ?? ""}`;
+      // 「某地治所」归治所关系的年份所在的年代（进索引的关系至少落在一个年代里）
+      const p = doc.seat ? periodOfSpan(doc.seat, current, periods) : home(byId.get(doc.entityId)!);
+      const key = `${doc.entityId}|${doc.via ?? ""}|${p.year}`;
       if (seen.has(key)) continue;
       seen.add(key);
-      const e = byId.get(doc.entityId)!;
+      const year = p.year;
+      const e = inPeriod(doc.entityId, p);
       const s = placeAt(e, year);
       const n = nameAt(e, year);
       const precision = s ? s.precision : "";
-      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前
+      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后
       const exact = doc.name === q || doc.trad === query.trim();
       const rec = doc.via ? undefined : e.names.find((x) => x.name === doc.name);
       // 治所县名（如辽东郡记录上的「襄平」）：显示成「襄平（辽东郡治所）」，年代取这个治所的年代
       const seat = rec?.seat ? rec : undefined;
       const isAlias = rec?.alias || !!seat || !!doc.via;
       hits.push({
-        rank: (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) ? 0.5 : 0),
+        rank: (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (p === current ? 0 : 100),
         entityId: e.id,
-        label: doc.via ? doc.label : seat ? `${doc.name}（${n.name}治所）` : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
-        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), laterHint(e), precision && PRECISION_LABEL[precision].short]
+        label: doc.via ? `${n.name}（${nameAt(inPeriod(doc.via, p), year).name}治所）` : seat ? `${doc.name}（${n.name}治所）` : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
+        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), timeHint(e, year), precision && PRECISION_LABEL[precision].short]
           .filter(Boolean)
           .join(" · "),
+        period: p,
       });
     }
     // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。
     if (isCjk && q.length >= 2) {
-      for (const e of entities) {
-        const m = e.modern?.name;
-        if (!m || seen.has(`${e.id}|`)) continue;
+      for (const e0 of entities) {
+        const m = e0.modern?.name;
+        if (!m) continue;
         // 也搜旧写法（如 CHGIS 原注的旧县名），但不显示
-        const scores = [m, ...(e.modern?.formerly ?? [])].map((t) => modernMatch(t, q)).filter((x) => x >= 0);
+        const scores = [m, ...(e0.modern?.formerly ?? [])].map((t) => modernMatch(t, q)).filter((x) => x >= 0);
         if (!scores.length) continue;
-        seen.add(`${e.id}|`);
-        const n = nameAt(e, year);
-        const s = placeAt(e, year);
+        const p = home(e0);
+        if (seen.has(`${e0.id}||${p.year}`)) continue;
+        seen.add(`${e0.id}||${p.year}`);
+        const e = inPeriod(e0.id, p);
+        const n = nameAt(e, p.year);
+        const s = placeAt(e, p.year);
         hits.push({
-          rank: 4 + Math.min(...scores),
+          rank: 4 + Math.min(...scores) + (p === current ? 0 : 100),
           entityId: e.id,
           label: n.name,
-          sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, laterHint(e), s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
+          sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, timeHint(e, p.year), s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
+          period: p,
         });
       }
     }

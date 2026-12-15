@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Map as MLMap } from "maplibre-gl";
 import distance from "@turf/distance";
 import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./MapView";
@@ -8,7 +8,7 @@ import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
 import { buildSearch, existsAt, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
-import { PERIODS, periodFor, type Period } from "./periods";
+import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Dataset, Entity, Source } from "./types";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
@@ -77,10 +77,11 @@ export default function App() {
   const byId = useMemo(() => new Map<string, Entity>((view?.entities ?? []).map((e) => [e.id, e])), [view]);
   const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
   const features = useMemo(() => snapshotFeatures(view?.entities ?? [], period, view?.borders), [view, period]);
-  const search = useMemo(() => (view ? buildSearch(view.entities, year) : null), [view, year]);
+  // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代
+  const search = useMemo(() => (data ? buildSearch(data, PERIODS) : null), [data]);
   const selected = selectedId ? byId.get(selectedId) ?? null : null;
 
-  useEffect(() => setHits(search && query ? search(query) : []), [query, search]);
+  useEffect(() => setHits(search && query ? search(query, period) : []), [query, search, period]);
 
   const select = useCallback(
     (id: string | null, fly = true) => {
@@ -127,6 +128,14 @@ export default function App() {
     const s = e ? placeAt(e, year) : null;
     if (s) flyToGeometry(map, s.geometry);
   }, [byId, map, year]);
+
+  /** 点搜索结果：当前年代的直接选中；别的年代的，先换到那个年代再选中 */
+  const pick = (h: SearchHit) => {
+    if (h.period === period) select(h.entityId);
+    else switchPeriod(h.period, h.entityId);
+    setQuery("");
+  };
+  const firstOther = hits.findIndex((h) => h.period !== period);
 
   // 从 URL 打开时，地图就绪后飞到选中的地点
   const flewInitial = useRef(false);
@@ -199,28 +208,40 @@ export default function App() {
             placeholder="搜古地名或今地名：小沛、下邳、南京…"
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter" && hits[0]) {
-                select(hits[0].entityId);
-                setQuery("");
-              }
+              if (e.key === "Enter" && hits[0]) pick(hits[0]);
               if (e.key === "Escape") setQuery("");
             }}
           />
           {hits.length > 0 && (
             <ul className="hits">
-              {hits.map((h) => (
-                <li key={h.entityId + h.label}>
-                  <button
-                    onClick={() => {
-                      select(h.entityId);
-                      setQuery("");
-                    }}
-                  >
-                    <span className="hit-name">{h.label}</span>
-                    <span className="hit-sub">{h.sub}</span>
-                  </button>
-                </li>
-              ))}
+              {hits.map((h, i) => {
+                const other = h.period !== period;
+                return (
+                  <Fragment key={`${h.period.year}|${h.entityId}|${h.label}`}>
+                    {i === firstOther &&
+                      (i === 0 ? (
+                        <li className="hits-note">
+                          {periodLabel(period)} 没有找到「{query}」，其他年代有：
+                        </li>
+                      ) : (
+                        <li className="hits-divider">其他年代</li>
+                      ))}
+                    <li className={other ? "other" : undefined}>
+                      <button onClick={() => pick(h)} title={other ? `点了换到 ${periodLabel(h.period)}` : undefined}>
+                        {other ? (
+                          <span className="hit-head">
+                            <span className="hit-name">{h.label}</span>
+                            <span className="hit-era">{periodLabel(h.period)} →</span>
+                          </span>
+                        ) : (
+                          <span className="hit-name">{h.label}</span>
+                        )}
+                        <span className="hit-sub">{h.sub}</span>
+                      </button>
+                    </li>
+                  </Fragment>
+                );
+              })}
             </ul>
           )}
           {query && hits.length === 0 && search && (
