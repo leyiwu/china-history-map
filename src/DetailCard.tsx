@@ -1,7 +1,7 @@
 import type { Entity, Kind, Source } from "./types";
 import { KIND_LABEL, PRECISION_LABEL, REPO_URL } from "./config";
-import { formatRange, formatYear, gone, nameAt, notYet, placeAt } from "./data";
-import { placeUrl, type Period } from "./periods";
+import { formatRange, formatYear, gone, nameAt, notYet, periodOfSpan, placeAt } from "./data";
+import { PERIODS, periodLabel, placeUrl, type Period } from "./periods";
 import { rich } from "./rich";
 
 type Props = {
@@ -40,12 +40,22 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
   const aliases = e.names.filter((x) => x !== n && !x.seat && !x.nearby);
   // 这一带的小地点，不是别名（见 types.ts）
   const nearby = e.names.filter((x) => x.nearby);
+  // 关系只列属于这个年代的（年份离这个年代最近的，见 periodOfSpan），别的年代的只说一句在哪个年代
+  const other: Period[] = [];
+  const here = (span: { begin: number; end: number }) => {
+    const p = periodOfSpan(span, period, PERIODS);
+    if (p !== period) other.push(p);
+    return p === period;
+  };
   // 治所县名：没有单独城址记录的治所，名字挂在郡国记录上（见 types.ts）
-  const seats = e.names.filter((x) => x.seat);
+  const seats = e.names.filter((x) => x.seat && here(x));
+  const rels = (e.relations ?? []).filter(here);
   // 反向关系：哪些辖区以这里为治所 / 哪些地方隶属于这里 / 哪些城做过这里的都城；按年份排
   const incoming = [...byId.values()]
     .flatMap((o) => (o.relations ?? []).filter((r) => r.target === e.id).map((r) => ({ from: o, r })))
+    .filter(({ r }) => here(r))
     .sort((a, b) => a.r.begin - b.r.begin);
+  const otherPeriods = PERIODS.filter((p) => other.includes(p));
   const coord = s?.geometry.type === "Point" ? (s.geometry.coordinates as number[]) : null;
 
   return (
@@ -120,17 +130,22 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
         )}
       </dl>
 
-      {(e.relations?.length || incoming.length || seats.length) ? (
+      {(rels.length || incoming.length || seats.length || other.length) ? (
         <section>
           <h3>关系（{formatYear(year)} 年前后）</h3>
-          <ul className="rels">
+          {other.length > 0 && (
+            <p className="hint">
+              {rels.length || incoming.length || seats.length ? "另有" : "这一年没有记录关系；有"} {other.length} 条属于「{otherPeriods.map(periodLabel).join("」「")}」，在顶栏换到那个年代能看到。
+            </p>
+          )}
+          {(rels.length || incoming.length || seats.length) ? <ul className="rels">
             {seats.map((x, i) => (
               <li key={`s${i}`}>
                 治所：{x.name}
                 <span className="muted">（{x.note ? `${x.note}，` : ""}{formatRange(x.begin, x.end)}）</span>
               </li>
             ))}
-            {(e.relations ?? []).map((r, i) => {
+            {rels.map((r, i) => {
               const t = byId.get(r.target);
               if (!t) return null;
               return (
@@ -154,7 +169,7 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
                 <span className="muted">（{formatRange(r.begin, r.end)}）</span>
               </li>
             ))}
-          </ul>
+          </ul> : null}
         </section>
       ) : null}
 
