@@ -222,6 +222,9 @@ function modernMatch(text: string, q: string): number {
   return found;
 }
 
+/** 去掉空格，比较拼音用 */
+const flat = (t: string) => t.replace(/\s+/g, "");
+
 /** 搜索结果里的年代提示：这一年还没有的、已经没有的 */
 const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(year)} 年时还没有` : gone(e, year) ? `${formatYear(year)} 年时已经没有` : "");
 
@@ -298,7 +301,9 @@ export function buildSearch(data: Dataset, periods: Period[]) {
 
     const isCjk = /[一-鿿]/.test(q);
     const raw = ms.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined);
-    const seen = new Set<string>();
+    // 同一个地方（同一条治所关系、同一个年代）只出一条。一个地方有几个名字都搜中时，留排序最靠前的那个名字，
+    // 不是最先搜中的：搜「沛」时，小沛这个地方的别名「沛县」先搜中，但显示和排序要用和搜索词完全一样的主名「沛」
+    const slot = new Map<string, number>();
     const hits: (SearchHit & { rank: number })[] = [];
     for (const r of raw) {
       const doc = docById.get(String(r.id))!;
@@ -307,28 +312,36 @@ export function buildSearch(data: Dataset, periods: Period[]) {
       // 「某地治所」归治所关系的年份所在的年代（进索引的关系至少落在一个年代里）
       const p = doc.seat ? periodOfSpan(doc.seat, current, periods) : home(byId.get(doc.entityId)!);
       const key = `${doc.entityId}|${doc.via ?? ""}|${p.year}`;
-      if (seen.has(key)) continue;
-      seen.add(key);
       const year = p.year;
       const e = inPeriod(doc.entityId, p);
-      const s = placeAt(e, year);
-      const n = nameAt(e, year);
-      const precision = s ? s.precision : "";
-      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后
-      const exact = doc.name === q || doc.trad === query.trim();
+      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后。
+      // 完全一致：中文名、繁体，或者拼音（不分大小写、不管空格，如搜 changbanpo 对上「长坂坡」）
+      const exact = doc.name === q || doc.trad === query.trim() || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(q.toLowerCase()));
       const rec = doc.via ? undefined : e.names.find((x) => x.name === doc.name);
       // 治所县名（如辽东郡记录上的「襄平」）：显示成「襄平（辽东郡治所）」，年代取这个治所的年代
       const seat = rec?.seat ? rec : undefined;
       const isAlias = rec?.alias || !!seat || !!doc.via;
-      hits.push({
-        rank: (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (p === current ? 0 : 100),
+      const rank = (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (p === current ? 0 : 100);
+      // 这个地方已经有一样好或更好的名字了
+      const at = slot.get(key);
+      if (at !== undefined && hits[at].rank <= rank) continue;
+      const s = placeAt(e, year);
+      const n = nameAt(e, year);
+      const precision = s ? s.precision : "";
+      const hit = {
+        rank,
         entityId: e.id,
         label: doc.via ? `${n.name}（${nameAt(inPeriod(doc.via, p), year).name}治所）` : seat ? `${doc.name}（${n.name}治所）` : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
         sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), timeHint(e, year), precision && PRECISION_LABEL[precision].short]
           .filter(Boolean)
           .join(" · "),
         period: p,
-      });
+      };
+      // 换名字时，在列表里的位置不变（按这个地方最早搜中的那次）
+      if (at === undefined) {
+        slot.set(key, hits.length);
+        hits.push(hit);
+      } else hits[at] = hit;
     }
     // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。
     if (isCjk && q.length >= 2) {
@@ -339,8 +352,9 @@ export function buildSearch(data: Dataset, periods: Period[]) {
         const scores = [m, ...(e0.modern?.formerly ?? [])].map((t) => modernMatch(t, q)).filter((x) => x >= 0);
         if (!scores.length) continue;
         const p = home(e0);
-        if (seen.has(`${e0.id}||${p.year}`)) continue;
-        seen.add(`${e0.id}||${p.year}`);
+        const key = `${e0.id}||${p.year}`;
+        if (slot.has(key)) continue;
+        slot.set(key, hits.length);
         const e = inPeriod(e0.id, p);
         const n = nameAt(e, p.year);
         const s = placeAt(e, p.year);
