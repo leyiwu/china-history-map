@@ -2,6 +2,7 @@
 
 输入：data/curated/generated/zhou-voronoi-196.geojson（scripts/build_zhou_voronoi.py 生成）
 输出：data/curated/generated/han-196.geojson（一个要素，id 为 han）
+1582 年的「明」也用这里的做法：scripts/build_sheng_voronoi.py 结尾调用 main()，传入两京十三司的文件。
 
 合并方法：
   1. 各州各自简化过，相邻两州的边不完全重合，先各向外扩约 1 公里再合并、再缩回，把细缝补上
@@ -34,8 +35,9 @@ def drop_small_bits(g):
     return MultiPolygon(kept) if len(kept) > 1 else kept[0]
 
 
-def main():
-    zhou = json.loads(SRC.read_text(encoding="utf-8"))["features"]
+def main(src=SRC, out=OUT, fid="han", name="汉",
+         changes="约略范围，本站生成：由各州的约略范围合并而成（做法见各州记录）。"):
+    zhou = json.loads(src.read_text(encoding="utf-8"))["features"]
     merged = unary_union([shape(f["geometry"]).buffer(SEAL_DEG, quad_segs=4) for f in zhou]).buffer(-SEAL_DEG, quad_segs=4)
     merged = drop_small_bits(merged).simplify(SIMPLIFY_DEG, preserve_topology=True)
     merged = shapely.set_precision(merged, 0.001)
@@ -43,17 +45,17 @@ def main():
     lp = polylabel(main_part, tolerance=0.05)
     feature = {
         "type": "Feature",
-        "id": "han",
+        "id": fid,
         "properties": {
             "labelPoint": [round(lp.x, 3), round(lp.y, 3)],
-            "changes": "约略范围，本站生成：由各州的约略范围合并而成（做法见各州记录）。",
+            "changes": changes,
         },
         "geometry": mapping(merged),
     }
-    OUT.write_text(json.dumps({"type": "FeatureCollection", "features": [feature]}, ensure_ascii=False), encoding="utf-8")
+    out.write_text(json.dumps({"type": "FeatureCollection", "features": [feature]}, ensure_ascii=False), encoding="utf-8")
     parts = getattr(merged, "geoms", [merged])
     holes = sum(len(p.interiors) for p in parts)
-    print(f"汉：{len(parts)} 块，{holes} 个洞，标签位置 {feature['properties']['labelPoint']} → {OUT.relative_to(ROOT)}（{OUT.stat().st_size // 1024} KB）")
+    print(f"{name}：{len(parts)} 块，{holes} 个洞，标签位置 {feature['properties']['labelPoint']} → {out.relative_to(ROOT)}（{out.stat().st_size // 1024} KB）")
 
 
 if __name__ == "__main__":
