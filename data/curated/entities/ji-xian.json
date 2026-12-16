@@ -9,6 +9,60 @@
       "begin": 25,
       "end": 220,
       "level": "县"
+    },
+    {
+      "name": "北平",
+      "trad": "北平",
+      "pinyin": "Beiping",
+      "begin": 1368,
+      "end": 1402,
+      "level": "府城"
+    },
+    {
+      "name": "北京",
+      "trad": "北京",
+      "pinyin": "Beijing",
+      "begin": 1403,
+      "end": 1644,
+      "level": "京城"
+    },
+    {
+      "name": "京师",
+      "trad": "京師",
+      "pinyin": "Jingshi",
+      "alias": true,
+      "note": "永乐十九年改北京为京师；洪熙初又称行在，正统六年定为京师",
+      "begin": 1421,
+      "end": 1644
+    },
+    {
+      "name": "顺天",
+      "trad": "順天",
+      "pinyin": "Shuntian",
+      "alias": true,
+      "note": "顺天府，府名",
+      "begin": 1403,
+      "end": 1644
+    },
+    {
+      "name": "大兴",
+      "trad": "大興",
+      "pinyin": "Daxing",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宛平",
+      "trad": "宛平",
+      "pinyin": "Wanping",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
     }
   ],
   "states": [
@@ -27,14 +81,42 @@
         "chgis-pref-pts",
         "hhs-jgz5"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3688,
+          39.9248
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
-    "name": "北京西南广安门一带"
+    "name": "北京西南广安门一带（蓟）；明代的北京城在今北京城区"
   },
-  "notes": "《郡国志》广阳郡：「蓟，本燕国，刺史治」（幽州刺史治所）。坐标取 CHGIS 广阳郡治所点（首县即蓟），大致即今北京城区西南。 坐标取 CHGIS SYS_ID 210402（广阳郡，98–231）。",
+  "relations": [
+    {
+      "type": "capital_of",
+      "target": "ming",
+      "begin": 1421,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "《郡国志》广阳郡：「蓟，本燕国，刺史治」（幽州刺史治所）。坐标取 CHGIS 广阳郡治所点（首县即蓟），大致即今北京城区西南。 坐标取 CHGIS SYS_ID 210402（广阳郡，98–231）。 明代：洪武元年（1368）八月改元大都路为北平府；永乐元年（1403）正月「陞爲北京，改府爲順天府」，十九年（1421）正月改北京为京师，成为明的都城（《明史·地理志一》）。附郭县是大兴、宛平（「大興倚」「宛平倚」）。明代的点取 CHGIS SYS_ID 210397（顺天府，1403–1911），原注「今北京城区」（洪武元年到建文四年的北平府 SYS_ID 210396 是同一个点），和上面东汉蓟城的点相距不到 2 公里，地图上按年代各画各的。",
   "sources": [
     "chgis-pref-pts",
-    "hhs-jgz5"
+    "hhs-jgz5",
+    "mingshi-dili1"
   ]
 }

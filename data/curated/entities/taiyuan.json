@@ -1,0 +1,50 @@
+{
+  "id": "taiyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太原",
+      "trad": "太原",
+      "pinyin": "Taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "阳曲",
+      "trad": "陽曲",
+      "pinyin": "Yangqu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4954,
+          37.8639
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省太原市"
+  },
+  "notes": "太原府城，山西布政使司治所。《明史·地理志二》：「太原府元冀寧路…洪武元年十二月改爲太原府」，「陽曲倚」；山西「洪武二年四月置山西等處行中書省。治太原路」，九年改为布政使司。明代另有一个太原县，不在这里：「太原府西南。元曰平晉…洪武四年移於汾水西，故晉陽城之南關。八年更名太原」，那是古晋阳城一带（本站东汉的「晋阳」）。坐标取 CHGIS SYS_ID 94021（太原府，1368–1911），原注「今山西太原市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2"
+  ]
+}

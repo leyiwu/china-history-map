@@ -1,0 +1,50 @@
+{
+  "id": "wuchang-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武昌",
+      "trad": "武昌",
+      "pinyin": "Wuchang",
+      "begin": 1364,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "江夏",
+      "trad": "江夏",
+      "pinyin": "Jiangxia",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1364,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3067,
+          30.5737
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北武汉市武昌"
+  },
+  "notes": "武昌府城，湖广布政使司治所。《明史·地理志五》：「武昌府元武昌路…太祖甲辰年二月爲府」，「江夏倚」；元湖广行省「治武昌路」，「太祖甲辰年二月平陳理，置湖廣等處行中書省。洪武三年十二月置武昌都衛。與行中書省同治」，九年改为布政使司。这是今天武汉的武昌，不是三国时孙权的武昌（今鄂州，本站东汉的「鄂」）；明代那个地方是武昌府的属县武昌县（「武昌府東」）。坐标取 CHGIS SYS_ID 34300（武昌府，1364–1911），原注「今湖北武汉市武昌」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5"
+  ]
+}

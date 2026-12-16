@@ -1,0 +1,58 @@
+{
+  "id": "guilin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "静江",
+      "trad": "靜江",
+      "pinyin": "Jingjiang",
+      "begin": 1368,
+      "end": 1371,
+      "level": "府城"
+    },
+    {
+      "name": "桂林",
+      "trad": "桂林",
+      "pinyin": "Guilin",
+      "begin": 1372,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "临桂",
+      "trad": "臨桂",
+      "pinyin": "Lingui",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2865,
+          25.2798
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西桂林市"
+  },
+  "notes": "桂林府城，广西布政使司治所。《明史·地理志六》：「桂林府，元靜江路。洪武元年爲府。五年六月改爲桂林府」，「臨桂，倚」；元广西两江道宣慰使司「治靜江路」，至正末改为广西等处行中书省，「洪武二年三月因之」，九年改为布政使司。坐标取 CHGIS SYS_ID 212169（桂林府，1372–1911），原注「今广西桂林市」；洪武元年到四年的静江府（SYS_ID 212168）是同一个点。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

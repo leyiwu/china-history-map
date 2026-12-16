@@ -1,0 +1,49 @@
+{
+  "id": "kunming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昆明",
+      "trad": "昆明",
+      "pinyin": "Kunming",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "云南府",
+      "trad": "雲南府",
+      "pinyin": "Yunnan Fu",
+      "alias": true,
+      "note": "府名，和云南布政使司同名，地图上用附郭县名昆明",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7113,
+          25.0426
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昆明市区"
+  },
+  "notes": "云南府城，云南布政使司治所。《明史·地理志七》：「雲南府元中慶路。洪武十五年正月改爲雲南府」，「昆明倚」，滇池「在城南」；云南「洪武十五年二月癸丑平雲南，置雲南都指揮使司。乙卯置雲南等處承宣布政使司。同治雲南府」。府名和布政使司同名，地图上用附郭县名「昆明」。东汉的「昆明」（昆明夷）在洱海一带，是另一回事。坐标取 CHGIS SYS_ID 211975（云南府，1382–1911），原注「今云南省昆明市区」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

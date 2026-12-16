@@ -1,0 +1,61 @@
+{
+  "id": "shandong-buzhengsi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "山东",
+      "trad": "山東",
+      "pinyin": "Shandong",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "山东等处承宣布政使司",
+      "trad": "山東等處承宣布政使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "山东布政使司",
+      "trad": "山東布政使司",
+      "alias": true,
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "山东布政司",
+      "trad": "山東布政司",
+      "alias": true,
+      "note": "简称，《明史》常用",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    }
+  ],
+  "states": [],
+  "modern": {
+    "name": "山东省；所辖的辽东都司在辽宁省",
+    "province": "山东、辽宁",
+    "note": "按 CHGIS 1582 年各府州县点原注的今地归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "jinan",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "《明史·地理志二》：「洪武元年四月置山東等處行中書省。治濟南府…九年六月改行中書省爲承宣布政使司」。领济南、兖州、东昌、青州、莱州、登州六府；辽东都司也列在山东之下（「由海道至山東布政司，二千一百五十里」）。「南至郯城，與南直界。北至無棣，與北直界。西至定陶，與北直、河南界。東至海」。",
+  "sources": [
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "xi-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西安",
+      "trad": "西安",
+      "pinyin": "Xi'an",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "长安",
+      "trad": "長安",
+      "pinyin": "Chang'an",
+      "alias": true,
+      "note": "附郭县，治府城西偏",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "咸宁",
+      "trad": "咸寧",
+      "pinyin": "Xianning",
+      "alias": true,
+      "note": "附郭县，治府城东偏",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9399,
+          34.2598
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省西安市"
+  },
+  "notes": "西安府城，陕西布政使司治所。《明史·地理志三》：「西安府元奉元路…洪武二年三月改爲西安府」，「長安倚。治西偏」「咸寧倚。治東偏」；陕西「洪武二年四月置陝西等處行中書省。治西安府」，九年改为布政使司。这不是汉长安城：汉长安城在今西安市西北（本站东汉的「长安」），是另一处。坐标取 CHGIS SYS_ID 211432（西安府，1369–1911），原注「今陕西西安市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3"
+  ]
+}

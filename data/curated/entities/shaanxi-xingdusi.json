@@ -1,0 +1,72 @@
+{
+  "id": "shaanxi-xingdusi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "陕西行都司",
+      "trad": "陝西行都司",
+      "pinyin": "Shaanxi Xingdusi",
+      "begin": 1379,
+      "end": 1644,
+      "level": "行都指挥使司"
+    },
+    {
+      "name": "陕西行都指挥使司",
+      "trad": "陝西行都指揮使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1379,
+      "end": 1644,
+      "level": "行都指挥使司"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4532,
+          38.9321
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃河西走廊一带和青海东北部",
+    "province": "甘肃、青海",
+    "note": "按《明史·地理志》所列各卫（甘州、肃州、凉州、西宁等）归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "ganzhou",
+      "begin": 1393,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1379,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "河西不设府县，由行都司领卫所。《明史·地理志三》把它列在陕西之下：「陝西行都指揮使司元甘肅等處行中書省，治甘州路。洪武五年十一月置甘肅衛。二十五年罷。二十六年，陝西行都指揮使司自莊浪徙置於此。領衛十二，守禦千戶所四。距布政司二千六百四十五里」；庄浪卫下：「十二年正月置陝西行都指揮使司於衛城」。都司本是军事系统，本站把它算作陕西布政使司下面的二级单位，地图上只画治所（甘州）；洪武十二年到二十五年治所在庄浪，没有画。点借用 CHGIS 清代甘州府的位置（**推定**），见「甘州」。",
+  "sources": [
+    "mingshi-dili3",
+    "chgis-pref-pts"
+  ]
+}

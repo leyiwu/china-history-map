@@ -1,0 +1,42 @@
+{
+  "id": "liaoyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "辽阳",
+      "trad": "遼陽",
+      "pinyin": "Liaoyang",
+      "begin": 1375,
+      "end": 1644,
+      "level": "卫城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.168,
+          41.2659
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省辽阳市"
+  },
+  "notes": "辽东都指挥使司治所。《明史·地理志二》：辽东都司「洪武四年七月置定遼都衛…八年十月改都衛爲遼東都指揮使司。治定遼中衛」，定辽中卫「元遼陽路，治遼陽縣…十七年置衛」。天启元年（1621）三月「大清兵取遼陽」（《明史·熹宗本纪》），以后不再属明。明代辽东不设府县（洪武十年「府縣俱罷」），CHGIS 没有这一时期辽阳的点，这里借用 CHGIS 清代辽阳州的点（SYS_ID 79002，1664–1911，原注「今辽宁辽阳市驻地」），**推定**明代的辽阳城也在这里。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "mingshi-22"
+  ]
+}

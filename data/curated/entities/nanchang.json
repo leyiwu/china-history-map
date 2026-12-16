@@ -1,0 +1,58 @@
+{
+  "id": "nanchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洪都",
+      "trad": "洪都",
+      "pinyin": "Hongdu",
+      "begin": 1362,
+      "end": 1362,
+      "level": "府城"
+    },
+    {
+      "name": "南昌",
+      "trad": "南昌",
+      "pinyin": "Nanchang",
+      "begin": 1363,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "新建",
+      "trad": "新建",
+      "pinyin": "Xinjian",
+      "alias": true,
+      "note": "附郭县，另一个附郭县也叫南昌",
+      "begin": 1363,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8977,
+          28.6749
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省南昌市"
+  },
+  "notes": "南昌府城，江西布政使司治所。《明史·地理志四》：「南昌府元龍興路…太祖壬寅年正月爲洪都府。癸卯年八月改南昌府」，「南昌倚」「新建倚」；南昌县下：「故城在東。今城，明太祖壬寅年改築」。江西：「太祖壬寅年正月因之…二月還治洪都」，洪武九年改为布政使司。坐标取 CHGIS SYS_ID 32593（南昌府，1363–1911），原注「江西南昌市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4"
+  ]
+}

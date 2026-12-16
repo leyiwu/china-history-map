@@ -1,0 +1,82 @@
+{
+  "id": "liaodong-dusi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "辽东都司",
+      "trad": "遼東都司",
+      "pinyin": "Liaodong Dusi",
+      "begin": 1375,
+      "end": 1644,
+      "level": "都指挥使司"
+    },
+    {
+      "name": "辽东都指挥使司",
+      "trad": "遼東都指揮使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1375,
+      "end": 1644,
+      "level": "都指挥使司"
+    },
+    {
+      "name": "定辽都卫",
+      "trad": "定遼都衛",
+      "alias": true,
+      "note": "洪武四年（1371）七月置，八年十月改为辽东都指挥使司",
+      "begin": 1371,
+      "end": 1374
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1621,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.168,
+          41.2659
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省大部",
+    "province": "辽宁",
+    "note": "《明史·地理志》：「東至鴨綠江，西至山海關，南至旅順海口，北至開原」"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "liaoyang",
+      "begin": 1375,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-22"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东不设府县，由都司领卫所。《明史·地理志二》把它列在山东之下：「遼東都指揮使司…洪武四年七月置定遼都衛。六年六月置遼陽府、縣。八年十月改都衛爲遼東都指揮使司。治定遼中衛，領衛二十五，州二。十年，府縣俱罷。東至鴨綠江，西至山海關，南至旅順海口，北至開原。由海道至山東布政司，二千一百五十里」。都司本是军事系统，本站把它算作山东布政使司下面的二级单位，地图上只画治所（辽阳）。天启元年（1621）三月辽阳失陷（《明史·熹宗本纪》），治所关系算到这一年，以后的变化待考。点借用 CHGIS 清代辽阳州的位置（**推定**），见「辽阳」。",
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-22",
+    "chgis-cnty"
+  ]
+}

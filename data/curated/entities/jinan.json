@@ -1,0 +1,50 @@
+{
+  "id": "jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "济南",
+      "trad": "濟南",
+      "pinyin": "Jinan",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "历城",
+      "trad": "歷城",
+      "pinyin": "Licheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9768,
+          36.666
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济南市"
+  },
+  "notes": "济南府城，山东布政使司治所。《明史·地理志二》：「濟南府元濟南路…太祖吳元年爲府」，属县第一个是「歷城倚」（附郭县，县治在府城里）；山东「洪武元年四月置山東等處行中書省。治濟南府」，九年改为布政使司。坐标取 CHGIS SYS_ID 86003（济南府，1367–1911），原注「今山东省济南市治」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2"
+  ]
+}

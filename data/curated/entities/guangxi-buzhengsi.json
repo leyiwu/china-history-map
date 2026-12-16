@@ -1,0 +1,61 @@
+{
+  "id": "guangxi-buzhengsi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "广西",
+      "trad": "廣西",
+      "pinyin": "Guangxi",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "广西等处承宣布政使司",
+      "trad": "廣西等處承宣布政使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "广西布政使司",
+      "trad": "廣西布政使司",
+      "alias": true,
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "广西布政司",
+      "trad": "廣西布政司",
+      "alias": true,
+      "note": "简称，《明史》常用",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    }
+  ],
+  "states": [],
+  "modern": {
+    "name": "广西壮族自治区大部",
+    "province": "广西",
+    "note": "按 CHGIS 1582 年各府州县点原注的今地归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "guilin",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "《明史·地理志六》：元广西两江道宣慰使司「治靜江路」，至正末改为广西等处行中书省，「洪武二年三月因之」，九年改为布政使司。领桂林、平乐、梧州、浔州、柳州、庆远、南宁、思恩、太平、思明、镇安十一府，另有许多土州。「北至懷遠，與湖廣、貴州界。東至梧州，與廣東界。西至太平，與貴州、雲南界。南至博白，與廣東界」。",
+  "sources": [
+    "mingshi-dili6"
+  ]
+}

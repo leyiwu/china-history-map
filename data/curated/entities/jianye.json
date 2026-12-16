@@ -26,6 +26,52 @@
       "end": 280,
       "alias": true,
       "showOnMap": false
+    },
+    {
+      "name": "南京",
+      "trad": "南京",
+      "pinyin": "Nanjing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "京城"
+    },
+    {
+      "name": "应天",
+      "trad": "應天",
+      "pinyin": "Yingtian",
+      "alias": true,
+      "note": "应天府，府名",
+      "begin": 1356,
+      "end": 1644
+    },
+    {
+      "name": "京师",
+      "trad": "京師",
+      "pinyin": "Jingshi",
+      "alias": true,
+      "note": "洪武十一年改南京为京师，永乐元年仍称南京",
+      "begin": 1378,
+      "end": 1402
+    },
+    {
+      "name": "上元",
+      "trad": "上元",
+      "pinyin": "Shangyuan",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "江宁",
+      "trad": "江寧",
+      "pinyin": "Jiangning",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
     }
   ],
   "states": [
@@ -58,15 +104,44 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.769,
+          32.0526
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
-    "name": "江苏南京市：秣陵在今南京市江宁区秣陵一带，建业在今南京市区",
+    "name": "江苏南京市：秣陵在今南京市江宁区秣陵一带，建业在今南京市区；明代的南京城在今南京市",
     "note": "CHGIS 原注为「江宁县南秣陵镇」，江宁县今为南京市江宁区"
   },
-  "notes": "丹阳郡属县。建安十六年（211 年）孙权徙治秣陵，次年筑石头城，改秣陵为建业（《三国志·吴主传》）。CHGIS 记两处位置：秣陵在今江宁南秣陵镇，建业在今南京市区。 坐标依据：CHGIS SYS_ID 40520（秣陵县，30–211）；CHGIS SYS_ID 40523（建业县，212–279）。",
+  "relations": [
+    {
+      "type": "capital_of",
+      "target": "ming",
+      "begin": 1368,
+      "end": 1420,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "丹阳郡属县。建安十六年（211 年）孙权徙治秣陵，次年筑石头城，改秣陵为建业（《三国志·吴主传》）。CHGIS 记两处位置：秣陵在今江宁南秣陵镇，建业在今南京市区。 坐标依据：CHGIS SYS_ID 40520（秣陵县，30–211）；CHGIS SYS_ID 40523（建业县，212–279）。 明代：太祖丙申年（1356）三月改集庆路为应天府；洪武元年（1368）八月「建都，曰南京。十一年曰京師。永樂元年仍曰南京」（《明史·地理志一》）。永乐十九年（1421）北京改为京师以后，南京仍保留一套中央官署，「南京官品秩，俱同北京」（《明史·职官志四》）。附郭县是上元、江宁。明代的点取 CHGIS SYS_ID 32287（应天府，1356–1644），原注「今江苏南京市」，和建业的点相同。",
   "sources": [
     "chgis-cnty",
-    "sgz-47"
+    "sgz-47",
+    "mingshi-dili1",
+    "mingshi-75"
   ]
 }

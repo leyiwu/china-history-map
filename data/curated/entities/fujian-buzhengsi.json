@@ -1,0 +1,61 @@
+{
+  "id": "fujian-buzhengsi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "福建",
+      "trad": "福建",
+      "pinyin": "Fujian",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "福建等处承宣布政使司",
+      "trad": "福建等處承宣布政使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "福建布政使司",
+      "trad": "福建布政使司",
+      "alias": true,
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "福建布政司",
+      "trad": "福建布政司",
+      "alias": true,
+      "note": "简称，《明史》常用",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    }
+  ],
+  "states": [],
+  "modern": {
+    "name": "福建省",
+    "province": "福建",
+    "note": "按 CHGIS 1582 年各府州县点原注的今地归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "houguan",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "《明史·地理志六》：元福建道宣慰使司「治福州路」，「洪武二年五月仍置福建等處行中書省。七年二月置福州都衛。與行中書省同治」，九年改为布政使司。领福州、兴化、建宁、延平、汀州、邵武、泉州、漳州八府和福宁州。「北至嶺，與浙江界。西至汀州，與江西界。南至詔安，與廣東界。東至海」。",
+  "sources": [
+    "mingshi-dili6"
+  ]
+}

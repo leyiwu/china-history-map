@@ -9,6 +9,34 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "广州",
+      "trad": "廣州",
+      "pinyin": "Guangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "南海",
+      "trad": "南海",
+      "pinyin": "Nanhai",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "番禺",
+      "trad": "番禺",
+      "pinyin": "Panyu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
     }
   ],
   "states": [
@@ -26,13 +54,30 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2561,
+          23.1346
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
     }
   ],
   "modern": {
     "name": "广东省广州市"
   },
-  "notes": "南海郡首县，今广州。 坐标依据：CHGIS SYS_ID 42193（番禺县，-214–589）。",
+  "notes": "南海郡首县，今广州。 坐标依据：CHGIS SYS_ID 42193（番禺县，-214–589）。 明代：广州府城，广东布政使司治所。《明史·地理志六》：「廣州府元廣州路…洪武元年爲府」，「南海倚」「番禺倚」；元广东道宣慰使司「治廣州路」，洪武二年「四月改廣東道爲廣東等處行中書省」，九年改为布政使司。明代的点取 CHGIS SYS_ID 33047（广州府，1368–1911），原注「广东省广州市」，和东汉番禺的点相同。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "mingshi-dili6"
   ]
 }

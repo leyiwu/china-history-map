@@ -1,0 +1,60 @@
+{
+  "id": "hangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "杭州",
+      "trad": "杭州",
+      "pinyin": "Hangzhou",
+      "begin": 1366,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "钱塘",
+      "trad": "錢塘",
+      "pinyin": "Qiantang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1366,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仁和",
+      "trad": "仁和",
+      "pinyin": "Renhe",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1366,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1686,
+          30.2941
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省杭州市"
+  },
+  "notes": "杭州府城，浙江布政使司治所。《明史·地理志五》：「杭州府元杭州路…太祖丙午年十一月爲府」，「錢塘倚」「仁和倚」；浙江「丙午年十二月罷分省，置浙江等處行中書省。治杭州府」，洪武九年改为布政使司。坐标取 CHGIS SYS_ID 32337（杭州府，1366–1911），原注「今浙江杭州市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yunnan-buzhengsi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "云南",
+      "trad": "雲南",
+      "pinyin": "Yunnan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "云南等处承宣布政使司",
+      "trad": "雲南等處承宣布政使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1382,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "云南布政使司",
+      "trad": "雲南布政使司",
+      "alias": true,
+      "begin": 1382,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "云南布政司",
+      "trad": "雲南布政司",
+      "alias": true,
+      "note": "简称，《明史》常用",
+      "begin": 1382,
+      "end": 1644,
+      "level": "布政使司"
+    }
+  ],
+  "states": [],
+  "modern": {
+    "name": "云南省大部",
+    "province": "云南",
+    "note": "按 CHGIS 1582 年各府州县点原注的今地归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "《明史·地理志七》：「洪武十五年二月癸丑平雲南，置雲南都指揮使司。乙卯置雲南等處承宣布政使司。同治雲南府」。领云南、曲靖、寻甸、临安、澂江、广西、广南、元江、楚雄、姚安、武定、景东、镇沅、大理、鹤庆、丽江、永宁、永昌、蒙化、顺宁等府，还有许多御夷府州和宣慰司、宣抚司、长官司。「北至永寧，與四川界…西至幹崖，與西番界。南至木邦，與交址界」。",
+  "sources": [
+    "mingshi-dili7"
+  ]
+}

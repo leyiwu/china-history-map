@@ -1,0 +1,59 @@
+{
+  "id": "kaifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开封",
+      "trad": "開封",
+      "pinyin": "Kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "祥符",
+      "trad": "祥符",
+      "pinyin": "Xiangfu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "北京",
+      "trad": "北京",
+      "pinyin": "Beijing",
+      "alias": true,
+      "note": "洪武元年八月「建北京」，十一年「京罷」",
+      "begin": 1368,
+      "end": 1378
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3465,
+          34.79
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省开封市"
+  },
+  "notes": "开封府城，河南布政使司治所。《明史·地理志三》：「開封府元汴梁路…洪武元年五月曰開封府。八月建北京。十一年，京罷」，「祥符倚」；河南「洪武元年五月置中書分省。治開封府」，二年改为河南等处行中书省，九年改为布政使司。祥符县下记黄河改道：「大河舊在城北。正統十三年，河決滎陽，東過城西南，而城遂在河北」。坐标取 CHGIS SYS_ID 84008（开封府，1368–1911），原注「今河南省开封市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3"
+  ]
+}

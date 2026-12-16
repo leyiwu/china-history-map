@@ -1,0 +1,61 @@
+{
+  "id": "guangdong-buzhengsi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "广东",
+      "trad": "廣東",
+      "pinyin": "Guangdong",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "广东等处承宣布政使司",
+      "trad": "廣東等處承宣布政使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "广东布政使司",
+      "trad": "廣東布政使司",
+      "alias": true,
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    },
+    {
+      "name": "广东布政司",
+      "trad": "廣東布政司",
+      "alias": true,
+      "note": "简称，《明史》常用",
+      "begin": 1376,
+      "end": 1644,
+      "level": "布政使司"
+    }
+  ],
+  "states": [],
+  "modern": {
+    "name": "广东、海南两省，另有广西南部沿海的一部分",
+    "province": "广东、海南",
+    "note": "按 CHGIS 1582 年各府州县点原注的今地归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "panyu",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "《明史·地理志六》：元广东道宣慰使司「治廣州路」，洪武二年「四月改廣東道爲廣東等處行中書省」，九年改为布政使司。领广州、肇庆、韶州、南雄、惠州、潮州、高州、雷州、廉州、琼州十府和罗定州。「北至五嶺，與江西界。東至潮州，與福建界。西至欽州，與廣西界。南至瓊海」。",
+  "sources": [
+    "mingshi-dili6"
+  ]
+}
