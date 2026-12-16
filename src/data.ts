@@ -88,18 +88,27 @@ export const nameAt = (e: Entity, year: number): NameRecord =>
       : e.names.find((n) => !n.seat && !n.nearby && within(n, year))) ??
   e.names[0];
 
+/** 按离当前年代的远近排（当前年代在最前）；一样近的早的在前 */
+const nearestFirst = (ps: Period[], current: Period) =>
+  [...ps].sort((a, b) => Math.abs(a.year - current.year) - Math.abs(b.year - current.year) || a.year - b.year);
+
 /** 离当前年代最近的年代；一样近的取早的 */
-export const nearestPeriod = (ps: Period[], current: Period) =>
-  [...ps].sort((a, b) => Math.abs(a.year - current.year) - Math.abs(b.year - current.year) || a.year - b.year)[0];
+export const nearestPeriod = (ps: Period[], current: Period) => nearestFirst(ps, current)[0];
 
 /**
  * 一段年份（一个名字、一条关系）归哪个年代：离这段年份最近的年代，在这段年份里的算零距离。
  * 当前年代也一样近，就归当前年代；不然一样近的几个里取离当前年代近的。
  */
 export function periodOfSpan(span: { begin: number; end: number }, current: Period, periods: Period[]): Period {
+  const near = periodsNearSpan(span, periods);
+  return near.includes(current) ? current : nearestPeriod(near, current);
+}
+
+/** 离一段年份最近的年代，在这段年份里的算零距离；一样近的都算 */
+export function periodsNearSpan(span: { begin: number; end: number }, periods: Period[]): Period[] {
   const dist = (p: Period) => (p.year < span.begin ? span.begin - p.year : p.year > span.end ? p.year - span.end : 0);
   const best = Math.min(...periods.map(dist));
-  return dist(current) === best ? current : nearestPeriod(periods.filter((p) => dist(p) === best), current);
+  return periods.filter((p) => dist(p) === best);
 }
 
 export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
@@ -288,17 +297,24 @@ export function buildSearch(data: Dataset, periods: Period[]) {
     });
   }
   const docById = new Map(docs.map((d) => [d.id, d]));
-  const ms = new MiniSearch<Doc>({
-    fields: ["name", "trad", "pinyin"],
-    storeFields: ["entityId", "label", "via"],
-    // 中文没有空格分词：把每个字和整个词都作为词元
-    tokenize: (s) => {
-      const t = s.trim();
-      return /[一-鿿]/.test(t) ? [t, ...Array.from(t)] : t.split(/\s+/);
-    },
-    searchOptions: { prefix: true, fuzzy: 0.2, combineWith: "OR" },
-  });
-  ms.addAll(docs);
+  // 每个年代一个索引，只放年份离这个年代最近的名字和治所关系（一样近的几个年代都放）。
+  // 同一档结果的先后按索引的打分排，打分要用到整个索引的词频；分开放，加一个年代就不会打乱别的年代原有结果的先后
+  const indexes = new Map(
+    periods.map((p) => [
+      p,
+      new MiniSearch<Doc>({
+        fields: ["name", "trad", "pinyin"],
+        storeFields: ["entityId", "label", "via"],
+        // 中文没有空格分词：把每个字和整个词都作为词元
+        tokenize: (s) => {
+          const t = s.trim();
+          return /[一-鿿]/.test(t) ? [t, ...Array.from(t)] : t.split(/\s+/);
+        },
+        searchOptions: { prefix: true, fuzzy: 0.2, combineWith: "OR" },
+      }),
+    ]),
+  );
+  for (const d of docs) for (const p of periodsNearSpan((d.seat ?? d.span)!, periods)) indexes.get(p)!.add(d);
 
   return (query: string, current: Period): SearchHit[] => {
     const q = t2cn(query.trim());
@@ -314,7 +330,11 @@ export function buildSearch(data: Dataset, periods: Period[]) {
     };
 
     const isCjk = /[一-鿿]/.test(q);
-    const raw = ms.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined);
+    // 先查当前年代的索引，再按远近查别的年代的；一个名字放在几个索引里的，只算第一次
+    const seen = new Set<string>();
+    const raw = nearestFirst(periods, current)
+      .flatMap((p) => indexes.get(p)!.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined))
+      .filter((r) => !seen.has(String(r.id)) && !!seen.add(String(r.id)));
     // 同一个地方（同一条治所关系、同一个年代）只出一条。一个地方有几个名字都搜中时，留排序最靠前的那个名字，
     // 不是最先搜中的：搜「沛」时，小沛这个地方的别名「沛县」先搜中，但显示和排序要用和搜索词完全一样的主名「沛」
     const slot = new Map<string, number>();
