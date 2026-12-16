@@ -83,6 +83,8 @@ export default function App() {
   const byId = useMemo(() => new Map<string, Entity>((view?.entities ?? []).map((e) => [e.id, e])), [view]);
   const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
   const features = useMemo(() => snapshotFeatures(view?.entities ?? [], period, view?.borders), [view, period]);
+  /** 这一年地图上有没有画某一类东西（图例只列有的） */
+  const drawn = (f: (e: Entity) => boolean) => (view?.entities ?? []).some((e) => f(e) && !!stateAt(e, year));
   // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代
   const search = useMemo(() => (data ? buildSearch(data, PERIODS) : null), [data]);
   const selected = selectedId ? byId.get(selectedId) ?? null : null;
@@ -324,13 +326,14 @@ export default function App() {
           {visibility.histZhou && (view?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
             <li key={e.id}><span className={`sw sw-border-${e.color}`} />{nameAt(e, year).name}的外缘（推算的约略界线）</li>
           ))}
+          {/* 河道、湖泽只在这一年有的时候才列 */}
           {visibility.histRivers && (
             <>
-              <li><span className="sw sw-river" />河道（推定示意）</li>
+              {drawn((e) => e.kind === "river" && !e.lineColor) && <li><span className="sw sw-river" />河道（推定示意）</li>}
               {(view?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
                 <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
               ))}
-              <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>
+              {drawn((e) => e.kind === "lake") && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
             </>
           )}
         </ul>

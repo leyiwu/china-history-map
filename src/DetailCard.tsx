@@ -37,7 +37,15 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
   const year = period.year;
   const s = placeAt(e, year);
   const n = nameAt(e, year);
-  const aliases = e.names.filter((x) => x !== n && !x.seat && !x.nearby);
+  // 别的名字：和当前的名字同名的不列；同名的几条合成一项，如「侯官（30–259；附郭县，1367–1644）」
+  const aliases: { name: string; parts: string[] }[] = [];
+  for (const x of e.names) {
+    if (x === n || x.seat || x.nearby || x.name === n.name) continue;
+    const part = `${x.note ? `${x.note}，` : ""}${formatRange(x.begin, x.end)}`;
+    const same = aliases.find((a) => a.name === x.name);
+    if (same) same.parts.push(part);
+    else aliases.push({ name: x.name, parts: [part] });
+  }
   // 这一带的小地点，不是别名（见 types.ts）
   const nearby = e.names.filter((x) => x.nearby);
   // 关系只列属于这个年代的（年份离这个年代最近的，见 periodOfSpan），别的年代的只说一句在哪个年代
@@ -73,7 +81,7 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
       </h2>
       {aliases.length > 0 && (
         <div className="aliases">
-          又称：{aliases.map((a) => `${a.name}（${a.note ? `${a.note}，` : ""}${formatRange(a.begin, a.end)}）`).join("、")}
+          又称：{aliases.map((a) => `${a.name}（${a.parts.join("；")}）`).join("、")}
         </div>
       )}
       {nearby.length > 0 && (
