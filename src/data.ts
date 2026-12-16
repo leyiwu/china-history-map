@@ -203,7 +203,20 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
 export type SearchHit = { entityId: string; label: string; sub: string; period: Period };
 
 /** seat：「某地治所」这类结果对应的治所关系的年份 */
-type Doc = { id: string; entityId: string; name: string; trad: string; pinyin: string; label: string; via?: string; note?: string; seat?: { begin: number; end: number } };
+type Doc = {
+  id: string;
+  entityId: string;
+  name: string;
+  trad: string;
+  pinyin: string;
+  label: string;
+  via?: string;
+  note?: string;
+  /** 这个名字自己的年份（地方本身的名字） */
+  span?: { begin: number; end: number };
+  /** 治所关系的年份（「某地治所」） */
+  seat?: { begin: number; end: number };
+};
 
 const t2cn = OpenCC.Converter({ from: "hk", to: "cn" });
 
@@ -251,6 +264,7 @@ export function buildSearch(data: Dataset, periods: Period[]) {
         pinyin: (n.pinyin ?? "").toLowerCase(),
         label: n.name,
         note: n.note,
+        span: { begin: n.begin, end: n.end },
       }),
     );
     (e.relations ?? []).forEach((r, ri) => {
@@ -309,8 +323,12 @@ export function buildSearch(data: Dataset, periods: Period[]) {
       const doc = docById.get(String(r.id))!;
       // 中文：要求整个查询串出现在名称里，避免「沛」把所有含一个字的都带出来又排序混乱
       if (isCjk && !(doc.name.includes(q) || doc.trad.includes(query.trim()))) continue;
-      // 「某地治所」归治所关系的年份所在的年代（进索引的关系至少落在一个年代里）
-      const p = doc.seat ? periodOfSpan(doc.seat, current, periods) : home(byId.get(doc.entityId)!);
+      // 「某地治所」归治所关系的年份所在的年代（进索引的关系至少落在一个年代里）。
+      // 只在别的年代用的名字也归那个年代（如蓟这条记录上明代的「北京」：196 年搜「北京」，这一条算 1582 年的），
+      // 排在当前年代的结果后面，显示那个年代的名字和年份；这个地方在那个年代不在的，仍归它自己所在的年代
+      const e0 = byId.get(doc.entityId)!;
+      const own = doc.span && periodOfSpan(doc.span, current, periods);
+      const p = doc.seat ? periodOfSpan(doc.seat, current, periods) : own && own !== current && existsAt(e0, own.year) ? own : home(e0);
       const key = `${doc.entityId}|${doc.via ?? ""}|${p.year}`;
       const year = p.year;
       const e = inPeriod(doc.entityId, p);
