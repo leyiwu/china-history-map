@@ -114,7 +114,8 @@ export const PERIODS: Period[] = [
     // 《明史·神宗本纪一》隆庆六年六月「甲子，即皇帝位。以明年為萬曆元年」：1573 年是万历元年，1582 年是万历十年
     era: "万历十年",
     note: "政区按《明史·地理志》；地理志记到崇祯年间，万历十年以后的改动，凡影响两京十三司归属的，已按 1582 年算。",
-    generated: [],
+    // 两京十三司的约略范围、明的范围、它们之间的界线和明的外缘（scripts/build_sheng_voronoi.py、build_han_extent.py 生成）
+    generated: ["sheng-voronoi-1582", "ming-1582", "sheng-borders-1582"],
     admin: {
       // 两京（直隶）和十三布政使司；辽东都司、陕西行都司算二级
       top: /^(直隶|布政使司)$/,

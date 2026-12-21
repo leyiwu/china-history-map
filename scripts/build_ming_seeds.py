@@ -9,7 +9,7 @@
   - data/raw/chgis/v6_time_cnty_pts_utf_wgs84.zip、v6_time_pref_pts_utf_wgs84.zip、v6_time_pref_pgn_utf_wgs84.zip：
     CHGIS（用户本人下载）
 输出：
-  - data/local/ming-seeds-1582.geojson：每个对上的治所一个点，带名字、府和省（本站一级政区的 id）
+  - data/local/ming-seeds-1582.geojson：每个找到的治所一个点，带名字、府和省（本站一级政区的 id）
   - data/local/ming-pref-prov-1582.json：CHGIS 1582 年每个府级多边形属哪个省（推算后和 CHGIS 比对用）
   - data/local/ming-seeds-1582.txt：对不上、拿不准、要人工看的清单
 
@@ -20,10 +20,13 @@
      认离这个府的治所约 300 公里以内、最近的
   3. 《明史》写的是明末的政区。原文里写了万历十一年（1583）以后「改属」「来属」「直隶」「置」的，1582 年时可能还不
      这样：都列进清单；改属别的省的，在 PROVINCE_1582 里按原文改回 1582 年的省
-  4. CHGIS 1582 年有、《明史》名单里对不上的点：落在哪个 CHGIS 府级多边形里，就算哪个府、哪个省（列进清单）；
+  4. CHGIS 没有 1582 年的点的州、县：同一个府里有清代（1582 年以后才开始、到 1911 年为止）同名治所的，用那个点；
+     《明史》写了万历十一年以后才设的不这样补。宣府一带的卫堡清代改了县名，按《清史稿》对（LATER_NAME）；
+     CHGIS 从头到尾都没有的，只补靠近省界、影响省界走向的二十来处，用今天同名县城的位置（MODERN_SEAT，Wikidata）
+  5. CHGIS 1582 年有、《明史》名单里对不上的点：落在哪个 CHGIS 府级多边形里，就算哪个府、哪个省（列进清单）；
      多边形也对不上《明史》的府的，看 POLYGON_PROVINCE，再没有就不用
 坐标取 CHGIS 记录里的 X_COOR、Y_COOR 字段（同 build_county_seeds.py）。
-辽东都司没有 CHGIS 点，用本站逐条整理的卫城记录（在 build_zhou_voronoi.py 里加），不在这里。
+辽东都司没有 CHGIS 点，用本站逐条整理的卫城记录（在 build_sheng_voronoi.py 里加），不在这里。
 """
 
 from __future__ import annotations
@@ -62,7 +65,7 @@ PROVINCE_1582: dict[tuple[str, str, str | None], tuple[str, str]] = {}
 # CHGIS 1582 年的府级多边形，名字对不上《明史》的府和府下面的单位的：CHGIS 名字 → （省 id，依据）；省 id 是 None 的不归任何省
 POLYGON_PROVINCE: dict[str, tuple[str | None, str]] = {
     "播州宣慰司": ("sichuan-buzhengsi", "《明史·地理志四》遵義軍民府：「元播州宣慰司……二十七年四月改屬四川布政司。萬曆二十九年四月改置遵義軍民府」"),
-    "顺元宣慰司": ("guizhou-buzhengsi", "即贵州宣慰司（元顺元等路宣慰司），《明史·地理志七》貴州：「貴州宣慰使司……元順元等路軍民宣慰使司」"),
+    "顺元宣慰司": ("guizhou-buzhengsi", "即贵州宣慰司：《明史·地理志七》貴州宣慰使司「元改順元路軍民安撫司置」"),
     "黎州安抚司": ("sichuan-buzhengsi", "《明史·地理志四》四川：「黎州守禦軍民千戶所本黎州長官司……升安撫司，直隸布政司。萬曆二十四年降爲千戶所」"),
     "大侯州": ("yunnan-buzhengsi", "《明史·地理志七》雲州：「本大侯長官司……宣德三年五月升爲大侯御夷州，直隸布政司。萬曆二十五年更名」"),
     "蛮夷": (None, "CHGIS 标的是「夷」，不是政区（在今黔东南），不归任何省"),
@@ -75,7 +78,48 @@ POINT_PROVINCE: dict[int, tuple[str, str]] = {
                                   "萬曆二十九年四月俱省入甕安縣」；CHGIS 的点落在平越卫的多边形里"),
 }
 
-LATER_REIGNS = ("泰昌", "天啓", "崇禎")
+# CHGIS 没有 1582 年的点、清代在同一座城改设县或厅的卫、堡：（省 id，府名，名字）→（清代那条的 SYS_ID，依据）
+LATER_NAME: dict[tuple[str, str, str], tuple[int, str]] = {
+    ("bei-zhili", "万全都指挥使司", "万全右卫"): (88269, "《清史稿·地理志一》萬全：「明，萬全右衛。舊爲西路，康熙三十二年改置」"),
+    ("bei-zhili", "万全都指挥使司", "怀来卫"): (88271, "《清史稿·地理志一》懷來：「明，懷來衛。舊爲東路。康熙三十二年改」"),
+    ("bei-zhili", "万全都指挥使司", "龙门卫"): (88270, "《清史稿·地理志一》龍門：「明，龍門衛。舊爲下北路。康熙三十二年改」"),
+    ("bei-zhili", "万全都指挥使司", "赤城堡"): (88268, "《清史稿·地理志一》赤城：「明，赤城堡。舊爲上北路。康熙三十二年改置」"),
+    ("bei-zhili", "万全都指挥使司", "开平卫"): (88498, "《明史·地理志一》開平衛：「本獨石堡，宣德五年築。六月自開平故城移衛，置於此」；清代是独石口厅"),
+}
+
+# CHGIS 哪一年都没有点、又靠近省界的：用今天同名县城（或接续它的县城、镇）的位置，Wikidata（CC0）。
+# 只用来推算省界，没有逐个核对明代的城是不是正在今天的县城；差几公里不影响约略范围。不靠省界的缺点（多在云南府、西安府）不补
+MODERN_SEAT: dict[tuple[str, str, str], tuple[str, float, float, str]] = {
+    ("bei-zhili", "顺天府", "昌平州"): ("Q393485", 116.2255, 40.2197, "今北京昌平区"),
+    ("bei-zhili", "顺天府", "怀柔"): ("Q121911", 116.6259, 40.315, "今北京怀柔区"),
+    ("bei-zhili", "顺天府", "密云"): ("Q1022269", 116.8365, 40.375, "今北京密云区"),
+    ("bei-zhili", "顺天府", "平谷"): ("Q393469", 117.1011, 40.1422, "今北京平谷区"),
+    ("bei-zhili", "延庆州", "永宁"): ("Q11131527", 116.1575, 40.5253, "今北京延庆区永宁镇；《清史稿·地理志一》延慶州：「省永寧縣入衛」，「東有永寧城巡司」"),
+    ("shandong-buzhengsi", "兖州府", "郯城"): ("Q14795164", 118.3491, 34.6247, "今山东郯城县郯城街道"),
+    ("shandong-buzhengsi", "东昌府", "恩"): ("Q11072996", 116.2711, 37.1546, "今山东平原县恩城镇；《明史·地理志二》恩：「今治本許官店，洪武七年七月徙於此」"),
+    ("shanxi-buzhengsi", "平阳府", "大宁"): ("Q11088372", 110.7545, 36.4694, "今山西大宁县昕水镇"),
+    ("henan-buzhengsi", "归德府", "永城"): ("Q1199067", 116.4459, 33.9317, "今河南永城市"),
+    ("henan-buzhengsi", "怀庆府", "济源"): ("Q997623", 112.5833, 35.0833, "今河南济源市"),
+    ("shaanxi-buzhengsi", "延安府", "延川"): ("Q1201433", 110.1865, 36.8795, "今陕西延川县"),
+    ("shaanxi-buzhengsi", "延安府", "延长"): ("Q1201132", 110.0067, 36.5783, "今陕西延长县"),
+    ("shaanxi-buzhengsi", "巩昌府", "成"): ("Q10929443", 105.7488, 33.7511, "今甘肃成县城关镇"),
+    ("shaanxi-buzhengsi", "巩昌府", "文"): ("Q10929449", 104.687, 32.9421, "今甘肃文县城关镇"),
+    ("shaanxi-buzhengsi", "巩昌府", "两当"): ("Q1201783", 106.3036, 33.9122, "今甘肃两当县"),
+    ("sichuan-buzhengsi", "重庆府", "綦江"): ("Q714216", 106.6473, 29.0313, "今重庆綦江区"),
+    ("sichuan-buzhengsi", "成都府", "灌"): ("Q1023900", 103.624, 30.9933, "今四川都江堰市"),
+    ("sichuan-buzhengsi", "成都府", "威州"): ("Q1001029", 103.5836, 31.4802, "今四川汶川县威州镇"),
+    ("sichuan-buzhengsi", "雅州", "芦山"): ("Q1345456", 102.9237, 30.154, "今四川芦山县"),
+    ("yunnan-buzhengsi", "曲靖府", "沾益州"): ("Q373629", 104.0966, 26.2312, "今云南宣威市；《清史稿·地理志二十一》宣威州：「明，霑益州。順治十六年移州治於交水」"),
+    ("yunnan-buzhengsi", "曲靖府", "平夷卫"): ("Q10875158", 104.2523, 25.6662, "今云南富源县中安街道；《明史》附在沾益州下；《清史稿·地理志二十一》平彝：「明，平夷衛」"),
+    ("yunnan-buzhengsi", "曲靖府", "罗平州"): ("Q1200663", 104.3042, 24.8887, "今云南罗平县；1582 年叫罗雄州，万历十五年改名"),
+    ("yunnan-buzhengsi", "广西府", "师宗州"): ("Q1200551", 103.9951, 24.8297, "今云南师宗县"),
+    ("yunnan-buzhengsi", "广南府", "富州"): ("Q1347079", 105.6252, 23.6289, "今云南富宁县"),
+}
+
+# 《明史》列了、1582 年已经不在明朝手里的，不拿清代同名的点来补
+GONE_1582 = {("yunnan-buzhengsi", "临安府", "宁远州")}  # 「宣德元年與安南」；CHGIS 80437 是万历十四年另置的宁远州
+
+LATER_REIGNS = ("泰昌", "天啓", "崇禎", "明末")
 CHANGE_WORDS = re.compile(r"屬|置|升|直隸|降|改爲|改為|廢|省入")
 
 
@@ -145,15 +189,16 @@ def main() -> None:
         raise SystemExit(f"缺少 {UNITS.relative_to(ROOT)}，先运行 node scripts/mingshi_dili.mjs")
     ms = json.loads(UNITS.read_text(encoding="utf-8"))
 
-    # CHGIS 1582 年有效的县级点、府级点
-    pts = []
+    # CHGIS 1582 年有效的县级点、府级点；1582 年以后才开始的另放
+    pts, later_pts = [], []
     for zname, level in (("v6_time_cnty_pts_utf_wgs84.zip", "县级"), ("v6_time_pref_pts_utf_wgs84.zip", "府级")):
         for rec, shp in read_zip_shapes(zname):
-            if not valid_in(rec, YEAR):
+            if not valid_in(rec, YEAR) and not YEAR < rec["BEG_YR"] <= 1911:
                 continue
             pt = Point(rec["X_COOR"], rec["Y_COOR"]) if rec["X_COOR"] and rec["Y_COOR"] else Point(shp.points[0])
-            pts.append({"sys_id": rec["SYS_ID"], "name": rec["NAME_CH"], "type": rec["TYPE_CH"], "level": level,
-                        "beg": rec["BEG_YR"], "end": rec["END_YR"], "pt": pt, "key": key(rec["NAME_CH"])})
+            (pts if valid_in(rec, YEAR) else later_pts).append(
+                {"sys_id": rec["SYS_ID"], "name": rec["NAME_CH"], "type": rec["TYPE_CH"], "level": level,
+                 "beg": rec["BEG_YR"], "end": rec["END_YR"], "pt": pt, "key": key(rec["NAME_CH"])})
     by_key: dict[tuple[str, str], list[dict]] = {}
     for p in pts:
         by_key.setdefault(p["key"], []).append(p)
@@ -262,6 +307,18 @@ def main() -> None:
                                      "chgis_name": p["name"], "chgis_years": [p["beg"], p["end"]], "basis": basis},
                       "geometry": mapping(p["pt"])})
 
+    modern_used: list[str] = []
+    modern_done = set()
+
+    def add_modern(k, kind, prov):
+        q, lon, lat, why = MODERN_SEAT[k]
+        modern_done.add(k)
+        modern_used.append(f"{' '.join(k)} → Wikidata {q} ({lon}, {lat})：{why}")
+        seeds.append({"type": "Feature",
+                      "properties": {"name": k[2], "kind": kind, "top": k[1], "prov": prov, "chgis_sys_id": None, "wikidata": q,
+                                     "basis": "今县城"},
+                      "geometry": {"type": "Point", "coordinates": [lon, lat]}})
+
     def prov_1582(prov, top, name, text):
         o = PROVINCE_1582.get((prov, top, name))
         if o:
@@ -274,6 +331,34 @@ def main() -> None:
         prov = prov_1582(t["prov"], t["name"], None, t.get("text"))
         if t["seat"] is not None:
             add_seed(t["seat"], prov, t["name"], t["name"], "府治", t["kind"])
+    later_by_key: dict[tuple[str, str], list[dict]] = {}
+    for p in later_pts:
+        later_by_key.setdefault(p["key"], []).append(p)
+    later_by_id = {p["sys_id"]: p for p in later_pts}
+    later_used: list[str] = []
+
+    def from_later(x):
+        """CHGIS 没有 1582 年的点的：同一个府里清代同名的州、县治所，取开始得最早的；或 LATER_NAME 里按史料对好的"""
+        u, k = x["u"], key(x["u"]["name"])
+        named = LATER_NAME.get((u["prov"], u["top"], u["name"]))
+        if named:
+            p = later_by_id[named[0]]
+            later_used.append(f"{x['label']} → CHGIS {p['sys_id']} {p['name']}（{p['beg']}–{p['end']}）：{named[1]}")
+            return p, "清代同城"
+        if k[0] not in ("州", "县") or later_changes(u.get("text")) or (u["prov"], u["top"], u["name"]) in GONE_1582:
+            return None, None
+        base = k[1].removesuffix("州")
+        cands = [p for kk in (("州", base + "州"), ("县", base)) for p in later_by_key.get(kk, [])]
+        cands = [p for p in cands if (any(g.distance(p["pt"]) <= NEAR_POLY_DEG for g in x["areas"]) if x["areas"]
+                                      else x["seat"] is not None and x["seat"].distance(p["pt"]) <= NEAR_SEAT_DEG / 2)]
+        if not cands:
+            return None, None
+        p = min(cands, key=lambda p: (p["beg"], p["sys_id"]))
+        far_off = max(p["pt"].distance(q["pt"]) for q in cands) * 111
+        later_used.append(f"{x['label']}（{u['kind']}）→ CHGIS {p['sys_id']} {p['name']}（{p['type']}，{p['beg']}–{p['end']}）"
+                          + (f"，清代的几条相距 {far_off:.0f} 公里" if far_off > 5 else ""))
+        return p, "清代同名"
+
     pending = []
     for u in units:
         t = top_of[(u["prov"], u["top"])]
@@ -315,7 +400,12 @@ def main() -> None:
                 x["p"], x["basis"] = p, basis
                 taken.add(p["sys_id"])
                 cross_kind.append(f"{label}：《明史》是{k[0]}，CHGIS 1582 年是 {p['sys_id']} {p['name']}（{p['type']}）")
+        if x["p"] is None:
+            x["p"], x["basis"] = from_later(x)
         p = x["p"]
+        if p is None and (u["prov"], u["top"], u["name"]) in MODERN_SEAT:
+            add_modern((u["prov"], u["top"], u["name"]), u["kind"], x["prov"])
+            continue
         if p is None:
             cands = x["cands"]
             why = (f"CHGIS 有 {len(cands)} 个 1582 年的同名点，都不在这个府附近" if cands
@@ -328,6 +418,10 @@ def main() -> None:
             far.append(f"{label}：CHGIS {p['sys_id']} {p['name']} ({p['pt'].x:.2f}, {p['pt'].y:.2f})，离府治约 "
                        f"{p['pt'].distance(seat) * 111:.0f} 公里")
         add_seed(p, POINT_PROVINCE.get(p["sys_id"], (x["prov"],))[0], u["top"], u["name"], x["basis"], u["kind"])
+
+    for k in MODERN_SEAT:  # 《明史》附在别的州县下面、没有单列的（平夷卫）
+        if k not in modern_done:
+            add_modern(k, "卫", k[0])
 
     # CHGIS 1582 年有、《明史》名单里对不上的点：按落在哪个 CHGIS 府级多边形里算
     pgn_top = {}
@@ -423,14 +517,14 @@ def main() -> None:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
         "type": "FeatureCollection",
-        "note": "仅本地：给 build_zhou_voronoi.py 推算明代各省范围用，不进 git、不部署（见 CLAUDE.md「CHGIS 数据分层」）",
+        "note": "仅本地：给 build_sheng_voronoi.py 推算明代各省范围用，不进 git、不部署（见 CLAUDE.md「CHGIS 数据分层」）",
         "features": seeds,
     }, ensure_ascii=False), encoding="utf-8")
     PREF_OUT.write_text(json.dumps(pref_prov, ensure_ascii=False, indent=1), encoding="utf-8")
 
     n_units = len(units)
-    lines.append(f"《明史·地理志》府州县等 {n_units} 个、府级 {len(tops)} 个；对上 CHGIS 1582 年的点 "
-                 f"{len(seeds) - len(extra)} 个（府治 {sum(1 for s in seeds if s['properties']['basis'] == '府治')}），"
+    lines.append(f"《明史·地理志》府州县等 {n_units} 个、府级 {len(tops)} 个；找到治所点 "
+                 f"{len(seeds) - len(extra)} 个（其中 {len(later_used)} 个用 CHGIS 清代的点、{len(modern_used)} 个用今天县城的位置补；府治 {sum(1 for s in seeds if s['properties']['basis'] == '府治')}），"
                  f"对不上 {len(unmatched)} 个；CHGIS 1582 年有、《明史》名单里没有、按多边形归府的 {len(extra)} 个，"
                  f"不用的 {len(dropped)} 个（CHGIS 1582 年共 {len(pts)} 个点）")
     per = {}
@@ -444,6 +538,8 @@ def main() -> None:
                       ("原文写了万历十一年以后改隶属、新设的（1582 年时可能不这样，要看一眼）：", later),
                       ("同一个 CHGIS 点对上了两个单位的：", shared),
                       ("州、县之间对上的：", cross_kind),
+                      ("CHGIS 没有 1582 年的点、用清代同城或同名治所的点补的：", later_used),
+                      ("CHGIS 哪一年都没有、靠近省界、用今天县城的位置补的：", modern_used),
                       ("CHGIS 有几个相距较远的同名点，取了一个：", picked),
                       ("不在 CHGIS 这个府的多边形附近、按府治认的：", outside),
                       (f"离本府治所超过约 {FAR_SEAT_DEG * 111:.0f} 公里的：", far),

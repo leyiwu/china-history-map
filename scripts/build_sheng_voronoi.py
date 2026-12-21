@@ -1,0 +1,167 @@
+"""按治所点推算 1582 年（万历十年）两京十三司的约略范围（泰森多边形法）。
+
+输入：
+  - data/curated/entities/*.json：两京十三司（没有上级的行政辖区）和它们的治所；辽东都司、陕西行都司（part_of → 布政使司）和它们的治所；
+    隶属它们的城（如辽东的卫城）
+  - data/local/ming-seeds-1582.geojson：《明史·地理志》的府州县和卫所、土司 1582 年的治所点（scripts/build_ming_seeds.py 生成，只留本机）。
+    大多取自 CHGIS V6 1582 年的点；CHGIS 缺的，用清代同一座城或同名治所的点补，靠近省界的二十来处再用今天县城的位置（Wikidata）补
+  - data/raw/natural-earth/ne_10m_land.zip：海岸线（公有领域，见该目录 README）
+输出（推算结果，可以公开；按 CHGIS 回信，用 CHGIS 的点推算出来的结果不算 CHGIS 数据，见 data/SOURCES.md §1）：
+  - data/curated/generated/sheng-voronoi-1582.geojson：两京十三司的约略范围
+  - data/curated/generated/sheng-borders-1582.geojson：陆上的界线（两京十三司之间、明与外面之间；海岸不算）
+  - data/curated/generated/ming-1582.geojson：合起来的「明」（做法同「汉」，见 build_han_extent.py）
+
+方法和 196 年的州相同（scripts/voronoi_ranges.py），不同的是：
+  1. 治所点密得多（约 1600 个，196 年约 900 个），所以外扩的距离小，见 REACH_DEG
+  2. 辽东不设府县，CHGIS 也没有明代辽东的点，用本站逐条整理的卫城；按《明史·地理志》辽东都司附在山东后面，算进山东
+  3. 河西也不设府县，用 CHGIS 的卫所点；陕西行都司算进陕西，四川行都司算进四川，万全都司算进北直隶（都按《明史·地理志》）
+  4. 云南边外只算 CHGIS 1582 年有点的土司；孟养、木邦、缅甸、八百、老挝没有点，不在范围里
+北边、西边的外缘只是治所外扩出来的，不是长城，也不是辽东边墙。
+
+用法：.venv/bin/python scripts/build_sheng_voronoi.py [--check]
+  --check：另外拿 CHGIS 1582 年的府级多边形（data/raw/chgis，只在本机比对）逐省比一遍，打印差别
+"""
+
+import json
+import sys
+from pathlib import Path
+
+from shapely.geometry import Point
+
+import build_han_extent  # 同一目录下的脚本：把各块合并成一个政权的范围
+import voronoi_ranges  # 同一目录下的脚本：各年代共用的做法
+
+ROOT = Path(__file__).resolve().parent.parent
+ENT = ROOT / "data/curated/entities"
+GEN = ROOT / "data/curated/generated"
+SEEDS = ROOT / "data/local/ming-seeds-1582.geojson"
+YEAR = 1582
+# 外扩多少，对照 CHGIS 1582 年府级多边形合起来的外缘定的（只比外缘，多边形本身不用）：
+# 在 0.3–0.5 度之间试，北边 0.4 度（约 45 公里）时，多画的和少画的大致相抵（各约 6 万平方公里），再大就越过长城一线太多；
+# 云南的治所稀、辖地大（CHGIS 外缘离最近治所的中位距离，云南 81 公里，别的省 25–62 公里），0.7 度（约 75 公里）差得最少
+REACH_DEG = 0.4
+REACH_BY_UNIT = {"yunnan-buzhengsi": 0.7}
+REACH_KM = {0.4: 45, 0.7: 75}  # 写在说明里的公里数（按南北方向折算；东西方向短一些）
+CLOSE_DEG = 0.8  # 先外扩再内缩，把相邻治所之间的空隙连起来；同样是对照 CHGIS 外缘定的，再大会把河套南边填进来
+SAME_POINT_DEG = 0.005  # 约 500 米以内的两个点当作一处
+# CHGIS 里位置有问题的点，不用
+SKIP = {
+    211571: "甘州卫：比甘州城偏西北约 30 公里（见本站「甘州」的说明），用本站的甘州",
+}
+
+entities = {}
+for f in sorted(ENT.glob("*.json")):
+    e = json.loads(f.read_text(encoding="utf-8"))
+    entities[e["id"]] = e
+
+
+def within(x):
+    return x["begin"] <= YEAR <= x["end"]
+
+
+def exists(e):
+    return any(within(n) for n in e["names"] if not n.get("alias") and not n.get("seat"))
+
+
+def rel_at(e, typ):
+    return [r["target"] for r in e.get("relations", []) if r["type"] == typ and within(r)]
+
+
+def point_at(e):
+    for s in e.get("states", []):
+        if within(s) and s["geometry"].get("type") == "Point":
+            return Point(s["geometry"]["coordinates"])
+    return None
+
+
+admins = {i: e for i, e in entities.items() if e["kind"] == "admin" and exists(e)}
+# 一级政区（两京十三司）：没有上级的行政辖区；隶属它们的行政辖区（两个都司）是二级
+units = sorted(i for i, e in admins.items() if not rel_at(e, "part_of"))
+top = {i: i for i in units}
+for i, e in admins.items():
+    for t in rel_at(e, "part_of"):
+        if t not in units:
+            raise SystemExit(f"{i} 隶属 {t}，它不是一级政区")
+        top[i] = t
+
+seeds = []  # (点, 一级政区, 说明)
+label_seats = {}  # 一级政区 → 治所：范围隔着海分成两块的，标签放在治所那一块
+for i, e in admins.items():
+    for s in rel_at(e, "seat_of"):
+        p = point_at(entities[s])
+        if p is None:
+            print(f"  注意：{i} 的治所 {s} 没有 {YEAR} 年的位置")
+            continue
+        seeds.append((p, top[i], f"{s}（{i} 治所）"))
+        if i in units:
+            label_seats[i] = p
+for i, e in entities.items():
+    if e["kind"] == "site" and (p := point_at(e)):
+        for t in rel_at(e, "part_of"):
+            if t in top:
+                seeds.append((p, top[t], f"{i}（本站记录，隶属 {t}）"))
+n_site = len(seeds)
+if not SEEDS.exists():
+    raise SystemExit(f"缺少 {SEEDS.relative_to(ROOT)}：先运行 node scripts/mingshi_dili.mjs 和 .venv/bin/python scripts/build_ming_seeds.py")
+for f in json.loads(SEEDS.read_text(encoding="utf-8"))["features"]:
+    pr = f["properties"]
+    if pr["chgis_sys_id"] in SKIP:
+        print(f"  不用 CHGIS {pr['chgis_sys_id']} {SKIP[pr['chgis_sys_id']]}")
+        continue
+    if pr["prov"] not in units:
+        raise SystemExit(f"{pr['name']} 的 {pr['prov']} 不是 {YEAR} 年的一级政区")
+    seeds.append((Point(f["geometry"]["coordinates"]), pr["prov"], f"{pr['name']}（{pr['top']}，{'CHGIS ' + str(pr['chgis_sys_id']) if pr['chgis_sys_id'] else 'Wikidata ' + pr['wikidata']}）"))
+n_seed = len(seeds) - n_site
+
+# 约 500 米以内的点当作一处（府治和附郭县、本站记录和 CHGIS 点常常是同一处）；归属不同的，列出来
+kept, grid = [], {}
+for p, z, why in seeds:
+    key = (round(p.x / SAME_POINT_DEG), round(p.y / SAME_POINT_DEG))
+    near = [k for dx in (-1, 0, 1) for dy in (-1, 0, 1) for k in grid.get((key[0] + dx, key[1] + dy), [])
+            if kept[k][0].distance(p) < SAME_POINT_DEG]
+    if near:
+        if any(kept[k][1] != z for k in near):
+            print(f"  注意：{why} 和 {kept[near[0]][2]} 几乎在同一处，归属不同（{z} / {kept[near[0]][1]}），用后者")
+        continue
+    grid.setdefault(key, []).append(len(kept))
+    kept.append((p, z, why))
+seeds = kept
+print(f"治所点 {len(seeds)} 个（本站记录 {n_site}、其余 {n_seed}，合并同一处的以后）；一级政区 {len(units)} 个")
+
+# 到这一年为止做过都城的（北京、南京）：打开时就写名字，一级政区的名字要让开
+capitals = [p for e in entities.values() if any(r["type"] == "capital_of" and r["begin"] <= YEAR for r in e.get("relations", []))
+            and (p := point_at(e))]
+
+# 周边政权与民族的点：里面有这些点的空白是真的「外面」，不补
+polity_points = [p for e in entities.values() if e["kind"] == "regime" and exists(e) and (p := point_at(e))]
+
+OUT = GEN / f"sheng-voronoi-{YEAR}.geojson"
+ranges = voronoi_ranges.build(
+    seeds, [REACH_BY_UNIT.get(z, REACH_DEG) for _, z, _ in seeds], units,
+    polity_points=polity_points,
+    close_deg=CLOSE_DEG,
+    island_note_deg=4 * REACH_DEG,
+    label_seats=label_seats,
+    label_avoid=capitals,
+    out_ranges=OUT,
+    out_borders=GEN / f"sheng-borders-{YEAR}.geojson",
+    range_changes=lambda z, filled: (
+        "约略范围，本站生成：用治所点做泰森多边形，治所点是《明史·地理志》的府州县、卫所、土司 1582 年的位置"
+        "（大多取自 CHGIS V6，只用来推算，不在地图上画；CHGIS 缺这一年的，用它清代同一座城或同名治所的点补，靠近省界的二十来处用今天县城的位置补），"
+        "加上本站录的治所和辽东的卫城；每块按治所 1582 年的隶属归两京十三司，再合并，"
+        f"用 Natural Earth 海岸线和「治所外扩约 {REACH_KM[REACH_BY_UNIT.get(z, REACH_DEG)]} 公里」的范围裁剪；隔着海分到对岸、又和对岸别的一级政区相连的小块，并给对岸那个"
+        + ("；被明和海围住、在外扩范围以外的空白，按最近的治所补上" if filled else "")
+        + "。"),
+    unit_border_changes="本站生成：两个一级政区约略范围的公共边，是推算的，不是史料记载的界线。",
+    regime_border=("ming", [f"ming-{YEAR}#ming"],
+                   "本站生成：两京十三司合起来的外缘在陆上的部分（治所外扩约 45 公里的线，云南约 75 公里），海岸不算；是推算的，不是史料记载的界线，"
+                   "也不是长城、辽东边墙。沿着线走，明在左手边。"),
+    words={"unit": "一级政区", "regime": "明"},
+)
+build_han_extent.main(OUT, GEN / f"ming-{YEAR}.geojson", "ming", "明",
+                      "约略范围，本站生成：由两京十三司的约略范围合并而成（做法见各条记录）。")
+
+if "--check" in sys.argv:
+    import check_sheng_1582  # noqa: E402（只在本机比对，用到 CHGIS 多边形）
+
+    check_sheng_1582.main(ranges)
