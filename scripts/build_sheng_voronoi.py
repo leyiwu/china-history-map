@@ -44,10 +44,6 @@ REACH_BY_UNIT = {"yunnan-buzhengsi": 0.7}
 REACH_KM = {0.4: 45, 0.7: 75}  # 写在说明里的公里数（按南北方向折算；东西方向短一些）
 CLOSE_DEG = 0.8  # 先外扩再内缩，把相邻治所之间的空隙连起来；同样是对照 CHGIS 外缘定的，再大会把河套南边填进来
 SAME_POINT_DEG = 0.005  # 约 500 米以内的两个点当作一处
-# CHGIS 里位置有问题的点，不用
-SKIP = {
-    211571: "甘州卫：比甘州城偏西北约 30 公里（见本站「甘州」的说明），用本站的甘州",
-}
 
 entities = {}
 for f in sorted(ENT.glob("*.json")):
@@ -105,9 +101,6 @@ if not SEEDS.exists():
     raise SystemExit(f"缺少 {SEEDS.relative_to(ROOT)}：先运行 node scripts/mingshi_dili.mjs 和 .venv/bin/python scripts/build_ming_seeds.py")
 for f in json.loads(SEEDS.read_text(encoding="utf-8"))["features"]:
     pr = f["properties"]
-    if pr["chgis_sys_id"] in SKIP:
-        print(f"  不用 CHGIS {pr['chgis_sys_id']} {SKIP[pr['chgis_sys_id']]}")
-        continue
     if pr["prov"] not in units:
         raise SystemExit(f"{pr['name']} 的 {pr['prov']} 不是 {YEAR} 年的一级政区")
     seeds.append((Point(f["geometry"]["coordinates"]), pr["prov"], f"{pr['name']}（{pr['top']}，{'CHGIS ' + str(pr['chgis_sys_id']) if pr['chgis_sys_id'] else 'Wikidata ' + pr['wikidata']}）"))

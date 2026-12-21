@@ -25,7 +25,7 @@
      CHGIS 从头到尾都没有的，只补靠近省界、影响省界走向的二十来处，用今天同名县城的位置（MODERN_SEAT，Wikidata）
   5. CHGIS 1582 年有、《明史》名单里对不上的点：落在哪个 CHGIS 府级多边形里，就算哪个府、哪个省（列进清单）；
      多边形也对不上《明史》的府的，看 POLYGON_PROVINCE，再没有就不用
-坐标取 CHGIS 记录里的 X_COOR、Y_COOR 字段（同 build_county_seeds.py）。
+坐标取 CHGIS 记录里的 X_COOR、Y_COOR 字段（同 build_county_seeds.py）；字段不对、图形里的点才对的两条见 SHAPE_POINT。
 辽东都司没有 CHGIS 点，用本站逐条整理的卫城记录（在 build_sheng_voronoi.py 里加），不在这里。
 """
 
@@ -76,6 +76,13 @@ POLYGON_PROVINCE: dict[str, tuple[str | None, str]] = {
 POINT_PROVINCE: dict[int, tuple[str, str]] = {
     200159: ("sichuan-buzhengsi", "重安长官司：《明史·地理志七》甕安：「又有重安長官司，永樂四年九月置，俱屬播州宣慰司，"
                                   "萬曆二十九年四月俱省入甕安縣」；CHGIS 的点落在平越卫的多边形里"),
+}
+
+# 坐标字段不对、图形里的点才对的（别的记录对不上时相反，是图形不对，见 build_county_seeds.py）：SYS_ID → 依据。用图形里的点。
+# 核对过 CHGIS 1582 年 245 个府级多边形：同名的点，坐标字段不在自己多边形里的只有庄浪卫一条
+SHAPE_POINT: dict[int, str] = {
+    211588: "庄浪卫：今址写「今甘肃永登县」，图形里的点在永登、在庄浪卫自己的多边形里；坐标字段和碾伯（今青海乐都）的几条相同，偏了约 82 公里",
+    211571: "甘州卫：图形里的点和清代甘州府（212286）相同，就是甘州城；坐标字段偏西北约 31 公里",
 }
 
 # CHGIS 没有 1582 年的点、清代在同一座城改设县或厅的卫、堡：（省 id，府名，名字）→（清代那条的 SYS_ID，依据）
@@ -195,7 +202,8 @@ def main() -> None:
         for rec, shp in read_zip_shapes(zname):
             if not valid_in(rec, YEAR) and not YEAR < rec["BEG_YR"] <= 1911:
                 continue
-            pt = Point(rec["X_COOR"], rec["Y_COOR"]) if rec["X_COOR"] and rec["Y_COOR"] else Point(shp.points[0])
+            use_field = rec["X_COOR"] and rec["Y_COOR"] and rec["SYS_ID"] not in SHAPE_POINT
+            pt = Point(rec["X_COOR"], rec["Y_COOR"]) if use_field else Point(shp.points[0])
             (pts if valid_in(rec, YEAR) else later_pts).append(
                 {"sys_id": rec["SYS_ID"], "name": rec["NAME_CH"], "type": rec["TYPE_CH"], "level": level,
                  "beg": rec["BEG_YR"], "end": rec["END_YR"], "pt": pt, "key": key(rec["NAME_CH"])})
