@@ -41,7 +41,7 @@ export const SHOW_FROM_ZOOM = {
  * 不是都城、治所的城邑，按名称记录里的类别（level，几种的用「/」分开）分两档：
  * 有一项在这里面的，和关隘一起算县城一档；其余（山、山谷、渡口、地名等）算地名一档。
  */
-export const TOWN_LEVELS = ["县", "城", "官署", "关", "府城", "州城", "卫城", "堡城"];
+export const TOWN_LEVELS = ["县", "城", "官署", "关", "府城", "直隶州城", "州城", "卫城", "堡城", "土司治所"];
 
 // 开源仓库：纠错、补充史料都在这里提 issue
 export const REPO_URL = "https://github.com/leyiwu/china-history-map";

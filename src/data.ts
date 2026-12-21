@@ -135,6 +135,7 @@ export const adminTier = (e: Entity, p: Period): "zhou" | "jun" | null => {
  * 城邑在地图上的等级，决定放大到哪一级才画（见 config.ts 的 SHOW_FROM_ZOOM 和 periods.ts）。只看数据里的关系和名称类别，不写地名：
  * 0 = 都城：到这一年为止，做过这一年还在的政权的都城（capital_of）；
  * 1、2 = 一级、二级政区的治所（196 年是州治、郡国治所）：这一年是某个辖区的治所（seat_of）；
+ *     二级政区只录了城、没有给辖区另立记录的年代，按城的名称类别认（1582 年的府城、直隶州城，见 periods.ts 的 secondSeatLevels）；
  * 3 = 县城、关隘等，4 = 山、谷、渡口、战场等其余地名（见 otherRank）。
  * 一处有几种身份的，取最高的。这里只算 0–2。
  */
@@ -142,15 +143,20 @@ function siteRanks(entities: Entity[], p: Period, byId: Map<string, Entity>): Ma
   const year = p.year;
   const rank = new Map<string, number>();
   const raise = (id: string, r: number) => rank.set(id, Math.min(rank.get(id) ?? r, r));
-  for (const e of entities)
+  for (const e of entities) {
+    if (isSeatCity(e, p)) raise(e.id, 2);
     for (const r of e.relations ?? []) {
       if (r.type === "capital_of") {
         const regime = byId.get(r.target);
         if (r.begin <= year && regime && existsAt(regime, year)) raise(e.id, 0);
       } else if (r.type === "seat_of" && within(r, year)) raise(r.target, adminTier(e, p) === "zhou" ? 1 : 2);
     }
+  }
   return rank;
 }
+
+/** 二级政区的治所，但辖区没有另立记录，从城的名称类别认出来的（见 periods.ts 的 secondSeatLevels） */
+const isSeatCity = (e: Entity, p: Period) => e.kind === "site" && !!p.admin.secondSeatLevels?.test(nameAt(e, p.year).level ?? "");
 
 /** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4 */
 const otherRank = (e: Entity, year: number) =>
@@ -180,6 +186,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
     }
     const tier = adminTier(e, p);
     const name = mapLabel(e, year);
+    const rank = ranks.get(e.id) ?? otherRank(e, year);
     features.push({
       type: "Feature",
       id: e.id,
@@ -193,7 +200,9 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         lineColor: e.lineColor ?? "",
         color: e.color ?? "",
         minor: !!e.minorLabel,
-        rank: ranks.get(e.id) ?? otherRank(e, year),
+        rank,
+        // 画方框的城；都城、一级治所等级更高，照旧画圆点
+        ...(rank === 2 && isSeatCity(e, p) ? { square: true } : {}),
       },
       geometry: s.geometry,
     });

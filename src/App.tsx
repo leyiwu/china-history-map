@@ -326,6 +326,7 @@ export default function App() {
               <li><span className="sw sw-approx" />{PRECISION_LABEL.approx.short} / {PRECISION_LABEL.area.short}</li>
               <li><span className="sw sw-disputed" />{PRECISION_LABEL.disputed.short}（几个候选点）</li>
               <li><span className="sw sw-pass" />关隘</li>
+              {period.labels.seatCity && features.features.some((f) => f.properties?.square) && <li><span className="sw sw-jun" />{period.labels.seatCity}</li>}
             </>
           )}
           {visibility.histJun && seatSquares && <li><span className="sw sw-jun" />{period.labels.secondSeat}</li>}

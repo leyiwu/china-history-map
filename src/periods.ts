@@ -28,6 +28,11 @@ export type Period = {
     /** 放大到哪一级才画一级、二级政区的治所（其余各档见 config.ts 的 SHOW_FROM_ZOOM） */
     topSeatFrom: number;
     secondSeatFrom: number;
+    /**
+     * 有的年代，二级政区只录了治所那座城，没有给辖区另立记录（1582 年的府、直隶州）：
+     * 名称类别对得上这一条的城，和二级政区的治所同一级出现，画成方框。同时是都城、一级治所的仍画圆点。不写就没有这样的城
+     */
+    secondSeatLevels?: RegExp;
   };
   /** 图层面板和图例里只属于这个年代的字样 */
   labels: {
@@ -35,6 +40,8 @@ export type Period = {
     topLayer: string;
     /** 图层面板和图例：二级政区的治所 */
     secondSeat: string;
+    /** 图例：画成方框的城（见 admin.secondSeatLevels）；它们和别的城一起开关 */
+    seatCity?: string;
     /** 图层面板：河道与湖泽 */
     water: string;
     /** 图例：一级政区之间的界线 */
@@ -117,17 +124,20 @@ export const PERIODS: Period[] = [
     // 两京十三司的约略范围、明的范围、它们之间的界线和明的外缘（scripts/build_sheng_voronoi.py、build_han_extent.py 生成）
     generated: ["sheng-voronoi-1582", "ming-1582", "sheng-borders-1582"],
     admin: {
-      // 两京（直隶）和十三布政使司；辽东都司、陕西行都司算二级
+      // 两京（直隶）和十三布政使司；都司、行都司算二级
       top: /^(直隶|布政使司)$/,
       topSeatFrom: 4,
       secondSeatFrom: 4.5,
+      // 府和直隶州只录了城，不画范围：按泰森多边形试推过，和 CHGIS 的府级范围比，府的重合率中位数 72%，卫只有 36%
+      secondSeatLevels: /^(府城|直隶州城)$/,
     },
     labels: {
       topLayer: "两京十三司（约略范围）",
-      secondSeat: "都司治所（辽东、陕西行都司）",
+      secondSeat: "都司治所",
+      seatCity: "府、直隶州的治所",
       water: "运河与黄河（推定示意）",
       topBorder: "两京十三司之间的界线（推算的约略界线）",
-      zoomHint: "打开时只画两京十三司、都城和运河、黄河；放大后依次出现布政使司治所、都司治所，再放大是城镇、关隘和河的名字。",
+      zoomHint: "打开时只画两京十三司、都城和运河、黄河；放大后依次出现布政使司治所，府、直隶州和都司的治所，再放大是卫城、土司等其他城镇和关隘，以及河的名字。",
     },
     coverage: "明万历十年的两京十三司和它们的治所、杭州到北京运河沿线的城、辽东的卫城",
     texts: "史料：《明史》《大清一统志》《清史稿》等（维基文库）",

@@ -72,11 +72,14 @@ const rankFrom = (s: SeatFrom) => [0, s.top, s.second, Z.town, Z.place];
 const isMinor = ["boolean", ["get", "minor"], false];
 const isCapital = ["==", ["get", "rank"], 0];
 const isJunPoint = ["all", ["==", ["get", "tier"], "jun"], ["==", ["geometry-type"], "Point"]];
+/** 画方框的城：二级政区的治所，辖区没有另立记录（1582 年的府城、直隶州城，见 data.ts） */
+const isSquare = ["boolean", ["get", "square"], false];
 /** 每个等级一层，从下往上加：等级低的在下面 */
 const byRank: Tier[] = [4, 3, 2, 1, 0].map((r) => ({ key: `r${r}`, from: (s) => rankFrom(s)[r], filter: ["==", ["get", "rank"], r] }));
 const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
-  "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"]], tiers: byRank },
-  "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"]], tiers: byRank },
+  "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"], ["!", isSquare]], tiers: byRank },
+  "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"], ["!", isSquare]], tiers: byRank },
+  "hist-seat": { base: ["all", ["==", ["get", "kind"], "site"], isSquare], tiers: byRank },
   "hist-pass": { base: ["==", ["get", "kind"], "pass"], tiers: byRank },
   // 次要的地名（数据里的 minorLabel）：点和同一档的地名一起出现，名字单独一层，再放大才写，挤的时候最后摆
   "hist-site-label": {
@@ -99,10 +102,10 @@ const HIST_LAYERS = {
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
   histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "lake-dot", "lake-label"],
-  histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
+  histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
-const SITE_LAYERS = [...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
+const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
 const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-river-label", "hist-canal-hit", "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
 
 export function MapView(props: Props) {
@@ -387,11 +390,12 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   });
   // 郡国治所用方框（传统舆图里府州画方框），和县城的圆点分开
   if (!map.hasImage("jun-square")) map.addImage("jun-square", squareIcon(THEME.jun, PAPER), { pixelRatio: 2 });
-  addGroup(map, seat, "jun-point", {
+  const square = {
     type: "symbol",
     source: "hist",
     layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95], "icon-allow-overlap": true },
-  });
+  };
+  addGroup(map, seat, "jun-point", square);
   // 湖泽：只知所在县和方位，画一团淡水色示意，不画岸线
   const isLake = ["==", ["get", "kind"], "lake"];
   map.addLayer({
@@ -508,6 +512,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     source: "hist",
     paint: { "circle-radius": siteR(6.5), "circle-color": INK, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
+  addGroup(map, seat, "hist-seat", square);
   addGroup(map, seat, "hist-pass", {
     type: "circle",
     source: "hist",
