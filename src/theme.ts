@@ -32,6 +32,11 @@ export type MapTheme = {
   riverYellow: string;
   riverYellowEdge: string;
   riverYellowLabel: string;
+  /** 运河：和天然河道分开；借黄河行船的一段两条线重合，运河画在上面 */
+  canal: string;
+  canalLabel: string;
+  canalWidth: number;
+  canalDash: number[];
   zhouLabel: string;
   zhouLabelOpacity: number;
   zhouLabelSpacing: number;
@@ -75,6 +80,7 @@ export function applyThemeToCss(root: HTMLElement) {
     "--river": THEME.river,
     "--river-yellow": THEME.riverYellow,
     "--river-yellow-edge": THEME.riverYellowEdge,
+    "--canal": THEME.canal,
     "--zhou-border": THEME.zhouBorder.color,
     "--han-line": THEME.regime.red.line,
     "--han-band": THEME.regime.red.band,
@@ -117,6 +123,10 @@ export const THEME: MapTheme = {
   riverYellow: "#c99a2e",
   riverYellowEdge: "#7d5a12",
   riverYellowLabel: "#6b4c0c",
+  canal: "#1f5a68",
+  canalLabel: "#17434e",
+  canalWidth: 2.2,
+  canalDash: [5, 1.5],
   zhouLabel: "#3b2a1c",
   zhouLabelOpacity: 0.72,
   zhouLabelSpacing: 0.6,

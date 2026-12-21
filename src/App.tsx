@@ -333,6 +333,7 @@ export default function App() {
               {(view?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
                 <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
               ))}
+              {drawn((e) => e.kind === "canal") && <li><span className="sw sw-canal" />运河（推定示意）</li>}
               {drawn((e) => e.kind === "lake") && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
             </>
           )}

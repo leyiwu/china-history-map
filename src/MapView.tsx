@@ -95,12 +95,12 @@ const HIST_LAYERS = {
   // 州界、「汉」的外缘和底色都由各州而来，和州名一起开关
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
-  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-river-label", "lake-dot", "lake-label"],
+  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "lake-dot", "lake-label"],
   histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = [...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-canal-hit", "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -432,6 +432,23 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": RIVER_YELLOW, "line-width": 3.5, "line-dasharray": dash(3.5) },
   });
+  // 运河画在河上面：明代徐州到清口借黄河行船，两条线重合，运河细一些，底下的黄色还看得见。
+  // 线太细，手指点不中，下面垫一条看不见的宽线专门接点击
+  map.addLayer({
+    id: "hist-canal-hit",
+    type: "line",
+    source: "hist",
+    filter: ["==", ["get", "kind"], "canal"],
+    paint: { "line-opacity": 0, "line-width": 14 },
+  });
+  map.addLayer({
+    id: "hist-canal",
+    type: "line",
+    source: "hist",
+    filter: ["==", ["get", "kind"], "canal"],
+    layout: { "line-cap": "butt", "line-join": "round" },
+    paint: { "line-color": THEME.canal, "line-width": THEME.canalWidth, "line-dasharray": THEME.canalDash },
+  });
   const isDisputed = ["==", ["get", "precision"], "disputed"];
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
   addGroup(map, seat, "hist-site-approx", {
@@ -580,8 +597,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     type: "symbol",
     source: "hist",
     minzoom: Z.waterName,
-    filter: ["==", ["get", "kind"], "river"],
-    // 河道一直画，河名放大才写
+    filter: ["in", ["get", "kind"], ["literal", ["river", "canal"]]],
+    // 河道、运河一直画，名字放大才写
     layout: {
       "symbol-placement": "line",
       "text-field": ["get", "name"],
@@ -589,7 +606,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-size": 13,
     },
     paint: {
-      "text-color": ["match", ["get", "lineColor"], "yellow", RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
+      "text-color": ["case", ["==", ["get", "kind"], "canal"], THEME.canalLabel, ["==", ["get", "lineColor"], "yellow"], RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
       "text-halo-color": PAPER,
       "text-halo-width": 2,
     },
