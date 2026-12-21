@@ -1,0 +1,80 @@
+{
+  "id": "fenghuangcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "凤凰城",
+      "trad": "鳳凰城",
+      "pinyin": "Fenghuangcheng",
+      "begin": 1481,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "凤凰城堡",
+      "trad": "鳳凰城堡",
+      "pinyin": "Fenghuangchengbao",
+      "alias": true,
+      "note": "《清史稿·地理志二》的写法",
+      "begin": 1481,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "定辽右卫",
+      "trad": "定遼右衛",
+      "pinyin": "Dingliao Youwei",
+      "alias": true,
+      "note": "嘉靖三十七年（1558）从辽阳迁来，万历四年（1576）迁往宽奠",
+      "begin": 1558,
+      "end": 1575,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1481,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.0667,
+          40.4558
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2",
+        "dqytz-38"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省凤城市",
+    "formerly": [
+      "辽宁凤城县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1481,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东通朝鲜路上的城。《明史·地理志二》：「東有鳳凰城，在鳳凰山東南，成化十七年築，爲朝鮮入貢之道」。定辽右卫原在辽阳，嘉靖三十七年（1558）「移置定遼右衞」到这里（《柳边纪略》）；万历四年（1576）又题准「衛治倉學俱遷寬奠」（《古今图书集成·戎政典》卷四十六引《会典》），所以 1582 年卫城在宽奠，这里是堡城。天命六年（1621）归后金（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代凤凰厅的点（SYS_ID 212315，1876–1911），原注「今辽宁省凤城县驻地」：《大清一统志》卷三十八说清代的凤凰城就是成化十七年筑的这座城。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-38",
+    "liubian-jilve",
+    "gjtsjc-rongzheng46"
+  ]
+}

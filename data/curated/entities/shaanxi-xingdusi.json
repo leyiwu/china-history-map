@@ -32,7 +32,6 @@
         ]
       },
       "precision": "area",
-      "inferred": true,
       "sourceIds": [
         "chgis-pref-pts",
         "mingshi-dili3"

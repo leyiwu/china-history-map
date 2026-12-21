@@ -9,6 +9,76 @@
       "begin": 1375,
       "end": 1644,
       "level": "卫城"
+    },
+    {
+      "name": "定辽中卫",
+      "trad": "定遼中衛",
+      "pinyin": "Dingliao Zhongwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1384,
+      "end": 1621,
+      "level": "卫"
+    },
+    {
+      "name": "定辽左卫",
+      "trad": "定遼左衛",
+      "pinyin": "Dingliao Zuowei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1373,
+      "end": 1621,
+      "level": "卫"
+    },
+    {
+      "name": "定辽右卫",
+      "trad": "定遼右衛",
+      "pinyin": "Dingliao Youwei",
+      "alias": true,
+      "note": "驻这里的卫，嘉靖三十七年（1558）迁到凤凰城",
+      "begin": 1373,
+      "end": 1557,
+      "level": "卫"
+    },
+    {
+      "name": "定辽前卫",
+      "trad": "定遼前衛",
+      "pinyin": "Dingliao Qianwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1375,
+      "end": 1621,
+      "level": "卫"
+    },
+    {
+      "name": "定辽后卫",
+      "trad": "定遼後衛",
+      "pinyin": "Dingliao Houwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1375,
+      "end": 1621,
+      "level": "卫"
+    },
+    {
+      "name": "东宁卫",
+      "trad": "東寧衛",
+      "pinyin": "Dongning Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1386,
+      "end": 1621,
+      "level": "卫"
+    },
+    {
+      "name": "自在州",
+      "trad": "自在州",
+      "pinyin": "Zizai Zhou",
+      "alias": true,
+      "note": "设在这座城里的州",
+      "begin": 1409,
+      "end": 1621,
+      "level": "州"
     }
   ],
   "states": [
@@ -23,20 +93,21 @@
         ]
       },
       "precision": "approx",
-      "inferred": true,
       "sourceIds": [
         "chgis-cnty",
-        "mingshi-dili2"
+        "mingshi-dili2",
+        "dqytz-38"
       ]
     }
   ],
   "modern": {
     "name": "辽宁省辽阳市"
   },
-  "notes": "辽东都指挥使司治所。《明史·地理志二》：辽东都司「洪武四年七月置定遼都衛…八年十月改都衛爲遼東都指揮使司。治定遼中衛」，定辽中卫「元遼陽路，治遼陽縣…十七年置衛」。天启元年（1621）三月「大清兵取遼陽」（《明史·熹宗本纪》），以后不再属明。明代辽东不设府县（洪武十年「府縣俱罷」），CHGIS 没有这一时期辽阳的点，这里借用 CHGIS 清代辽阳州的点（SYS_ID 79002，1664–1911，原注「今辽宁辽阳市驻地」），**推定**明代的辽阳城也在这里。",
+  "notes": "辽东都指挥使司治所。《明史·地理志二》：辽东都司「洪武四年七月置定遼都衛…八年十月改都衛爲遼東都指揮使司。治定遼中衛」，定辽中卫「元遼陽路，治遼陽縣…十七年置衛」；定辽左、右、前、后卫和东宁卫、自在州「同治都司城內」（其中定辽右卫后来迁走了，见凤凰城、宽奠）。明代辽东不设府县（洪武十年「府縣俱罷」）。天启元年（1621）三月「大清兵取遼陽」（《明史·熹宗本纪》），以后不再属明。CHGIS 没有明代辽东的点，坐标取清代辽阳州的点（SYS_ID 79002，1664–1911），原注「今辽宁辽阳市驻地」：《大清一统志》卷三十八说「遼陽州城即故都司城」，是同一座城。",
   "sources": [
     "chgis-cnty",
     "mingshi-dili2",
-    "mingshi-22"
+    "mingshi-22",
+    "dqytz-38"
   ]
 }

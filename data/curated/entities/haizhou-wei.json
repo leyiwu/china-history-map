@@ -1,0 +1,68 @@
+{
+  "id": "haizhou-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海州",
+      "trad": "海州",
+      "pinyin": "Haizhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "海州卫",
+      "trad": "海州衛",
+      "pinyin": "Haizhou Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1376,
+      "end": 1621,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.7503,
+          40.8496
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-39"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省海城市",
+    "formerly": [
+      "辽宁海城县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1376,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司海州卫的卫城。《明史·地理志二》：海州卫「本海州，洪武初，置於舊澄州城。九年置衛。二十八年四月，州廢」，「東北距都司百二十里」。天命六年（1621）归后金（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代海城县的点（SYS_ID 79003，1653–1911），原注「今辽宁海城驻地」：《大清一统志》卷三十九说「故海州衛在海城縣城内」，是同一座城。南直隶淮安府也有一个海州，不是一处。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-39"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "tieling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "铁岭",
+      "trad": "鐵嶺",
+      "pinyin": "Tieling",
+      "begin": 1393,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "铁岭卫",
+      "trad": "鐵嶺衛",
+      "pinyin": "Tieling Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1393,
+      "end": 1619,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.8479,
+          42.2955
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-38"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省铁岭市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1393,
+      "end": 1619,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司铁岭卫的卫城。《明史·地理志二》：铁岭卫「洪武二十一年三月以古鐵嶺城置。二十六年四月遷於古嚚州之地，即今治也」，「南距都司二百四十里」。最初的古铁岭城在别处，本站没有录。天命四年（1619）七月归后金（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代铁岭县的点（SYS_ID 79009，1664–1911），原注「今辽宁铁岭市驻地」：《大清一统志》卷三十八说清代的县城就是洪武「二十六年徙治於此」的那座。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-38"
+  ]
+}

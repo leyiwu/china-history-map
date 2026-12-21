@@ -1,0 +1,65 @@
+{
+  "id": "jinzhou-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金州",
+      "trad": "金州",
+      "pinyin": "Jinzhou",
+      "begin": 1372,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "金州卫",
+      "trad": "金州衛",
+      "pinyin": "Jinzhou Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1375,
+      "end": 1621,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.701,
+          39.0989
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-38"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省大连市金州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1375,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "dqytz-39"
+      ]
+    }
+  ],
+  "notes": "辽东都司金州卫的卫城，在辽东半岛南端。《明史·地理志二》：金州卫「本金州，洪武五年六月置於舊金州。八年四月置衛。二十八年四月，州廢」，「衛東西南三面皆濱海」；南边的旅顺口「海運之舟由此登岸」。天命六年（1621）后金已经在迁走金州的百姓（《大清一统志》卷三十九引《实录》：「遷金州民于復州」）。CHGIS 没有明代辽东的点，坐标取清代宁海县的点（SYS_ID 79013，1733–1879），原注「今辽宁省大连市金州区驻地」：《大清一统志》卷三十八说「寧海縣城即故金州衛城」，是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "dqytz-38",
+    "dqytz-39"
+  ]
+}

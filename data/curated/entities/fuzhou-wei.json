@@ -1,0 +1,68 @@
+{
+  "id": "fuzhou-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "复州",
+      "trad": "復州",
+      "pinyin": "Fuzhou",
+      "begin": 1372,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "复州卫",
+      "trad": "復州衛",
+      "pinyin": "Fuzhou Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1381,
+      "end": 1622,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7116,
+          39.7337
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-38"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省瓦房店市复州城镇",
+    "formerly": [
+      "辽宁复县复州城"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1381,
+      "end": 1622,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司复州卫的卫城。《明史·地理志二》：复州卫「本復州，洪武五年六月置於舊復州城。十四年九月置衛。二十八年四月，州廢」，「北距都司四百二十里」。天命七年（1622）三月归后金（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代复州的点（SYS_ID 79011，1733–1907），原注「今辽宁省复县东北复州城」：《大清一统志》卷三十八说清代的复州城「明洪武十五年因舊修築」，是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-38"
+  ]
+}

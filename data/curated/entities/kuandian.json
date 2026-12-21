@@ -1,0 +1,87 @@
+{
+  "id": "kuandian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宽奠",
+      "trad": "寬奠",
+      "pinyin": "Kuandian",
+      "begin": 1576,
+      "end": 1606,
+      "level": "卫城"
+    },
+    {
+      "name": "宽佃",
+      "trad": "寬佃",
+      "pinyin": "Kuandian",
+      "alias": true,
+      "note": "《明史》里宽奠、宽佃两种写法都有",
+      "begin": 1576,
+      "end": 1606
+    },
+    {
+      "name": "宽甸",
+      "trad": "寬甸",
+      "pinyin": "Kuandian",
+      "alias": true,
+      "note": "后来的写法，如清代的宽甸县",
+      "begin": 1576,
+      "end": 1606
+    },
+    {
+      "name": "定辽右卫",
+      "trad": "定遼右衛",
+      "pinyin": "Dingliao Youwei",
+      "alias": true,
+      "note": "万历四年（1576）从凤凰城迁来",
+      "begin": 1576,
+      "end": 1606,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1576,
+      "end": 1606,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.7728,
+          40.7286
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "chgis-cnty",
+        "gjtsjc-rongzheng46"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省宽甸满族自治县",
+    "formerly": [
+      "辽宁宽甸县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1576,
+      "end": 1606,
+      "sourceIds": [
+        "gjtsjc-rongzheng46",
+        "mingshi-238"
+      ]
+    }
+  ],
+  "notes": "辽东东边的卫城，1582 年定辽右卫驻在这里。万历初年李成梁建议把险山堡移到宽佃，「可拓地七八百里」；万历三十四年（1606）「成梁以地孤懸難守」，又放弃了，「盡徙居民于內地」（《明史·李成梁传》）。万历四年（1576）题准，定辽右卫的「衛治倉學俱遷寬奠」（《古今图书集成·戎政典》卷四十六引《会典》）；《明史·地理志》没有写这次搬迁，仍说定辽右卫在都司城里。CHGIS 没有明代辽东的点，坐标借用清代宽甸县的点（SYS_ID 79042，1876–1911，原注「今辽宁省宽甸县驻地」），**推定**明代的宽奠城也在这里。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-238",
+    "mingshi-222",
+    "mingshi-dili2",
+    "gjtsjc-rongzheng46"
+  ]
+}

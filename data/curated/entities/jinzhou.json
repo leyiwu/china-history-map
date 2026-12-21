@@ -1,0 +1,76 @@
+{
+  "id": "jinzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "锦州",
+      "trad": "錦州",
+      "pinyin": "Jinzhou",
+      "begin": 1391,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "广宁中屯卫",
+      "trad": "廣寧中屯衛",
+      "pinyin": "Guangning Zhongtunwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1391,
+      "end": 1642,
+      "level": "卫"
+    },
+    {
+      "name": "广宁左屯卫",
+      "trad": "廣寧左屯衛",
+      "pinyin": "Guangning Zuotunwei",
+      "alias": true,
+      "note": "洪武二十四年（1391）置，后来迁到这里的卫",
+      "begin": 1391,
+      "end": 1642,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1391,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1353,
+          41.1129
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-43"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省锦州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1391,
+      "end": 1642,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司广宁中屯卫、广宁左屯卫的卫城。元代是锦州，设卫以后城名还叫锦州（如《明史·熹宗本纪》「大清兵圍錦州」）。《明史·地理志二》：广宁中屯卫「元錦州，屬大寧路。洪武初，州廢。二十四年九月置衛」，「東南距都司六百里」；广宁左屯卫「洪武二十四年九月置於遼河西，後徙廣寧中屯衛城」。崇德七年（1642）三月归清（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代锦县的点（SYS_ID 79022，1662–1911），原注「今辽宁省锦州市城区」：《大清一统志》卷四十三说「故廣寧中屯衛即錦州府治」，是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "mingshi-22",
+    "qingshigao-dili2",
+    "dqytz-43"
+  ]
+}

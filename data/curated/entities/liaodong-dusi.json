@@ -40,7 +40,6 @@
         ]
       },
       "precision": "area",
-      "inferred": true,
       "sourceIds": [
         "chgis-cnty",
         "mingshi-dili2"

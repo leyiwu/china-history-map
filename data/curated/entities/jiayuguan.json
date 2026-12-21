@@ -1,0 +1,41 @@
+{
+  "id": "jiayuguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "嘉峪关",
+      "trad": "嘉峪關",
+      "pinyin": "Jiayuguan",
+      "begin": 1372,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.2162,
+          39.8015
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jiayuguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省嘉峪关市峪泉镇嘉峪关村"
+  },
+  "notes": "河西走廊西头的关，在肃州卫西边。《明史·地理志三》肃州卫：「西有嘉峪山，其西麓即嘉峪關也。弘治七年正月扁關曰鎮西」。据维基百科「嘉峪关」条，洪武五年（1372）始建，嘉靖十八年（1539）在关南关北修筑两翼长城。坐标依据：Wikidata Q1193122。",
+  "sources": [
+    "wikidata",
+    "zhwiki-jiayuguan",
+    "mingshi-dili3"
+  ]
+}

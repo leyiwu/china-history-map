@@ -1,0 +1,76 @@
+{
+  "id": "qiantun-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "前屯卫",
+      "trad": "前屯衛",
+      "pinyin": "Qiantun Wei",
+      "begin": 1393,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "广宁前屯卫",
+      "trad": "廣寧前屯衛",
+      "pinyin": "Guangning Qiantunwei",
+      "alias": true,
+      "note": "全称",
+      "begin": 1393,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "瑞州",
+      "trad": "瑞州",
+      "pinyin": "Ruizhou",
+      "alias": true,
+      "note": "元代的州，洪武七年（1374）废",
+      "begin": 1368,
+      "end": 1374,
+      "level": "州"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0988,
+          40.1857
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "dqytz-43",
+        "zhwiki-ruizhou"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省绥中县前卫镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1393,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司最西的卫城，往西就是山海关。《明史·地理志二》：广宁前屯卫「元瑞州，屬大寧路。洪武初，屬永平府。七年七月，州廢。二十六年正月置衛」，「西有山海關，與北直撫寧縣界」。《大清一统志》卷四十三说「瑞州故城在寧逺州西南一百三十里」，明代改置广宁前屯卫，西到山海关六十里，南到海二十里。维基百科「瑞州 (金朝)」条说瑞州治所在今绥中县前卫镇。CHGIS 没有这座城，坐标取前卫镇（Wikidata Q10898836），离山海关约 35 公里，和六十里对得上。顺治元年（1644）归清（《清史稿·地理志二》）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-43",
+    "zhwiki-ruizhou"
+  ]
+}

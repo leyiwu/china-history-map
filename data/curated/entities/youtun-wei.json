@@ -1,0 +1,64 @@
+{
+  "id": "youtun-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "右屯卫",
+      "trad": "右屯衛",
+      "pinyin": "Youtun Wei",
+      "begin": 1394,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "广宁右屯卫",
+      "trad": "廣寧右屯衛",
+      "pinyin": "Guangning Youtunwei",
+      "alias": true,
+      "note": "全称",
+      "begin": 1394,
+      "end": 1644,
+      "level": "卫城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5276,
+          41.1114
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "dqytz-43"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省凌海市右卫满族镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1394,
+      "end": 1622,
+      "sourceIds": [
+        "mingshi-dili2",
+        "dqytz-43"
+      ]
+    }
+  ],
+  "notes": "辽东都司广宁右屯卫的卫城。《明史·地理志二》：「元廣寧府地。洪武二十六年正月置於十三山堡。二十七年遷於舊閭陽縣之臨海鄉」。《大清一统志》卷四十三：「故廣寧右屯衞在錦縣東南七十里」，永乐年间筑城，「周四里有奇」。今凌海市右卫满族镇的名字里还有「右卫」，**推定**卫城在这一带。CHGIS 没有这座城，坐标取右卫满族镇（Wikidata Q10916241），在锦州城正东约 33 公里，和「東南七十里」的方向略有出入，只表示大致位置。天命七年（1622）守将降后金，天聪元年（1627）又有明兵防守（《大清一统志》引《实录》）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "dqytz-43"
+  ]
+}

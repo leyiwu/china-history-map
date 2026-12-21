@@ -1,0 +1,74 @@
+{
+  "id": "shenyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沈阳",
+      "trad": "瀋陽",
+      "pinyin": "Shenyang",
+      "begin": 1398,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "沈阳中卫",
+      "trad": "瀋陽中衛",
+      "pinyin": "Shenyang Zhongwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1398,
+      "end": 1621,
+      "level": "卫"
+    },
+    {
+      "name": "盛京",
+      "trad": "盛京",
+      "pinyin": "Shengjing",
+      "alias": true,
+      "note": "后金天聪八年（1634）起的名字",
+      "begin": 1634,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1398,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.4199,
+          41.7882
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省沈阳市（老城区）"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1398,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-22"
+      ]
+    }
+  ],
+  "notes": "辽东都司沈阳中卫的卫城。《明史·地理志二》：沈阳中卫「元瀋陽路。洪武初廢。三十一年閏五月置衛」，「南距都司百二十里」。天启元年（1621）三月「大清兵取瀋陽」（《明史·熹宗本纪》）；后金天命十年（1625）迁都到这里，天聪八年（1634）「尊為盛京」（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代承德县的点（SYS_ID 79004，1664–1911），原注「今辽宁沈阳市老城区」：盛京城是天聪五年「因明瀋陽衞城增修」的（同上），是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "mingshi-22",
+    "qingshigao-dili2"
+  ]
+}

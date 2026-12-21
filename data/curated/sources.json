@@ -1708,5 +1708,71 @@
     "title": "《明史·职官志四》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B775",
     "citation": "张廷玉等《明史》卷七十五，志第五十一，职官四。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-222",
+    "title": "《明史·张学颜传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7222",
+    "citation": "张廷玉等《明史》卷二百二十二，列传第一百一十。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-238",
+    "title": "《明史·李成梁传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7238",
+    "citation": "张廷玉等《明史》卷二百三十八，列传第一百二十六。维基文库点校本。"
+  },
+  {
+    "id": "qingshigao-dili2",
+    "title": "《清史稿·地理志二》（奉天）",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B755",
+    "citation": "赵尔巽等《清史稿》卷五十五，志三十，地理二。维基文库。用来核对清代的州县城是明代哪座卫城、各城哪一年归后金。"
+  },
+  {
+    "id": "dqytz-38",
+    "title": "《大清一统志》卷三十八（奉天府，城池）",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7038",
+    "citation": "和珅等《钦定大清一统志》卷三十八。维基文库，四库全书本。"
+  },
+  {
+    "id": "dqytz-39",
+    "title": "《大清一统志》卷三十九（奉天府，古迹）",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7039",
+    "citation": "和珅等《钦定大清一统志》卷三十九。维基文库，四库全书本。"
+  },
+  {
+    "id": "dqytz-43",
+    "title": "《大清一统志》卷四十三（锦州府）",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7043",
+    "citation": "和珅等《钦定大清一统志》卷四十三。维基文库，四库全书本。"
+  },
+  {
+    "id": "dqytz-205",
+    "title": "《大清一统志》卷二百五（甘州府）",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7205",
+    "citation": "和珅等《钦定大清一统志》卷二百五。维基文库，四库全书本。"
+  },
+  {
+    "id": "gjtsjc-rongzheng46",
+    "title": "《古今图书集成·戎政典》卷四十六",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E7%B6%93%E6%BF%9F%E5%BD%99%E7%B7%A8/%E6%88%8E%E6%94%BF%E5%85%B8/%E7%AC%AC046%E5%8D%B7",
+    "citation": "陈梦雷、蒋廷锡等《钦定古今图书集成·经济汇编·戎政典》第四十六卷，转引明代《会典》。维基文库。"
+  },
+  {
+    "id": "liubian-jilve",
+    "title": "《柳边纪略》",
+    "url": "https://zh.wikisource.org/zh/%E6%9F%B3%E9%82%8A%E7%B4%80%E7%95%A5",
+    "citation": "杨宾《柳边纪略》（清康熙年间）。维基文库。"
+  },
+  {
+    "id": "zhwiki-ruizhou",
+    "title": "维基百科「瑞州 (金朝)」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%B7%9E_(%E9%87%91%E6%9C%9D)",
+    "citation": "维基百科中文版「瑞州 (金朝)」条目（2026-12 查阅），引《中国行政区划通史·辽金卷》。二手资料。"
+  },
+  {
+    "id": "zhwiki-jiayuguan",
+    "title": "维基百科「嘉峪关」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%B3%AA%E5%85%B3",
+    "citation": "维基百科中文版「嘉峪关」条目（2026-12 查阅）。二手资料。"
   }
 ]

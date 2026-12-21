@@ -1,0 +1,75 @@
+{
+  "id": "yizhou-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "义州",
+      "trad": "義州",
+      "pinyin": "Yizhou",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "义州卫",
+      "trad": "義州衛",
+      "pinyin": "Yizhou Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1387,
+      "end": 1622,
+      "level": "卫"
+    },
+    {
+      "name": "广宁后屯卫",
+      "trad": "廣寧後屯衛",
+      "pinyin": "Guangning Houtunwei",
+      "alias": true,
+      "note": "永乐八年（1410）迁到这里的卫",
+      "begin": 1410,
+      "end": 1622,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.243,
+          41.5394
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-43"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省义县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1387,
+      "end": 1622,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司义州卫的卫城，广宁后屯卫后来也迁到这里。《明史·地理志二》：义州卫「元義州，屬大寧路。洪武初，州廢。二十年八月置衛」，「東南距都司五百四十里」；广宁后屯卫「洪武二十六年正月置於舊懿州。永樂八年徙治義州衛城」。天命七年（1622）正月归后金（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代义州的点（SYS_ID 79023，1733–1911），原注「今辽宁义县驻地」：《大清一统志》卷四十三说「故義州衛在義州城内」，是同一座城。和鸭绿江边朝鲜的义州不是一处。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-43"
+  ]
+}

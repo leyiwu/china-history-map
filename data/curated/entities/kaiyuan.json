@@ -1,0 +1,97 @@
+{
+  "id": "kaiyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开原",
+      "trad": "開原",
+      "pinyin": "Kaiyuan",
+      "begin": 1388,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "开元",
+      "trad": "開元",
+      "pinyin": "Kaiyuan",
+      "alias": true,
+      "note": "元代的名字，洪武二十一年（1388）改开原；《明史·地理志二》有一处仍写作「開元城」",
+      "begin": 1368,
+      "end": 1388
+    },
+    {
+      "name": "三万卫",
+      "trad": "三萬衛",
+      "pinyin": "Sanwan Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1388,
+      "end": 1619,
+      "level": "卫"
+    },
+    {
+      "name": "辽海卫",
+      "trad": "遼海衛",
+      "pinyin": "Liaohai Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1393,
+      "end": 1619,
+      "level": "卫"
+    },
+    {
+      "name": "安乐州",
+      "trad": "安樂州",
+      "pinyin": "Anle Zhou",
+      "alias": true,
+      "note": "设在这座城里的州",
+      "begin": 1409,
+      "end": 1619,
+      "level": "州"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.0767,
+          42.6044
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-39"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省开原市（老城一带）",
+    "formerly": [
+      "辽宁开原县老城镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1388,
+      "end": 1619,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东最北的卫城，《明史·地理志二》说辽东都司「北至開原」。三万卫、辽海卫、安乐州同在一城：三万卫洪武二十年（1387）置于元开元路故城西，「二十一年，府罷，徙衛於開元城」；辽海卫「洪武二十三年三月置於牛家莊。二十六年徙三萬衛城」；安乐州「永樂七年置，在三萬衛城」。《清史稿·地理志二》说迁来时「改開元為開原」。天命四年（1619）六月归后金（同上）。CHGIS 没有明代辽东的点，坐标取清代开原县的点（SYS_ID 79008，1664–1911），原注「今辽宁开原县东北老城镇」：《大清一统志》卷三十九说「故三萬衛在開原縣城内」，是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-39"
+  ]
+}

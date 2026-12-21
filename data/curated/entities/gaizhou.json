@@ -1,0 +1,68 @@
+{
+  "id": "gaizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "盖州",
+      "trad": "蓋州",
+      "pinyin": "Gaizhou",
+      "begin": 1372,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "盖州卫",
+      "trad": "蓋州衛",
+      "pinyin": "Gaizhou Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1376,
+      "end": 1621,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.3595,
+          40.398
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-39"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省盖州市",
+    "formerly": [
+      "辽宁盖县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1376,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "notes": "辽东都司盖州卫的卫城。《明史·地理志二》：盖州卫「元蓋州，屬遼陽路。洪武四年廢。五年六月復置。九年十月置衛。二十八年四月，州復廢」，「北距都司二百四十里」；「海運之舟由此入遼河」。天命六年（1621）三月归后金（《清史稿·地理志二》）。CHGIS 没有明代辽东的点，坐标取清代盖平县的点（SYS_ID 79007，1664–1911），原注「今辽宁盖县驻地」：《大清一统志》卷三十九说「故蓋州衛在蓋平縣城内北隅」，是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "qingshigao-dili2",
+    "dqytz-39"
+  ]
+}
