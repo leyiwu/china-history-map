@@ -497,6 +497,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "hist-site-keepout", keepout);
   const isDisputed = ["==", ["get", "precision"], "disputed"];
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
+  // 方框先画，圆点画在上面：挨得近时（如汉阳和武昌）露出都城、省治的圆点
+  addGroup(map, seat, "hist-seat", square);
   addGroup(map, seat, "hist-site-approx", {
     type: "circle",
     source: "hist",
@@ -512,7 +514,6 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     source: "hist",
     paint: { "circle-radius": siteR(6.5), "circle-color": INK, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
-  addGroup(map, seat, "hist-seat", square);
   addGroup(map, seat, "hist-pass", {
     type: "circle",
     source: "hist",
