@@ -26,6 +26,7 @@
      否则取离郡国治所最近的，列进清单
 坐标取 CHGIS 记录里的 X_COOR、Y_COOR 字段（本站的单条记录也是这样取的）：东汉有效的县治点里有约一百条，shapefile 图形里的点
 和这两个字段相差超过 5 公里，字段和记录写的今址对得上，图形里的点不对（如鄳县的图形点在今漯河一带，今址和字段都在今罗山）。
+也有反过来的：字段不对、图形里的点和今址对得上，这几条用图形里的点，见 SHAPE_POINT。
 CHGIS 在东汉这一段缺得不少（196 年有效的县治点约一千个，郡国多边形只有十几个），对不上的县列进清单，不硬凑。
 """
 
@@ -65,6 +66,12 @@ HOLD = {
     ("合浦郡", "朱崖"): "CHGIS 朱崖县（25–241 年）在海南岛北部；海南岛属不属交州还没定（见 docs/todo.md），先不用",
     ("安定郡", "阴盘"): "CHGIS 只有 188 年以后的阴盘县（在今临潼东北，京兆境内，是东汉末的侨置地）；"
                        "《郡国志》时阴盘在安定郡本土，CHGIS 没有那时的位置。用它会在京兆画出一块凉州飞地，先不用",
+}
+# 坐标字段不对、图形里的点才对的：SYS_ID → 依据。用图形里的点（同 build_ming_seeds.py 的 SHAPE_POINT）。
+# 2026-12-21 把字段和图形相差超过 5 公里的点都拿今址和今天的地名（Wikidata）比了一遍。今址里的地名比得上的，只有下面这一条是字段错。
+# 郃阳县 70307 拿不准，没改：今址写「今陕西合阳县东夏阳镇」，字段在今韩城附近（和西汉的郃阳县 70424 相同），图形在今合阳县城
+SHAPE_POINT: dict[int, str] = {
+    200064: "沮县：今址写「今陕西略阳县东南茶店镇」，图形里的点就在今茶店镇；坐标字段在它北面约 9 公里",
 }
 
 
@@ -149,7 +156,8 @@ def main() -> None:
             pts.setdefault(county_key(rec["NAME_CH"]), []).append(
                 {"sys_id": rec["SYS_ID"], "name": rec["NAME_CH"], "beg": rec["BEG_YR"], "end": rec["END_YR"],
                  "in140": JGZ_YEAR in years,
-                 "pt": Point(rec["X_COOR"], rec["Y_COOR"]) if rec["X_COOR"] is not None and rec["Y_COOR"] is not None
+                 "pt": Point(rec["X_COOR"], rec["Y_COOR"])
+                 if rec["X_COOR"] is not None and rec["Y_COOR"] is not None and rec["SYS_ID"] not in SHAPE_POINT
                  else Point(shp.points[0])})
     # CHGIS 郡国多边形：140 年或 196 年有效的
     prefs = {}
