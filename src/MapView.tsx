@@ -8,7 +8,6 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SHOW_FROM_ZOOM } from "./config";
-import type { Period } from "./periods";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -30,8 +29,6 @@ type Props = {
   initialView: ViewState;
   features: FeatureCollection<Geometry>;
   seatFrom: SeatFrom;
-  /** 河名写在线上还是线旁边，见 periods.ts */
-  waterNames: Period["waterNames"];
   /** 地图署名里的历史数据部分（引用文字、推算方法、史料）：随年代变 */
   attribution: string[];
   selectedId: string | null;
@@ -88,6 +85,9 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   },
   "jun-point": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
   "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
+  // 替圆点、方框占位的看不见的图标，和它们同一级出现（用处见 addHistoricalLayers 里的河名）
+  "hist-site-keepout": { base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]], tiers: byRank },
+  "jun-keepout": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
 };
 const groupIds = (g: string) => [...GROUPS[g].tiers.map((t) => `${g}-${t.key}`), `${g}-sel`];
 const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
@@ -103,7 +103,7 @@ const HIST_LAYERS = {
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 const SITE_LAYERS = [...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-canal-hit", "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
+const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-river-label", "hist-canal-hit", "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -146,7 +146,6 @@ export function MapView(props: Props) {
         container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
         map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
         addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
-        if (propsRef.current.waterNames) applyWaterNames(map, propsRef.current.waterNames);
         readyRef.current = true;
         applyVisibility(map, propsRef.current.visibility);
         applySelection(map, propsRef.current.selectedId);
@@ -202,14 +201,11 @@ export function MapView(props: Props) {
     const map = mapRef.current;
     if (map && readyRef.current) (map.getSource("hist") as GeoJSONSource).setData(props.features);
   }, [props.features]);
-  // 换年代：州治、郡国两档的起始级别、河名的写法和地图署名跟着换
+  // 换年代：州治、郡国两档的起始级别和地图署名跟着换
   const { top, second } = props.seatFrom;
   useEffect(() => {
     if (mapRef.current && readyRef.current) applySeatFrom(mapRef.current, { top, second });
   }, [top, second]);
-  useEffect(() => {
-    if (mapRef.current && readyRef.current) applyWaterNames(mapRef.current, props.waterNames);
-  }, [props.waterNames]);
   const attribution = props.attribution.join("\n");
   useEffect(() => {
     const map = mapRef.current;
@@ -269,38 +265,6 @@ function applySeatFrom(map: MLMap, seat: SeatFrom) {
       const layer = map.getLayer(id);
       if (layer && layer.minzoom !== t.from(seat)) map.setLayerZoomRange(id, t.from(seat), layer.maxzoom ?? 24);
     }
-}
-
-/**
- * 河名写在线旁边时的写法：离线 1.2 个字；两个字拉开 0.7 个字，拐弯超过 30° 的地方不写，这样字不会叠在一起；
- * 离城近的地方写不下，所以隔得密一点，多几个位置可选
- */
-const WATER_NAME_BESIDE = { "text-offset": [0, -1.2], "text-letter-spacing": 0.7, "text-max-angle": 30, "symbol-spacing": 110 };
-
-/** 换年代时，河名换写法 */
-function applyWaterNames(map: MLMap, mode: Props["waterNames"]) {
-  const beside = mode === "beside";
-  for (const [k, v] of Object.entries(WATER_NAME_BESIDE)) map.setLayoutProperty("hist-river-label", k as never, (beside ? v : undefined) as never);
-  // 名字从最上面的层开始摆：挪到城的圆点和城名底下，就是让城名先摆。选中的河也画在它们底下，红线不从城名上划过。
-  // 不写在旁边的年代放回原处（见 addHistoricalLayers：河名、选中的线、选中的点挨着）
-  const sites = groupIds("hist-site-approx")[0];
-  map.moveLayer("hist-selected-line", beside ? sites : "hist-selected-point");
-  map.moveLayer("hist-river-label", beside ? sites : "hist-selected-line");
-  // 圆点不参与避让：给每个圆点放一个看不见的图标占住位置，河名就不会写到圆点上。圆点都画出来的级别起才放
-  if (map.getLayer("hist-site-keepout")) map.removeLayer("hist-site-keepout");
-  if (!beside) return;
-  if (!map.hasImage("blank")) map.addImage("blank", { width: 1, height: 1, data: new Uint8Array(4) });
-  map.addLayer(
-    {
-      id: "hist-site-keepout",
-      type: "symbol",
-      source: "hist",
-      minzoom: Z.place,
-      filter: ["in", ["get", "kind"], ["literal", ["site", "pass"]]],
-      layout: { "icon-image": "blank", "icon-padding": 9, "icon-allow-overlap": true },
-    },
-    sites,
-  );
 }
 
 function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat: SeatFrom) {
@@ -488,6 +452,45 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": THEME.canal, "line-width": THEME.canalWidth, "line-dasharray": THEME.canalDash },
   });
+  // 选中的线（河、州的外框）画在城的圆点和名字底下，红线不从城名上划过
+  map.addLayer({
+    id: "hist-selected-line",
+    type: "line",
+    source: "hist",
+    filter: ["==", ["get", "id"], ""],
+    paint: { "line-color": THEME.selected, "line-width": 4, "line-opacity": 0.9 },
+  });
+  // 河名写在线旁边，不压河边的城。名字从最上面的层开始摆，这一层在城名、郡名、湖名底下，所以让它们先摆。
+  // 河道、运河一直画，名字放大才写
+  map.addLayer({
+    id: "hist-river-label",
+    type: "symbol",
+    source: "hist",
+    minzoom: Z.waterName,
+    filter: ["in", ["get", "kind"], ["literal", ["river", "canal"]]],
+    layout: {
+      "symbol-placement": "line",
+      "text-field": ["get", "name"],
+      "text-font": ["Noto Sans Regular"],
+      "text-size": 13,
+      // 离线 1.2 个字；两个字拉开 0.7 个字，拐弯超过 30° 的地方不写，字才不会叠在一起
+      "text-offset": [0, -1.2],
+      "text-letter-spacing": 0.7,
+      "text-max-angle": 30,
+      // 隔多少像素写一个：缩小时城挤，隔得密一些，多几个位置可选；放大后隔开，免得同一个名字一路重复
+      "symbol-spacing": ["step", ["zoom"], 110, 7, 150, 8, 200] as never,
+    },
+    paint: {
+      "text-color": ["case", ["==", ["get", "kind"], "canal"], THEME.canalLabel, ["==", ["get", "lineColor"], "yellow"], RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
+      "text-halo-color": PAPER,
+      "text-halo-width": 2,
+    },
+  });
+  // 圆点、方框不参与避让：给每一个配一个看不见的图标占住位置，河名就不会写到它们上面
+  if (!map.hasImage("blank")) map.addImage("blank", { width: 1, height: 1, data: new Uint8Array(4) });
+  const keepout = { type: "symbol", source: "hist", layout: { "icon-image": "blank", "icon-padding": 9, "icon-allow-overlap": true } };
+  addGroup(map, seat, "jun-keepout", keepout);
+  addGroup(map, seat, "hist-site-keepout", keepout);
   const isDisputed = ["==", ["get", "precision"], "disputed"];
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
   addGroup(map, seat, "hist-site-approx", {
@@ -631,33 +634,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "icon-ignore-placement": false,
     },
   });
-  map.addLayer({
-    id: "hist-river-label",
-    type: "symbol",
-    source: "hist",
-    minzoom: Z.waterName,
-    filter: ["in", ["get", "kind"], ["literal", ["river", "canal"]]],
-    // 河道、运河一直画，名字放大才写
-    layout: {
-      "symbol-placement": "line",
-      "text-field": ["get", "name"],
-      "text-font": ["Noto Sans Regular"],
-      "text-size": 13,
-    },
-    paint: {
-      "text-color": ["case", ["==", ["get", "kind"], "canal"], THEME.canalLabel, ["==", ["get", "lineColor"], "yellow"], RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
-      "text-halo-color": PAPER,
-      "text-halo-width": 2,
-    },
-  });
-  // 选中高亮
-  map.addLayer({
-    id: "hist-selected-line",
-    type: "line",
-    source: "hist",
-    filter: ["==", ["get", "id"], ""],
-    paint: { "line-color": THEME.selected, "line-width": 4, "line-opacity": 0.9 },
-  });
+  // 选中的点：套一个红圈
   map.addLayer({
     id: "hist-selected-point",
     type: "circle",
@@ -701,10 +678,14 @@ function applyVisibility(map: MLMap, v: LayerVisibility) {
     }
     map.setLayoutProperty(layer.id, "visibility", on ? "visible" : "none");
   }
-  for (const [key, ids] of Object.entries(HIST_LAYERS)) {
-    const on = v[key as keyof LayerVisibility];
+  const show = (ids: string[], on: boolean) => {
     for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
-  }
+  };
+  for (const [key, ids] of Object.entries(HIST_LAYERS)) show(ids, v[key as keyof LayerVisibility]);
+  // 占位只为河名服务。打开现代底图时不占：不然圆点附近的今地名也会被挤掉，读者就没法对照古今了
+  const keepout = v.histRivers && !v.modernBase;
+  show(groupIds("hist-site-keepout"), keepout && v.histSites);
+  show(groupIds("jun-keepout"), keepout && v.histJun);
 }
 
 function applySelection(map: MLMap, id: string | null) {

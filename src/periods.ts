@@ -29,11 +29,6 @@ export type Period = {
     topSeatFrom: number;
     secondSeatFrom: number;
   };
-  /**
-   * 河名怎么写。不填：写在线上，比城名先摆，可能盖住河边的城。
-   * "beside"：写在线旁边，让城名先摆。沿河的城多的年代用（如 1582 年的大运河）
-   */
-  waterNames?: "beside";
   /** 图层面板和图例里只属于这个年代的字样 */
   labels: {
     /** 图层面板：一级政区（范围、界线和名字一起开关） */
@@ -127,8 +122,6 @@ export const PERIODS: Period[] = [
       topSeatFrom: 4,
       secondSeatFrom: 4.5,
     },
-    // 运河沿线的 19 座城就在线上：河名写在线上时，德州、东昌、苏州、邳州等在有的缩放级别会被盖住
-    waterNames: "beside",
     labels: {
       topLayer: "两京十三司（约略范围）",
       secondSeat: "都司治所（辽东、陕西行都司）",
