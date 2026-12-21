@@ -9,6 +9,51 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "重庆",
+      "trad": "重慶",
+      "pinyin": "Chongqing",
+      "begin": 1371,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "重庆府",
+      "trad": "重慶府",
+      "pinyin": "Chongqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "巴县",
+      "trad": "巴縣",
+      "pinyin": "Baxian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "巴郡",
+      "trad": "巴郡",
+      "pinyin": "Bajun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "南平",
+      "trad": "南平",
+      "pinyin": "Nanping",
+      "alias": true,
+      "note": "旧称；明代的南平县在福建",
+      "begin": 1371,
+      "end": 1644
     }
   ],
   "states": [
@@ -41,17 +86,48 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5571,
+          29.5603
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
     }
   ],
   "modern": {
     "name": "重庆市江北区（嘉陵江北岸）",
     "formerly": [
       "四川重庆市嘉陵江江北区"
-    ]
+    ],
+    "note": "201 年以后的江州和明代的重庆府城在嘉陵江南岸，今渝中区"
   },
-  "notes": "巴郡首县，今重庆。CHGIS 记 201 年起县治从嘉陵江北岸移到南岸。 坐标依据：CHGIS SYS_ID 44661（江州县，-314–200）；CHGIS SYS_ID 44662（江州县，201–486）。",
+  "notes": "巴郡首县，今重庆。CHGIS 记 201 年起县治从嘉陵江北岸移到南岸。 坐标依据：CHGIS SYS_ID 44661（江州县，-314–200）；CHGIS SYS_ID 44662（江州县，201–486）。 明代：重庆府城，属四川，在长江和嘉陵江汇合的地方。《明史·地理志四》：「重慶府元重慶路，屬四川南道宣慰司。洪武中，爲府」；附郭县是巴县，「大江經城南，又東經明月峽，至城東，與涪江合」。坐标取 CHGIS SYS_ID 96622（重庆府，1371–1911），原注「今四川省重庆市」，和上面 201 年以后的江州相距 0.2 公里，都在今渝中区。旧称照《明一统志》卷六十九「郡名」录：「巴郡〈秦名〉南平〈唐名〉」。",
   "sources": [
     "chgis-cnty",
-    "wikidata"
+    "wikidata",
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-69"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
   ]
 }

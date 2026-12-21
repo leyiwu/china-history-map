@@ -1,0 +1,70 @@
+{
+  "id": "zhenyuan-guizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇远",
+      "trad": "鎮遠",
+      "pinyin": "Zhenyuan",
+      "begin": 1413,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "镇远府",
+      "trad": "鎮遠府",
+      "pinyin": "Zhenyuan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1413,
+      "end": 1644
+    },
+    {
+      "name": "镇远卫",
+      "trad": "鎮遠衛",
+      "pinyin": "Zhenyuan Wei",
+      "alias": true,
+      "note": "府城对岸的卫，属湖广都司",
+      "begin": 1413,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1413,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.4174,
+          27.0521
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省镇远县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "镇远府城，属贵州。《明史·地理志七》：「永樂十一年二月置鎮遠府於州治，屬貴州布政司」；附郭县也叫镇远，「本鎮遠溪洞金容金達蠻夷長官司」，「弘治七年十月改爲鎮遠縣」。湖广都司的镇远卫「在府治西南鎮陽江西岸」（《读史方舆纪要》卷一百二十二）。坐标取 CHGIS SYS_ID 212052（镇远府，1413–1911），原注「今贵州省镇远县」。《明一统志》卷八十八没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "fyjy-122"
+  ]
+}

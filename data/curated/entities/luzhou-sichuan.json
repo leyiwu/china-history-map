@@ -1,0 +1,73 @@
+{
+  "id": "luzhou-sichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泸州",
+      "trad": "瀘州",
+      "pinyin": "Luzhou",
+      "begin": 1373,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "江阳",
+      "trad": "江陽",
+      "pinyin": "Jiangyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "泸川",
+      "trad": "瀘川",
+      "pinyin": "Luchuan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.4481,
+          28.8875
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省泸州市江阳区",
+    "formerly": [
+      "四川泸州市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "泸州州城，直隶四川布政司，在长江和沱江汇合的地方。《明史·地理志四》：「瀘州元屬重慶路。洪武六年直隸四川行省。九年直隸布政司。舊治在州東茜草壩。洪武中徙此」；「大江在東，一名瀘江，又名汶江，資水自州北來合焉，亦曰中江」。坐标取 CHGIS SYS_ID 96607（泸州，1373–1911），原注「今四川省泸州市」。旧称照《明一统志》卷七十二「郡名」录：「江陽〈漢名〉瀘川〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-72"
+  ]
+}

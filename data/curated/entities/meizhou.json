@@ -1,0 +1,82 @@
+{
+  "id": "meizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "眉州",
+      "trad": "眉州",
+      "pinyin": "Meizhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "眉山",
+      "trad": "眉山",
+      "pinyin": "Meishan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "齐通",
+      "trad": "齊通",
+      "pinyin": "Qitong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "通义",
+      "trad": "通義",
+      "pinyin": "Tongyi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.833,
+          30.0464
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省眉山市东坡区",
+    "formerly": [
+      "四川眉山县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "眉州州城，直隶四川布政司，在岷江西岸。《明史·地理志四》：「眉州元屬嘉定府路。洪武九年四月降爲縣，仍屬嘉定州。十三年十一月復爲州，直隸布政司」；「東有玻璃江，即大江也」。坐标取 CHGIS SYS_ID 96609（眉州，1380–1911），原注「今四川省眉山县」。旧称照《明一统志》卷七十一「郡名」录：「齊通〈南齊名〉眉山〈隋名〉通義〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-71"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "tongchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "潼川",
+      "trad": "潼川",
+      "pinyin": "Tongchuan",
+      "begin": 1376,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "潼川州",
+      "trad": "潼川州",
+      "pinyin": "Tongchuan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "昌城",
+      "trad": "昌城",
+      "pinyin": "Changcheng",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "新城",
+      "trad": "新城",
+      "pinyin": "Xincheng",
+      "alias": true,
+      "note": "旧称；明代叫新城的县在北直隶、山东、江西和浙江",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "东川",
+      "trad": "東川",
+      "pinyin": "Dongchuan",
+      "alias": true,
+      "note": "旧称；明代的东川军民府是另一处，在四川最南边",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0868,
+          31.0903
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省三台县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "潼川州城，直隶四川布政司。《明史·地理志四》：「潼川州元潼川府，直隸四川行省。洪武九年四月降爲州，以州治郪縣省入，直隸布政司。北有涪江，南有中江流合焉」。坐标取 CHGIS SYS_ID 96633（潼川州，1376–1733），原注「今四川省三台县」。《明一统志》卷七十一「郡名」录：「梓潼〈蜀漢名〉昌城〈西魏名〉新城〈隋名〉東川〈宋名〉」。明代另有梓潼县，在州城北面约 60 公里，所以「梓潼」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-71"
+  ]
+}

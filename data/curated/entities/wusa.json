@@ -1,0 +1,83 @@
+{
+  "id": "wusa",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乌撒",
+      "trad": "烏撒",
+      "pinyin": "Wusa",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "乌撒府",
+      "trad": "烏撒府",
+      "pinyin": "Wusa Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "乌撒军民府",
+      "trad": "烏撒軍民府",
+      "pinyin": "Wusa Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "乌撒卫",
+      "trad": "烏撒衛",
+      "pinyin": "Wusa Wei",
+      "alias": true,
+      "note": "同城的卫，属贵州都司",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2868,
+          26.8623
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省威宁彝族回族苗族自治县",
+    "formerly": [
+      "贵州威宁县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1383,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "乌撒军民府城，明代属四川，今属贵州。《明史·地理志四》：「烏撒軍民府元烏撒路，後至元元年九月屬四川行省。洪武十五年正月爲府，屬雲南布政司。十六年正月改屬四川布政司。十七年五月升爲軍民府」。贵州都司的乌撒卫「在府治南」（《读史方舆纪要》卷七十三）。坐标取 CHGIS SYS_ID 212027（乌撒府，1382–1663），原注「今贵州省威宁县治」。《明一统志》卷七十二「郡名」只有「烏撒〈以酋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-72",
+    "fyjy-73"
+  ]
+}

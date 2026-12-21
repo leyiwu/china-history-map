@@ -1,0 +1,87 @@
+{
+  "id": "liping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黎平",
+      "trad": "黎平",
+      "pinyin": "Liping",
+      "begin": 1413,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "黎平府",
+      "trad": "黎平府",
+      "pinyin": "Liping Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1413,
+      "end": 1644
+    },
+    {
+      "name": "五开卫",
+      "trad": "五開衛",
+      "pinyin": "Wukai Wei",
+      "alias": true,
+      "note": "同城的卫，属湖广都司",
+      "begin": 1413,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1413,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1293,
+          26.2237
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省黎平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1601,
+      "end": 1602,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1603,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "黎平府城，属贵州。《明史·地理志七》：「洪武十八年正月置五開衛，屬湖廣都司，後廢。三十五年十一月復置。永樂十一年二月置黎平府於衛城，屬貴州布政司。弘治十年徙府治衛南。萬曆二十九年十一月改府屬湖廣。三十一年四月還屬貴州」。坐标取 CHGIS SYS_ID 99444（黎平府，1414–1911），原注「今贵州省黎平县德凤镇」。《明一统志》卷八十八没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

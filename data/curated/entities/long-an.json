@@ -1,0 +1,87 @@
+{
+  "id": "long-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙州",
+      "trad": "龍州",
+      "pinyin": "Longzhou",
+      "note": "先后是军民千户所、宣抚司，改设龙安府以前的名字",
+      "begin": 1389,
+      "end": 1566
+    },
+    {
+      "name": "龙安",
+      "trad": "龍安",
+      "pinyin": "Long'an",
+      "begin": 1567,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "龙安府",
+      "trad": "龍安府",
+      "pinyin": "Long'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1567,
+      "end": 1644
+    },
+    {
+      "name": "平武",
+      "trad": "平武",
+      "pinyin": "Pingwu",
+      "alias": true,
+      "note": "旧称，隋代的名字；万历十八年（1590）设的附郭县也叫这个名字",
+      "begin": 1389,
+      "end": 1644
+    },
+    {
+      "name": "龙门",
+      "trad": "龍門",
+      "pinyin": "Longmen",
+      "alias": true,
+      "note": "旧称；明代的龙门县在广东",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5281,
+          32.4102
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省平武县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "龙安府城，属四川，在涪江上游。《明史·地理志四》：「宣德七年改龍州宣撫司，直隸布政司。嘉靖四十五年十二月改曰龍安府」（公历已经是 1567 年初）；州城「二十二年又徙於盤龍壩箭樓山之麓，即今治也」，所以从洪武二十二年（1389）算起。1582 年还没有附郭县，平武县「本名寧武，萬曆十八年四月置，後更名」。坐标取 CHGIS SYS_ID 96618（龙安府，1567–1911），原注「今四川省平武县治」。《明一统志》卷七十「郡名」录：「江油〈後魏名〉平武龍門〈俱隋名〉」。明代的龙安府另有江油县，所以「江油」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-70"
+  ]
+}

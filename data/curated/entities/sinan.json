@@ -1,0 +1,89 @@
+{
+  "id": "sinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思南",
+      "trad": "思南",
+      "pinyin": "Sinan",
+      "begin": 1413,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "思南府",
+      "trad": "思南府",
+      "pinyin": "Sinan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1413,
+      "end": 1644
+    },
+    {
+      "name": "水德江",
+      "trad": "水德江",
+      "pinyin": "Shuidejiang",
+      "alias": true,
+      "note": "附郭的长官司，万历三十三年（1605）改成安化县",
+      "begin": 1413,
+      "end": 1604
+    },
+    {
+      "name": "安化",
+      "trad": "安化",
+      "pinyin": "Anhua",
+      "alias": true,
+      "note": "附郭县，万历三十三年（1605）由水德江长官司改设",
+      "begin": 1605,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁夷",
+      "trad": "寧夷",
+      "pinyin": "Ningyi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1413,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1413,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2418,
+          27.9401
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省思南县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "思南府城，属贵州，在乌江边。《明史·地理志七》：「永樂十一年二月改爲府，屬貴州布政司。隆慶四年三月徙治平溪衛。尋復故」。附郭的是水德江、蛮夷两个长官司；水德江后来改成安化县，「萬曆三十三年改置安化縣」，1582 年还是长官司。坐标取 CHGIS SYS_ID 99463（思南府，1414–1911），原注「今贵州省思南县思唐镇」。旧称照《明一统志》卷八十八「郡名」录：「寧夷〈唐名〉」，思州府也是这个旧称。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-88"
+  ]
+}

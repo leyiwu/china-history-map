@@ -1,0 +1,70 @@
+{
+  "id": "dongchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东川",
+      "trad": "東川",
+      "pinyin": "Dongchuan",
+      "begin": 1393,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "东川府",
+      "trad": "東川府",
+      "pinyin": "Dongchuan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "东川军民府",
+      "trad": "東川軍民府",
+      "pinyin": "Dongchuan Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1393,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2946,
+          26.4206
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省会泽县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1393,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "东川军民府城，明代属四川，今属云南。《明史·地理志四》：「洪武十五年正月爲府。十七年五月升爲軍民府，改屬四川布政司。二十一年六月廢。二十六年五月復置。西南有馬鞍山，府舊治在焉。尋移治萬額山之南」；这里从洪武二十六年（1393）算起。坐标取 CHGIS SYS_ID 80090（东川府，1393–1911），原注「云南会泽县治」。《明一统志》卷七十二「郡名」只有「東川〈蒙氏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-72"
+  ]
+}

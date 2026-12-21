@@ -1,0 +1,61 @@
+{
+  "id": "shiqian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石阡",
+      "trad": "石阡",
+      "pinyin": "Shiqian",
+      "begin": 1413,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "石阡府",
+      "trad": "石阡府",
+      "pinyin": "Shiqian Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1413,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1413,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2276,
+          27.5211
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省石阡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "石阡府城，属贵州。《明史·地理志七》：「石阡府本思州宣慰司地。永樂十一年二月置石阡府」；附郭的是石阡长官司，「永樂十二年三月爲石阡府治」。坐标取 CHGIS SYS_ID 212053（石阡府，1413–1911），原注「今贵州省石阡县」。《明一统志》卷八十八「郡名」只有「石阡〈元名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-88"
+  ]
+}

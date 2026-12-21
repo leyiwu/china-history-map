@@ -1,0 +1,89 @@
+{
+  "id": "zhenxiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇雄",
+      "trad": "鎮雄",
+      "pinyin": "Zhenxiong",
+      "begin": 1526,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "镇雄府",
+      "trad": "鎮雄府",
+      "pinyin": "Zhenxiong Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1526,
+      "end": 1644
+    },
+    {
+      "name": "镇雄军民府",
+      "trad": "鎮雄軍民府",
+      "pinyin": "Zhenxiong Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1526,
+      "end": 1644
+    },
+    {
+      "name": "芒部",
+      "trad": "芒部",
+      "pinyin": "Mangbu",
+      "alias": true,
+      "note": "嘉靖五年（1526）改名以前的府名",
+      "begin": 1382,
+      "end": 1525
+    },
+    {
+      "name": "芒布",
+      "trad": "芒布",
+      "pinyin": "Mangbu",
+      "alias": true,
+      "note": "芒部的另一种写法",
+      "begin": 1382,
+      "end": 1525
+    }
+  ],
+  "states": [
+    {
+      "begin": 1526,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.8707,
+          27.4425
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省镇雄县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1526,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "镇雄军民府城，明代属四川，今属云南，「土官隴氏世守其地」（《读史方舆纪要》卷七十三）。《明史·地理志四》：「鎮雄府元芒部路，屬雲南行省。洪武十五年正月爲府。十六年正月改屬四川布政司。十七年五月升爲軍民府。嘉靖五年四月改府名。萬曆三十七年五月罷稱軍民府」。改名的年份，《方舆纪要》写「嘉靖三年改爲鎮雄軍民府」，这里按《明史》。坐标取 CHGIS SYS_ID 212022（镇雄府，1543–1727），原注「今云南省镇雄县」。旧称照《明一统志》卷七十「郡名」录：「芒布〈以酋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-70",
+    "fyjy-73"
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "anshun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安顺",
+      "trad": "安順",
+      "pinyin": "Anshun",
+      "begin": 1532,
+      "end": 1601,
+      "level": "直隶州城"
+    },
+    {
+      "name": "安顺",
+      "trad": "安順",
+      "pinyin": "Anshun",
+      "begin": 1602,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "安顺州",
+      "trad": "安順州",
+      "pinyin": "Anshun Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1532,
+      "end": 1601
+    },
+    {
+      "name": "安顺军民府",
+      "trad": "安順軍民府",
+      "pinyin": "Anshun Junmin Fu",
+      "alias": true,
+      "note": "万历三十年（1602）升府以后的府名",
+      "begin": 1602,
+      "end": 1644
+    },
+    {
+      "name": "安顺府",
+      "trad": "安順府",
+      "pinyin": "Anshun Fu",
+      "alias": true,
+      "note": "万历三十年（1602）升府以后的府名",
+      "begin": 1602,
+      "end": 1644
+    },
+    {
+      "name": "普定卫",
+      "trad": "普定衛",
+      "pinyin": "Puding Wei",
+      "alias": true,
+      "note": "同城的卫",
+      "begin": 1532,
+      "end": 1644
+    },
+    {
+      "name": "普定",
+      "trad": "普定",
+      "pinyin": "Puding",
+      "alias": true,
+      "note": "同城的普定卫",
+      "begin": 1532,
+      "end": 1644
+    },
+    {
+      "name": "普川",
+      "trad": "普川",
+      "pinyin": "Puchuan",
+      "alias": true,
+      "note": "旧称，本来是普定卫的",
+      "begin": 1532,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1532,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9286,
+          26.2481
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省安顺市西秀区",
+    "formerly": [
+      "贵州安顺市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1532,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "安顺州城，1582 年是直隶贵州布政司的州，和普定卫同城；到万历三十年（1602）才升成安顺军民府。《明史·地理志七》：「正統三年八月直隸貴州布政司。成化中，徙州治普定衛城。萬曆三十年九月升安順軍民府」。搬进卫城的年份说法不同：《明史》说成化中，《名胜志》说「嘉靖中州移治普定衛城內」（《读史方舆纪要》卷一百二十一引），CHGIS 作 1532 年，这里从 1532 年算起。坐标取 CHGIS SYS_ID 212403（安顺州，1532–1601），它的原注「今贵州省安顺市西秀区旧州镇」说的是搬迁以前的旧州，坐标本身在今安顺城区。旧称照《明一统志》卷八十八「郡名」录：「普川〈普定衛舊名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-88",
+    "fyjy-121"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "kuizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "夔州",
+      "trad": "夔州",
+      "pinyin": "Kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "夔州府",
+      "trad": "夔州府",
+      "pinyin": "Kuizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "奉节",
+      "trad": "奉節",
+      "pinyin": "Fengjie",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "固陵",
+      "trad": "固陵",
+      "pinyin": "Guling",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "云安",
+      "trad": "雲安",
+      "pinyin": "Yun'an",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "alias": true,
+      "note": "旧称，汉代的名字；明代叫永宁的府州县有好几处，都不在这里",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5241,
+          31.0453
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市奉节县",
+    "formerly": [
+      "四川奉节县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "夔州府城，属四川，在长江北岸、瞿塘峡西口。《明史·地理志四》：「洪武四年爲府。九年四月降爲州，屬重慶府。十年五月直隸布政司。十三年十一月復爲府」；附郭县奉节「東北有赤甲山。東有白帝山，又有白鹽山。南濱江。東出爲瞿唐峽」。三国的鱼复（白帝城）在它东面约 4 公里。坐标取 CHGIS SYS_ID 96614（夔州府，1380–1911），原注「今四川省奉节县」，说的是老县城；今天的奉节县城在它西面约 6 公里。《明一统志》卷七十「郡名」录：「永寧巴東〈俱漢名〉固陵〈蜀漢名〉雲安〈唐名〉」。明代的归州另有巴东县，在夔州东面，所以「巴東」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-70"
+  ]
+}

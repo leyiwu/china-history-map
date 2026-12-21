@@ -1,0 +1,90 @@
+{
+  "id": "zhenning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇宁",
+      "trad": "鎮寧",
+      "pinyin": "Zhenning",
+      "begin": 1532,
+      "end": 1601,
+      "level": "直隶州城"
+    },
+    {
+      "name": "镇宁",
+      "trad": "鎮寧",
+      "pinyin": "Zhenning",
+      "begin": 1602,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "镇宁州",
+      "trad": "鎮寧州",
+      "pinyin": "Zhenning Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1532,
+      "end": 1644
+    },
+    {
+      "name": "安庄卫",
+      "trad": "安莊衛",
+      "pinyin": "Anzhuang Wei",
+      "alias": true,
+      "note": "同城的卫",
+      "begin": 1532,
+      "end": 1644
+    },
+    {
+      "name": "安庄",
+      "trad": "安莊",
+      "pinyin": "Anzhuang",
+      "alias": true,
+      "note": "同城的安庄卫",
+      "begin": 1532,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1532,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.762,
+          26.0589
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省镇宁布依族苗族自治县",
+    "formerly": [
+      "贵州镇宁县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1532,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "镇宁州城，1582 年是直隶贵州布政司的州，和安庄卫同城；万历三十年（1602）改属安顺军民府。《明史·地理志七》：「正統三年八月直隸貴州布政司。嘉靖十一年六月徙州治安莊衛城。萬曆三十年九月屬府」。《名胜志》作嘉靖十二年（《读史方舆纪要》卷一百二十一引），这里按《明史》。坐标取 CHGIS SYS_ID 212039（镇宁州，1532–1601），原注「今贵州省镇宁县」。《明一统志》卷八十八没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "fyjy-121"
+  ]
+}

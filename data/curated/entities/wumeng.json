@@ -1,0 +1,84 @@
+{
+  "id": "wumeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乌蒙",
+      "trad": "烏蒙",
+      "pinyin": "Wumeng",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "乌蒙府",
+      "trad": "烏蒙府",
+      "pinyin": "Wumeng Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "乌蒙军民府",
+      "trad": "烏蒙軍民府",
+      "pinyin": "Wumeng Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "牂牁",
+      "trad": "牂牁",
+      "pinyin": "Zangke",
+      "alias": true,
+      "note": "旧称，汉代的郡名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.714,
+          27.3392
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昭通市昭阳区",
+    "formerly": [
+      "云南昭通市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1383,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "乌蒙军民府城，明代属四川，今属云南。《明史·地理志四》：「洪武十五年正月爲府，屬雲南布政司。十六年正月改屬四川布政司。十七年五月升爲軍民府」。坐标取 CHGIS SYS_ID 211993（乌蒙府，1382–1730），原注「今云南省昭通市治」。明代府治的确切位置待考：《读史方舆纪要》卷七十三说「洪武中土官阿普即元總管府舊址建立府治」，没有写在哪里；清代的昭通府城「舊為土城，本朝雍正十年改築磚城」（《嘉庆重修一统志》），也没有说是不是同一处。旧称照《明一统志》卷七十二「郡名」录：「牂牁〈漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-72",
+    "fyjy-73",
+    "jqytz-488"
+  ]
+}

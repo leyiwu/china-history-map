@@ -1,0 +1,100 @@
+{
+  "id": "pu-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "普安",
+      "trad": "普安",
+      "pinyin": "Pu'an",
+      "begin": 1576,
+      "end": 1601,
+      "level": "直隶州城"
+    },
+    {
+      "name": "普安",
+      "trad": "普安",
+      "pinyin": "Pu'an",
+      "begin": 1602,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "普安州",
+      "trad": "普安州",
+      "pinyin": "Pu'an Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1576,
+      "end": 1644
+    },
+    {
+      "name": "普安卫",
+      "trad": "普安衛",
+      "pinyin": "Pu'an Wei",
+      "alias": true,
+      "note": "同城的卫",
+      "begin": 1576,
+      "end": 1644
+    },
+    {
+      "name": "兴古",
+      "trad": "興古",
+      "pinyin": "Xinggu",
+      "alias": true,
+      "note": "旧称，蜀汉的郡名",
+      "begin": 1576,
+      "end": 1644
+    },
+    {
+      "name": "牂牁",
+      "trad": "牂牁",
+      "pinyin": "Zangke",
+      "alias": true,
+      "note": "旧称，汉代的郡名",
+      "begin": 1576,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1576,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6519,
+          25.7853
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省盘州市",
+    "formerly": [
+      "贵州盘县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1576,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "普安州城，1582 年是直隶贵州布政司的州，和普安卫算作一处；万历三十年（1602）改属安顺军民府。州治搬进卫城的年份有三说：《明史·地理志七》「萬曆十四年二月徙治普安衛城」（1586），《名胜志》「復遷衛郭，萬曆十三年遷入衛城」（1585，《读史方舆纪要》卷一百二十一引），CHGIS 作 1576 年。照《名胜志》，1582 年州治在卫城外的附郭，所以放在这里；照《明史》，那时可能还在卫城北面，待考。坐标取 CHGIS SYS_ID 212045（普安州，1576–1601），原注「今贵州省六盘水市盘县特区旧州镇」。旧称照《明一统志》卷八十八「郡名」录：「牂牁〈漢名〉興古〈蜀漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-88",
+    "fyjy-121"
+  ]
+}

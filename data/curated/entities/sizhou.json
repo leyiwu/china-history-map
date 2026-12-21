@@ -1,0 +1,79 @@
+{
+  "id": "sizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思州",
+      "trad": "思州",
+      "pinyin": "Sizhou",
+      "begin": 1413,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "思州府",
+      "trad": "思州府",
+      "pinyin": "Sizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1413,
+      "end": 1644
+    },
+    {
+      "name": "都坪",
+      "trad": "都坪",
+      "pinyin": "Duping",
+      "alias": true,
+      "note": "附郭的长官司，全名都坪峨异溪蛮夷长官司",
+      "begin": 1413,
+      "end": 1644
+    },
+    {
+      "name": "宁夷",
+      "trad": "寧夷",
+      "pinyin": "Ningyi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1413,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1413,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.7395,
+          27.2161
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省岑巩县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "思州府城，属贵州。《明史·地理志七》：「思州府元思州宣慰司。永樂十一年二月改爲府，屬貴州布政司」；附郭的是都坪峨异溪蛮夷长官司，「洪武六年置，二十五年省。永樂十二年三月復置」。坐标取 CHGIS SYS_ID 99464（思州府，1413–1769），原注「今贵州省岑巩县思旸镇」。旧称照《明一统志》卷八十八「郡名」录：「寧夷〈唐名〉」，思南府也是这个旧称。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-88"
+  ]
+}

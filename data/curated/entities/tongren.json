@@ -1,0 +1,63 @@
+{
+  "id": "tongren",
+  "kind": "site",
+  "names": [
+    {
+      "name": "铜仁",
+      "trad": "銅仁",
+      "pinyin": "Tongren",
+      "begin": 1413,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "铜仁府",
+      "trad": "銅仁府",
+      "pinyin": "Tongren Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1413,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1413,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1927,
+          27.7225
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省铜仁市碧江区",
+    "formerly": [
+      "贵州铜仁市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "铜仁府城，属贵州。《明史·地理志七》：「銅仁府本思州宣慰司地。永樂十一年二月置銅仁府」；附郭的是铜仁长官司，「萬曆二十六年四月改爲縣」，1582 年还不是县。坐标取 CHGIS SYS_ID 99468（铜仁府，1414–1911），原注「今贵州省铜仁市区」。《明一统志》卷八十八没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

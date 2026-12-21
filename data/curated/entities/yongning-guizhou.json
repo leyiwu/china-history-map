@@ -1,0 +1,92 @@
+{
+  "id": "yongning-guizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "note": "贵州的州",
+      "begin": 1532,
+      "end": 1601,
+      "level": "直隶州城"
+    },
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "note": "贵州的州",
+      "begin": 1602,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "永宁州",
+      "trad": "永寧州",
+      "pinyin": "Yongning Zhou",
+      "alias": true,
+      "note": "州名，属贵州",
+      "begin": 1532,
+      "end": 1644
+    },
+    {
+      "name": "关索岭",
+      "trad": "關索嶺",
+      "pinyin": "Guansuoling",
+      "alias": true,
+      "note": "州治在关索岭守御千户所城里",
+      "begin": 1532,
+      "end": 1644
+    },
+    {
+      "name": "打罕州",
+      "trad": "打罕州",
+      "pinyin": "Dahan Zhou",
+      "alias": true,
+      "note": "俗称，州治最早在打罕砦",
+      "begin": 1532,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1532,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.616,
+          25.9454
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省关岭布依族苗族自治县",
+    "formerly": [
+      "贵州关岭县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1532,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "永宁州城，1582 年是直隶贵州布政司的州；万历三十年（1602）改属安顺军民府。《明史·地理志七》：「嘉靖十一年三月徙州治關索嶺守禦千戶所城。萬曆三十年九月屬府」。《黔记》的说法不同：「宣德間改建於關索嶺所，俗仍謂之打罕州」，「萬曆四年又改建於安南衛」；《读史方舆纪要》卷一百二十一引了这段，认为后一句「似悞」。照《黔记》，1582 年的州治就在安南卫（今晴隆），这里按《明史》和 CHGIS 放在关索岭，待考。坐标取 CHGIS SYS_ID 212042（永宁州，1532–1601），原注「今贵州省关岭县关索镇」。《明一统志》卷八十八没有录它的「郡名」。四川另有永宁宣抚司，云南另有永宁府。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "fyjy-121"
+  ]
+}

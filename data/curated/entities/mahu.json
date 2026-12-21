@@ -1,0 +1,92 @@
+{
+  "id": "mahu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "马湖",
+      "trad": "馬湖",
+      "pinyin": "Mahu",
+      "begin": 1371,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "马湖府",
+      "trad": "馬湖府",
+      "pinyin": "Mahu Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "泥溪",
+      "trad": "泥溪",
+      "pinyin": "Nixi",
+      "alias": true,
+      "note": "附郭的长官司，万历十七年（1589）改成屏山县",
+      "begin": 1371,
+      "end": 1588
+    },
+    {
+      "name": "屏山",
+      "trad": "屏山",
+      "pinyin": "Pingshan",
+      "alias": true,
+      "note": "附郭县，万历十七年（1589）由泥溪长官司改设",
+      "begin": 1589,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "龙湖",
+      "trad": "龍湖",
+      "pinyin": "Longhu",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1605,
+          28.647
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省屏山县锦屏镇（老县城）",
+    "formerly": [
+      "四川屏山县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "马湖府城，属四川，在金沙江北岸。《明史·地理志四》：「馬湖府元馬湖路，屬敘南宣撫司。洪武四年十二月爲府」；附郭的屏山县「本泥溪長官司，洪武四年十二月置。萬曆十七年三月改縣」，1582 年还是长官司，「南有馬湖江」。坐标取 CHGIS SYS_ID 211045（马湖府，1371–1726），原注「今四川省屏山县治」，说的是老县城。雅称照《明一统志》卷七十「郡名」录：「龍湖〈郡志昔龍馬潛于馬湖江因名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-70"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "duyun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "都匀",
+      "trad": "都勻",
+      "pinyin": "Duyun",
+      "begin": 1494,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "都匀府",
+      "trad": "都勻府",
+      "pinyin": "Duyun Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1494,
+      "end": 1644
+    },
+    {
+      "name": "都匀卫",
+      "trad": "都勻衛",
+      "pinyin": "Duyun Wei",
+      "alias": true,
+      "note": "同城的卫，比府早设",
+      "begin": 1494,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1494,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5139,
+          26.2455
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省都匀市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1494,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "都匀府城，属贵州。《明史·地理志七》：「都勻府本都勻安撫司。洪武十九年十二月置。二十三年十月改都勻衛」，「弘治七年五月置都勻府於衛城」。坐标取 CHGIS SYS_ID 99422（都匀府，1494–1911），原注「今贵州省都匀市区」；它的坐标和图形相差 2.3 公里，都在今都匀城区一带。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

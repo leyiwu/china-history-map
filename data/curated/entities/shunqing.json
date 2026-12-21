@@ -1,0 +1,83 @@
+{
+  "id": "shunqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "顺庆",
+      "trad": "順慶",
+      "pinyin": "Shunqing",
+      "begin": 1371,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "顺庆府",
+      "trad": "順慶府",
+      "pinyin": "Shunqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "南充",
+      "trad": "南充",
+      "pinyin": "Nanchong",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宕渠",
+      "trad": "宕渠",
+      "pinyin": "Dangqu",
+      "alias": true,
+      "note": "旧称，刘宋的名字",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.0834,
+          30.791
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省南充市顺庆区",
+    "formerly": [
+      "四川南充市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "顺庆府城，属四川，在嘉陵江西岸。《明史·地理志四》：「順慶府元順慶路。洪武中，爲府」；附郭县是南充，「北有北津渡，縣舊治也。洪武中，徙今治」。坐标取 CHGIS SYS_ID 96616（顺庆府，1371–1911），原注「今四川省南充市」。旧称照《明一统志》卷六十八「郡名」录：「宕渠〈劉宋名〉南充〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-68"
+  ]
+}

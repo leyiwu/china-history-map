@@ -1,0 +1,83 @@
+{
+  "id": "baoning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保宁",
+      "trad": "保寧",
+      "pinyin": "Baoning",
+      "begin": 1371,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "保宁府",
+      "trad": "保寧府",
+      "pinyin": "Baoning Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "阆中",
+      "trad": "閬中",
+      "pinyin": "Langzhong",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "巴西",
+      "trad": "巴西",
+      "pinyin": "Baxi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9671,
+          31.5782
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省阆中市",
+    "formerly": [
+      "四川阆中县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "保宁府城，属四川，在嘉陵江边。《明史·地理志四》：「保寧府元屬廣元路。洪武四年直隸行省」；附郭县是阆中，「舊治在縣東，明玉珍徙於此」。坐标取 CHGIS SYS_ID 211286（保宁府，1371–1911），原注「今四川省阆中县」。旧称照《明一统志》卷六十八「郡名」录：「巴西〈晉名〉閬中〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-68"
+  ]
+}
