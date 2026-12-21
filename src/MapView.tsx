@@ -281,8 +281,10 @@ const WATER_NAME_BESIDE = { "text-offset": [0, -1.2], "text-letter-spacing": 0.7
 function applyWaterNames(map: MLMap, mode: Props["waterNames"]) {
   const beside = mode === "beside";
   for (const [k, v] of Object.entries(WATER_NAME_BESIDE)) map.setLayoutProperty("hist-river-label", k as never, (beside ? v : undefined) as never);
-  // 名字从最上面的层开始摆：挪到城的圆点和城名底下，就是让城名先摆；不然放回原处（选中高亮底下）
+  // 名字从最上面的层开始摆：挪到城的圆点和城名底下，就是让城名先摆。选中的河也画在它们底下，红线不从城名上划过。
+  // 不写在旁边的年代放回原处（见 addHistoricalLayers：河名、选中的线、选中的点挨着）
   const sites = groupIds("hist-site-approx")[0];
+  map.moveLayer("hist-selected-line", beside ? sites : "hist-selected-point");
   map.moveLayer("hist-river-label", beside ? sites : "hist-selected-line");
   // 圆点不参与避让：给每个圆点放一个看不见的图标占住位置，河名就不会写到圆点上。圆点都画出来的级别起才放
   if (map.getLayer("hist-site-keepout")) map.removeLayer("hist-site-keepout");
