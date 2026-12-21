@@ -37,17 +37,21 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
   const year = period.year;
   const s = placeAt(e, year);
   const n = nameAt(e, year);
-  // 别的名字：和当前的名字同名的不列；同名的几条合成一项，如「侯官（30–259；附郭县，1367–1644）」
+  // 卡片上的名字属于哪个年代：当年有这个地方的，就是当前年代；当年还没有或已经没有的（如 196 年打开运河的链接），是它自己的年代
+  const own = periodOfSpan(n, period, PERIODS);
+  // 别的名字：和当前的名字同名的不列。别的年代只列正式的名字（如秣陵后来叫「南京」），别名在那个年代的卡片里列。
+  // 同名的几条合成一项，如「侯官（30–259；附郭县，1367–1644）」
   const aliases: { name: string; parts: string[] }[] = [];
   for (const x of e.names) {
     if (x === n || x.seat || x.nearby || x.name === n.name) continue;
+    if (x.alias && periodOfSpan(x, own, PERIODS) !== own) continue;
     const part = `${x.note ? `${x.note}，` : ""}${formatRange(x.begin, x.end)}`;
     const same = aliases.find((a) => a.name === x.name);
     if (same) same.parts.push(part);
     else aliases.push({ name: x.name, parts: [part] });
   }
-  // 这一带的小地点、运河里的一段，不是别名（见 types.ts）；只列属于这个年代的，别的年代的搜到以后会换到那个年代
-  const nearby = e.names.filter((x) => x.nearby && periodOfSpan(x, period, PERIODS) === period);
+  // 这一带的小地点、运河里的一段，不是别名（见 types.ts）；也只列那个年代的，别的年代的搜到以后会换过去
+  const nearby = e.names.filter((x) => x.nearby && periodOfSpan(x, own, PERIODS) === own);
   // 关系只列属于这个年代的（年份离这个年代最近的，见 periodOfSpan），别的年代的只说一句在哪个年代
   const other: Period[] = [];
   const here = (span: { begin: number; end: number }) => {
