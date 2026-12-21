@@ -85,6 +85,16 @@ export default function App() {
   const features = useMemo(() => snapshotFeatures(view?.entities ?? [], period, view?.borders), [view, period]);
   /** 这一年地图上有没有画某一类东西（图例只列有的） */
   const drawn = (f: (e: Entity) => boolean) => (view?.entities ?? []).some((e) => f(e) && !!stateAt(e, year));
+  /**
+   * 图上看不看得到二级治所的方框：治所那座城有自己的记录时，城的圆点画在同一处，盖住方框。
+   * 全都盖住的年代（1582 年只有两个都司，辽阳、甘州都有记录），图例不列方框
+   */
+  const seatSquares = useMemo(() => {
+    const points = features.features.filter((f) => f.geometry.type === "Point");
+    const at = (f: (typeof points)[number]) => String((f.geometry as GeoJSON.Point).coordinates);
+    const cities = new Set(points.filter((f) => f.properties?.kind === "site").map(at));
+    return points.some((f) => f.properties?.tier === "jun" && !cities.has(at(f)));
+  }, [features]);
   // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代
   const search = useMemo(() => (data ? buildSearch(data, PERIODS) : null), [data]);
   const selected = selectedId ? byId.get(selectedId) ?? null : null;
@@ -318,7 +328,7 @@ export default function App() {
               <li><span className="sw sw-pass" />关隘</li>
             </>
           )}
-          {visibility.histJun && <li><span className="sw sw-jun" />{period.labels.secondSeat}</li>}
+          {visibility.histJun && seatSquares && <li><span className="sw sw-jun" />{period.labels.secondSeat}</li>}
           {visibility.histFrontier && <li><span className="sw sw-frontier" />周边政权与民族（只知大致中心）</li>}
           {visibility.histZhou && (view?.borders ?? []).some((b) => b.level === "zhou" && b.begin <= year && year <= b.end) && (
             <li><span className="sw sw-border-zhou" />{period.labels.topBorder}</li>
