@@ -92,6 +92,10 @@ node scripts/jgz_counties.mjs   # 整理《续汉书·郡国志》的县名表�
 .venv/bin/python scripts/build_county_seeds.py   # 给《郡国志》的县找 CHGIS 196 年的县治点 → data/local/（只留本机）
 .venv/bin/python scripts/build_zhou_voronoi.py   # 由治所点（郡国治所、县城、上一步的县治点）重新生成各州约略范围和陆上的州界（还需要 Natural Earth，见 data/raw/natural-earth/README.md）
 .venv/bin/python scripts/build_han_extent.py    # 只把现有的各州合并成「汉」的范围（上一条结尾会自动跑）
+node scripts/mingshi_dili.mjs   # 整理《明史·地理志》（卷40–46）的府州县、卫所、土司名单（第一次运行从维基文库下载）→ data/local/
+.venv/bin/python scripts/build_ming_seeds.py     # 给《明史》名单找 CHGIS 1582 年的治所点 → data/local/（只留本机，对不上的列在同名 .txt）
+.venv/bin/python scripts/build_sheng_voronoi.py  # 由治所点重新生成 1582 年两京十三司的约略范围、界线和「明」的范围
+.venv/bin/python scripts/check_sheng_1582.py     # 核对上一条：和 CHGIS 府级多边形逐省比，再对《明史》的四至（只打印）
 ```
 
 - 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的 CHGIS 多边形，属于 public 层；现在没有，见该目录 README）、`data/curated/generated/`（本站生成的几何，如各州范围）

@@ -61,9 +61,9 @@ npm run build:data   # 校验数据，报错会写明是哪条记录
 npm run build        # 完整构建（CI 也会跑这一步）
 ```
 
-### 改了郡国的治所坐标？
+### 改了治所的坐标？
 
-各州的范围是用郡国治所算出来的，需要重新生成（见 README「本地运行」），把 `data/curated/generated/zhou-voronoi-196.geojson` 一起提交。
+196 年各州、1582 年两京十三司的范围是用治所的位置算出来的，改了要重新生成（见 README「本地运行」），把 `data/curated/generated/` 里变了的文件一起提交。重新生成要用到只留在本机的 CHGIS 治所点；没有的话，在 PR 里说一声，由我们来跑。
 
 ## 致谢
 
