@@ -1,0 +1,61 @@
+{
+  "id": "chenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郴州",
+      "trad": "郴州",
+      "pinyin": "Chenzhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "郴江",
+      "trad": "郴江",
+      "pinyin": "Chenjiang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0251,
+          25.8027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省郴州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "郴州州城，直隶湖广布政司。《明史·地理志五》：「郴州元郴州路，屬湖南道宣慰司。洪武元年爲府。九年四月降爲州，以州治郴陽縣省入，直隸布政司」，「東有郴水」。坐标取 CHGIS SYS_ID 32768（郴州，1376–1911），原注「湖南郴州市区」。《明一统志》卷六十六「郡名」录：「桂陽〈漢名〉郴江〈以郴江水而名〉」。明代另有桂阳县（属郴州）和桂阳州（属衡州府），所以「桂陽」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-66"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "yuanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "袁州",
+      "trad": "袁州",
+      "pinyin": "Yuanzhou",
+      "begin": 1360,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "袁州府",
+      "trad": "袁州府",
+      "pinyin": "Yuanzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1360,
+      "end": 1644
+    },
+    {
+      "name": "宜春",
+      "trad": "宜春",
+      "pinyin": "Yichun",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1360,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宜阳",
+      "trad": "宜陽",
+      "pinyin": "Yiyang",
+      "alias": true,
+      "note": "旧称；明代的宜阳县在河南",
+      "begin": 1360,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1360,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3759,
+          27.7943
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省宜春市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "袁州府城，属江西。《明史·地理志四》：「袁州府元袁州路，屬江西行省。太祖庚子年爲府」；附郭县是宜春，「秀江在城北」。坐标取 CHGIS SYS_ID 32573（袁州府，1360–1911），原注「江西宜春市」。旧称照《明一统志》卷五十七「郡名」录：「宜春〈隋名〉宜陽〈晉名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-57"
+  ]
+}

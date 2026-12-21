@@ -1,0 +1,98 @@
+{
+  "id": "quzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "衢州",
+      "trad": "衢州",
+      "pinyin": "Quzhou",
+      "begin": 1366,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "衢州府",
+      "trad": "衢州府",
+      "pinyin": "Quzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "西安",
+      "trad": "西安",
+      "pinyin": "Xi'an",
+      "alias": true,
+      "note": "附郭县；和陕西的西安府同名",
+      "begin": 1366,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "三衢",
+      "trad": "三衢",
+      "pinyin": "Sanqu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "姑蔑",
+      "trad": "姑蔑",
+      "pinyin": "Gumie",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "信安",
+      "trad": "信安",
+      "pinyin": "Xin'an",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1366,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8676,
+          28.9568
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省衢州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "衢州府城，属浙江。《明史·地理志五》：「衢州府元衢州路，屬浙東道宣慰司。太祖己亥年九月爲龍遊府。丙午年爲衢州府」；附郭县叫西安，和陕西的西安府同名，「城西南有衢江」。坐标取 CHGIS SYS_ID 32159（衢州府，1366–1911），原注「今浙江衢州市」。旧称照《明一统志》卷四十三「郡名」录：「姑蔑〈春秋時名〉三衢〈元和志以州有三衢山故名…〉信安〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-43"
+  ]
+}

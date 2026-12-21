@@ -1,0 +1,74 @@
+{
+  "id": "linjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临江",
+      "trad": "臨江",
+      "pinyin": "Linjiang",
+      "begin": 1363,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "临江府",
+      "trad": "臨江府",
+      "pinyin": "Linjiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1363,
+      "end": 1644
+    },
+    {
+      "name": "清江",
+      "trad": "清江",
+      "pinyin": "Qingjiang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1363,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1363,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.399,
+          28.0156
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省樟树市临江镇",
+    "formerly": [
+      "江西清江县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "临江府城，属江西。《明史·地理志四》：「臨江府元臨江路，屬江西行省。太祖癸卯年爲府」；附郭县是清江。坐标取 CHGIS SYS_ID 32539（临江府，1363–1911），原注「江西樟树市西南临江镇」。《明一统志》卷五十五「郡名」只有「臨江〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-55"
+  ]
+}

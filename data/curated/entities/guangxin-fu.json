@@ -1,0 +1,71 @@
+{
+  "id": "guangxin-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广信",
+      "trad": "廣信",
+      "pinyin": "Guangxin",
+      "begin": 1360,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "广信府",
+      "trad": "廣信府",
+      "pinyin": "Guangxin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1360,
+      "end": 1644
+    },
+    {
+      "name": "上饶",
+      "trad": "上饒",
+      "pinyin": "Shangrao",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1360,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1360,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9649,
+          28.4507
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省上饶市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "广信府城，属江西。《明史·地理志四》：「廣信府元信州路，屬江浙行省。太祖庚子年五月爲廣信府」；附郭县是上饶。坐标取 CHGIS SYS_ID 32624（广信府，1360–1911），原注「江西上饶市」。《明一统志》卷五十一「郡名」只有「上饒〈唐名〉」。东汉交州的广信在今广西梧州，是另一处。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-51"
+  ]
+}

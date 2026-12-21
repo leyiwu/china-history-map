@@ -1,0 +1,80 @@
+{
+  "id": "nan-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南安",
+      "trad": "南安",
+      "pinyin": "Nan'an",
+      "begin": 1365,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "南安府",
+      "trad": "南安府",
+      "pinyin": "Nan'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1365,
+      "end": 1644
+    },
+    {
+      "name": "大庾",
+      "trad": "大庾",
+      "pinyin": "Dayu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1365,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "横浦",
+      "trad": "橫浦",
+      "pinyin": "Hengpu",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1365,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1365,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3628,
+          25.3993
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省大余县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "南安府城，属江西，在大庾岭北面。《明史·地理志四》：「南安府元南安路，屬江西行省。太祖乙巳年爲府」；附郭县是大庾，「西南有大庾嶺，五嶺之一，亦名梅嶺，上有關曰梅關」。坐标取 CHGIS SYS_ID 32552（南安府，1365–1911），原注「江西大余县」。雅称照《明一统志》卷五十八「郡名」录：「橫浦〈以郡城大江自西流東橫繞南岸故名〉」。明代的福建泉州府另有南安县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-58"
+  ]
+}

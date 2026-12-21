@@ -1,0 +1,82 @@
+{
+  "id": "chuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "滁州",
+      "trad": "滁州",
+      "pinyin": "Chuzhou",
+      "begin": 1389,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "滁阳",
+      "trad": "滁陽",
+      "pinyin": "Chuyang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1389,
+      "end": 1644
+    },
+    {
+      "name": "南谯",
+      "trad": "南譙",
+      "pinyin": "Nanqiao",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1389,
+      "end": 1644
+    },
+    {
+      "name": "永阳",
+      "trad": "永陽",
+      "pinyin": "Yongyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3042,
+          32.317
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省滁州市",
+    "formerly": [
+      "安徽滁县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "滁州州城，直隶南京。《明史·地理志一》：「滁州元屬揚州路。洪武初，以州治清流縣省入。七年屬鳳陽府。二十二年二月直隸京師。南有琅邪山」。坐标取 CHGIS SYS_ID 33532（滁州，1389–1911），原注「安徽滁州市治」。旧称照《明一统志》卷十八「郡名」录：「滁陽〈在滁水之陽故名〉南譙〈東晉名〉永陽〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-18"
+  ]
+}

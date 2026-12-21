@@ -1,0 +1,82 @@
+{
+  "id": "shaowu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "邵武",
+      "trad": "邵武",
+      "pinyin": "Shaowu",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "邵武府",
+      "trad": "邵武府",
+      "pinyin": "Shaowu Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "昭武",
+      "trad": "昭武",
+      "pinyin": "Zhaowu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "樵川",
+      "trad": "樵川",
+      "pinyin": "Qiaochuan",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.4834,
+          27.3377
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省邵武市",
+    "formerly": [
+      "福建邵武县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "邵武府城，属福建。《明史·地理志六》：「邵武府元邵武路，屬福建道宣慰司。太祖吳元年爲府」；附郭县也叫邵武，樵溪「源自樵嵐山，經城內，出北門」。坐标取 CHGIS SYS_ID 32021（邵武府，1368–1911），原注「福建省邵武市」。旧称和雅称照《明一统志》卷七十八「郡名」录：「昭武〈吳名〉樵川〈以郡有樵溪故名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-78"
+  ]
+}

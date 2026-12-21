@@ -9,6 +9,42 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "庐州",
+      "trad": "廬州",
+      "pinyin": "Luzhou",
+      "begin": 1364,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "庐州府",
+      "trad": "廬州府",
+      "pinyin": "Luzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "合肥",
+      "trad": "合肥",
+      "pinyin": "Hefei",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1364,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "金斗",
+      "trad": "金斗",
+      "pinyin": "Jindou",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1364,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,15 +62,45 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2765,
+          31.8645
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
     "name": "安徽合肥市"
   },
-  "notes": "九江郡属县。孙权多次围攻合肥（《三国志·吴主传》《张辽传》）。 坐标依据：CHGIS SYS_ID 43057（合肥县，86–233）。",
+  "notes": "九江郡属县。孙权多次围攻合肥（《三国志·吴主传》《张辽传》）。 坐标依据：CHGIS SYS_ID 43057（合肥县，86–233）。 明代：庐州府城，属南直隶。《明史·地理志一》：「廬州府元廬州路，屬河南江北行省。太祖甲辰年七月爲府」；附郭县是合肥。坐标取 CHGIS SYS_ID 33487（庐州府，1364–1911），原注「安徽合肥市治」，和上面合肥的点相同。《明一统志》卷十四「郡名」录：「廬江合肥〈俱漢名〉金斗〈舊志合肥號金斗以其分野入斗度獨多故也〉」。明代的庐州府另有庐江县，在府城南面，所以「廬江」没有录成别名。",
   "sources": [
     "chgis-cnty",
     "sgz-47",
-    "sgz-17"
+    "sgz-17",
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-14"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
   ]
 }

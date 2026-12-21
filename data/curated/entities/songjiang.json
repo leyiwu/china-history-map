@@ -1,0 +1,83 @@
+{
+  "id": "songjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "松江",
+      "trad": "松江",
+      "pinyin": "Songjiang",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "松江府",
+      "trad": "松江府",
+      "pinyin": "Songjiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "华亭",
+      "trad": "華亭",
+      "pinyin": "Huating",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "云间",
+      "trad": "雲間",
+      "pinyin": "Yunjian",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2276,
+          31.0095
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市松江区",
+    "formerly": [
+      "上海市松江县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "松江府城，属南直隶。《明史·地理志一》：「松江府元直隸江浙行省。太祖吳元年正月因之」；附郭县是华亭，「東南濱海，有鹽場」。坐标取 CHGIS SYS_ID 32439（松江府，1328–1911），原注「今上海市松江县」。雅称照《明一统志》卷九「郡名」录：「雲間〈因晉陸雲有雲間陸士龍之語而名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-9"
+  ]
+}

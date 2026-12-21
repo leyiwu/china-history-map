@@ -1,0 +1,89 @@
+{
+  "id": "quanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泉州",
+      "trad": "泉州",
+      "pinyin": "Quanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "泉州府",
+      "trad": "泉州府",
+      "pinyin": "Quanzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "晋江",
+      "trad": "晉江",
+      "pinyin": "Jinjiang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "温陵",
+      "trad": "溫陵",
+      "pinyin": "Wenling",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "清源",
+      "trad": "清源",
+      "pinyin": "Qingyuan",
+      "alias": true,
+      "note": "旧称；明代的清源县在山西",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5899,
+          24.9096
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省泉州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "泉州府城，属福建。《明史·地理志六》：「泉州府元泉州路，屬福建道宣慰司。洪武元年爲府」；附郭县是晋江，「東北有泉山，一名清源」，「南有晉江，自南安縣流入，經城西石塔山下」。坐标取 CHGIS SYS_ID 32094（泉州府，1368–1911），原注「福建省泉州市」。旧称和雅称照《明一统志》卷七十五「郡名」录：「清源〈唐名〉溫陵〈圖經其地少寒故曰溫陵〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-75"
+  ]
+}

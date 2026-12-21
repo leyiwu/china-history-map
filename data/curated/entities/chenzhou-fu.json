@@ -1,0 +1,71 @@
+{
+  "id": "chenzhou-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "辰州",
+      "trad": "辰州",
+      "pinyin": "Chenzhou",
+      "begin": 1364,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "辰州府",
+      "trad": "辰州府",
+      "pinyin": "Chenzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "沅陵",
+      "trad": "沅陵",
+      "pinyin": "Yuanling",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1364,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.397,
+          28.4582
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省沅陵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "辰州府城，属湖广，在沅水边。《明史·地理志五》：「辰州府元辰州路，屬湖廣行省。太祖甲辰年爲府」；附郭县是沅陵。坐标取 CHGIS SYS_ID 32774（辰州府，1364–1911），原注「湖南沅陵县驻地」。《明一统志》卷六十五「郡名」录：「沅陵〈陳名〉盧溪〈唐名〉酉陽〈圖經以在酉水之陽而名〉」。明代的辰州府另有卢溪县，四川另有酉阳宣抚司，所以后两个没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-65"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "jianchang-jiangxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建昌",
+      "trad": "建昌",
+      "pinyin": "Jianchang",
+      "note": "江西的府",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "建昌府",
+      "trad": "建昌府",
+      "pinyin": "Jianchang Fu",
+      "alias": true,
+      "note": "府名，属江西",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "南城",
+      "trad": "南城",
+      "pinyin": "Nancheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "旴江",
+      "trad": "旴江",
+      "pinyin": "Xujiang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "盱江",
+      "trad": "盱江",
+      "pinyin": "Xujiang",
+      "alias": true,
+      "note": "雅称，旴江的另一种写法",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "建武",
+      "trad": "建武",
+      "pinyin": "Jianwu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6274,
+          27.5597
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省南城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "建昌府城，属江西。《明史·地理志四》：「建昌府元建昌路，屬江西行省。太祖壬寅年正月爲肇昌府，尋曰建昌府」；附郭县是南城，「東有旴江，一名建昌江」。坐标取 CHGIS SYS_ID 32524（建昌府，1362–1911），原注「江西南城县」。旧称和雅称照《明一统志》卷五十三「郡名」录：「旴江〈以水名〉建武〈南唐名〉」。四川行都司的建昌卫、南康府的建昌县都和它同名，是另外两处。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-53"
+  ]
+}

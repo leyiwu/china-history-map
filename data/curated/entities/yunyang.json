@@ -1,0 +1,92 @@
+{
+  "id": "yunyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郧阳",
+      "trad": "鄖陽",
+      "pinyin": "Yunyang",
+      "begin": 1476,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "郧阳府",
+      "trad": "鄖陽府",
+      "pinyin": "Yunyang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1476,
+      "end": 1644
+    },
+    {
+      "name": "郧县",
+      "trad": "鄖縣",
+      "pinyin": "Yunxian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1476,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "湖广行都司",
+      "trad": "湖廣行都司",
+      "pinyin": "Huguang Xingdusi",
+      "alias": true,
+      "note": "湖广行都指挥使司也驻在这里",
+      "begin": 1476,
+      "end": 1644
+    },
+    {
+      "name": "房陵",
+      "trad": "房陵",
+      "pinyin": "Fangling",
+      "alias": true,
+      "note": "旧称；汉代的房陵城在今房县，不在这里",
+      "begin": 1476,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1476,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.814,
+          32.8337
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省十堰市郧阳区",
+    "formerly": [
+      "湖北郧县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "郧阳府城，属湖广，在汉水北岸。《明史·地理志五》：「鄖陽府成化十二年十二月置。領縣七。又置湖廣行都指揮使司於此。衛所俱無實土」；附郭县是郧县，「漢水在南」。坐标取 CHGIS SYS_ID 34319（郧阳府，1476–1911），原注「今湖北省郧县」。《明一统志》卷六十「郡名」录：「房陵〈古名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-60-2"
+  ]
+}

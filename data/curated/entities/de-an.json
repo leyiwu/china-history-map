@@ -1,0 +1,83 @@
+{
+  "id": "de-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "德安",
+      "trad": "德安",
+      "pinyin": "De'an",
+      "begin": 1380,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "德安府",
+      "trad": "德安府",
+      "pinyin": "De'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "安陆",
+      "trad": "安陸",
+      "pinyin": "Anlu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "汉东",
+      "trad": "漢東",
+      "pinyin": "Handong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6889,
+          31.2637
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省安陆市",
+    "formerly": [
+      "湖北安陆县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1391,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "德安府城，属湖广。《明史·地理志五》：「洪武元年十月屬湖廣行省。九年四月降爲州，屬黃州府。十一月屬武昌府。十三年五月復爲府，屬湖廣佈政司。二十四年六月改屬河南，未幾還屬」；附郭县是安陆。坐标取 CHGIS SYS_ID 34309（德安府，1380–1911），原注「今湖北安陆市」。旧称照《明一统志》卷六十一「郡名」录：「安陸〈劉宋名〉漢東〈隋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-61"
+  ]
+}

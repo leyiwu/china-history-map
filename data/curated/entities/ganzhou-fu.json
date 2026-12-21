@@ -1,0 +1,89 @@
+{
+  "id": "ganzhou-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赣州",
+      "trad": "贛州",
+      "pinyin": "Ganzhou",
+      "begin": 1365,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "赣州府",
+      "trad": "贛州府",
+      "pinyin": "Ganzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1365,
+      "end": 1644
+    },
+    {
+      "name": "赣县",
+      "trad": "贛縣",
+      "pinyin": "Ganxian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1365,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "章贡",
+      "trad": "章貢",
+      "pinyin": "Zhanggong",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1365,
+      "end": 1644
+    },
+    {
+      "name": "赣城",
+      "trad": "贛城",
+      "pinyin": "Gancheng",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1365,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1365,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9325,
+          25.847
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省赣州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "赣州府城，属江西，在章水、贡水汇合的地方。《明史·地理志四》：「贛州府元贛州路，屬江西行省。太祖乙巳年爲府」；附郭县是赣县，「章、貢二水夾山左右，經城之東西」，「至城北，合流爲贛江」。东汉赣县的点在它西面约 5 公里，是另一处。坐标取 CHGIS SYS_ID 32567（赣州府，1365–1911），原注「江西赣州市」。旧称和雅称照《明一统志》卷五十八「郡名」录：「章貢〈因二水而名〉贛城〈宋紹興間因虔州有小警…」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-58"
+  ]
+}

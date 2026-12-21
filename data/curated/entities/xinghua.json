@@ -1,0 +1,84 @@
+{
+  "id": "xinghua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴化",
+      "trad": "興化",
+      "pinyin": "Xinghua",
+      "note": "福建的府",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "兴化府",
+      "trad": "興化府",
+      "pinyin": "Xinghua Fu",
+      "alias": true,
+      "note": "府名，属福建",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "莆田",
+      "trad": "莆田",
+      "pinyin": "Putian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "莆中",
+      "trad": "莆中",
+      "pinyin": "Puzhong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.0111,
+          25.434
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省莆田市",
+    "formerly": [
+      "福建莆田县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "兴化府城，属福建。《明史·地理志六》：「興化府元興化路，屬福建道宣慰司。洪武元年爲府」；附郭县是莆田，「東南濱海，海中有湄洲嶼」。坐标取 CHGIS SYS_ID 32111（兴化府，1368–1911），原注「福建省莆田市」。旧称照《明一统志》卷七十七「郡名」录：「莆中〈古名〉」。南直隶的扬州府另有兴化县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-77"
+  ]
+}

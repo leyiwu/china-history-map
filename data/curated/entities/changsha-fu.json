@@ -1,0 +1,106 @@
+{
+  "id": "changsha-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "潭州",
+      "trad": "潭州",
+      "pinyin": "Tanzhou",
+      "begin": 1364,
+      "end": 1371,
+      "level": "府城"
+    },
+    {
+      "name": "长沙",
+      "trad": "長沙",
+      "pinyin": "Changsha",
+      "begin": 1372,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "长沙府",
+      "trad": "長沙府",
+      "pinyin": "Changsha Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
+      "name": "善化",
+      "trad": "善化",
+      "pinyin": "Shanhua",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "星沙",
+      "trad": "星沙",
+      "pinyin": "Xingsha",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "熊湘",
+      "trad": "熊湘",
+      "pinyin": "Xiongxiang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "三湘",
+      "trad": "三湘",
+      "pinyin": "Sanxiang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1364,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9781,
+          28.1982
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省长沙市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "长沙府城，属湖广，在湘江东岸。《明史·地理志五》：「長沙府元天臨路，屬湖南道宣慰司。太祖甲辰年爲潭州府。洪武五年六月更名長沙」；附郭县是长沙、善化，善化「西南有嶽麓山，湘江繞其東麓」。坐标取 CHGIS SYS_ID 32753（长沙府，1372–1911），原注「湖南长沙市城区」。雅称照《明一统志》卷六十三「郡名」录：「星沙〈以長沙星得名〉熊湘〈昔熊繹封此故名〉三湘〈寰宇記湘潭湘鄉湘陰為三湘〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-63"
+  ]
+}

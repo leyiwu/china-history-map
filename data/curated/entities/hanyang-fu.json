@@ -1,0 +1,61 @@
+{
+  "id": "hanyang-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汉阳",
+      "trad": "漢陽",
+      "pinyin": "Hanyang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "汉阳府",
+      "trad": "漢陽府",
+      "pinyin": "Hanyang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.269,
+          30.5522
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省武汉市汉阳区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1391,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "汉阳府城，属湖广，在长江西岸，和武昌隔江相对。《明史·地理志五》：「洪武九年四月降爲州，屬武昌府。十三年五月復爲府」，「二十四年六月還湖廣」，「西北距布政司，隔江僅七里」；附郭县也叫汉阳，「大別山在城東北，一名翼際山，又名魯山」。三国夏口的点在它北面约 6 公里。坐标取 CHGIS SYS_ID 34302（汉阳府，1380–1911），原注「今湖北武汉市汉阳」。《明一统志》卷五十九「郡名」只有「漢陽〈後周名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-59"
+  ]
+}

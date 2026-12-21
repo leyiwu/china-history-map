@@ -1,0 +1,80 @@
+{
+  "id": "zhangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "漳州",
+      "trad": "漳州",
+      "pinyin": "Zhangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "漳州府",
+      "trad": "漳州府",
+      "pinyin": "Zhangzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "龙溪",
+      "trad": "龍溪",
+      "pinyin": "Longxi",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清漳",
+      "trad": "清漳",
+      "pinyin": "Qingzhang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.6531,
+          24.5117
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省漳州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "漳州府城，属福建。《明史·地理志六》：「漳州府元漳州路，屬福建道宣慰司。洪武元年爲府」；附郭县是龙溪。坐标取 CHGIS SYS_ID 32139（漳州府，1368–1911），原注「福建省漳州市」。《明一统志》卷七十八「郡名」录：「漳浦〈唐名〉清漳〈以水名又曰臨漳〉」。明代的漳州府另有漳浦县，在府城南面，所以「漳浦」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-78"
+  ]
+}

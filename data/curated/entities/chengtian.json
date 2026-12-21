@@ -1,0 +1,118 @@
+{
+  "id": "chengtian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安陆州",
+      "trad": "安陸州",
+      "pinyin": "Anlu Zhou",
+      "begin": 1376,
+      "end": 1530,
+      "level": "直隶州城"
+    },
+    {
+      "name": "承天",
+      "trad": "承天",
+      "pinyin": "Chengtian",
+      "begin": 1531,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "承天府",
+      "trad": "承天府",
+      "pinyin": "Chengtian Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1531,
+      "end": 1644
+    },
+    {
+      "name": "钟祥",
+      "trad": "鍾祥",
+      "pinyin": "Zhongxiang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1531,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴都",
+      "trad": "興都",
+      "pinyin": "Xingdu",
+      "alias": true,
+      "note": "嘉靖十八年（1539）在这里设兴都留守司",
+      "begin": 1539,
+      "end": 1644
+    },
+    {
+      "name": "郢中",
+      "trad": "郢中",
+      "pinyin": "Yingzhong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "石城",
+      "trad": "石城",
+      "pinyin": "Shicheng",
+      "alias": true,
+      "note": "旧称；明代的石城县在江西和广东",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "富水",
+      "trad": "富水",
+      "pinyin": "Fushui",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5893,
+          31.1698
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省钟祥市",
+    "formerly": [
+      "湖北钟祥县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1391,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "承天府城，属湖广，原来是安陆州。《明史·地理志五》：「洪武九年四月降爲州，直隸湖廣佈政司。二十四年六月改屬河南，未幾還屬。弘治四年，興王府自德安府遷此。嘉靖十年升州爲承天府。十八年建興都留守司於此」；附郭县钟祥「嘉靖十年八月復置，更名」。坐标取 CHGIS SYS_ID 34306（承天府，1531–1645），原注「今湖北钟祥县」。旧称照《明一统志》卷六十「郡名」录：「郢中〈古名〉石城〈後周名〉富水〈唐名〉」。安陆县是德安府的附郭县，和安陆州不是一处。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-60"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "nankang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南康",
+      "trad": "南康",
+      "pinyin": "Nankang",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "南康府",
+      "trad": "南康府",
+      "pinyin": "Nankang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "星子",
+      "trad": "星子",
+      "pinyin": "Xingzi",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "星渚",
+      "trad": "星渚",
+      "pinyin": "Xingzhu",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "匡庐",
+      "trad": "匡廬",
+      "pinyin": "Kuanglu",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1362,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0411,
+          29.4535
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省庐山市",
+    "formerly": [
+      "江西星子县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "南康府城，属江西，在庐山东南、鄱阳湖边。《明史·地理志四》：元代是南康路，「屬江西行省。太祖辛丑年八月爲西寧府。壬寅年四月改曰南康府」；附郭县是星子，「西北有廬山」。坐标取 CHGIS SYS_ID 32632（南康府，1362–1911），原注「江西星子县」。雅称照《明一统志》卷五十二「郡名」录：「星渚〈以地名〉匡廬〈以山名〉」。明代的南安府另有南康县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-52"
+  ]
+}

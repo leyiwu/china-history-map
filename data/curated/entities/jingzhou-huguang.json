@@ -1,0 +1,61 @@
+{
+  "id": "jingzhou-huguang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "靖州",
+      "trad": "靖州",
+      "pinyin": "Jingzhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "渠阳",
+      "trad": "渠陽",
+      "pinyin": "Quyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6948,
+          26.5758
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省靖州苗族侗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "靖州州城，直隶湖广布政司。《明史·地理志五》：「靖州元靖州路，直隸湖廣行省。太祖乙巳年七月爲靖州軍民安撫司。元年降爲州。三年升爲府。九年四月復降爲州，以州治永平縣省入，直隸布政司」。坐标取 CHGIS SYS_ID 32783（靖州，1376–1911），原注「湖南靖州苗族侗族自治县驻地渠阳镇」。旧称照《明一统志》卷六十六「郡名」录：「渠陽〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-66"
+  ]
+}

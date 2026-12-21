@@ -1,0 +1,89 @@
+{
+  "id": "ji-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吉安",
+      "trad": "吉安",
+      "pinyin": "Ji'an",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "吉安府",
+      "trad": "吉安府",
+      "pinyin": "Ji'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "庐陵",
+      "trad": "廬陵",
+      "pinyin": "Luling",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "螺川",
+      "trad": "螺川",
+      "pinyin": "Luochuan",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "安成",
+      "trad": "安成",
+      "pinyin": "Ancheng",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9713,
+          27.1032
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省吉安市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "吉安府城，属江西，在赣江边。《明史·地理志四》：「吉安府元吉安路，屬江西行省。太祖壬寅年爲府」；附郭县是庐陵，「北有螺山，南有神岡山，兩山相望，贛江經其下」。坐标取 CHGIS SYS_ID 32549（吉安府，1362–1911），原注「江西吉安市」。旧称和雅称照《明一统志》卷五十六「郡名」录：「廬陵安成〈俱漢名〉螺川〈郡有螺山故名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-56"
+  ]
+}

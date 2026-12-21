@@ -1,0 +1,92 @@
+{
+  "id": "taizhou-zhejiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "台州",
+      "trad": "台州",
+      "pinyin": "Taizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "台州府",
+      "trad": "台州府",
+      "pinyin": "Taizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "临海",
+      "trad": "臨海",
+      "pinyin": "Linhai",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "赤城",
+      "trad": "赤城",
+      "pinyin": "Chicheng",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "章安",
+      "trad": "章安",
+      "pinyin": "Zhang'an",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1206,
+          28.8431
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省临海市",
+    "formerly": [
+      "浙江临海县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "台州府城，属浙江。《明史·地理志五》：「台州府元台州路，屬浙東道宣慰司。洪武初，爲府」；附郭县是临海，「大海在東」。坐标取 CHGIS SYS_ID 32155（台州府，1368–1911），原注「今浙江临海市」。《明一统志》卷四十七「郡名」录：「赤城〈梁名〉章安〈陳名〉天台〈唐因山名州〉」。明代的台州府另有天台县，所以「天台」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-47"
+  ]
+}

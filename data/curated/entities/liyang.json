@@ -9,6 +9,32 @@
       "begin": 25,
       "end": 220,
       "level": "县"
+    },
+    {
+      "name": "和州",
+      "trad": "和州",
+      "pinyin": "Hezhou",
+      "begin": 1374,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "历阳",
+      "trad": "歷陽",
+      "pinyin": "Liyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
+      "name": "南豫",
+      "trad": "南豫",
+      "pinyin": "Nanyu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1374,
+      "end": 1644
     }
   ],
   "states": [
@@ -27,14 +53,44 @@
         "chgis-cnty",
         "hhs-jgz4"
       ]
+    },
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3611,
+          31.7142
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
     "name": "安徽和县治"
   },
-  "notes": "《郡国志》九江郡：「歷陽，侯國，刺史治」（扬州刺史治所）。同卷寿春条注引《汉官》说刺史治寿春，两说并存。 坐标取 CHGIS SYS_ID 43103（历阳侯国，126–194）。",
+  "notes": "《郡国志》九江郡：「歷陽，侯國，刺史治」（扬州刺史治所）。同卷寿春条注引《汉官》说刺史治寿春，两说并存。 坐标取 CHGIS SYS_ID 43103（历阳侯国，126–194）。 明代：和州州城，直隶南京。《明史·地理志一》：「和州元治歷陽縣，屬盧州路。洪武初，省州入縣。二年九月復改縣爲州，仍屬廬州府。七年屬鳳陽府，尋直隸京師」；这里从洪武七年（1374）算起。坐标取 CHGIS SYS_ID 33512（和州，1367–1911），原注「安徽和县治」，和上面历阳的点相同。旧称照《明一统志》卷十七「郡名」录：「歷陽〈晉名〉南豫〈劉宋名〉」。",
   "sources": [
     "chgis-cnty",
-    "hhs-jgz4"
+    "hhs-jgz4",
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-17"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
   ]
 }

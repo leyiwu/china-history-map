@@ -1,0 +1,98 @@
+{
+  "id": "yanzhou-zhejiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "严州",
+      "trad": "嚴州",
+      "pinyin": "Yanzhou",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "严州府",
+      "trad": "嚴州府",
+      "pinyin": "Yanzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "建德",
+      "trad": "建德",
+      "pinyin": "Jiande",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "严陵",
+      "trad": "嚴陵",
+      "pinyin": "Yanling",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "新定",
+      "trad": "新定",
+      "pinyin": "Xinding",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "新都",
+      "trad": "新都",
+      "pinyin": "Xindu",
+      "alias": true,
+      "note": "旧称；明代的新都县在四川",
+      "begin": 1362,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4989,
+          29.5445
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省建德市梅城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "严州府城，属浙江，在新安江和东阳江汇合的地方。《明史·地理志五》：「太祖戊戌年三月爲建安府，尋曰建德府。壬寅年二月改曰嚴州府」；附郭县建德「新安江自淳安縣流入，經城南，東陽江自西南來合焉」。坐标取 CHGIS SYS_ID 32164（严州府，1362–1911），原注「今浙江建德县东梅城镇」。旧称和雅称照《明一统志》卷四十一「郡名」录：「嚴陵〈以嚴子陵居此郡得名〉新都〈吳名〉新定〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-41"
+  ]
+}

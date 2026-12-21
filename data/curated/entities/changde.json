@@ -1,0 +1,89 @@
+{
+  "id": "changde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "常德",
+      "trad": "常德",
+      "pinyin": "Changde",
+      "begin": 1364,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "常德府",
+      "trad": "常德府",
+      "pinyin": "Changde Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "武陵",
+      "trad": "武陵",
+      "pinyin": "Wuling",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1364,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "义陵",
+      "trad": "義陵",
+      "pinyin": "Yiling",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "常武",
+      "trad": "常武",
+      "pinyin": "Changwu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1364,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6913,
+          29.0348
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省常德市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "常德府城，属湖广，在沅水边。《明史·地理志五》：「常德府元常德路，屬湖廣行省。太祖甲辰年爲府」；附郭县是武陵，「南有沅水」。坐标取 CHGIS SYS_ID 32759（常德府，1364–1911），原注「湖南省常德市区」。旧称照《明一统志》卷六十四「郡名」录：「武陵〈漢名〉義陵〈項羽殺義帝武陵人縞素而哭…〉常武〈取詩序有常德以立武事而名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-64"
+  ]
+}

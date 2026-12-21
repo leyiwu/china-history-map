@@ -1,0 +1,89 @@
+{
+  "id": "tingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汀州",
+      "trad": "汀州",
+      "pinyin": "Tingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "汀州府",
+      "trad": "汀州府",
+      "pinyin": "Tingzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "长汀",
+      "trad": "長汀",
+      "pinyin": "Changting",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临汀",
+      "trad": "臨汀",
+      "pinyin": "Linting",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "鄞江",
+      "trad": "鄞江",
+      "pinyin": "Yinjiang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3495,
+          25.8334
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省长汀县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "汀州府城，属福建。《明史·地理志六》：「汀州府元汀州路，屬福建道宣慰司。洪武元年爲府」；附郭县是长汀，「北有臥龍山」，「東有鄞江」。坐标取 CHGIS SYS_ID 32123（汀州府，1368–1911），原注「福建省长汀县」。旧称和雅称照《明一统志》卷七十七「郡名」录：「臨汀〈唐名〉鄞江〈以郡內有鄞江故名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-77"
+  ]
+}

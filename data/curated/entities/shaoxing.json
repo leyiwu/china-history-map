@@ -1,0 +1,90 @@
+{
+  "id": "shaoxing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绍兴",
+      "trad": "紹興",
+      "pinyin": "Shaoxing",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "绍兴府",
+      "trad": "紹興府",
+      "pinyin": "Shaoxing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "山阴",
+      "trad": "山陰",
+      "pinyin": "Shanyin",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "会稽",
+      "trad": "會稽",
+      "pinyin": "Kuaiji",
+      "alias": true,
+      "note": "附郭县，也是旧郡名",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东扬",
+      "trad": "東揚",
+      "pinyin": "Dongyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5783,
+          30.0045
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省绍兴市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "绍兴府城，属浙江。《明史·地理志五》：「紹興府元紹興路，屬浙東道宣慰司。太祖丙午年十二月爲府」（公历已经是 1367 年初）；附郭县是山阴、会稽，山阴「南有會稽山」。坐标取 CHGIS SYS_ID 32185（绍兴府，1367–1911），原注「今浙江绍兴市」。旧称照《明一统志》卷四十五「郡名」录：「會稽〈東漢名〉東揚〈劉宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-45"
+  ]
+}

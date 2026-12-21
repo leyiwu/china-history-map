@@ -1,0 +1,80 @@
+{
+  "id": "baoqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宝庆",
+      "trad": "寶慶",
+      "pinyin": "Baoqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "宝庆府",
+      "trad": "寶慶府",
+      "pinyin": "Baoqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "邵阳",
+      "trad": "邵陽",
+      "pinyin": "Shaoyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "邵陵",
+      "trad": "邵陵",
+      "pinyin": "Shaoling",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4749,
+          27.2493
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省邵阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "宝庆府城，属湖广。《明史·地理志五》：「寶慶府元寶慶路，屬湖南道宣慰司。洪武元年爲府」；附郭县是邵阳。坐标取 CHGIS SYS_ID 32790（宝庆府，1368–1911），原注「湖南省邵阳市」。旧称照《明一统志》卷六十三「郡名」录：「邵陵〈吳名〉邵陽〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-63"
+  ]
+}

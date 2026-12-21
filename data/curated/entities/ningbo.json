@@ -1,0 +1,106 @@
+{
+  "id": "ningbo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "明州",
+      "trad": "明州",
+      "pinyin": "Mingzhou",
+      "begin": 1367,
+      "end": 1380,
+      "level": "府城"
+    },
+    {
+      "name": "宁波",
+      "trad": "寧波",
+      "pinyin": "Ningbo",
+      "begin": 1381,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "宁波府",
+      "trad": "寧波府",
+      "pinyin": "Ningbo Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "鄞县",
+      "trad": "鄞縣",
+      "pinyin": "Yinxian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1381,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "四明",
+      "trad": "四明",
+      "pinyin": "Siming",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "甬东",
+      "trad": "甬東",
+      "pinyin": "Yongdong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "庆元",
+      "trad": "慶元",
+      "pinyin": "Qingyuan",
+      "alias": true,
+      "note": "旧称；明代的庆元县在处州府",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5427,
+          29.8663
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省宁波市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "宁波府城，属浙江。《明史·地理志五》：「寧波府元慶元路，屬浙東道宣慰司。太祖吳元年十二月爲明州府。洪武十四年二月改寧波」；附郭县是鄞县，「東北濱海」。坐标取 CHGIS SYS_ID 32205（宁波府，1381–1911），原注「今浙江宁波市」。旧称照《明一统志》卷四十六「郡名」录：「甬東〈史記越滅吳欲置吳王於甬東即此地〉四明〈唐以山名州〉慶元〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-46"
+  ]
+}

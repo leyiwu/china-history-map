@@ -1,0 +1,116 @@
+{
+  "id": "anqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安庆",
+      "trad": "安慶",
+      "pinyin": "Anqing",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "安庆府",
+      "trad": "安慶府",
+      "pinyin": "Anqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "怀宁",
+      "trad": "懷寧",
+      "pinyin": "Huaining",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "皖城",
+      "trad": "皖城",
+      "pinyin": "Wancheng",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "龙舒",
+      "trad": "龍舒",
+      "pinyin": "Longshu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "古舒",
+      "trad": "古舒",
+      "pinyin": "Gushu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "晋熙",
+      "trad": "晉熙",
+      "pinyin": "Jinxi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "同安",
+      "trad": "同安",
+      "pinyin": "Tong'an",
+      "alias": true,
+      "note": "旧称；明代的同安县在福建",
+      "begin": 1362,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0347,
+          30.5123
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省安庆市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "安庆府城，属南直隶，在长江北岸。《明史·地理志一》：「安慶府元安慶路，屬河南江北行省。太祖辛丑年八月曰寧江府，壬寅年四月曰安慶府」；附郭县怀宁「南濱大江」。坐标取 CHGIS SYS_ID 33505（安庆府，1362–1911），原注「安徽安庆市治」。旧称照《明一统志》卷十四「郡名」录：「皖城〈春秋時名〉古舒〈因古舒國而名又曰龍舒〉晉熙〈晉名〉同安〈隋名〉」。三国的皖县在今潜山，不在这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-14"
+  ]
+}

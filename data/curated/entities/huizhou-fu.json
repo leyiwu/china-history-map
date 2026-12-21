@@ -1,0 +1,89 @@
+{
+  "id": "huizhou-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "徽州",
+      "trad": "徽州",
+      "pinyin": "Huizhou",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "徽州府",
+      "trad": "徽州府",
+      "pinyin": "Huizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "歙县",
+      "trad": "歙縣",
+      "pinyin": "Shexian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新安",
+      "trad": "新安",
+      "pinyin": "Xin'an",
+      "alias": true,
+      "note": "旧称，晋代的郡名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "新都",
+      "trad": "新都",
+      "pinyin": "Xindu",
+      "alias": true,
+      "note": "旧称；明代的新都县在四川",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4339,
+          29.8658
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省歙县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "徽州府城，属南直隶，附郭县是歙县。《明史·地理志一》：「徽州府元徽州路，屬江浙行省。太祖丁酉年七月曰興安府。吳元年曰徽州府」。坐标取 CHGIS SYS_ID 32454（徽州府，1367–1911），原注「今安徽歙县（徽城镇）治」。旧称照《明一统志》卷十六「郡名」录：「新都〈吳名〉新安〈晉名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-16"
+  ]
+}

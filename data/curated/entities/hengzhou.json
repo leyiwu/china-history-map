@@ -1,0 +1,80 @@
+{
+  "id": "hengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "衡州",
+      "trad": "衡州",
+      "pinyin": "Hengzhou",
+      "begin": 1364,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "衡州府",
+      "trad": "衡州府",
+      "pinyin": "Hengzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "衡阳",
+      "trad": "衡陽",
+      "pinyin": "Hengyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1364,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "湘东",
+      "trad": "湘東",
+      "pinyin": "Xiangdong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1364,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.597,
+          26.9016
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省衡阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "衡州府城，属湖广，在湘江边。《明史·地理志五》：「衡州府元衡州路，屬湖南道宣慰司。太祖甲辰年爲府」；附郭县是衡阳，「南有回雁峯，北有岣嶁峯」，「東有湘水」。坐标取 CHGIS SYS_ID 32765（衡州府，1364–1911），原注「湖南衡阳市城区」。《明一统志》卷六十四「郡名」录：「湘東衡陽〈俱吳名〉衡山〈隋名〉」。明代的衡州府另有衡山县，在府城东北，所以「衡山」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-64"
+  ]
+}

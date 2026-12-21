@@ -1,0 +1,93 @@
+{
+  "id": "huangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黄州",
+      "trad": "黃州",
+      "pinyin": "Huangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "黄州府",
+      "trad": "黃州府",
+      "pinyin": "Huangzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "黄冈",
+      "trad": "黃岡",
+      "pinyin": "Huanggang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "齐安",
+      "trad": "齊安",
+      "pinyin": "Qi'an",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "永安",
+      "trad": "永安",
+      "pinyin": "Yong'an",
+      "alias": true,
+      "note": "旧称；明代的永安县在福建和广东",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8655,
+          30.447
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省黄冈市黄州区",
+    "formerly": [
+      "湖北黄冈县",
+      "湖北黄州市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1391,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "黄州府城，属湖广，在长江北岸。《明史·地理志五》：「黃州府元黃州路，屬河南江北行省。太祖甲辰年爲府」，「二十四年六月還屬湖廣」；附郭县黄冈「南有故城。洪武初，徙於今治」，所以从 1368 年算起。同书又说这里的「赤鼻磯，非嘉魚之赤壁」。三国的鄂（武昌）在它南面约 5 公里，隔着江。坐标取 CHGIS SYS_ID 34305（黄州府，1364–1911），原注「今湖北黄州市」。旧称照《明一统志》卷六十一「郡名」录：「齊安〈南齊名〉永安〈隋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-61"
+  ]
+}

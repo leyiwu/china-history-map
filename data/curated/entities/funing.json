@@ -1,0 +1,70 @@
+{
+  "id": "funing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "福宁",
+      "trad": "福寧",
+      "pinyin": "Funing",
+      "begin": 1473,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "福宁州",
+      "trad": "福寧州",
+      "pinyin": "Funing Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1473,
+      "end": 1644
+    },
+    {
+      "name": "长溪",
+      "trad": "長溪",
+      "pinyin": "Changxi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1473,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1473,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9904,
+          26.8835
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省霞浦县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1473,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "福宁州城，直隶福建布政司。《明史·地理志六》：「福寧州元屬福州路。洪武二年八月降爲縣，屬福州府。成化九年三月升爲州，直隸布政司」，「東南濱海」。坐标取 CHGIS SYS_ID 32110（福宁州，1473–1733），原注「福建省霞浦县」。旧称照《明一统志》卷七十八「郡名」录：「長溪〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-78"
+  ]
+}

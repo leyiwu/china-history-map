@@ -1,0 +1,83 @@
+{
+  "id": "yanping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "延平",
+      "trad": "延平",
+      "pinyin": "Yanping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "延平府",
+      "trad": "延平府",
+      "pinyin": "Yanping Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "南平",
+      "trad": "南平",
+      "pinyin": "Nanping",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "剑浦",
+      "trad": "劍浦",
+      "pinyin": "Jianpu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1692,
+          26.6422
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省南平市延平区",
+    "formerly": [
+      "福建南平县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "延平府城，属福建。《明史·地理志六》：「延平府元延平路，屬福建道宣慰司。洪武元年爲府」；附郭县是南平，「城東南有劍溪，即建江也，亦曰東溪」。坐标取 CHGIS SYS_ID 32131（延平府，1368–1911），原注「福建省南平市」。旧称照《明一统志》卷七十七「郡名」录：「延平〈唐名〉劍浦〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-77"
+  ]
+}

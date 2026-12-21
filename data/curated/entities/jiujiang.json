@@ -1,0 +1,80 @@
+{
+  "id": "jiujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "九江",
+      "trad": "九江",
+      "pinyin": "Jiujiang",
+      "begin": 1361,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "九江府",
+      "trad": "九江府",
+      "pinyin": "Jiujiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1361,
+      "end": 1644
+    },
+    {
+      "name": "德化",
+      "trad": "德化",
+      "pinyin": "Dehua",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1361,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "浔阳",
+      "trad": "潯陽",
+      "pinyin": "Xunyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1361,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1361,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9857,
+          29.7224
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省九江市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "九江府城，属江西，在长江南岸。《明史·地理志四》：「九江府元江州路，屬江西行省。太祖辛丑年爲九江府」；附郭县是德化，「縣北濱大江，亦曰潯陽江」。三国的柴桑在它西南约 10 公里，是另一处。坐标取 CHGIS SYS_ID 32608（九江府，1361–1911），原注「江西九江市」。旧称照《明一统志》卷五十二「郡名」录：「潯陽〈晉名〉九江〈隋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-52"
+  ]
+}

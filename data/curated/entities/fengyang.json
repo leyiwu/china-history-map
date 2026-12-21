@@ -1,0 +1,88 @@
+{
+  "id": "fengyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "凤阳",
+      "trad": "鳳陽",
+      "pinyin": "Fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "凤阳府",
+      "trad": "鳳陽府",
+      "pinyin": "Fengyang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
+      "name": "中都",
+      "trad": "中都",
+      "pinyin": "Zhongdu",
+      "alias": true,
+      "note": "洪武年间在这里营建中都，设中都留守司",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
+      "name": "濠梁",
+      "trad": "濠梁",
+      "pinyin": "Haoliang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
+      "name": "钟离",
+      "trad": "鍾離",
+      "pinyin": "Zhongli",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1374,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5377,
+          32.8653
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省凤阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "凤阳府城，属南直隶。《明史·地理志一》：「洪武二年九月建中都，置留守司於此。六年九月曰中立府。七年八月曰鳳陽府」；中都城建在旧城（元代的濠州）西面，附郭县凤阳「洪武七年八月析臨淮縣地置，爲府治」，「西南有皇陵城」。这里从 1374 年算起。坐标取 CHGIS SYS_ID 33521（凤阳府，1374–1911），原注「安徽凤阳县」。旧称照《明一统志》卷七「郡名」录：「濠梁鍾離〈俱古名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-7"
+  ]
+}

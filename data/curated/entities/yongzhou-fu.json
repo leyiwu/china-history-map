@@ -1,0 +1,84 @@
+{
+  "id": "yongzhou-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永州",
+      "trad": "永州",
+      "pinyin": "Yongzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "永州府",
+      "trad": "永州府",
+      "pinyin": "Yongzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "零陵",
+      "trad": "零陵",
+      "pinyin": "Lingling",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "营阳",
+      "trad": "營陽",
+      "pinyin": "Yingyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6126,
+          26.2103
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省永州市零陵区",
+    "formerly": [
+      "湖南零陵县",
+      "湖南永州市芝山区"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "永州府城，属湖广。《明史·地理志五》：「永州府元永州路，屬湖南道宣慰司。洪武元年爲府」；附郭县是零陵，「北有湘水，經城西，瀟水自南來合焉」。坐标取 CHGIS SYS_ID 32772（永州府，1368–1911），原注「湖南永州市芝山区」（今零陵区）。旧称照《明一统志》卷六十五「郡名」录：「零陵〈漢名〉營陽〈晉名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-65"
+  ]
+}

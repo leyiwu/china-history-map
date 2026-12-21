@@ -1,0 +1,89 @@
+{
+  "id": "wenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "温州",
+      "trad": "溫州",
+      "pinyin": "Wenzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "温州府",
+      "trad": "溫州府",
+      "pinyin": "Wenzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "永嘉",
+      "trad": "永嘉",
+      "pinyin": "Yongjia",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东瓯",
+      "trad": "東甌",
+      "pinyin": "Dong'ou",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "东嘉",
+      "trad": "東嘉",
+      "pinyin": "Dongjia",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6532,
+          28.0183
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省温州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "温州府城，属浙江，在瓯江南岸。《明史·地理志五》：「溫州府元溫州路，屬浙東道宣慰司。洪武初，爲府」；附郭县是永嘉，「永寧江在城北，一名甌江」。坐标取 CHGIS SYS_ID 32231（温州府，1368–1911），原注「今浙江温州市」。旧称照《明一统志》卷四十八「郡名」录：「東甌〈漢名〉永嘉〈晉名〉東嘉〈唐名〉」。东汉的永宁县在瓯江南岸还是北岸，说法不一，所以另有一条「永宁」，没有合在一起，待考。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-48"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "huzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "湖州",
+      "trad": "湖州",
+      "pinyin": "Huzhou",
+      "begin": 1366,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "湖州府",
+      "trad": "湖州府",
+      "pinyin": "Huzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "乌程",
+      "trad": "烏程",
+      "pinyin": "Wucheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1366,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "归安",
+      "trad": "歸安",
+      "pinyin": "Gui'an",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1366,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "吴兴",
+      "trad": "吳興",
+      "pinyin": "Wuxing",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "霅川",
+      "trad": "霅川",
+      "pinyin": "Zhachuan",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1366,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0993,
+          30.865
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省湖州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "湖州府城，属浙江，在太湖南岸。《明史·地理志五》：「湖州府元湖州路，屬江浙行省。太祖丙午年十一月爲府，直隸京師。十四年十一月改隸浙江」；附郭县是乌程、归安，归安「運河在城東」。坐标取 CHGIS SYS_ID 32342（湖州府，1366–1911），原注「今浙江湖州市」。旧称和雅称照《明一统志》卷四十「郡名」录：「吳興〈吳名〉霅川〈以川名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-40"
+  ]
+}

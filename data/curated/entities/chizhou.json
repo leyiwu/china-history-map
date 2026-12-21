@@ -1,0 +1,92 @@
+{
+  "id": "chizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "池州",
+      "trad": "池州",
+      "pinyin": "Chizhou",
+      "begin": 1361,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "池州府",
+      "trad": "池州府",
+      "pinyin": "Chizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1361,
+      "end": 1644
+    },
+    {
+      "name": "贵池",
+      "trad": "貴池",
+      "pinyin": "Guichi",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1361,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "池阳",
+      "trad": "池陽",
+      "pinyin": "Chiyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1361,
+      "end": 1644
+    },
+    {
+      "name": "秋浦",
+      "trad": "秋浦",
+      "pinyin": "Qiupu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1361,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1361,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.4818,
+          30.6547
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省池州市",
+    "formerly": [
+      "安徽贵池县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "池州府城，属南直隶，在长江南岸。《明史·地理志一》：「池州府元池州路，屬江浙行省江東道。太祖辛丑年八月曰九華府，尋曰池州府」；附郭县是贵池。坐标取 CHGIS SYS_ID 32457（池州府，1361–1911），原注「今安徽池州市治」。旧称照《明一统志》卷十六「郡名」录：「池陽〈古名〉秋浦〈隋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-16"
+  ]
+}

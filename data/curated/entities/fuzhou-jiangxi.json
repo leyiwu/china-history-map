@@ -1,0 +1,75 @@
+{
+  "id": "fuzhou-jiangxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "抚州",
+      "trad": "撫州",
+      "pinyin": "Fuzhou",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "抚州府",
+      "trad": "撫州府",
+      "pinyin": "Fuzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "临川",
+      "trad": "臨川",
+      "pinyin": "Linchuan",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3513,
+          27.9848
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省抚州市临川区",
+    "formerly": [
+      "江西临川县",
+      "江西临川市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "抚州府城，属江西。《明史·地理志四》：「撫州府元撫州路，屬江西行省。太祖壬寅年正月爲臨川府，尋曰撫州府」；附郭县是临川，「城東有汝水」。坐标取 CHGIS SYS_ID 32536（抚州府，1362–1911），原注「江西临川市」。《明一统志》卷五十四「郡名」只有「臨川〈吳名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-54"
+  ]
+}

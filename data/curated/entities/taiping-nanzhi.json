@@ -1,0 +1,81 @@
+{
+  "id": "taiping-nanzhi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太平",
+      "trad": "太平",
+      "pinyin": "Taiping",
+      "note": "南直隶的府",
+      "begin": 1355,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "太平府",
+      "trad": "太平府",
+      "pinyin": "Taiping Fu",
+      "alias": true,
+      "note": "府名，属南直隶",
+      "begin": 1355,
+      "end": 1644
+    },
+    {
+      "name": "当涂",
+      "trad": "當塗",
+      "pinyin": "Dangtu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1355,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "姑孰",
+      "trad": "姑孰",
+      "pinyin": "Gushu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1355,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1355,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4834,
+          31.5557
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省当涂县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "太平府城，属南直隶，在长江东岸。《明史·地理志一》：「太平府元太平路，屬江浙行省江東道。太祖乙未年六月爲府」；附郭县当涂「城北有采石山，一名牛渚山，臨大江」。三国的牛渚就在那里，在府城北面约 17 公里。坐标取 CHGIS SYS_ID 32460（太平府，1355–1911），原注「今安徽当涂县治」。旧称照《明一统志》卷十五「郡名」录：「姑孰〈古名〉當塗〈晉名〉」。广西另有一个太平府。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-15"
+  ]
+}

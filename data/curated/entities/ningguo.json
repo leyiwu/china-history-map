@@ -1,0 +1,74 @@
+{
+  "id": "ningguo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁国",
+      "trad": "寧國",
+      "pinyin": "Ningguo",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "宁国府",
+      "trad": "寧國府",
+      "pinyin": "Ningguo Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "宣城",
+      "trad": "宣城",
+      "pinyin": "Xuancheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7425,
+          30.9469
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省宣城市",
+    "formerly": [
+      "安徽宣州市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "宁国府城，属南直隶，附郭县是宣城。《明史·地理志一》：「太祖丁酉年四月曰寧國府。辛丑年四月曰宣城府。丙午年正月曰宣州府。吳元年四月仍曰寧國府」。坐标取 CHGIS SYS_ID 32480（宁国府，1367–1911），原注「今安徽宣州市治」。《明一统志》卷十五「郡名」录：「丹陽〈漢名〉宣城〈晉名〉」。明代的镇江府另有丹阳县，所以「丹陽」没有录成别名。府东南另有宁国县，也不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-15"
+  ]
+}

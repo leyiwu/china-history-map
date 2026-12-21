@@ -1,0 +1,80 @@
+{
+  "id": "chuzhou-zhejiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "处州",
+      "trad": "處州",
+      "pinyin": "Chuzhou",
+      "begin": 1360,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "处州府",
+      "trad": "處州府",
+      "pinyin": "Chuzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1360,
+      "end": 1644
+    },
+    {
+      "name": "丽水",
+      "trad": "麗水",
+      "pinyin": "Lishui",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1360,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "括苍",
+      "trad": "括蒼",
+      "pinyin": "Kuocang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1360,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1360,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.913,
+          28.4487
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省丽水市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "处州府城，属浙江。《明史·地理志五》：「處州府元處州路，屬浙東道宣慰司。太祖己亥年十一月爲安南府，尋曰處州府」；附郭县是丽水，「大溪在城南」。坐标取 CHGIS SYS_ID 32160（处州府，1360–1911），原注「今浙江丽水市治老城区」。《明一统志》卷四十四「郡名」录：「括蒼〈因山名〉縉雲〈唐名〉」。明代的处州府另有缙云县，在府城北面，所以「縉雲」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-44"
+  ]
+}

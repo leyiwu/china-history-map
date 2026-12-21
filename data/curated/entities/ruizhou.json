@@ -1,0 +1,83 @@
+{
+  "id": "ruizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "瑞州",
+      "trad": "瑞州",
+      "pinyin": "Ruizhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "瑞州府",
+      "trad": "瑞州府",
+      "pinyin": "Ruizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "高安",
+      "trad": "高安",
+      "pinyin": "Gao'an",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "瑞阳",
+      "trad": "瑞陽",
+      "pinyin": "Ruiyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3723,
+          28.4256
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省高安市",
+    "formerly": [
+      "江西高安县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "瑞州府城，属江西。《明史·地理志四》：「瑞州府元瑞州路，屬江西行省。洪武二年爲府」；附郭县是高安。坐标取 CHGIS SYS_ID 32628（瑞州府，1369–1911），原注「江西高安县」。旧称照《明一统志》卷五十七「郡名」录：「高安〈唐名〉瑞陽〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-57"
+  ]
+}

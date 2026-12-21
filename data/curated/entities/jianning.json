@@ -1,0 +1,111 @@
+{
+  "id": "jianning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建宁",
+      "trad": "建寧",
+      "pinyin": "Jianning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "建宁府",
+      "trad": "建寧府",
+      "pinyin": "Jianning Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "建安",
+      "trad": "建安",
+      "pinyin": "Jian'an",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "瓯宁",
+      "trad": "甌寧",
+      "pinyin": "Ouning",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "福建行都司",
+      "trad": "福建行都司",
+      "pinyin": "Fujian Xingdusi",
+      "alias": true,
+      "note": "福建行都指挥使司也驻在这里",
+      "begin": 1375,
+      "end": 1644
+    },
+    {
+      "name": "建溪",
+      "trad": "建溪",
+      "pinyin": "Jianxi",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "富沙",
+      "trad": "富沙",
+      "pinyin": "Fusha",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3238,
+          27.0389
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省建瓯市",
+    "formerly": [
+      "福建建瓯县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "建宁府城，属福建。《明史·地理志六》：「建寧府元建寧路，屬福建道宣慰司。洪武元年爲府。領縣八。四年正月置建寧都衛於此。八年十月改爲福建行都指揮使司」；附郭县是建安、瓯宁，建安「東北有鳳凰山，產茶」。坐标取 CHGIS SYS_ID 32103（建宁府，1368–1911），原注「福建省建瓯县」。旧称和雅称照《明一统志》卷七十六「郡名」录：「建安〈吳名〉建溪〈舊建州〉富沙〈方輿勝覽古有富沙驛…〉」。明代的邵武府另有建宁县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-76"
+  ]
+}

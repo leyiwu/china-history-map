@@ -9,6 +9,60 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "荆州",
+      "trad": "荊州",
+      "pinyin": "Jingzhou",
+      "begin": 1364,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "荆州府",
+      "trad": "荊州府",
+      "pinyin": "Jingzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "江陵",
+      "trad": "江陵",
+      "pinyin": "Jiangling",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1364,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "郢都",
+      "trad": "郢都",
+      "pinyin": "Yingdu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "南郡",
+      "trad": "南郡",
+      "pinyin": "Nanjun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
+      "name": "荆南",
+      "trad": "荊南",
+      "pinyin": "Jingnan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1364,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,13 +80,43 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1364,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1908,
+          30.3504
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
     }
   ],
   "modern": {
     "name": "湖北江陵县"
   },
-  "notes": "南郡首县，荆州的重镇。 坐标依据：CHGIS SYS_ID 43676（江陵县，23–1911）。",
+  "notes": "南郡首县，荆州的重镇。 坐标依据：CHGIS SYS_ID 43676（江陵县，23–1911）。 明代：荆州府城，属湖广。《明史·地理志五》：「荊州府元中興路，屬荊湖北道。太祖甲辰年九月改爲荊州府，屬湖廣行省」，「二十四年還屬」；附郭县是江陵，「南濱江」。坐标取 CHGIS SYS_ID 34315（荆州府，1364–1911），原注「今湖北省江陵县」，和上面江陵的点相同。旧称照《明一统志》卷六十二「郡名」录：「郢都〈春秋時名〉南郡〈秦名〉江陵〈唐名〉荊南〈宋名〉」。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-62"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1391,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
   ]
 }

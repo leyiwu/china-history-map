@@ -1,0 +1,73 @@
+{
+  "id": "guangde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广德",
+      "trad": "廣德",
+      "pinyin": "Guangde",
+      "begin": 1380,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "广德州",
+      "trad": "廣德州",
+      "pinyin": "Guangde Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "桐汭",
+      "trad": "桐汭",
+      "pinyin": "Tongrui",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4202,
+          30.8947
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省广德市",
+    "formerly": [
+      "安徽广德县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "广德州城，直隶南京。《明史·地理志一》：「廣德州元廣德路，屬江浙行省。太祖丙申年六月曰廣興府。洪武四年九月曰廣德州。十三年四月以州治廣德縣省入，直隸京師」。坐标取 CHGIS SYS_ID 32464（广德州，1371–1911），原注「今安徽广德县治」。旧称照《明一统志》卷十七「郡名」录：「桐汭〈在桐水內故名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-17"
+  ]
+}

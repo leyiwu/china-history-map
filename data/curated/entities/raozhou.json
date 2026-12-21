@@ -1,0 +1,83 @@
+{
+  "id": "raozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "饶州",
+      "trad": "饒州",
+      "pinyin": "Raozhou",
+      "begin": 1362,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "饶州府",
+      "trad": "饒州府",
+      "pinyin": "Raozhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1362,
+      "end": 1644
+    },
+    {
+      "name": "鄱阳",
+      "trad": "鄱陽",
+      "pinyin": "Poyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "芝城",
+      "trad": "芝城",
+      "pinyin": "Zhicheng",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1362,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1362,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6638,
+          28.9942
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省鄱阳县",
+    "formerly": [
+      "江西波阳县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "饶州府城，属江西，在鄱阳湖东面。《明史·地理志四》：「太祖辛丑年八月爲鄱陽府，隸江南行省。尋曰饒州府，來隸」；附郭县是鄱阳，「西北有鄱陽山，在鄱陽湖中」。坐标取 CHGIS SYS_ID 32621（饶州府，1362–1911），原注「江西波阳县」。《明一统志》卷五十「郡名」录：「鄱陽〈秦名〉芝城〈以芝山名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-50"
+  ]
+}
