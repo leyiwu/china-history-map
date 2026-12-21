@@ -19,6 +19,15 @@
       "level": "府城"
     },
     {
+      "name": "桂林府",
+      "trad": "桂林府",
+      "pinyin": "Guilin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
       "name": "临桂",
       "trad": "臨桂",
       "pinyin": "Lingui",

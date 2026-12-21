@@ -19,6 +19,15 @@
       "level": "府城"
     },
     {
+      "name": "成都府",
+      "trad": "成都府",
+      "pinyin": "Chengdu Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
       "name": "华阳",
       "trad": "華陽",
       "pinyin": "Huayang",

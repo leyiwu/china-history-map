@@ -36,11 +36,11 @@
       "level": "京城"
     },
     {
-      "name": "应天",
-      "trad": "應天",
-      "pinyin": "Yingtian",
+      "name": "应天府",
+      "trad": "應天府",
+      "pinyin": "Yingtian Fu",
       "alias": true,
-      "note": "应天府，府名",
+      "note": "府名",
       "begin": 1356,
       "end": 1644
     },

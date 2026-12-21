@@ -19,6 +19,15 @@
       "level": "府城"
     },
     {
+      "name": "广州府",
+      "trad": "廣州府",
+      "pinyin": "Guangzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
       "name": "南海",
       "trad": "南海",
       "pinyin": "Nanhai",

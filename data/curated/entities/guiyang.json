@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "贵阳府",
+      "trad": "貴陽府",
+      "pinyin": "Guiyang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1569,
+      "end": 1644
+    },
+    {
       "name": "贵竹",
       "trad": "貴竹",
       "pinyin": "Guizhu",

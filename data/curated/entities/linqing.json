@@ -17,6 +17,15 @@
       "begin": 1489,
       "end": 1644,
       "level": "州城"
+    },
+    {
+      "name": "临清州",
+      "trad": "臨清州",
+      "pinyin": "Linqing Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1489,
+      "end": 1644
     }
   ],
   "states": [

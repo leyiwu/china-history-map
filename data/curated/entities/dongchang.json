@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "东昌府",
+      "trad": "東昌府",
+      "pinyin": "Dongchang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
       "name": "聊城",
       "trad": "聊城",
       "pinyin": "Liaocheng",

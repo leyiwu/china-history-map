@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "武昌府",
+      "trad": "武昌府",
+      "pinyin": "Wuchang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1364,
+      "end": 1644
+    },
+    {
       "name": "江夏",
       "trad": "江夏",
       "pinyin": "Jiangxia",

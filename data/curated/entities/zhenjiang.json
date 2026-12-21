@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "镇江府",
+      "trad": "鎮江府",
+      "pinyin": "Zhenjiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1356,
+      "end": 1644
+    },
+    {
       "name": "丹徒",
       "trad": "丹徒",
       "pinyin": "Dantu",

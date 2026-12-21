@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "济南府",
+      "trad": "濟南府",
+      "pinyin": "Jinan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
       "name": "历城",
       "trad": "歷城",
       "pinyin": "Licheng",

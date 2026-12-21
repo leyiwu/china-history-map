@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "西安府",
+      "trad": "西安府",
+      "pinyin": "Xi'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
       "name": "长安",
       "trad": "長安",
       "pinyin": "Chang'an",

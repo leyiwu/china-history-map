@@ -19,6 +19,15 @@
       "level": "州城"
     },
     {
+      "name": "济宁州",
+      "trad": "濟寧州",
+      "pinyin": "Jining Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1385,
+      "end": 1644
+    },
+    {
       "name": "任城",
       "trad": "任城",
       "pinyin": "Rencheng",

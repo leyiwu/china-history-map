@@ -69,6 +69,15 @@
       "level": "府城"
     },
     {
+      "name": "福州府",
+      "trad": "福州府",
+      "pinyin": "Fuzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
       "name": "闽",
       "trad": "閩",
       "pinyin": "Min",

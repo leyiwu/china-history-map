@@ -9,6 +9,69 @@
       "begin": 1390,
       "end": 1644,
       "level": "卫城"
+    },
+    {
+      "name": "甘州左卫",
+      "trad": "甘州左衛",
+      "pinyin": "Ganzhou Zuowei",
+      "alias": true,
+      "note": "驻这里的卫，洪武二十七年罢，次年复置",
+      "begin": 1390,
+      "end": 1644
+    },
+    {
+      "name": "甘州右卫",
+      "trad": "甘州右衛",
+      "pinyin": "Ganzhou Youwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1392,
+      "end": 1644
+    },
+    {
+      "name": "甘州中卫",
+      "trad": "甘州中衛",
+      "pinyin": "Ganzhou Zhongwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1392,
+      "end": 1644
+    },
+    {
+      "name": "甘州前卫",
+      "trad": "甘州前衛",
+      "pinyin": "Ganzhou Qianwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1396,
+      "end": 1644
+    },
+    {
+      "name": "甘州后卫",
+      "trad": "甘州後衛",
+      "pinyin": "Ganzhou Houwei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1396,
+      "end": 1644
+    },
+    {
+      "name": "甘州卫",
+      "trad": "甘州衛",
+      "pinyin": "Ganzhou Wei",
+      "alias": true,
+      "note": "CHGIS 作此名；《明史》里是左、右、中、前、后五卫",
+      "begin": 1390,
+      "end": 1644
+    },
+    {
+      "name": "甘肃卫",
+      "trad": "甘肅衛",
+      "pinyin": "Gansu Wei",
+      "alias": true,
+      "note": "洪武五年置，二十五年罢",
+      "begin": 1372,
+      "end": 1392
     }
   ],
   "states": [

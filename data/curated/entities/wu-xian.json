@@ -19,6 +19,15 @@
       "level": "府城"
     },
     {
+      "name": "苏州府",
+      "trad": "蘇州府",
+      "pinyin": "Suzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
       "name": "吴县",
       "trad": "吳縣",
       "pinyin": "Wu Xian",

@@ -11,6 +11,15 @@
       "level": "府城"
     },
     {
+      "name": "太原府",
+      "trad": "太原府",
+      "pinyin": "Taiyuan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
       "name": "阳曲",
       "trad": "陽曲",
       "pinyin": "Yangqu",

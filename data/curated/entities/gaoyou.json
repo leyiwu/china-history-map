@@ -9,6 +9,15 @@
       "begin": 1368,
       "end": 1644,
       "level": "州城"
+    },
+    {
+      "name": "高邮州",
+      "trad": "高郵州",
+      "pinyin": "Gaoyou Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
