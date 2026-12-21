@@ -283,6 +283,7 @@ export default function App() {
         initialView={initial.view}
         features={features}
         seatFrom={{ top: period.admin.topSeatFrom, second: period.admin.secondSeatFrom }}
+        waterNames={period.waterNames}
         attribution={[`历史数据部分引自 CHGIS：${CHGIS_CITATION} ${period.chgisMethod}`, period.texts]}
         selectedId={selectedId}
         visibility={visibility}

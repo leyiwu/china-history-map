@@ -8,6 +8,7 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SHOW_FROM_ZOOM } from "./config";
+import type { Period } from "./periods";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -29,6 +30,8 @@ type Props = {
   initialView: ViewState;
   features: FeatureCollection<Geometry>;
   seatFrom: SeatFrom;
+  /** 河名写在线上还是线旁边，见 periods.ts */
+  waterNames: Period["waterNames"];
   /** 地图署名里的历史数据部分（引用文字、推算方法、史料）：随年代变 */
   attribution: string[];
   selectedId: string | null;
@@ -143,6 +146,7 @@ export function MapView(props: Props) {
         container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
         map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
         addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
+        if (propsRef.current.waterNames) applyWaterNames(map, propsRef.current.waterNames);
         readyRef.current = true;
         applyVisibility(map, propsRef.current.visibility);
         applySelection(map, propsRef.current.selectedId);
@@ -198,11 +202,14 @@ export function MapView(props: Props) {
     const map = mapRef.current;
     if (map && readyRef.current) (map.getSource("hist") as GeoJSONSource).setData(props.features);
   }, [props.features]);
-  // 换年代：州治、郡国两档的起始级别和地图署名跟着换
+  // 换年代：州治、郡国两档的起始级别、河名的写法和地图署名跟着换
   const { top, second } = props.seatFrom;
   useEffect(() => {
     if (mapRef.current && readyRef.current) applySeatFrom(mapRef.current, { top, second });
   }, [top, second]);
+  useEffect(() => {
+    if (mapRef.current && readyRef.current) applyWaterNames(mapRef.current, props.waterNames);
+  }, [props.waterNames]);
   const attribution = props.attribution.join("\n");
   useEffect(() => {
     const map = mapRef.current;
@@ -262,6 +269,36 @@ function applySeatFrom(map: MLMap, seat: SeatFrom) {
       const layer = map.getLayer(id);
       if (layer && layer.minzoom !== t.from(seat)) map.setLayerZoomRange(id, t.from(seat), layer.maxzoom ?? 24);
     }
+}
+
+/**
+ * 河名写在线旁边时的写法：离线 1.2 个字；两个字拉开 0.7 个字，拐弯超过 30° 的地方不写，这样字不会叠在一起；
+ * 离城近的地方写不下，所以隔得密一点，多几个位置可选
+ */
+const WATER_NAME_BESIDE = { "text-offset": [0, -1.2], "text-letter-spacing": 0.7, "text-max-angle": 30, "symbol-spacing": 110 };
+
+/** 换年代时，河名换写法 */
+function applyWaterNames(map: MLMap, mode: Props["waterNames"]) {
+  const beside = mode === "beside";
+  for (const [k, v] of Object.entries(WATER_NAME_BESIDE)) map.setLayoutProperty("hist-river-label", k as never, (beside ? v : undefined) as never);
+  // 名字从最上面的层开始摆：挪到城的圆点和城名底下，就是让城名先摆；不然放回原处（选中高亮底下）
+  const sites = groupIds("hist-site-approx")[0];
+  map.moveLayer("hist-river-label", beside ? sites : "hist-selected-line");
+  // 圆点不参与避让：给每个圆点放一个看不见的图标占住位置，河名就不会写到圆点上。圆点都画出来的级别起才放
+  if (map.getLayer("hist-site-keepout")) map.removeLayer("hist-site-keepout");
+  if (!beside) return;
+  if (!map.hasImage("blank")) map.addImage("blank", { width: 1, height: 1, data: new Uint8Array(4) });
+  map.addLayer(
+    {
+      id: "hist-site-keepout",
+      type: "symbol",
+      source: "hist",
+      minzoom: Z.place,
+      filter: ["in", ["get", "kind"], ["literal", ["site", "pass"]]],
+      layout: { "icon-image": "blank", "icon-padding": 9, "icon-allow-overlap": true },
+    },
+    sites,
+  );
 }
 
 function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat: SeatFrom) {
