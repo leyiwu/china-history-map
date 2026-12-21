@@ -1,0 +1,52 @@
+{
+  "id": "liaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "辽州",
+      "trad": "遼州",
+      "pinyin": "Liaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "直隶州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3684,
+          37.0743
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省左权县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "辽州州城，直隶山西布政司。《明史·地理志二》：「遼州元屬晉寧路。洪武初，以州治遼山縣省入。二年直隸行中書省。九年直隸布政司」。坐标取 CHGIS SYS_ID 210087（辽州，1368–1911），原注「今山西左权县」。《明一统志》卷二十一「郡名」只有一个：「樂平〈唐名〉」。明代的太原府另有乐平县，在州北面，所以没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-21-2"
+  ]
+}

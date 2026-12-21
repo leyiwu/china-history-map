@@ -1,0 +1,89 @@
+{
+  "id": "runing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汝宁",
+      "trad": "汝寧",
+      "pinyin": "Runing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "汝宁府",
+      "trad": "汝寧府",
+      "pinyin": "Runing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "汝阳",
+      "trad": "汝陽",
+      "pinyin": "Ruyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "汝南",
+      "trad": "汝南",
+      "pinyin": "Runan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "淮康",
+      "trad": "淮康",
+      "pinyin": "Huaikang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3578,
+          33.0036
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省汝南县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "汝宁府城，属河南。《明史·地理志三》：「汝寧府元直隸河南江北行省。洪武初，因之」；附郭县是汝阳，「洪武初，縣廢，四年七月復置」。坐标取 CHGIS SYS_ID 210820（汝宁府，1293–1911），原注「今河南省汝南县」。旧称照《明一统志》卷三十一「郡名」录：「汝南〈秦名〉淮康〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-31"
+  ]
+}

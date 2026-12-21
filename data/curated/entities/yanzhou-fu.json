@@ -1,0 +1,121 @@
+{
+  "id": "yanzhou-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兖州",
+      "trad": "兗州",
+      "pinyin": "Yanzhou",
+      "begin": 1385,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "兖州府",
+      "trad": "兗州府",
+      "pinyin": "Yanzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1385,
+      "end": 1644
+    },
+    {
+      "name": "滋阳",
+      "trad": "滋陽",
+      "pinyin": "Ziyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1385,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "嵫阳",
+      "trad": "嵫陽",
+      "pinyin": "Ziyang",
+      "alias": true,
+      "note": "附郭县滋阳的旧写法，成化年间改",
+      "begin": 1385,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东鲁",
+      "trad": "東魯",
+      "pinyin": "Donglu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1385,
+      "end": 1644
+    },
+    {
+      "name": "任城",
+      "trad": "任城",
+      "pinyin": "Rencheng",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1385,
+      "end": 1644
+    },
+    {
+      "name": "鲁郡",
+      "trad": "魯郡",
+      "pinyin": "Lujun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1385,
+      "end": 1644
+    },
+    {
+      "name": "泰宁",
+      "trad": "泰寧",
+      "pinyin": "Taining",
+      "alias": true,
+      "note": "旧称；明代的泰宁县在福建",
+      "begin": 1385,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1385,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8239,
+          35.553
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济宁市兖州区",
+    "formerly": [
+      "山东兖州县",
+      "山东兖州市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "兖州府城，属山东。《明史·地理志二》：「兗州府元兗州，屬濟寧路。洪武十八年升爲兗州府」；附郭县滋阳「元曰嵫陽。洪武初，省入州。十八年復置。成化間，改爲滋陽」。坐标取 CHGIS SYS_ID 86005（兖州府，1385–1911），原注「今山东省兖州市」。旧称照《明一统志》卷二十三「郡名」录：「東魯〈古名〉任城〈北齊名〉魯郡〈隋名〉泰寧〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-23"
+  ]
+}

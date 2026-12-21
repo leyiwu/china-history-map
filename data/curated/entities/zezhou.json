@@ -1,0 +1,70 @@
+{
+  "id": "zezhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泽州",
+      "trad": "澤州",
+      "pinyin": "Zezhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "高都",
+      "trad": "高都",
+      "pinyin": "Gaodu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "长平",
+      "trad": "長平",
+      "pinyin": "Changping",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8395,
+          35.5043
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省晋城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "泽州州城，直隶山西布政司。《明史·地理志二》：「澤州元澤州，屬晉寧路。洪武初，以州治晉城縣省入。二年直隸行中書省。九年直隸布政司」。坐标取 CHGIS SYS_ID 94063（泽州，1368–1727），原注「今山西晋城市」。旧称照《明一统志》卷二十一「郡名」录：「高都〈北齊名〉長平〈隋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-21-2"
+  ]
+}

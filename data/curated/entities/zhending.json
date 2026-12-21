@@ -1,0 +1,70 @@
+{
+  "id": "zhending",
+  "kind": "site",
+  "names": [
+    {
+      "name": "真定",
+      "trad": "真定",
+      "pinyin": "Zhending",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "真定府",
+      "trad": "真定府",
+      "pinyin": "Zhending Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "恒山",
+      "trad": "恒山",
+      "pinyin": "Hengshan",
+      "alias": true,
+      "note": "旧称，汉代的郡名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.564,
+          38.1401
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省正定县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "真定府城，属北直隶，清代改叫正定。《明史·地理志一》：「真定府元真定路，直隸中書省。洪武元年十月爲府」；附郭县也叫真定，「滹沱河在城南」。坐标取 CHGIS SYS_ID 210352（真定府，1368–1722），原注「今河北正定县治正定镇」。旧称照《明一统志》卷三「郡名」录：「恒山〈漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-3"
+  ]
+}

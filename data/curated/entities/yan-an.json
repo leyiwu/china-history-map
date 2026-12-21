@@ -1,0 +1,89 @@
+{
+  "id": "yan-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "延安",
+      "trad": "延安",
+      "pinyin": "Yan'an",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "延安府",
+      "trad": "延安府",
+      "pinyin": "Yan'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "肤施",
+      "trad": "膚施",
+      "pinyin": "Fushi",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上郡",
+      "trad": "上郡",
+      "pinyin": "Shangjun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "金明",
+      "trad": "金明",
+      "pinyin": "Jinming",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.4699,
+          36.5918
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省延安市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "延安府城，属陕西。《明史·地理志三》：「延安府元延安路，屬陝西行省。洪武二年五月爲府」；附郭县是肤施。坐标取 CHGIS SYS_ID 211394（延安府，1369–1911），原注「今陕西延安市」。旧称照《明一统志》卷三十六「郡名」录：「上郡〈秦名〉金明〈元魏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-36"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "guide",
+  "kind": "site",
+  "names": [
+    {
+      "name": "归德",
+      "trad": "歸德",
+      "pinyin": "Guide",
+      "begin": 1511,
+      "end": 1544,
+      "level": "州城"
+    },
+    {
+      "name": "归德",
+      "trad": "歸德",
+      "pinyin": "Guide",
+      "begin": 1545,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "归德府",
+      "trad": "歸德府",
+      "pinyin": "Guide Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1545,
+      "end": 1644
+    },
+    {
+      "name": "商丘",
+      "trad": "商丘",
+      "pinyin": "Shangqiu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1545,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "睢阳",
+      "trad": "睢陽",
+      "pinyin": "Suiyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1511,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1511,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6078,
+          34.385
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省商丘市睢阳区",
+    "formerly": [
+      "河南商丘县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1511,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "归德府城，属河南，就是今天的商丘古城。《明史·地理志三》：「歸德府元直隸河南江北行省。洪武元年五月降爲州，屬開封府。嘉靖二十四年六月升爲府」；附郭县商丘「元曰睢陽。洪武初省。嘉靖二十四年六月復置，更名」。旧城在南面，弘治十五年（1502）被水冲毁。迁到这里的年份，《明史》作弘治「十六年九月遷於今治」，《方舆纪要》卷五十作正德六年（1511）：「正德六年重築，乃徙而北之」，「今南門，即舊北門故址也」；这里照后一说，从 1511 年算起。坐标取 CHGIS SYS_ID 84009（归德府，1545–1911），原注「今河南省商丘信」（「信」是「县」的误字）。旧称照《明一统志》卷二十七「郡名」录：「睢陽〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-27",
+    "fyjy-50"
+  ]
+}

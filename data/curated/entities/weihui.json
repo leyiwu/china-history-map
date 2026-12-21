@@ -1,0 +1,101 @@
+{
+  "id": "weihui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "卫辉",
+      "trad": "衛輝",
+      "pinyin": "Weihui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "卫辉府",
+      "trad": "衛輝府",
+      "pinyin": "Weihui Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "汲县",
+      "trad": "汲縣",
+      "pinyin": "Jixian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "朝歌",
+      "trad": "朝歌",
+      "pinyin": "Chaoge",
+      "alias": true,
+      "note": "旧称，曹魏的郡名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "汲郡",
+      "trad": "汲郡",
+      "pinyin": "Jijun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "古卫",
+      "trad": "古衛",
+      "pinyin": "Guwei",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0691,
+          35.4159
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省卫辉市",
+    "formerly": [
+      "河南汲县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "卫辉府城，属河南，在黄河以北。《明史·地理志三》：「衛輝府元衛輝路，直隸中書省。洪武元年八月爲府」；附郭县是汲县，「北有衛河」。坐标取 CHGIS SYS_ID 84003（卫辉府，1368–1911），原注「今河南省汲县治」。旧称照《明一统志》卷二十八「郡名」录：「古衛〈周名〉朝歌〈魏名〉汲郡〈晉名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-28"
+  ]
+}

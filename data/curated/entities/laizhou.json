@@ -1,0 +1,83 @@
+{
+  "id": "laizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "莱州",
+      "trad": "萊州",
+      "pinyin": "Laizhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "莱州府",
+      "trad": "萊州府",
+      "pinyin": "Laizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "掖县",
+      "trad": "掖縣",
+      "pinyin": "Yexian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1376,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东莱",
+      "trad": "東萊",
+      "pinyin": "Donglai",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9387,
+          37.1758
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省莱州市",
+    "formerly": [
+      "山东掖县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "莱州府城，属山东。《明史·地理志二》：「萊州府元萊州，屬般陽路。洪武元年升爲府。六年降爲州。九年五月復升爲府」；附郭县是掖县，「北濱海，有鹽場」。坐标取 CHGIS SYS_ID 86008（莱州府，1376–1911），原注「今山东省掖县治」。旧称照《明一统志》卷二十五「郡名」录：「東萊〈漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-25"
+  ]
+}

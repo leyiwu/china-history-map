@@ -1,0 +1,108 @@
+{
+  "id": "yanqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "隆庆",
+      "trad": "隆慶",
+      "pinyin": "Longqing",
+      "begin": 1414,
+      "end": 1566,
+      "level": "直隶州城"
+    },
+    {
+      "name": "延庆",
+      "trad": "延慶",
+      "pinyin": "Yanqing",
+      "begin": 1567,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "延庆州",
+      "trad": "延慶州",
+      "pinyin": "Yanqing Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1567,
+      "end": 1644
+    },
+    {
+      "name": "隆庆州",
+      "trad": "隆慶州",
+      "pinyin": "Longqing Zhou",
+      "alias": true,
+      "note": "原来的州名，隆庆元年（1567）改",
+      "begin": 1414,
+      "end": 1566
+    },
+    {
+      "name": "广宁",
+      "trad": "廣寧",
+      "pinyin": "Guangning",
+      "alias": true,
+      "note": "旧称；明代的广宁卫在辽东",
+      "begin": 1414,
+      "end": 1644
+    },
+    {
+      "name": "妫川",
+      "trad": "媯川",
+      "pinyin": "Guichuan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1414,
+      "end": 1644
+    },
+    {
+      "name": "缙阳",
+      "trad": "縉陽",
+      "pinyin": "Jinyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1414,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1414,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9714,
+          40.4598
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市延庆区",
+    "formerly": [
+      "北京市延庆县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1414,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "延庆州城，直隶京师。《明史·地理志一》：「永樂十二年三月置隆慶州，屬北京行部。十八年十一月直隸京師。隆慶元年改曰延慶州」。CHGIS 没有这个州的点，坐标取今延庆城区（Wikidata Q11065037，延庆镇）。旧称照《明一统志》卷五「郡名」录：「廣甯〈晉名〉媯川〈唐名〉縉陽〈遼名〉」。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "mytz-5"
+  ]
+}

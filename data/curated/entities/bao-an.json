@@ -1,0 +1,82 @@
+{
+  "id": "bao-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保安",
+      "trad": "保安",
+      "pinyin": "Bao'an",
+      "begin": 1415,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "保安州",
+      "trad": "保安州",
+      "pinyin": "Bao'an Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1415,
+      "end": 1644
+    },
+    {
+      "name": "武定",
+      "trad": "武定",
+      "pinyin": "Wuding",
+      "alias": true,
+      "note": "旧称；明代的武定州在山东，武定府在云南",
+      "begin": 1415,
+      "end": 1644
+    },
+    {
+      "name": "德兴",
+      "trad": "德興",
+      "pinyin": "Dexing",
+      "alias": true,
+      "note": "旧称；明代的德兴县在江西",
+      "begin": 1415,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1415,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2147,
+          40.3766
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省涿鹿县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1415,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "保安州城，直隶京师。《明史·地理志一》：「永樂二年閏九月置保安衛。十三年正月復置州於衛城，屬北京行部。十八年十一月直隸京師」。州治在哪里有两种说法。《明史》说「舊州城在西南山下，景泰二年移於雷家站，即今治也」，《明一统志》卷五、《方舆纪要》卷十八也这样说；雷家站在今怀来县新保安镇。但成化三年（1467）叶盛的《重修保安学记》说「新城之徙，後不果」（《职方典》卷一百五十七），《嘉庆重修一统志》说搬走的只是保安卫，「移保安衛於雷家站因謂州城為舊城」，CHGIS 也一直放在今涿鹿县城。两处相距十几公里，这里照后一种说法，待考。坐标取 CHGIS SYS_ID 88275（保安州，1338–1692），原注「今河北涿鹿县涿鹿镇」。旧称照《明一统志》卷五「郡名」录：「武定〈遼名〉德興〈金名〉」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1",
+    "mytz-5",
+    "fyjy-18",
+    "zhifangdian-157",
+    "jqytz-38"
+  ]
+}

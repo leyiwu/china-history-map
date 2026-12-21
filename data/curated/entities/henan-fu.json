@@ -1,0 +1,89 @@
+{
+  "id": "henan-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洛阳",
+      "trad": "洛陽",
+      "pinyin": "Luoyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "河南府",
+      "trad": "河南府",
+      "pinyin": "Henan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "周南",
+      "trad": "周南",
+      "pinyin": "Zhounan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "三川",
+      "trad": "三川",
+      "pinyin": "Sanchuan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "河南",
+      "trad": "河南",
+      "pinyin": "Henan",
+      "alias": true,
+      "note": "旧称，汉代的郡名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4764,
+          34.6827
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省洛阳市老城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "河南府城，属河南布政司；附郭县是洛阳。地图上写「洛阳」，免得和省名混在一起。《明史·地理志三》：「河南府元河南府路，屬河南江北行中書省。洪武元年爲府」。坐标取洛阳老城里的河南府文庙（Wikidata Q130602260）；CHGIS SYS_ID 84004（河南府，1368–1911）的点在今西工区，离老城约 4 公里，没有用。东汉的都城雒阳在它东北约 12 公里，是另一处。旧称照《明一统志》卷二十九「郡名」录：「周南洛陽〈俱古名〉三川〈秦名〉河南〈漢名〉」。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "mytz-29",
+    "chgis-pref-pts"
+  ]
+}

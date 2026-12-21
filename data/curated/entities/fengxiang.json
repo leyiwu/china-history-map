@@ -1,0 +1,73 @@
+{
+  "id": "fengxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "凤翔",
+      "trad": "鳳翔",
+      "pinyin": "Fengxiang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "凤翔府",
+      "trad": "鳳翔府",
+      "pinyin": "Fengxiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "岐阳",
+      "trad": "岐陽",
+      "pinyin": "Qiyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.3894,
+          34.5237
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省宝鸡市凤翔区",
+    "formerly": [
+      "陕西凤翔县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "凤翔府城，属陕西。《明史·地理志三》：「鳳翔府元屬陝西行省。洪武二年三月因之」；附郭县也叫凤翔。坐标取 CHGIS SYS_ID 211453（凤翔府，757–1911），原注「今陕西凤翔县」；用的是它图形里的点，它的坐标字段偏到了东南约 49 公里外，和原注对不上。《明一统志》卷三十四「郡名」录：「扶風〈漢名〉岐陽〈西魏名〉」。明代的凤翔府另有扶风县，所以「扶風」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-34"
+  ]
+}

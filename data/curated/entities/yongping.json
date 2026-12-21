@@ -1,0 +1,97 @@
+{
+  "id": "yongping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平滦",
+      "trad": "平灤",
+      "pinyin": "Pingluan",
+      "begin": 1369,
+      "end": 1370,
+      "level": "府城"
+    },
+    {
+      "name": "永平",
+      "trad": "永平",
+      "pinyin": "Yongping",
+      "begin": 1371,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "永平府",
+      "trad": "永平府",
+      "pinyin": "Yongping Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "卢龙",
+      "trad": "盧龍",
+      "pinyin": "Lulong",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "孤竹",
+      "trad": "孤竹",
+      "pinyin": "Guzhu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "北平",
+      "trad": "北平",
+      "pinyin": "Beiping",
+      "alias": true,
+      "note": "旧称；洪武年间的北平府是北京，不是这里",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8624,
+          39.8774
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省卢龙县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "永平府城，属北直隶。《明史·地理志一》：「永平府元永平路，直隸中書省。洪武二年改爲平灤府。四年三月爲永平府」；附郭县是卢龙。坐标取 CHGIS SYS_ID 210440（永平府，1369–1911），原注「今河北卢龙县治」。旧称照《明一统志》卷五「郡名」录：「孤竹〈古名〉北平〈秦名〉盧龍〈魏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-5"
+  ]
+}

@@ -9,6 +9,51 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "汉中",
+      "trad": "漢中",
+      "pinyin": "Hanzhong",
+      "begin": 1370,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "汉中府",
+      "trad": "漢中府",
+      "pinyin": "Hanzhong Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1370,
+      "end": 1644
+    },
+    {
+      "name": "南郑",
+      "trad": "南鄭",
+      "pinyin": "Nanzheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴元",
+      "trad": "興元",
+      "pinyin": "Xingyuan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1370,
+      "end": 1644
+    },
+    {
+      "name": "汉川",
+      "trad": "漢川",
+      "pinyin": "Hanchuan",
+      "alias": true,
+      "note": "旧称；明代的汉川县在湖广",
+      "begin": 1370,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,14 +71,45 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0352,
+          33.0765
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
     }
   ],
   "modern": {
     "name": "陕西汉中市东二里"
   },
-  "notes": "汉中郡首县。建安二十年（215 年）张鲁降，曹操「入南鄭」（《三国志·张鲁传》）。 坐标依据：CHGIS SYS_ID 70983（南郑县，-202–553）。",
+  "notes": "汉中郡首县。建安二十年（215 年）张鲁降，曹操「入南鄭」（《三国志·张鲁传》）。 坐标依据：CHGIS SYS_ID 70983（南郑县，-202–553）。 明代：汉中府城，属陕西。《明史·地理志三》：「漢中府元興元路，屬陝西行省。洪武三年五月爲府。六月改名漢中府」；附郭县是南郑。坐标取 CHGIS SYS_ID 211460（汉中府，1370–1911），原注「今陕西省汉中市治」，在上面汉代南郑的点西面约 1 公里。《方舆纪要》卷五十六说汉中旧城「在府城東北二里。相傳即秦厲公所築」，和这个方位大致相合。旧称照《明一统志》卷三十四「郡名」录：「漢川〈後周名〉興元〈唐名〉」。",
   "sources": [
     "chgis-cnty",
-    "sgz-8"
+    "sgz-8",
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-34",
+    "fyjy-56"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
   ]
 }

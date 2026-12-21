@@ -1,0 +1,88 @@
+{
+  "id": "datong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大同",
+      "trad": "大同",
+      "pinyin": "Datong",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "大同府",
+      "trad": "大同府",
+      "pinyin": "Datong Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "云中",
+      "trad": "雲中",
+      "pinyin": "Yunzhong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "代郡",
+      "trad": "代郡",
+      "pinyin": "Daijun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "山西行都司",
+      "trad": "山西行都司",
+      "pinyin": "Shanxi Xingdusi",
+      "alias": true,
+      "note": "山西行都指挥使司也驻在这里",
+      "begin": 1392,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2967,
+          40.0929
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省大同市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "大同府城，属山西。《明史·地理志二》说这里洪武二年（1369）「爲府。領州四，縣七。南距布政司六百七十里」；附郭县也叫大同。山西行都指挥使司洪武「二十五年八月徙治大同府」，「後領衛十四」（同卷）。坐标取 CHGIS SYS_ID 210117（大同府，1369–1647），原注「今山西大同市」。旧称照《明一统志》卷二十一「郡名」录：「雲中代郡〈俱戰國時名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-21"
+  ]
+}

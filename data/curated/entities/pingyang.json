@@ -1,0 +1,98 @@
+{
+  "id": "pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平阳",
+      "trad": "平陽",
+      "pinyin": "Pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "平阳府",
+      "trad": "平陽府",
+      "pinyin": "Pingyang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "临汾",
+      "trad": "臨汾",
+      "pinyin": "Linfen",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "河东",
+      "trad": "河東",
+      "pinyin": "Hedong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "平河",
+      "trad": "平河",
+      "pinyin": "Pinghe",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "晋宁",
+      "trad": "晉寧",
+      "pinyin": "Jinning",
+      "alias": true,
+      "note": "旧称；明代的晋宁州在云南",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.5157,
+          36.078
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省临汾市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "平阳府城，属山西。《明史·地理志二》：「平陽府元晉寧路，屬河東山西道宣慰司。洪武元年改爲平陽府」；附郭县是临汾。坐标取 CHGIS SYS_ID 210206（平阳府，1368–1911），原注「今山西临汾市」。旧称照《明一统志》卷二十「郡名」录：「河東〈秦名〉平河〈隋名〉晉寧〈元名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-20"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "huaiqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "怀庆",
+      "trad": "懷慶",
+      "pinyin": "Huaiqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "怀庆府",
+      "trad": "懷慶府",
+      "pinyin": "Huaiqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "河内",
+      "trad": "河內",
+      "pinyin": "Henei",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "覃怀",
+      "trad": "覃懷",
+      "pinyin": "Tanhuai",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9389,
+          35.0885
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省沁阳市",
+    "formerly": [
+      "河南沁阳县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "怀庆府城，属河南，在黄河以北。《明史·地理志三》：「懷慶府元懷慶路，直隸中書省。洪武元年十月爲府，屬河南分省」；附郭县是河内。坐标取 CHGIS SYS_ID 84002（怀庆府，1368–1911），原注「今河南省沁阳县治」。旧称照《明一统志》卷二十八「郡名」录：「覃懷〈古名〉河內〈漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-28-2"
+  ]
+}

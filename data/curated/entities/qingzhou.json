@@ -1,0 +1,92 @@
+{
+  "id": "qingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "青州",
+      "trad": "青州",
+      "pinyin": "Qingzhou",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "青州府",
+      "trad": "青州府",
+      "pinyin": "Qingzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "益都",
+      "trad": "益都",
+      "pinyin": "Yidu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "齐郡",
+      "trad": "齊郡",
+      "pinyin": "Qijun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "北海",
+      "trad": "北海",
+      "pinyin": "Beihai",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4787,
+          36.6879
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省青州市",
+    "formerly": [
+      "山东益都县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "青州府城，属山东。《明史·地理志二》：「青州府元益都路，屬山東東西道宣慰司。太祖吳元年爲青州府」；附郭县是益都。东汉青州的州治临菑在它西北约 22 公里，是另一处。坐标取 CHGIS SYS_ID 86007（青州府，1367–1911），原注「今山东省青州市治」。旧称照《明一统志》卷二十四「郡名」录：「齊郡〈秦名〉北海〈漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-24"
+  ]
+}

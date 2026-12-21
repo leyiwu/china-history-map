@@ -1,0 +1,89 @@
+{
+  "id": "gongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "巩昌",
+      "trad": "鞏昌",
+      "pinyin": "Gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "巩昌府",
+      "trad": "鞏昌府",
+      "pinyin": "Gongchang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "陇西",
+      "trad": "隴西",
+      "pinyin": "Longxi",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "天水",
+      "trad": "天水",
+      "pinyin": "Tianshui",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "汉阳",
+      "trad": "漢陽",
+      "pinyin": "Hanyang",
+      "alias": true,
+      "note": "旧称，东汉的郡名；明代的汉阳府在湖广",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6363,
+          34.9984
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省陇西县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "巩昌府城，属陕西。《明史·地理志三》：「鞏昌府元屬鞏昌總帥府。洪武二年四月直隸行省」；附郭县是陇西，「北濱渭水」。坐标取 CHGIS SYS_ID 211780（巩昌府，1368–1911），原注「今甘肃省陇西县」。旧称照《明一统志》卷三十五「郡名」录：「隴西〈秦名〉天水〈漢名〉漢陽〈東漢名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-35"
+  ]
+}

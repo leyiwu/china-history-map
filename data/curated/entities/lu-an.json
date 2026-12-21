@@ -1,0 +1,106 @@
+{
+  "id": "lu-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "潞州",
+      "trad": "潞州",
+      "pinyin": "Luzhou",
+      "begin": 1369,
+      "end": 1528,
+      "level": "直隶州城"
+    },
+    {
+      "name": "潞安",
+      "trad": "潞安",
+      "pinyin": "Lu'an",
+      "begin": 1529,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "潞安府",
+      "trad": "潞安府",
+      "pinyin": "Lu'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1529,
+      "end": 1644
+    },
+    {
+      "name": "长治",
+      "trad": "長治",
+      "pinyin": "Changzhi",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1529,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上党",
+      "trad": "上黨",
+      "pinyin": "Shangdang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "昭义",
+      "trad": "昭義",
+      "pinyin": "Zhaoyi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "隆德",
+      "trad": "隆德",
+      "pinyin": "Longde",
+      "alias": true,
+      "note": "旧称；明代的隆德县在陕西",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.1038,
+          36.1835
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省长治市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "潞安府城，属山西，原来是潞州。《明史·地理志二》：「潞安府元潞州，屬晉寧路。洪武二年直隸行中書省。九年直隸布政司。嘉靖八年二月升爲潞安府」；附郭县长治同时设，「元上黨縣。洪武二年省入州。嘉靖八年二月復置，更名」。坐标取 CHGIS SYS_ID 94066（潞安府，1529–1911），原注「今山西长治市区」。旧称照《明一统志》卷二十一「郡名」录：「上黨〈秦名言其地極高與天為黨〉昭義〈唐名〉隆德〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-21-2"
+  ]
+}

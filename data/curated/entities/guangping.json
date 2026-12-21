@@ -1,0 +1,74 @@
+{
+  "id": "guangping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广平",
+      "trad": "廣平",
+      "pinyin": "Guangping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "广平府",
+      "trad": "廣平府",
+      "pinyin": "Guangping Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "永年",
+      "trad": "永年",
+      "pinyin": "Yongnian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7234,
+          36.701
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省邯郸市永年区广府镇",
+    "formerly": [
+      "河北永年县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "广平府城，属北直隶。《明史·地理志一》：「廣平府元廣平路，直隸中書省。洪武元年爲府」；附郭县是永年。坐标取 CHGIS SYS_ID 210299（广平府，1368–1911），原注「今河北永年县驻地东南广府镇」。《明一统志》卷四「郡名」录：「廣平〈漢名〉武安〈隋名〉」。明代另有广平县（属广平府）和武安县（属河南彰德府），都不在这里，所以「武安」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-4"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "dengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "登州",
+      "trad": "登州",
+      "pinyin": "Dengzhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "登州府",
+      "trad": "登州府",
+      "pinyin": "Dengzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "蓬莱",
+      "trad": "蓬萊",
+      "pinyin": "Penglai",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1376,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东牟",
+      "trad": "東牟",
+      "pinyin": "Dongmou",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7525,
+          37.8097
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省烟台市蓬莱区",
+    "formerly": [
+      "山东蓬莱县",
+      "山东蓬莱市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "登州府城，属山东。《明史·地理志二》：「登州府元登州，屬般陽路。洪武元年屬萊州府。六年直隸山東行省。九年五月升爲府」；附郭县是蓬莱，「北有丹崖山，臨大海」。坐标取 CHGIS SYS_ID 86009（登州府，1376–1911），原注「今山东省蓬莱县治」。旧称照《明一统志》卷二十五「郡名」录：「東牟〈後魏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-25"
+  ]
+}

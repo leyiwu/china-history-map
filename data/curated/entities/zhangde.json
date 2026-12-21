@@ -1,0 +1,89 @@
+{
+  "id": "zhangde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "彰德",
+      "trad": "彰德",
+      "pinyin": "Zhangde",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "彰德府",
+      "trad": "彰德府",
+      "pinyin": "Zhangde Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "安阳",
+      "trad": "安陽",
+      "pinyin": "Anyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "邺郡",
+      "trad": "鄴郡",
+      "pinyin": "Yejun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "魏郡",
+      "trad": "魏郡",
+      "pinyin": "Weijun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3461,
+          36.1013
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省安阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "彰德府城，属河南，在黄河以北。《明史·地理志三》：「彰德府元彰德路，直隸中書省。洪武元年閏七月爲府」；附郭县是安阳。三国的邺城在它北面约 20 公里，是另一处。坐标取 CHGIS SYS_ID 84001（彰德府，1368–1911），原注「今河南省安阳市治」。旧称照《明一统志》卷二十八「郡名」录：「魏郡〈漢晉名〉鄴郡〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-28"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "hejian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河间",
+      "trad": "河間",
+      "pinyin": "Hejian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "河间府",
+      "trad": "河間府",
+      "pinyin": "Hejian Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "瀛海",
+      "trad": "瀛海",
+      "pinyin": "Yinghai",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0859,
+          38.4357
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省河间市",
+    "formerly": [
+      "河北河间县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "河间府城，属北直隶。《明史·地理志一》：「河間府元河間路，直隸中書省。洪武元年十月爲府」；附郭县也叫河间。坐标取 CHGIS SYS_ID 210308（河间府，1368–1911），原注「今河北河间县驻地」。旧称照《明一统志》卷二「郡名」录：「河間〈漢名〉瀛海〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-2"
+  ]
+}

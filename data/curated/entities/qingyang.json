@@ -1,0 +1,101 @@
+{
+  "id": "qingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "庆阳",
+      "trad": "慶陽",
+      "pinyin": "Qingyang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "庆阳府",
+      "trad": "慶陽府",
+      "pinyin": "Qingyang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "安化",
+      "trad": "安化",
+      "pinyin": "Anhua",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "北地",
+      "trad": "北地",
+      "pinyin": "Beidi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "弘化",
+      "trad": "弘化",
+      "pinyin": "Honghua",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "环庆",
+      "trad": "環慶",
+      "pinyin": "Huanqing",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8747,
+          36.0091
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省庆城县",
+    "formerly": [
+      "甘肃庆阳县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "庆阳府城，属陕西。《明史·地理志三》：「慶陽府元屬鞏昌總帥府。洪武二年五月直隸行省」；附郭县是安化，「元省。洪武中復置」。坐标取 CHGIS SYS_ID 211811（庆阳府，1125–1911），原注「今甘肃省庆阳市」，就是今庆城县，不是现在庆阳市政府所在的西峰区。旧称照《明一统志》卷三十六「郡名」录：「北地〈秦名〉弘化〈隋名〉安化〈唐名〉環慶〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-36"
+  ]
+}

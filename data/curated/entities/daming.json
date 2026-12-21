@@ -1,0 +1,89 @@
+{
+  "id": "daming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大名",
+      "trad": "大名",
+      "pinyin": "Daming",
+      "begin": 1398,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "大名府",
+      "trad": "大名府",
+      "pinyin": "Daming Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1398,
+      "end": 1644
+    },
+    {
+      "name": "元城",
+      "trad": "元城",
+      "pinyin": "Yuancheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1398,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "魏郡",
+      "trad": "魏郡",
+      "pinyin": "Weijun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1398,
+      "end": 1644
+    },
+    {
+      "name": "阳平",
+      "trad": "陽平",
+      "pinyin": "Yangping",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1398,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1398,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1469,
+          36.2755
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省大名县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "大名府城，属北直隶。《明史·地理志一》：「大名府元大名路，直隸中書省。洪武元年爲府」。府城原来在东北面约 6 公里，被卫河冲坏以后迁到这里：附郭县元城「故城在東，洪武三十一年圮於衛河，徙此」。CHGIS 从 1402 年算起，这里照《明史》写 1398 年。坐标取 CHGIS SYS_ID 210286（大名府，1402–1911），原注「今河北大名县驻地大名镇」；旧府城是 SYS_ID 210285（大名府，1368–1401）。旧称照《明一统志》卷四「郡名」录：「魏郡〈漢名〉陽平〈魏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-4-2"
+  ]
+}

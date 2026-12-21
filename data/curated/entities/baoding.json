@@ -1,0 +1,89 @@
+{
+  "id": "baoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保定",
+      "trad": "保定",
+      "pinyin": "Baoding",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "保定府",
+      "trad": "保定府",
+      "pinyin": "Baoding Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "清苑",
+      "trad": "清苑",
+      "pinyin": "Qingyuan",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上谷",
+      "trad": "上谷",
+      "pinyin": "Shanggu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "大宁都司",
+      "trad": "大寧都司",
+      "pinyin": "Daning Dusi",
+      "alias": true,
+      "note": "大宁都指挥使司的侨治地",
+      "begin": 1403,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5025,
+          38.8557
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省保定市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "保定府城，属北直隶。《明史·地理志一》：「保定府元保定路，直隸中書省。洪武元年九月爲府」；附郭县是清苑。大宁都指挥使司永乐元年（1403）起「僑治保定府，而其地遂虛」（同卷）。坐标取 CHGIS SYS_ID 210269（保定府，1368–1911），原注「今河北保定市治」。旧称照《明一统志》卷二「郡名」录：「上谷〈秦名〉清苑〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-2"
+  ]
+}

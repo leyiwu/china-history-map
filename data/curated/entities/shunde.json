@@ -1,0 +1,80 @@
+{
+  "id": "shunde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "顺德",
+      "trad": "順德",
+      "pinyin": "Shunde",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "顺德府",
+      "trad": "順德府",
+      "pinyin": "Shunde Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "邢台",
+      "trad": "邢臺",
+      "pinyin": "Xingtai",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "襄国",
+      "trad": "襄國",
+      "pinyin": "Xiangguo",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4946,
+          37.0663
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省邢台市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "顺德府城，属北直隶。《明史·地理志一》：「順德府元順德路，直隸中書省。洪武元年爲府」；附郭县是邢台。坐标取 CHGIS SYS_ID 88142（顺德府，1368–1911），原注「今河北邢台市治」。旧称照《明一统志》卷四「郡名」录：「鉅鹿〈秦名〉襄國〈隋名〉」。明代的顺德府另有巨鹿县，在府城东北，所以「鉅鹿」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-4"
+  ]
+}

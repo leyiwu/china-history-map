@@ -1,0 +1,73 @@
+{
+  "id": "pingliang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平凉",
+      "trad": "平涼",
+      "pinyin": "Pingliang",
+      "begin": 1370,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "平凉府",
+      "trad": "平涼府",
+      "pinyin": "Pingliang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1370,
+      "end": 1644
+    },
+    {
+      "name": "泾原",
+      "trad": "涇原",
+      "pinyin": "Jingyuan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6974,
+          35.53
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省平凉市",
+    "formerly": [
+      "甘肃平凉县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "平凉府城，属陕西。《明史·地理志三》：「平涼府元屬鞏昌總帥府。洪武三年五月直隸行省」；附郭县也叫平凉，「西有崆峒山」。坐标取 CHGIS SYS_ID 211546（平凉府，1240–1911），原注「今甘肃平凉县」；用的是它图形里的点，它的坐标字段偏在西面约 13 公里，和原注对不上。《明一统志》卷三十五「郡名」录：「安定〈漢名〉涇原〈宋名〉」。明代的巩昌府和延安府都有安定县，所以「安定」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-35"
+  ]
+}

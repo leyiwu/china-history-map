@@ -1,0 +1,100 @@
+{
+  "id": "fenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汾州",
+      "trad": "汾州",
+      "pinyin": "Fenzhou",
+      "begin": 1376,
+      "end": 1594,
+      "level": "直隶州城"
+    },
+    {
+      "name": "汾州",
+      "trad": "汾州",
+      "pinyin": "Fenzhou",
+      "begin": 1595,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "汾州府",
+      "trad": "汾州府",
+      "pinyin": "Fenzhou Fu",
+      "alias": true,
+      "note": "万历二十三年（1595）升府以后的府名",
+      "begin": 1595,
+      "end": 1644
+    },
+    {
+      "name": "汾阳",
+      "trad": "汾陽",
+      "pinyin": "Fenyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "汾阳",
+      "trad": "汾陽",
+      "pinyin": "Fenyang",
+      "alias": true,
+      "note": "附郭县，1595 年和府同时设",
+      "begin": 1595,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "西河",
+      "trad": "西河",
+      "pinyin": "Xihe",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7793,
+          37.2634
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省汾阳市",
+    "formerly": [
+      "山西汾阳县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "汾州州城，直隶山西布政司。《明史·地理志二》写的是后来的汾州府：「汾州府元汾州，屬冀寧路。洪武九年直隸布政司。萬曆二十三年五月升爲府」，所以 1582 年还是直隶州。附郭县汾阳也是升府时才设的，「元曰西河。洪武初，省入州。萬曆二十三年五月復置，更名」。坐标取 CHGIS SYS_ID 94028（汾州，1376–1594），原注「今山西汾阳市」。旧称照《明一统志》卷二十一「郡名」录：「西河〈魏名〉汾陽〈金名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mytz-21-2"
+  ]
+}
