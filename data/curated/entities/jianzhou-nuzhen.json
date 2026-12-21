@@ -1,0 +1,118 @@
+{
+  "id": "jianzhou-nuzhen",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "建州女真",
+      "trad": "建州女真",
+      "pinyin": "Jianzhou Nuzhen",
+      "begin": 1403,
+      "end": 1616,
+      "level": "部族"
+    },
+    {
+      "name": "建州卫",
+      "trad": "建州衛",
+      "pinyin": "",
+      "begin": 1403,
+      "end": 1616,
+      "level": "部族",
+      "alias": true,
+      "note": "明朝给的名义，后来分出左卫、右卫"
+    },
+    {
+      "name": "建州三卫",
+      "trad": "建州三衛",
+      "pinyin": "",
+      "begin": 1442,
+      "end": 1616,
+      "level": "部族",
+      "alias": true,
+      "note": "建州卫、左卫、右卫的合称"
+    },
+    {
+      "name": "女真",
+      "trad": "女真",
+      "pinyin": "",
+      "begin": 1403,
+      "end": 1616,
+      "level": "部族",
+      "alias": true,
+      "note": "总称，明朝分建州、海西、野人三部"
+    },
+    {
+      "name": "女直",
+      "trad": "女直",
+      "pinyin": "",
+      "begin": 1403,
+      "end": 1616,
+      "level": "部族",
+      "alias": true,
+      "note": "《明史》的写法"
+    },
+    {
+      "name": "满洲",
+      "trad": "滿洲",
+      "pinyin": "",
+      "begin": 1403,
+      "end": 1616,
+      "level": "部族",
+      "alias": true,
+      "note": "《清史稿》对本部的叫法"
+    },
+    {
+      "name": "赫图阿拉",
+      "trad": "赫圖阿拉",
+      "pinyin": "",
+      "begin": 1438,
+      "end": 1616,
+      "level": "部族",
+      "alias": true,
+      "note": "努尔哈赤祖上住的地方，今辽宁新宾老城村；1603 年筑城"
+    },
+    {
+      "name": "古勒寨",
+      "trad": "古勒寨",
+      "pinyin": "",
+      "begin": 1575,
+      "end": 1583,
+      "level": "部族",
+      "alias": true,
+      "note": "阿台的寨子，《明史》作古勒塞，在今辽宁新宾上夹河镇古楼村；1583 年被李成梁攻破"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1438,
+      "end": 1616,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.8573,
+          41.7012
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "qingshigao-1",
+        "qingshigao-222",
+        "qingshigao-dili2",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁新宾满族自治县一带"
+  },
+  "notes": "只标大致活动中心，不画边界。《清史稿·阿哈出传》：「建州設衞，始永樂元年十一月辛丑」（1403）；《明史·兵志二》却把建州卫列在洪武年间设的几个卫里，这里按前者。正统三年（1438）李满住迁到「竈突山東南渾河上」，正统七年（1442）「析置建州右衞」，从此有三卫。嘉靖末年王杲最强，被李成梁打败擒杀；1582 年领头的是他儿子阿台，次年李成梁「火攻古勒塞，射死阿台」，「杲部遂滅」（《明史·李成梁传》）。努尔哈赤的祖父「居赫圖阿喇」，他本人 1583 年才起兵（「是歲癸未，明萬曆十一年也，太祖年二十五」），1616 年「建元天命，定國號曰金」（《清史稿·太祖本纪》）。标点取赫图阿拉：《清史稿·地理志二》兴京府「明，建州右衞。天聦八年，尊赫圖阿拉地曰興京」；坐标取 CHGIS SYS_ID 79027，1763–1875，「兴京厅」，原注「今辽宁省新宾县西南老城里村」。",
+  "sources": [
+    "qingshigao-1",
+    "qingshigao-222",
+    "qingshigao-dili2",
+    "mingshi-238",
+    "mingshi-90",
+    "zhwiki-nuerhachi",
+    "zhwiki-hetuala",
+    "chgis-cnty"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "chaoxian-wangchao",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "朝鲜",
+      "trad": "朝鮮",
+      "pinyin": "Chaoxian",
+      "begin": 1392,
+      "end": 1897,
+      "level": "国"
+    },
+    {
+      "name": "朝鲜国",
+      "trad": "朝鮮國",
+      "pinyin": "",
+      "begin": 1392,
+      "end": 1897,
+      "level": "国",
+      "alias": true,
+      "note": "全称"
+    },
+    {
+      "name": "高丽",
+      "trad": "高麗",
+      "pinyin": "",
+      "begin": 1392,
+      "end": 1897,
+      "level": "国",
+      "alias": true,
+      "note": "前一个王朝的国号，1392 年以前；后来的人也常这样叫"
+    },
+    {
+      "name": "李氏朝鲜",
+      "trad": "李氏朝鮮",
+      "pinyin": "",
+      "begin": 1392,
+      "end": 1897,
+      "level": "国",
+      "alias": true,
+      "note": "后世的叫法，和古朝鲜区分"
+    },
+    {
+      "name": "李朝",
+      "trad": "李朝",
+      "pinyin": "",
+      "begin": 1392,
+      "end": 1897,
+      "level": "国",
+      "alias": true,
+      "note": "后世的叫法"
+    },
+    {
+      "name": "汉城",
+      "trad": "漢城",
+      "pinyin": "",
+      "begin": 1394,
+      "end": 1897,
+      "level": "国",
+      "alias": true,
+      "note": "都城，今首尔"
+    },
+    {
+      "name": "王京",
+      "trad": "王京",
+      "pinyin": "",
+      "begin": 1394,
+      "end": 1644,
+      "level": "国",
+      "alias": true,
+      "note": "《明史》对它都城的叫法"
+    },
+    {
+      "name": "汉阳",
+      "trad": "漢陽",
+      "pinyin": "",
+      "begin": 1394,
+      "end": 1897,
+      "level": "国",
+      "alias": true,
+      "note": "都城的另一个名字，1394 年迁都后改叫汉城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1897,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9768,
+          37.5799
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-320",
+        "zhwiki-shouer",
+        "zhwiki-jingfugong",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "韩国首尔",
+    "note": "国土大致是整个朝鲜半岛"
+  },
+  "notes": "旗子插在都城，不画边界。《明史·朝鲜传》：洪武二十五年（1392）李成桂取代高丽王氏，「遣使表慰，幷請更國號。帝命仍古號曰朝鮮」（维基百科说定国号在次年）。《明史》说「朝鮮在明雖稱屬國，而無異域內」。1582 年在位的是宣祖李昖，隆庆元年（1567）「命其姪昖襲封」。都城在汉城，1394 年从开京迁来（据维基百科），《明史》叫王京：「王京為朝鮮八道之中」。标点取王宫景福宫（Wikidata Q482485）：1395 年建，1592 年日军入侵时烧毁（据维基百科）。",
+  "sources": [
+    "mingshi-320",
+    "zhwiki-chaoxian-wangchao",
+    "zhwiki-shouer",
+    "zhwiki-jingfugong",
+    "wikidata"
+  ]
+}

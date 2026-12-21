@@ -1,0 +1,127 @@
+{
+  "id": "haixi-nuzhen",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "海西女真",
+      "trad": "海西女真",
+      "pinyin": "Haixi Nuzhen",
+      "begin": 1522,
+      "end": 1619,
+      "level": "部族"
+    },
+    {
+      "name": "扈伦四部",
+      "trad": "扈倫四部",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1619,
+      "level": "部族",
+      "alias": true,
+      "note": "《清史稿》的叫法：哈达、叶赫、乌拉、辉发"
+    },
+    {
+      "name": "哈达",
+      "trad": "哈達",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1601,
+      "level": "部族",
+      "alias": true,
+      "note": "四部之一，1582 年以前最强；旗子插在这里"
+    },
+    {
+      "name": "南关",
+      "trad": "南關",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1601,
+      "level": "部族",
+      "alias": true,
+      "note": "明朝对哈达的叫法"
+    },
+    {
+      "name": "叶赫",
+      "trad": "葉赫",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1619,
+      "level": "部族",
+      "alias": true,
+      "note": "四部之一，城在今吉林四平铁东区"
+    },
+    {
+      "name": "北关",
+      "trad": "北關",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1619,
+      "level": "部族",
+      "alias": true,
+      "note": "明朝对叶赫的叫法"
+    },
+    {
+      "name": "乌拉",
+      "trad": "烏拉",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1613,
+      "level": "部族",
+      "alias": true,
+      "note": "四部之一，在今松花江上游"
+    },
+    {
+      "name": "辉发",
+      "trad": "輝發",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1607,
+      "level": "部族",
+      "alias": true,
+      "note": "四部之一，辉发城在今吉林辉南"
+    },
+    {
+      "name": "女真",
+      "trad": "女真",
+      "pinyin": "",
+      "begin": 1522,
+      "end": 1619,
+      "level": "部族",
+      "alias": true,
+      "note": "总称，明朝分建州、海西、野人三部"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1522,
+      "end": 1601,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.718,
+          42.7354
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "qingshigao-223",
+        "zhwiki-hada",
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁西丰、开原以东到吉林中部",
+    "note": "标点在西丰县"
+  },
+  "notes": "只标大致活动中心，不画边界。《清史稿·万传》：「哈達爲扈倫四部之一，明通稱海西。哈達貢於明，入廣順關，地近南，故謂之南關」；叶赫入贡「取道鎭北關，地近北，故明謂之北關」；另外两部是乌拉、辉发。嘉靖初年哈达的克什纳「於諸部中最強」，他的孙子万汗（《明史》叫王台）时「東則輝發、烏喇，南則建州，北則葉赫，延袤千里，保塞甚盛」。1582 年正是转折：「萬曆十年七月，萬卒」，几个儿子争位，叶赫趁机兴起。后来都被努尔哈赤吞并：辛丑年（1601）「哈達亡」，1619 年「葉赫亡」（《清史稿·太祖本纪》）。标点取哈达河（今小清河）所在的辽宁西丰县（河名据维基百科）；坐标取 CHGIS SYS_ID 79045，1902–1911，「西丰县」，原注「今辽宁省西丰县驻地」，只是示意，哈达城的位置待考。",
+  "sources": [
+    "qingshigao-223",
+    "qingshigao-1",
+    "qingshigao-dili2",
+    "mingshi-238",
+    "zhwiki-hada",
+    "zhwiki-yehe-chengzhi",
+    "chgis-cnty"
+  ]
+}

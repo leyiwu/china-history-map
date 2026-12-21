@@ -1,0 +1,98 @@
+{
+  "id": "chahaer",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "察哈尔",
+      "trad": "察哈爾",
+      "pinyin": "Chahaer",
+      "begin": 1547,
+      "end": 1635,
+      "level": "部族"
+    },
+    {
+      "name": "土蛮",
+      "trad": "土蠻",
+      "pinyin": "",
+      "begin": 1547,
+      "end": 1635,
+      "level": "部族",
+      "alias": true,
+      "note": "《明史》对这一部和它的大汗的叫法"
+    },
+    {
+      "name": "插汉",
+      "trad": "插漢",
+      "pinyin": "",
+      "begin": 1547,
+      "end": 1635,
+      "level": "部族",
+      "alias": true,
+      "note": "《明史》的写法"
+    },
+    {
+      "name": "插汉儿",
+      "trad": "插漢兒",
+      "pinyin": "",
+      "begin": 1547,
+      "end": 1635,
+      "level": "部族",
+      "alias": true,
+      "note": "《明史》的写法"
+    },
+    {
+      "name": "小王子",
+      "trad": "小王子",
+      "pinyin": "",
+      "begin": 1547,
+      "end": 1635,
+      "level": "部族",
+      "alias": true,
+      "note": "《明史》对蒙古大汗的叫法"
+    },
+    {
+      "name": "鞑靼",
+      "trad": "韃靼",
+      "pinyin": "",
+      "begin": 1547,
+      "end": 1635,
+      "level": "部族",
+      "alias": true,
+      "note": "《明史》对东部蒙古各部的总称"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1557,
+      "end": 1627,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7776,
+          43.4328
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-327",
+        "zhwiki-tumenhan",
+        "zhwiki-xilamulun",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "内蒙古赤峰市、通辽市一带",
+    "note": "标点在西拉木伦河和老哈河汇合处"
+  },
+  "notes": "只标大致活动中心，不画边界。蒙古大汗直属的一部，1582 年的大汗是图们汗，1557 年继位，在西拉木伦河流域游牧，明朝叫他土蛮（据维基百科）。《明史·鞑靼传》说虎墩兔（林丹汗）「居插漢兒地」，「其祖打來孫始駐牧宣塞外，俺答方強，懼為所併，乃徙帳於遼，收福餘雜部，數入掠薊西」；打来孙 1547 年继位（一说 1551 年）。隆庆、万历年间常打辽东，《明史·李成梁传》：「當是時，俺答雖款塞，而插漢部長土蠻與從父黑石炭…勢方強」。《清史稿·地理志二十八》：「明插漢，本元裔小王子後。嘉靖間，布希駐牧察哈爾之地，因以名部」。标点取西拉木伦河和老哈河汇合的地方（Wikidata Q1131680 的河口坐标），只是示意；他们四季迁移，1582 年大汗住在哪里待考。崇祯元年（1628）虎墩兔「攻哈喇嗔及白言台吉、卜失兔諸部，皆破之」，已经往西去了，所以旗子只插到 1627 年。",
+  "sources": [
+    "mingshi-327",
+    "mingshi-238",
+    "qingshigao-dili28",
+    "zhwiki-tumenhan",
+    "zhwiki-dalaisun",
+    "zhwiki-xilamulun",
+    "wikidata"
+  ]
+}

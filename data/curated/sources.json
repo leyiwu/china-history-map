@@ -1792,5 +1792,131 @@
     "title": "《清史稿·地理志二十一》（云南）",
     "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B774",
     "citation": "赵尔巽等《清史稿》卷七十四，志四十九，地理二十一。维基文库。用来核对明代沾益州、平夷卫在清代是哪里。"
+  },
+  {
+    "id": "mingshi-320",
+    "title": "《明史·外国一·朝鲜》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7320",
+    "citation": "张廷玉等《明史》卷三百二十，列传第二百八。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-327",
+    "title": "《明史·外国八·鞑靼》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7327",
+    "citation": "张廷玉等《明史》卷三百二十七，列传第二百十五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-328",
+    "title": "《明史·外国九·瓦剌、朵颜》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7328",
+    "citation": "张廷玉等《明史》卷三百二十八，列传第二百十六。维基文库点校本。"
+  },
+  {
+    "id": "qingshigao-1",
+    "title": "《清史稿·太祖本纪》",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B71",
+    "citation": "赵尔巽等《清史稿》卷一，本纪一。维基文库。"
+  },
+  {
+    "id": "qingshigao-222",
+    "title": "《清史稿·阿哈出、王杲传》",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7222",
+    "citation": "赵尔巽等《清史稿》卷二百二十二，列传九。维基文库。"
+  },
+  {
+    "id": "qingshigao-223",
+    "title": "《清史稿·万、杨吉砮传》",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B7223",
+    "citation": "赵尔巽等《清史稿》卷二百二十三，列传十。维基文库。"
+  },
+  {
+    "id": "qingshigao-dili7",
+    "title": "《清史稿·地理志七》（山西）",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B760",
+    "citation": "赵尔巽等《清史稿》卷六十，志三十五，地理七。维基文库。"
+  },
+  {
+    "id": "qingshigao-dili24",
+    "title": "《清史稿·地理志二十四》（内蒙古）",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B777",
+    "citation": "赵尔巽等《清史稿》卷七十七，志五十二，地理二十四。维基文库。"
+  },
+  {
+    "id": "qingshigao-dili28",
+    "title": "《清史稿·地理志二十八》（察哈尔）",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B781",
+    "citation": "赵尔巽等《清史稿》卷八十一，志五十六，地理二十八。维基文库。"
+  },
+  {
+    "id": "zhwiki-andahan",
+    "title": "维基百科「俺答汗」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BF%BA%E7%AD%94%E6%B1%97",
+    "citation": "维基百科中文版「俺答汗」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-tumenhan",
+    "title": "维基百科「扎萨克图图们汗」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%89%8E%E8%90%A8%E5%85%8B%E5%9B%BE%E5%9B%BE%E4%BB%AC%E6%B1%97",
+    "citation": "维基百科中文版「扎萨克图图们汗」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-dalaisun",
+    "title": "维基百科「打来孙」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%89%93%E6%9D%A5%E5%AD%99",
+    "citation": "维基百科中文版「打来孙」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-xilamulun",
+    "title": "维基百科「西拉木伦河」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%8B%89%E6%9C%A8%E4%BC%A6%E6%B2%B3",
+    "citation": "维基百科中文版「西拉木伦河」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wulianghai",
+    "title": "维基百科「兀良哈三卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%80%E8%89%AF%E5%93%88%E4%B8%89%E5%8D%AB",
+    "citation": "维基百科中文版「兀良哈三卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-hada",
+    "title": "维基百科「哈达 (海西女真)」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%BE%BE_(%E6%B5%B7%E8%A5%BF%E5%A5%B3%E7%9C%9F)",
+    "citation": "维基百科中文版「哈达 (海西女真)」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-yehe-chengzhi",
+    "title": "维基百科「叶赫部城址」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%B6%E8%B5%AB%E9%83%A8%E5%9F%8E%E5%9D%80",
+    "citation": "维基百科中文版「叶赫部城址」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-hetuala",
+    "title": "维基百科「赫图阿拉城」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B5%AB%E5%9B%BE%E9%98%BF%E6%8B%89%E5%9F%8E",
+    "citation": "维基百科中文版「赫图阿拉城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-nuerhachi",
+    "title": "维基百科「努尔哈赤」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8A%AA%E5%B0%94%E5%93%88%E8%B5%A4",
+    "citation": "维基百科中文版「努尔哈赤」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-chaoxian-wangchao",
+    "title": "维基百科「朝鲜王朝」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E7%8E%8B%E6%9C%9D",
+    "citation": "维基百科中文版「朝鲜王朝」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shouer",
+    "title": "维基百科「首尔」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A6%96%E5%B0%94",
+    "citation": "维基百科中文版「首尔」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jingfugong",
+    "title": "维基百科「景福宫」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%99%AF%E7%A6%8F%E5%AE%AB",
+    "citation": "维基百科中文版「景福宫」条目（2026-12 查阅）。二手资料。"
   }
 ]
