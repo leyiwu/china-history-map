@@ -28,6 +28,36 @@
       "begin": -223,
       "end": 1264,
       "level": "县"
+    },
+    {
+      "name": "沛县",
+      "trad": "沛縣",
+      "pinyin": "Pei Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "夏镇",
+      "trad": "夏鎮",
+      "pinyin": "Xiazhen",
+      "alias": true,
+      "nearby": true,
+      "note": "县城东北的镇，1567 年以后运河改从这里过",
+      "begin": 1567,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "留城",
+      "trad": "留城",
+      "pinyin": "Liucheng",
+      "alias": true,
+      "nearby": true,
+      "note": "县城东南，南阳新河从这里接回旧运河",
+      "begin": 1369,
+      "end": 1644,
+      "level": "城"
     }
   ],
   "states": [
@@ -45,6 +75,22 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9269,
+          34.738
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
@@ -61,9 +107,18 @@
       "sourceIds": [
         "hhs-jgz2"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
     }
   ],
-  "notes": "沛国属县，属**豫州**而不是徐州。通说「小沛」即沛县，以区别于沛国。《先主传》：陶谦「表先主為豫州刺史，屯小沛」（约 194 年）；建安元年（196）吕布袭取下邳后，「先主還小沛」。《水经注》：泗水「又東過沛縣東」（CHGIS SYS_ID 42807）。",
+  "notes": "沛国属县，属**豫州**而不是徐州。通说「小沛」即沛县，以区别于沛国。《先主传》：陶谦「表先主為豫州刺史，屯小沛」（约 194 年）；建安元年（196）吕布袭取下邳后，「先主還小沛」。《水经注》：泗水「又東過沛縣東」（CHGIS SYS_ID 42807）。 明代：沛县县城，属徐州。《明史·地理志一》：「太祖吳元年來屬。南有大河。東有泗河」，「又東北有夏鎮」。运河原来经过县城，嘉靖四十四年（1565）「河決沛縣，上下二百餘里運道俱淤」（《河渠志一》）；隆庆元年（1567）在东面另开南阳新河，从留城经夏镇到南阳，「西去舊河三十里」（《河渠志三》），1582 年的运河已经不过沛县城了。明代的点取 CHGIS SYS_ID 42810（沛县，1369–1780），原注「江苏沛县」，和东汉沛县的点相同。",
   "novelNotes": [
     {
       "book": "三国演义",
@@ -74,6 +129,9 @@
     "chgis-cnty",
     "hhs-jgz2",
     "sgz-32",
-    "sjz-25"
+    "sjz-25",
+    "mingshi-dili1",
+    "mingshi-83",
+    "mingshi-85"
   ]
 }

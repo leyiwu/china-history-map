@@ -1,0 +1,73 @@
+{
+  "id": "zhenjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇江",
+      "trad": "鎮江",
+      "pinyin": "Zhenjiang",
+      "begin": 1356,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "丹徒",
+      "trad": "丹徒",
+      "pinyin": "Dantu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1356,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "京口",
+      "trad": "京口",
+      "pinyin": "Jingkou",
+      "alias": true,
+      "nearby": true,
+      "note": "运河出江的口子，有京口闸",
+      "begin": 1356,
+      "end": 1644,
+      "level": "闸"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1356,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4443,
+          32.2065
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省镇江市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "镇江府城，属南直隶，在长江南岸。《明史·地理志一》：「鎮江府元鎮江路…太祖丙申年三月曰江淮府，十二月曰鎮江府」；附郭县丹徒「北有北固山，濱大江」。运河：丹徒县「又南有運河」；《河渠志四》：「過鎮江，出京口閘」，「由此浮於江」，江南的漕船从这里过长江。坐标取 CHGIS SYS_ID 32296（镇江府，1356–1911），原注「今江苏镇江市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-86"
+  ]
+}

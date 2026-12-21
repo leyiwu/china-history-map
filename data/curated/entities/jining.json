@@ -1,0 +1,84 @@
+{
+  "id": "jining",
+  "kind": "site",
+  "names": [
+    {
+      "name": "济宁",
+      "trad": "濟寧",
+      "pinyin": "Jining",
+      "begin": 1367,
+      "end": 1384,
+      "level": "府城"
+    },
+    {
+      "name": "济宁",
+      "trad": "濟寧",
+      "pinyin": "Jining",
+      "begin": 1385,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "任城",
+      "trad": "任城",
+      "pinyin": "Rencheng",
+      "alias": true,
+      "note": "附郭县，降为州时并入",
+      "begin": 1367,
+      "end": 1385,
+      "level": "县"
+    },
+    {
+      "name": "天井闸",
+      "trad": "天井閘",
+      "pinyin": "Tianjing Zha",
+      "alias": true,
+      "nearby": true,
+      "note": "州城南面，汶水和泗、沂、洸三水相会的闸",
+      "begin": 1367,
+      "end": 1644,
+      "level": "闸"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5895,
+          35.4084
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2",
+        "dqytz-146"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济宁市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "济宁州城，属山东兖州府。《明史·地理志二》：「太祖吳元年爲濟寧府。十八年降爲州，以州治任城縣省入。南臨會通河」（洪武十八年，1385）。《河渠志三》：汶水在南旺分流，「北經張秋至臨清，會衛河，南至濟寧天井閘，會泗、沂、洸三水」。永乐年间山东巡按陈济说「淮安、濟寧、東昌、臨清、德州、直沽，商販所聚」（《食货志五》）。坐标取 CHGIS SYS_ID 86026（济宁府，1367–1384），原注「今山东省济宁市」；清代济宁州的点（86011）在同一处，《大清一统志》卷一百四十六说州城「明洪武三年改築」，是同一座城。东汉的任城不在这里，在它东南。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mingshi-85",
+    "mingshi-81",
+    "dqytz-146"
+  ]
+}

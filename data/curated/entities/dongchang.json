@@ -1,0 +1,62 @@
+{
+  "id": "dongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东昌",
+      "trad": "東昌",
+      "pinyin": "Dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "聊城",
+      "trad": "聊城",
+      "pinyin": "Liaocheng",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9724,
+          36.4537
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省聊城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "东昌府城，属山东。《明史·地理志二》：「東昌府元東昌路，直隸中書省。洪武初爲府」；附郭县聊城「城東有會通河」。会通河从济宁经张秋到这里，再到临清接卫河（《河渠志三》）。起始年和坐标取 CHGIS SYS_ID 210641（东昌府，1369–1911），原注「今山东省聊城县」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mingshi-85"
+  ]
+}

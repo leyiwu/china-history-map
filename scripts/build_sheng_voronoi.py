@@ -132,6 +132,9 @@ print(f"治所点 {len(seeds)} 个（本站记录 {n_site}、其余 {n_seed}，�
 capitals = [p for e in entities.values() if any(r["type"] == "capital_of" and r["begin"] <= YEAR for r in e.get("relations", []))
             and (p := point_at(e))]
 
+# 其余的城：放大以后写名字，一级政区的名字那时也要让开
+towns = [p for e in entities.values() if e["kind"] in ("site", "pass") and exists(e) and (p := point_at(e)) and not any(p.equals(c) for c in capitals)]
+
 # 周边政权与民族的点：里面有这些点的空白是真的「外面」，不补
 polity_points = [p for e in entities.values() if e["kind"] == "regime" and exists(e) and (p := point_at(e))]
 
@@ -143,6 +146,7 @@ ranges = voronoi_ranges.build(
     island_note_deg=4 * REACH_DEG,
     label_seats=label_seats,
     label_avoid=capitals,
+    label_avoid_towns=towns,
     out_ranges=OUT,
     out_borders=GEN / f"sheng-borders-{YEAR}.geojson",
     range_changes=lambda z, filled: (

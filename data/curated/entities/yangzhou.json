@@ -1,0 +1,105 @@
+{
+  "id": "yangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "扬州",
+      "trad": "揚州",
+      "pinyin": "Yangzhou",
+      "begin": 1366,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "维扬",
+      "trad": "維揚",
+      "pinyin": "Weiyang",
+      "alias": true,
+      "note": "改名扬州府以前叫维扬府",
+      "begin": 1361,
+      "end": 1365,
+      "level": "府城"
+    },
+    {
+      "name": "淮海",
+      "trad": "淮海",
+      "pinyin": "Huaihai",
+      "alias": true,
+      "note": "改名维扬府以前叫淮海府",
+      "begin": 1357,
+      "end": 1360,
+      "level": "府城"
+    },
+    {
+      "name": "江都",
+      "trad": "江都",
+      "pinyin": "Jiangdu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1361,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "瓜洲",
+      "trad": "瓜洲",
+      "pinyin": "Guazhou",
+      "alias": true,
+      "nearby": true,
+      "note": "府城南面的镇，运河从这里入江",
+      "begin": 1361,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "邵伯",
+      "trad": "邵伯",
+      "pinyin": "Shaobo",
+      "alias": true,
+      "nearby": true,
+      "note": "府城东北的镇，运河经过",
+      "begin": 1361,
+      "end": 1644,
+      "level": "镇"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1357,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4372,
+          32.3913
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省扬州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "扬州府城，属南直隶。《明史·地理志一》：「揚州府元揚州路…太祖丁酉年十月曰淮海府。辛丑年十二月曰維揚府。丙午年正月曰揚州府」。运河：附郭县江都「東有官河，即古邗溝，今運河也」，「北有邵伯湖，有邵伯鎮巡檢司」，「南有瓜洲鎮」；《河渠志三》：「湖漕者，由淮安抵揚州三百七十里」，到扬州南面分两道入江，「一由儀真通江口」，「一由瓜洲通西江嘴」。运河上收船料的钞关也有一处在扬州（《食货志五》）。东汉的扬州是州名（扬州刺史部），不是这座城。坐标取 CHGIS SYS_ID 33309（扬州府，1366–1911），原注「江苏扬州市」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-85",
+    "mingshi-81"
+  ]
+}

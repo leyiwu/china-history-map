@@ -9,6 +9,47 @@
       "begin": -223,
       "end": 1264,
       "level": "县"
+    },
+    {
+      "name": "徐州",
+      "trad": "徐州",
+      "pinyin": "Xuzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "百步洪",
+      "trad": "百步洪",
+      "pinyin": "Baibu Hong",
+      "alias": true,
+      "nearby": true,
+      "note": "州城东面的急流，黄河和运河都从这里过",
+      "begin": 1368,
+      "end": 1644,
+      "level": "洪"
+    },
+    {
+      "name": "吕梁洪",
+      "trad": "呂梁洪",
+      "pinyin": "Lüliang Hong",
+      "alias": true,
+      "nearby": true,
+      "note": "州城东南的急流，黄河和运河都从这里过",
+      "begin": 1368,
+      "end": 1644,
+      "level": "洪"
+    },
+    {
+      "name": "茶城",
+      "trad": "茶城",
+      "pinyin": "Chacheng",
+      "alias": true,
+      "nearby": true,
+      "note": "州城北面，会通河和黄河相会的地方",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河口"
     }
   ],
   "states": [
@@ -26,6 +67,22 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1623,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1877,
+          34.2696
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
@@ -42,12 +99,25 @@
       "sourceIds": [
         "hhs-jgz3"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
     }
   ],
-  "notes": "彭城国首县，「古大彭邑」（《郡国志》）。《水经注》：泗水「南逕彭城縣故城東」。隋代以后这里成为「徐州」的治所，所以今天叫徐州（CHGIS SYS_ID 42777）。",
+  "notes": "彭城国首县，「古大彭邑」（《郡国志》）。《水经注》：泗水「南逕彭城縣故城東」。隋代以后这里成为「徐州」的治所，所以今天叫徐州（CHGIS SYS_ID 42777）。 明代：徐州州城，直属南京，算在南直隶。《明史·地理志一》：「徐州元屬歸德府。洪武四年二月屬中都臨濠府。十四年十一月直隸京師」（当时的京师是南京），「大河自蕭縣流入，經州城北，遂奪泗水之道，東經百步洪、呂梁洪而入邳州界」。1582 年徐州以下的运河就是黄河，《河渠志三》：「河漕者，即黃河。上自茶城與會通河會，下至清口與淮河會」。徐州也是水次仓之一（《食货志三》）。天启四年（1624）「遷州治於雲龍山」，那以后的位置没有画。明代的点取 CHGIS SYS_ID 33321（徐州，1381–1732），原注「江苏铜山县」，和彭城的点相同。东汉的徐州是州名（徐州刺史部），不是这座城。",
   "sources": [
     "chgis-cnty",
     "hhs-jgz3",
-    "sjz-25"
+    "sjz-25",
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-85",
+    "mingshi-79"
   ]
 }

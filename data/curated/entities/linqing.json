@@ -1,0 +1,69 @@
+{
+  "id": "linqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临清",
+      "trad": "臨清",
+      "pinyin": "Linqing",
+      "begin": 1450,
+      "end": 1488,
+      "level": "县"
+    },
+    {
+      "name": "临清",
+      "trad": "臨清",
+      "pinyin": "Linqing",
+      "begin": 1489,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1450,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7019,
+          36.8462
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "chgis-pref-pts",
+        "mingshi-dili2",
+        "dqytz-147"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省临清市",
+    "formerly": [
+      "山东临清县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1450,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "临清州城，属山东东昌府，会通河和卫河在这里相会。《明史·地理志二》：「弘治二年升爲州。舊治在南，洪武二年徙治臨清閘。景泰元年又於閘東北三里築城，徙治焉。會通河在城南，有衛河自西來會，至天津直沽入海，爲北運河」。地图上的点是景泰元年（1450）以后的城。临清是水次仓和钞关的所在地（《食货志三》《食货志五》）。CHGIS 的临清县（SYS_ID 85164，1369–1488，原注「今山东临清市」）和清代的临清州（86010，1776–1911，原注「今山东省临清县治」）在同一处，中间一段没有记录；《大清一统志》卷一百四十七说州城「明正徳間于西南二面築羅城」，清代沿用。CHGIS 没有记 1450 年的迁移，闸旁的旧城差多远待考。",
+  "sources": [
+    "chgis-cnty",
+    "chgis-pref-pts",
+    "mingshi-dili2",
+    "mingshi-85",
+    "mingshi-79",
+    "mingshi-81",
+    "dqytz-147"
+  ]
+}

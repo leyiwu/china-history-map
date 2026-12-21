@@ -46,8 +46,8 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
     if (same) same.parts.push(part);
     else aliases.push({ name: x.name, parts: [part] });
   }
-  // 这一带的小地点，不是别名（见 types.ts）
-  const nearby = e.names.filter((x) => x.nearby);
+  // 这一带的小地点，不是别名（见 types.ts）；只列属于这个年代的，别的年代的搜到以后会换到那个年代
+  const nearby = e.names.filter((x) => x.nearby && periodOfSpan(x, period, PERIODS) === period);
   // 关系只列属于这个年代的（年份离这个年代最近的，见 periodOfSpan），别的年代的只说一句在哪个年代
   const other: Period[] = [];
   const here = (span: { begin: number; end: number }) => {

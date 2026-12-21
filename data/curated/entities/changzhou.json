@@ -1,0 +1,83 @@
+{
+  "id": "changzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "常州",
+      "trad": "常州",
+      "pinyin": "Changzhou",
+      "begin": 1357,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "尝州",
+      "trad": "嘗州",
+      "pinyin": "Changzhou",
+      "alias": true,
+      "note": "万历末年避讳改写",
+      "begin": 1620,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "武进",
+      "trad": "武進",
+      "pinyin": "Wujin",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1362,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "奔牛",
+      "trad": "奔牛",
+      "pinyin": "Benniu",
+      "alias": true,
+      "nearby": true,
+      "note": "府城西面的镇，运河上有闸",
+      "begin": 1357,
+      "end": 1644,
+      "level": "镇"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1357,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9523,
+          31.7828
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省常州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "常州府城，属南直隶。《明史·地理志一》：「常州府元常州路…太祖丁酉年三月丁亥曰長春府，己丑曰常州府。萬曆末，避諱曰嘗州府」；附郭县是武进（「武進倚」）。运河：武进县「南有運河」；《河渠志四》：「漕河舊貫城，入東水門，由西水門出。嘉靖末防倭，改從南城壕」，所以 1582 年的运河是绕城南走的。坐标取 CHGIS SYS_ID 32394（常州府，1357–1911），原注「今江苏常州市区」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-86"
+  ]
+}

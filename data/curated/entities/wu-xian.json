@@ -9,6 +9,56 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "苏州",
+      "trad": "蘇州",
+      "pinyin": "Suzhou",
+      "begin": 1367,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "吴县",
+      "trad": "吳縣",
+      "pinyin": "Wu Xian",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长洲",
+      "trad": "長洲",
+      "pinyin": "Changzhou",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "枫桥",
+      "trad": "楓橋",
+      "pinyin": "Fengqiao",
+      "alias": true,
+      "nearby": true,
+      "note": "府城西面，运河经过",
+      "begin": 1367,
+      "end": 1644,
+      "level": "桥"
+    },
+    {
+      "name": "浒墅关",
+      "trad": "滸墅關",
+      "pinyin": "Xushu Guan",
+      "alias": true,
+      "nearby": true,
+      "note": "府城西北，运河上收船料的钞关",
+      "begin": 1429,
+      "end": 1644,
+      "level": "钞关"
     }
   ],
   "states": [
@@ -26,13 +76,44 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6186,
+          31.3127
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
     "name": "江苏苏州市区"
   },
-  "notes": "吴郡首县。 坐标依据：CHGIS SYS_ID 40404（吴县，23–590）。",
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "吴郡首县。 坐标依据：CHGIS SYS_ID 40404（吴县，23–590）。 明代：苏州府城，属南直隶。《明史·地理志一》：「蘇州府元平江路…太祖吳元年九月曰蘇州府」，附郭县是吴、长洲（「吳倚」「長洲倚」）。运河：吴县「又西有運河」，长洲「東南有運河」；《河渠志四》：「北經蘇州城東鯰魚口」，「北至楓橋，由射瀆經滸墅」。浒墅是运河上的钞关之一（《食货志五》）。明代的点取 CHGIS SYS_ID 32432（苏州府，1367–1911），原注「今江苏苏州市区」，和东汉吴县的点相同。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-86",
+    "mingshi-81"
   ]
 }

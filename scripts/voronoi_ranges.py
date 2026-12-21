@@ -33,6 +33,7 @@ GRID_DEG = 0.0001  # 坐标取到万分之一度（约 10 米）
 EXTEND_DEG = 0.05  # 界线在海岸处往海里多伸约 5 公里
 MIN_BORDER_DEG = 0.05  # 比约 5 公里还短的界线碎段不要
 LABEL_HALF_DEG = (2.0, 0.35)  # 打开时一级政区的名字大约占多大（经度、纬度，从中心算起的一半），用来看它有没有盖住都城
+LABEL_HALF_DEG_TOWN = (1.0, 0.25)  # 放大到开始写城名时占多大，用来看它有没有盖住别的城
 BIG_ISLAND_DEG2 = 1.0  # 约 1.2 万平方公里以上、又没有治所点的岛，不分给任何一级政区
 FRAME = box(90, 5, 135, 50)
 
@@ -73,7 +74,7 @@ def as_lines(lines):
 
 
 def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, out_ranges, out_borders,
-          range_changes, unit_border_changes, regime_border, words, label_seats=None, label_avoid=(), frame=FRAME):
+          range_changes, unit_border_changes, regime_border, words, label_seats=None, label_avoid=(), label_avoid_towns=(), frame=FRAME):
     """
     seeds：[(点, 一级政区 id, 说明)]；radii：每个点外扩多少度
     unit_ids：一级政区 id（决定输出的顺序）
@@ -87,6 +88,7 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
     label_seats：{一级政区 id: 治所点}，可不给。隔着海分成几块的，标签放在治所所在的那一块（如山东和辽东，标签要在山东）；
       没给的，放在最大的一块
     label_avoid：标签不能盖住的点（都城：打开时就写着名字，一级政区的名字盖在上面，都城的名字就出不来）
+    label_avoid_towns：同上，放大以后才写名字的城；那时标签相对地图小得多，按小一号的框看
     返回 {一级政区 id: 简化后的几何}
     """
     unit, regime = words["unit"], words["regime"]
@@ -213,12 +215,17 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
         seat = (label_seats or {}).get(z)
         main = min(parts, key=lambda x: x.distance(seat)) if seat is not None else max(parts, key=lambda x: x.area)
         lp = polylabel(main, tolerance=0.05)
-        # 盖住都城的点：在都城上面、下面各让开一个名字的高度以外重新找
+        # 盖住城的：都城上面、下面各让开一个名字的高度，别的城让到不盖住为止，在剩下的地方里取离边界最远的一点
+        around = lambda p, hx, hy: box(p.x - hx, p.y - hy, p.x + hx, p.y + hy)
         hx, hy = LABEL_HALF_DEG
-        covered = [p for p in label_avoid if abs(p.x - lp.x) < hx and abs(p.y - lp.y) < hy]
-        if covered:
-            keep_off = unary_union([box(p.x - 1.3 * hx, p.y - 2 * hy, p.x + 1.3 * hx, p.y + 2 * hy) for p in covered])
-            lp = polylabel(max(polygons(main.difference(keep_off)), key=lambda x: x.area), tolerance=0.05)
+        covered = [p for p in label_avoid if around(p, hx, hy).contains(lp)]
+        town_boxes = [around(p, *LABEL_HALF_DEG_TOWN) for p in label_avoid_towns]
+        if covered or any(b.contains(lp) for b in town_boxes):
+            keep_off = unary_union([around(p, 1.3 * hx, 2 * hy) for p in covered] + town_boxes)
+            x0, y0, x1, y1 = main.bounds
+            spots = [Point(x0 + i * 0.05, y0 + j * 0.05) for i in range(int((x1 - x0) / 0.05) + 1) for j in range(int((y1 - y0) / 0.05) + 1)]
+            spots = [q for q in spots if main.contains(q) and not keep_off.contains(q)]
+            lp = max(spots, key=lambda q: main.boundary.distance(q))
         features.append({
             "type": "Feature",
             "id": z,

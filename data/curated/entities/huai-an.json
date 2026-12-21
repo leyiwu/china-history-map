@@ -1,0 +1,92 @@
+{
+  "id": "huai-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淮安",
+      "trad": "淮安",
+      "pinyin": "Huai'an",
+      "begin": 1366,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "山阳",
+      "trad": "山陽",
+      "pinyin": "Shanyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1366,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清江浦",
+      "trad": "清江浦",
+      "pinyin": "Qingjiangpu",
+      "alias": true,
+      "nearby": true,
+      "note": "府城西面，永乐十三年开成的一段运河",
+      "begin": 1415,
+      "end": 1644,
+      "level": "河段"
+    },
+    {
+      "name": "清口",
+      "trad": "清口",
+      "pinyin": "Qingkou",
+      "alias": true,
+      "nearby": true,
+      "note": "清河县境，淮河和黄河相会的地方，运河从这里入黄河",
+      "begin": 1366,
+      "end": 1644,
+      "level": "河口"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1411,
+          33.5028
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省淮安市淮安区",
+    "formerly": [
+      "江苏淮安县",
+      "江苏淮安市楚州区"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "淮安府城，属南直隶，总督漕运的官员「治淮安」（《明史·职官志二》）。《明史·地理志一》：「淮安府元淮安路…太祖丙午年四月爲府」；附郭县山阳「北濱淮」，「南有運河，永樂中浚」。《河渠志三》：陈瑄「鑿清江浦，導水由管家湖入鴨陳口達淮。十三年五月，工成」（永乐十三年，1415），漕船从此由清口入黄河。1582 年这里又添了一条：督漕凌云翼「自浦西開永濟河四十五里」（《河渠志三》，万历十年）；《地理志一》作「萬曆九年開，長六十五里」，年份和里数都不一样。淮安是水次仓和钞关的所在地（《食货志三》《食货志五》）。坐标取 CHGIS SYS_ID 33314（淮安府，1366–1911），原注「江苏淮安市」，指原来的县级淮安市，今淮安区。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-85",
+    "mingshi-73",
+    "mingshi-79",
+    "mingshi-81",
+    "wikidata"
+  ]
+}

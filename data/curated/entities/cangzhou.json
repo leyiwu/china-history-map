@@ -1,0 +1,62 @@
+{
+  "id": "cangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沧州",
+      "trad": "滄州",
+      "pinyin": "Cangzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "长芦",
+      "trad": "長蘆",
+      "pinyin": "Changlu",
+      "alias": true,
+      "note": "州城所在的地名",
+      "begin": 1369,
+      "end": 1644,
+      "level": "镇"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.862,
+          38.309
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省沧州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "沧州州城，属北直隶河间府。《明史·地理志一》：「舊治在東南。洪武二年五月徙於長蘆，即今治也。東濱海。西有衛河」。《河渠志五》说卫河到临清和会通河相会，「北曆德、滄諸州，至青縣南，合滹沱河。北達天津，會白河入海。所謂衛漕也」。坐标取 CHGIS SYS_ID 88239（沧州，1369–1911），原注「今河北沧州市驻地」。洪武二年以前的旧沧州在东南面的旧州镇（CHGIS SYS_ID 200011），不是这里。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1",
+    "mingshi-87"
+  ]
+}

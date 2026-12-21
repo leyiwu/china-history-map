@@ -1,0 +1,68 @@
+{
+  "id": "tongzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "通州",
+      "trad": "通州",
+      "pinyin": "Tongzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "张家湾",
+      "trad": "張家灣",
+      "pinyin": "Zhangjiawan",
+      "alias": true,
+      "nearby": true,
+      "note": "州城东面，白河和通惠河、浑河相会的码头",
+      "begin": 1368,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6588,
+          39.9059
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1",
+        "dqytz-4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市通州区",
+    "formerly": [
+      "北京市通县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "通州州城，属北直隶顺天府，在北京东面，「西距府四十里」。《明史·地理志一》：「洪武初，以州治潞縣省入。西有通惠河，西南有渾河，即桑乾，至州東張家灣，俱合於白河」。《河渠志四》：白河「南流經通州，合通惠及榆、渾諸河，亦名潞河。三百六十里，至直沽會衛河入海，賴以通漕」。CHGIS 没有明代的点，坐标取金元的通州（SYS_ID 200468，1151–1283），原注「今北京市通县治」；《大清一统志》卷四说通州城「明洪武初甎築」，到清代没有搬过，也就是后来的通县县城。南直隶扬州府另有一个通州（今江苏南通），不是这里。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1",
+    "mingshi-86",
+    "dqytz-4"
+  ]
+}

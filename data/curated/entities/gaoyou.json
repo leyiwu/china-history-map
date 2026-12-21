@@ -1,0 +1,55 @@
+{
+  "id": "gaoyou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高邮",
+      "trad": "高郵",
+      "pinyin": "Gaoyou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4373,
+          32.7907
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省高邮市",
+    "formerly": [
+      "江苏高邮县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "高邮州城，属南直隶扬州府。《明史·地理志一》：「高郵州元高郵府…洪武元年閏七月降爲州，以州治高郵縣省入。西有運河」。淮安到扬州一段的运河原来借湖面行船，《河渠志三》：「高郵則有石臼、甓社、武安、邵伯諸湖」，「漕船經高郵甓社湖多溺」，后来在堤东另开月河，「開淮安永濟、高郵康濟、寶應弘濟三月河以通舟」。坐标取 CHGIS SYS_ID 42868（高邮州，1368–1911），原注「江苏高邮县」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1",
+    "mingshi-85"
+  ]
+}

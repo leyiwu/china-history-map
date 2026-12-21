@@ -1,0 +1,75 @@
+{
+  "id": "tianjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "天津",
+      "trad": "天津",
+      "pinyin": "Tianjin",
+      "begin": 1404,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "天津卫",
+      "trad": "天津衛",
+      "pinyin": "Tianjin Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1404,
+      "end": 1644,
+      "level": "卫"
+    },
+    {
+      "name": "直沽",
+      "trad": "直沽",
+      "pinyin": "Zhigu",
+      "alias": true,
+      "nearby": true,
+      "note": "卫河和白河相会的地方，也叫小直沽",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河口"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1404,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1882,
+          39.137
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1",
+        "dqytz-17"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "天津市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1404,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "天津卫的卫城，《明史·地理志一》记在北直隶河间府静海县下：「縣北有小直沽，衛河自西來，與白河合，入於海」，「又北有天津衛，永樂二年十一月置」。运河的南北两段在这里接头，《河渠志三》：「自通州而南至直沽，會衛河入海者，白河也。自臨清而北至直沽，會白河入海者，衛水也」。CHGIS 没有明代的点，坐标取清代天津卫的（SYS_ID 210412，1652–1724），原注「今天津市」：《大清一统志》卷十七说天津府城「明永樂二年築」，是同一座城。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mingshi-85",
+    "dqytz-17"
+  ]
+}

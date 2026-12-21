@@ -1,0 +1,64 @@
+{
+  "id": "dezhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "德州",
+      "trad": "德州",
+      "pinyin": "Dezhou",
+      "begin": 1374,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "陵县",
+      "trad": "陵縣",
+      "pinyin": "Ling Xian",
+      "alias": true,
+      "note": "德州搬来以前这座城叫陵县",
+      "begin": 1368,
+      "end": 1374,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2862,
+          37.4507
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2",
+        "dqytz-126"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省德州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "德州州城，属山东济南府。《明史·地理志二》：「德州元陵州…洪武元年降爲陵縣」，「七年七月省陵縣，移德州治焉。西有衛河」（洪武七年，1374）。德州是水次仓之一：「設倉於徐州、淮安、德州，而臨清因洪武之舊」（《食货志三》）。坐标取 CHGIS SYS_ID 45143（陵县，1368–1373），原注「今山东德州市」；清代德州的点（45176）在同一处，《大清一统志》卷一百二十六说州城「明洪武中築」，是同一座城。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2",
+    "mingshi-79",
+    "dqytz-126"
+  ]
+}
