@@ -1,0 +1,83 @@
+{
+  "id": "liuqiu",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "琉球",
+      "trad": "琉球",
+      "pinyin": "Liuqiu",
+      "begin": 1372,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "琉球国",
+      "trad": "琉球國",
+      "pinyin": "",
+      "alias": true,
+      "note": "全称",
+      "begin": 1372,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "中山",
+      "trad": "中山",
+      "pinyin": "",
+      "alias": true,
+      "note": "明初三国之一，后来统一琉球；明朝册封的称号是中山王",
+      "begin": 1372,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "首里",
+      "trad": "首里",
+      "pinyin": "",
+      "alias": true,
+      "note": "都城，在今那霸",
+      "begin": 1429,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "冲绳",
+      "trad": "沖繩",
+      "pinyin": "",
+      "alias": true,
+      "note": "今名",
+      "begin": 1372,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1429,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.7195,
+          26.217
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-shoulicheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "日本冲绳县那霸市",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城首里，不画边界。《明史·琉球传》：「洪武初，其國有三王，曰中山，曰山南，曰山北，皆以尚為姓，而中山最強」；洪武五年（1372）开始派使者来朝贡，后来山北、山南先后被并，「自是，惟中山一國朝貢不絕」。1582 年在位的是尚永，万历四年（1576）「封尚永為中山王」。嘉靖年间，「倭寇自浙江敗還，抵琉球境。世子尚元遣兵邀擊，大殲之」，救下被掳去的六个中国人，嘉靖三十六年（1557）送了回来。哪一年统一，维基百科「琉球国」作 1429 年，「首里城」作 1426 年；《明史》说「山南自四年兩貢，終帝世不復至」，指宣德四年（1429），这里照 1429 年。从那以后首里一直是都城。标点取首里城（Wikidata Q907052）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-shoulicheng",
+    "mingshi-323",
+    "zhwiki-liuqiu"
+  ]
+}
