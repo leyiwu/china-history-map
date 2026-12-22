@@ -1,0 +1,73 @@
+{
+  "id": "jinglu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "靖虏",
+      "trad": "靖虜",
+      "pinyin": "Jinglu",
+      "begin": 1437,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "靖虏卫",
+      "trad": "靖虜衛",
+      "pinyin": "Jinglu Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1437,
+      "end": 1644
+    },
+    {
+      "name": "会州",
+      "trad": "會州",
+      "pinyin": "Huizhou",
+      "alias": true,
+      "note": "旧称，唐代的州名",
+      "begin": 1437,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1437,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6843,
+          36.5653
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省靖远县",
+    "formerly": [
+      "甘肃靖远县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1437,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "靖虏卫城，属陕西，在黄河南岸，清代改叫靖远卫。《明史·地理志三》：「靖虜衛正統二年以故會州地置，屬陝西都司」，「北有大河」。坐标取 CHGIS SYS_ID 211507（靖虏卫，1437–1644），原注「今甘肃靖远县」。《明一统志》卷三十七「郡名」录：「會寧〈唐名〉」；明代的巩昌府另有会宁县，在卫城东南约 100 公里，所以「會寧」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-37"
+  ]
+}

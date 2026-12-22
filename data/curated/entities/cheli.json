@@ -1,0 +1,82 @@
+{
+  "id": "cheli",
+  "kind": "site",
+  "names": [
+    {
+      "name": "车里",
+      "trad": "車里",
+      "pinyin": "Cheli",
+      "begin": 1431,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "车里宣慰司",
+      "trad": "車里宣慰司",
+      "pinyin": "Cheli Xuanweisi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1431,
+      "end": 1644
+    },
+    {
+      "name": "车里军民宣慰使司",
+      "trad": "車里軍民宣慰使司",
+      "pinyin": "Cheli Junmin Xuanweishisi",
+      "alias": true,
+      "note": "司名，《明史·地理志》的写法",
+      "begin": 1431,
+      "end": 1644
+    },
+    {
+      "name": "彻里",
+      "trad": "徹里",
+      "pinyin": "Cheli",
+      "alias": true,
+      "note": "旧称，元代的写法",
+      "begin": 1431,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1431,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.794,
+          22.0128
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省景洪市",
+    "formerly": [
+      "云南景洪县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1431,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "车里宣慰司的治所，属云南，在澜沧江边。《明史·地理志七》：「洪武十五年閏二月爲軍民府。十九年十一月改軍民宣慰使司。永樂中廢。宣德六年復置」。1582 年前后车里分成两支，两头应付：《明史·云南土司三》说宣慰刀糯猛投了缅甸，「有大、小車里之稱，以大車里應緬，而以小車里應中國」，万历十三年（1585）才「復歸」。坐标取 CHGIS SYS_ID 212137（车里宣慰司，1384–1660），原注「今云南省景洪市」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mingshi-315"
+  ]
+}

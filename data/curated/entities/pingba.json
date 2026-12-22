@@ -1,0 +1,63 @@
+{
+  "id": "pingba",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平坝",
+      "trad": "平壩",
+      "pinyin": "Pingba",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "平坝卫",
+      "trad": "平壩衛",
+      "pinyin": "Pingba Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2609,
+          26.4178
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省安顺市平坝区",
+    "formerly": [
+      "贵州平坝县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "平坝卫城，在贵阳到安顺的路上。《明史·地理志七》：「平壩衛洪武二十三年閏四月置，屬貴州都司」。坐标取 CHGIS SYS_ID 99395（平坝卫，1390–1686），原注「今贵州省平坝县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "shandan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "山丹",
+      "trad": "山丹",
+      "pinyin": "Shandan",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "山丹卫",
+      "trad": "山丹衛",
+      "pinyin": "Shandan Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.088,
+          38.7812
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省山丹县",
+    "formerly": [
+      "甘肃山丹县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1393,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "山丹卫城，属陕西行都司。《明史·地理志三》：「山丹衛元山丹州，直隸甘肅行省。洪武初廢。二十三年九月置衛，屬陝西都司，後來屬」；哪年改属没有写，这里从行都司移到甘州的 1393 年算起。坐标取 CHGIS SYS_ID 211828（山丹卫，1390–1723），原注「今甘肃省山丹县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3"
+  ]
+}

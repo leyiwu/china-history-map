@@ -1,0 +1,84 @@
+{
+  "id": "yongning-sichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "note": "四川的土司",
+      "begin": 1382,
+      "end": 1622,
+      "level": "土司治所"
+    },
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "note": "四川的卫",
+      "begin": 1623,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "永宁宣抚司",
+      "trad": "永寧宣撫司",
+      "pinyin": "Yongning Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1382,
+      "end": 1622
+    },
+    {
+      "name": "永宁卫",
+      "trad": "永寧衛",
+      "pinyin": "Yongning Wei",
+      "alias": true,
+      "note": "同城的卫，在河西",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.4344,
+          28.1692
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省叙永县",
+    "formerly": [
+      "四川叙永县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "永宁宣抚司的治所，属四川，永宁卫也在这里。《明史·地理志四》：「永寧宣撫司元永寧路。洪武七年爲永寧長官司。八年正月升宣撫司。天啓三年廢，地屬敘州府。故城在西。洪武十五年遷於今治」；《明史·四川土司二》：「洪武四年平蜀，永寧內附，置永寧衛」。坐标取 CHGIS SYS_ID 211239（永宁宣慰司，1382–1729），原注「今四川省叙永县河东部分」；永宁卫（212048）在河西，隔着永宁河。1382 年以前的旧治，CHGIS 放在西南约 24 公里的地方，这里没有录。《明一统志》卷七十二「郡名」录：「永寧〈宋名〉」。贵州、云南另有永宁州，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-72",
+    "mingshi-312"
+  ]
+}

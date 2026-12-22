@@ -1,0 +1,92 @@
+{
+  "id": "menglian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟琏",
+      "trad": "孟璉",
+      "pinyin": "Menglian",
+      "begin": 1585,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "孟琏长官司",
+      "trad": "孟璉長官司",
+      "pinyin": "Menglian Zhangguansi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1585,
+      "end": 1644
+    },
+    {
+      "name": "孟琏长官司",
+      "trad": "孟璉長官司",
+      "pinyin": "Menglian Zhangguansi",
+      "alias": true,
+      "note": "嘉靖年间裁掉以前的司名",
+      "begin": 1406,
+      "end": 1527
+    },
+    {
+      "name": "猛脸",
+      "trad": "猛臉",
+      "pinyin": "Menglian",
+      "alias": true,
+      "note": "1585 年重设以后的叫法",
+      "begin": 1585,
+      "end": 1644
+    },
+    {
+      "name": "孟连",
+      "trad": "孟連",
+      "pinyin": "Menglian",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1585,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1585,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.5919,
+          22.3397
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省孟连傣族拉祜族佤族自治县娜允镇",
+    "formerly": [
+      "云南孟连县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1585,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "孟琏长官司的治所。1582 年没有这个司，所以 1582 年的图上不画，只能搜到。《明史·地理志七》：「永樂四年四月置，直隸都司」；《明史·云南土司三》：「嘉靖中，孟璉與孟養、孟密諸部仇殺數十年，司廢。至萬歷十三年，隴川平，復設，稱猛臉」。裁掉的年份《明史》没有写明，CHGIS 县级把前后两段分别记到 1527 年（45440）、从 1584 年起（45441），这里前一段照它，重设的年份按《明史》写 1585 年。坐标取 CHGIS SYS_ID 212145（孟连司，1406–1708），原注「云南省孟连傣族拉祜族瓦族自治县城孟连镇」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mingshi-315",
+    "chgis-cnty"
+  ]
+}

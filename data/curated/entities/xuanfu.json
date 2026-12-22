@@ -1,0 +1,90 @@
+{
+  "id": "xuanfu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宣府",
+      "trad": "宣府",
+      "pinyin": "Xuanfu",
+      "begin": 1393,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "宣府镇",
+      "trad": "宣府鎮",
+      "pinyin": "Xuanfu Zhen",
+      "alias": true,
+      "note": "镇名",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "宣府左卫",
+      "trad": "宣府左衛",
+      "pinyin": "Xuanfu Zuowei",
+      "alias": true,
+      "note": "同城的卫",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "宣府右卫",
+      "trad": "宣府右衛",
+      "pinyin": "Xuanfu Youwei",
+      "alias": true,
+      "note": "同城的卫",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "宣府前卫",
+      "trad": "宣府前衛",
+      "pinyin": "Xuanfu Qianwei",
+      "alias": true,
+      "note": "同城的卫",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "上谷",
+      "trad": "上谷",
+      "pinyin": "Shanggu",
+      "alias": true,
+      "note": "旧称；保定府也有这个旧称",
+      "begin": 1393,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0515,
+          40.6104
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省张家口市宣化区",
+    "formerly": [
+      "河北宣化县"
+    ]
+  },
+  "relations": [],
+  "notes": "宣府城，万全都司和宣府左、右、前三个卫都驻在这里。《明史·地理志一》：「宣府左衛元宣德縣，爲順寧府治。洪武四年，縣廢。二十六年二月置衛」；左、右两卫在永乐到宣德初年迁到保定、定州，宣德五年（1430）迁回，前卫一直「治宣府城」。坐标取 CHGIS SYS_ID 210427（宣府镇，1409–1692），原注「今河北宣化县治」。旧称照《明一统志》卷五「郡名」录：「上谷〈秦名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili1",
+    "mytz-5"
+  ]
+}

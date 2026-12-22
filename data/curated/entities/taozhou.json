@@ -1,0 +1,74 @@
+{
+  "id": "taozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洮州",
+      "trad": "洮州",
+      "pinyin": "Taozhou",
+      "begin": 1379,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "洮州卫",
+      "trad": "洮州衛",
+      "pinyin": "Taozhou Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1379,
+      "end": 1644
+    },
+    {
+      "name": "洮阳",
+      "trad": "洮陽",
+      "pinyin": "Taoyang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1379,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1379,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.589,
+          34.6757
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省临潭县新城镇",
+    "formerly": [
+      "甘肃临潭县新城镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1379,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "洮州卫城，属陕西，城墙还在。《明史·地理志三》：「洪武四年正月置洮州軍民千戶所，屬河州衛。十二年二月升爲洮州衛軍民指揮使司，屬陝西都司」。坐标取 Wikidata Q11147387（洮州卫城）；CHGIS SYS_ID 211540（洮州卫，1379–1729），原注「今甘肃省临潭县东新城」，点偏在它西面约 4 公里。《明一统志》卷三十七「郡名」录：「洮陽〈後周名〉臨洮〈隋名〉」；明代的临洮府在卫城北面约 80 公里，所以「臨洮」没有录成别名。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "mytz-37",
+    "chgis-pref-pts"
+  ]
+}

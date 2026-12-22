@@ -1,0 +1,101 @@
+{
+  "id": "yongshun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永顺",
+      "trad": "永順",
+      "pinyin": "Yongshun",
+      "begin": 1373,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "永顺宣慰司",
+      "trad": "永順宣慰司",
+      "pinyin": "Yongshun Xuanweisi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "永顺军民宣慰使司",
+      "trad": "永順軍民宣慰使司",
+      "pinyin": "Yongshun Junmin Xuanweishisi",
+      "alias": true,
+      "note": "司名，《明史·地理志》的写法",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "老司城",
+      "trad": "老司城",
+      "pinyin": "Laosicheng",
+      "alias": true,
+      "note": "遗址今天的名字",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "灵溪",
+      "trad": "靈溪",
+      "pinyin": "Lingxi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "会溪",
+      "trad": "會溪",
+      "pinyin": "Huixi",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.9353,
+          29.0158
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省永顺县老司城遗址",
+    "formerly": [
+      "湖南永顺县老司城"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "永顺宣慰司的治所，属湖广。《明史·地理志五》：「洪武二年爲州。十二月置永順軍民安撫司。六年十二月升軍民宣慰使司，屬湖廣行省，尋改屬都司」。坐标取 Wikidata Q20687839（老司城遗址）；CHGIS SYS_ID 32796（永顺军民宣慰司，1373–1725），原注「湖南永顺县东南三十里老司城」，点偏在它东南约 4.5 公里。旧称照《明一统志》卷六十六「郡名」录：「靈溪〈唐名〉㑹溪〈宋名〉」。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5",
+    "mytz-66",
+    "chgis-pref-pts"
+  ]
+}

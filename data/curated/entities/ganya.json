@@ -1,0 +1,81 @@
+{
+  "id": "ganya",
+  "kind": "site",
+  "names": [
+    {
+      "name": "干崖",
+      "trad": "干崖",
+      "pinyin": "Ganya",
+      "begin": 1444,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "干崖宣抚司",
+      "trad": "干崖宣撫司",
+      "pinyin": "Ganya Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1444,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1444,
+      "end": 1487,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.0772,
+          24.7405
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "begin": 1488,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.9283,
+          24.6551
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省盈江县弄璋镇一带",
+    "formerly": [
+      "云南盈江县闷璋"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1444,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "干崖宣抚司的治所，名义上属云南，1582 年正好被缅甸一方占着。《读史方舆纪要》卷一百十九引《通考》：「萬曆十年干崖爲緬所併，十一年官軍復收其地」；《明史·云南土司三》：「十年，隴川岳鳳破干崖，奪罕氏印。十一年，遊擊劉綎破隴川，鳳降」。设司的经过见《明史·地理志七》：「永樂元年正月析置干崖長官司」，正统「九年六月升宣撫司，直隸布政司」。坐标取 CHGIS 县级 SYS_ID 80116（干崖宣抚司，1488–1659），原注「云南省盈江县闷璋」；1487 年以前在东北约 18 公里的旧城，坐标取 80114，原注「云南盈江县东三十里旧城」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili7",
+    "fyjy-119",
+    "mingshi-315"
+  ]
+}

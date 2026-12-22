@@ -1,0 +1,72 @@
+{
+  "id": "ningfan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁番",
+      "trad": "寧番",
+      "pinyin": "Ningfan",
+      "begin": 1393,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "宁番卫",
+      "trad": "寧番衛",
+      "pinyin": "Ningfan Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "苏州卫",
+      "trad": "蘇州衛",
+      "pinyin": "Suzhou Wei",
+      "alias": true,
+      "note": "改名以前的卫名，和南直隶的苏州没有关系",
+      "begin": 1388,
+      "end": 1392
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.1676,
+          28.5509
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省冕宁县",
+    "formerly": [
+      "四川冕宁县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-xingdusi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "宁番卫城，属四川行都司。《明史·地理志四》：「元蘇州，屬建昌路。洪武十五年三月屬建昌府。二十一年十月兼置蘇州衛，屬四川都司。二十五年六月，州廢，升衛爲軍民指揮使司。二十六年三月更名，屬四川都司。二十七年九月來屬」。坐标取 CHGIS SYS_ID 212076（宁番卫，1394–1727），原注「今四川省冕宁县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4"
+  ]
+}

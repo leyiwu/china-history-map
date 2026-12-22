@@ -1,0 +1,73 @@
+{
+  "id": "youyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "酉阳",
+      "trad": "酉陽",
+      "pinyin": "Youyang",
+      "begin": 1375,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "酉阳宣抚司",
+      "trad": "酉陽宣撫司",
+      "pinyin": "Youyang Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1375,
+      "end": 1620
+    },
+    {
+      "name": "酉阳宣慰司",
+      "trad": "酉陽宣慰司",
+      "pinyin": "Youyang Xuanweisi",
+      "alias": true,
+      "note": "司名，1621 年升的",
+      "begin": 1621,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.7662,
+          28.8415
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市酉阳土家族苗族自治县",
+    "formerly": [
+      "四川酉阳县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "酉阳宣抚司的治所，属四川。《明史·地理志四》：「洪武五年四月仍置酉陽州，兼置酉陽宣慰司，州尋廢。八年正月改宣慰司爲宣撫司，屬四川都司。永樂十六年改屬重慶衛。天啓元年升爲宣慰司」；《读史方舆纪要》卷七十三说永乐十六年「改隸重慶府」，两种说法不一样，这里只写属四川。坐标取 CHGIS SYS_ID 211008（酉阳安抚司，1375–1417），原注「今四川省酉阳县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "fyjy-73"
+  ]
+}

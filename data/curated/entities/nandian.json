@@ -1,0 +1,64 @@
+{
+  "id": "nandian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南甸",
+      "trad": "南甸",
+      "pinyin": "Nandian",
+      "begin": 1444,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "南甸宣抚司",
+      "trad": "南甸宣撫司",
+      "pinyin": "Nandian Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1444,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1444,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.3085,
+          24.8219
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省梁河县九保阿昌族乡",
+    "formerly": [
+      "云南梁河县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1444,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "南甸宣抚司的治所，属云南，在腾越西南面。《明史·地理志七》：「永樂十二年正月置州，直隸布政司。正統三年五月改屬金齒軍民指揮使司。九年六月升宣撫司，仍直隸布政司」。《读史方舆纪要》卷一百十九：「萬曆十一年爲叛緬所殘破，既而官兵敗緬，復收其地」，就是 1582 年的下一年。坐标取 CHGIS 县级 SYS_ID 80410（南甸宣抚司，1444–1776），原注「云南梁河县东北四里九保街」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili7",
+    "fyjy-119"
+  ]
+}

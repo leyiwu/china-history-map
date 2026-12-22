@@ -1,0 +1,99 @@
+{
+  "id": "bozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "播州",
+      "trad": "播州",
+      "pinyin": "Bozhou",
+      "begin": 1372,
+      "end": 1600,
+      "level": "土司治所"
+    },
+    {
+      "name": "遵义",
+      "trad": "遵義",
+      "pinyin": "Zunyi",
+      "begin": 1601,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "播州宣慰司",
+      "trad": "播州宣慰司",
+      "pinyin": "Bozhou Xuanweisi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1372,
+      "end": 1600
+    },
+    {
+      "name": "遵义军民府",
+      "trad": "遵義軍民府",
+      "pinyin": "Zunyi Junminfu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1601,
+      "end": 1644
+    },
+    {
+      "name": "播川",
+      "trad": "播川",
+      "pinyin": "Bochuan",
+      "alias": true,
+      "note": "旧称，唐代的名字",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
+      "name": "乐源",
+      "trad": "樂源",
+      "pinyin": "Leyuan",
+      "alias": true,
+      "note": "旧称，宋代的名字",
+      "begin": 1372,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9316,
+          27.6956
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省遵义市红花岗区",
+    "formerly": [
+      "贵州遵义市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "播州宣慰司的治所，1582 年属四川，在今天的遵义。《明史·地理志四》：「元播州宣慰司，屬湖廣行省。洪武五年正月改屬四川。十五年二月改屬貴州都司。二十七年四月改屬四川布政司。萬曆二十九年四月改置遵義軍民府」；府治「徙治白田壩，在故司城之西」。坐标取 CHGIS SYS_ID 99497（播州宣慰司，1326–1600），原注「今贵州省遵义市区」；改府以后的点（99498）和它是同一处，所以司城和府城都在今遵义城区，没有分开标。旧称照《明一统志》卷七十二「郡名」录：「播川〈唐名〉樂源遵義〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-72"
+  ]
+}

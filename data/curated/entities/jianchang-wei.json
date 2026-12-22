@@ -1,0 +1,82 @@
+{
+  "id": "jianchang-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建昌",
+      "trad": "建昌",
+      "pinyin": "Jianchang",
+      "note": "四川的卫",
+      "begin": 1392,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "建昌卫",
+      "trad": "建昌衛",
+      "pinyin": "Jianchang Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1392,
+      "end": 1644
+    },
+    {
+      "name": "建昌前卫",
+      "trad": "建昌前衛",
+      "pinyin": "Jianchang Qianwei",
+      "alias": true,
+      "note": "同城的卫，1575 年裁掉",
+      "begin": 1394,
+      "end": 1575
+    },
+    {
+      "name": "邛都",
+      "trad": "邛都",
+      "pinyin": "Qiongdu",
+      "alias": true,
+      "note": "旧称，汉代的县名",
+      "begin": 1392,
+      "end": 1644
+    },
+    {
+      "name": "西宁",
+      "trad": "西寧",
+      "pinyin": "Xining",
+      "alias": true,
+      "note": "旧称，隋代的州名；陕西行都司另有西宁卫",
+      "begin": 1392,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2656,
+          27.8919
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省西昌市",
+    "formerly": [
+      "四川西昌市"
+    ]
+  },
+  "relations": [],
+  "notes": "建昌卫城，四川行都司就驻在这里。《明史·地理志四》：「洪武十五年正月爲府，屬雲南布政司，兼置衛，屬雲南都司。十月，衛府俱改屬四川。二十五年六月，府廢，升衛爲軍民指揮使司。二十七年九月來屬」；又有建昌前卫，「與建昌軍民衛同城」，「萬曆三年省」。坐标取 CHGIS SYS_ID 211366（建昌卫，1392–1727），原注「今四川省西昌市」。《明一统志》卷七十三把四川行都司的「郡名」录为：「邛都〈古名〉越嶲〈漢名〉西寧〈隋名〉」；北面约 90 公里另有越巂卫，所以「越嶲」没有录成别名。江西另有建昌府，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-73"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "sichuan-xingdusi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "四川行都司",
+      "trad": "四川行都司",
+      "pinyin": "Sichuan Xingdusi",
+      "begin": 1394,
+      "end": 1644,
+      "level": "行都指挥使司"
+    },
+    {
+      "name": "四川行都指挥使司",
+      "trad": "四川行都指揮使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1394,
+      "end": 1644,
+      "level": "行都指挥使司"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2656,
+          27.8919
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省凉山彝族自治州和攀枝花市一带",
+    "province": "四川",
+    "note": "按《明史·地理志》所列各卫（建昌、宁番、越巂、盐井、会川）归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "jianchang-wei",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "四川西南部不设府县，由行都司领卫所。《明史·地理志四》把它列在四川之下：「四川行都指揮使司元羅羅、蒙慶等處宣慰司，治建昌路，屬雲南行省。洪武十五年罷宣慰司。二十七年九月置四川行都指揮使司。治建昌衛。領衛五、所八、長官司四。東北距布政司千四百八十里」。都司本是军事系统，本站把它算作四川布政使司下面的二级单位，地图上只画治所（建昌）。点借用 CHGIS 明代建昌卫的位置，见「建昌」。",
+  "sources": [
+    "mingshi-dili4",
+    "chgis-pref-pts"
+  ]
+}

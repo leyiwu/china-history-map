@@ -1,0 +1,82 @@
+{
+  "id": "shizhu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石砫",
+      "trad": "石砫",
+      "pinyin": "Shizhu",
+      "begin": 1375,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "石砫宣抚司",
+      "trad": "石砫宣撫司",
+      "pinyin": "Shizhu Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1375,
+      "end": 1620
+    },
+    {
+      "name": "石砫宣慰司",
+      "trad": "石砫宣慰司",
+      "pinyin": "Shizhu Xuanweisi",
+      "alias": true,
+      "note": "司名，1621 年升的",
+      "begin": 1621,
+      "end": 1644
+    },
+    {
+      "name": "石柱",
+      "trad": "石柱",
+      "pinyin": "Shizhu",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1375,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1184,
+          29.9928
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市石柱土家族自治县",
+    "formerly": [
+      "四川石柱县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "石砫宣抚司的治所，属四川。《明史·地理志四》：「洪武八年正月爲宣撫司，屬重慶衛。嘉靖四十二年改屬夔州衛。天啓元年升爲宣慰司」；《读史方舆纪要》卷七十三作「隸重慶府。嘉靖四十二年改隸夔州」，两种说法不一样，这里只写属四川。坐标取 CHGIS 县级 SYS_ID 96057（石柱宣抚司，1375–1620），原注「今四川省石柱县治」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili4",
+    "fyjy-73"
+  ]
+}

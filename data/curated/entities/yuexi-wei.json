@@ -1,0 +1,81 @@
+{
+  "id": "yuexi-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "越巂",
+      "trad": "越巂",
+      "pinyin": "Yuexi",
+      "begin": 1392,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "越巂卫",
+      "trad": "越巂衛",
+      "pinyin": "Yuexi Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1392,
+      "end": 1644
+    },
+    {
+      "name": "越嶲",
+      "trad": "越嶲",
+      "pinyin": "Yuexi",
+      "alias": true,
+      "note": "「巂」的另一种写法",
+      "begin": 1392,
+      "end": 1644
+    },
+    {
+      "name": "越嶲卫",
+      "trad": "越嶲衛",
+      "pinyin": "Yuexi Wei",
+      "alias": true,
+      "note": "卫名的另一种写法",
+      "begin": 1392,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.5105,
+          28.6448
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省越西县",
+    "formerly": [
+      "四川越西县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-xingdusi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "越巂卫城，属四川行都司，北面过大渡河就是黎州。《明史·地理志四》：「洪武二十五年七月置，屬四川都司。二十七年九月來屬」，「北有大渡河，與黎州界」。坐标取 CHGIS SYS_ID 212080（越嶲卫，1392–1727），原注「今四川省越西县治」。东汉的越巂郡在南面的西昌（明代的建昌卫），不是这里。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "longli",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙里",
+      "trad": "龍里",
+      "pinyin": "Longli",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "龙里卫",
+      "trad": "龍里衛",
+      "pinyin": "Longli Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9811,
+          26.4583
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省龙里县",
+    "formerly": [
+      "贵州龙里县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "龙里卫城，在贵阳东面。《明史·地理志七》：「洪武二十三年四月置衛。二十九年四月升軍民指揮使司」，「西距布政司五十里」。坐标取 CHGIS SYS_ID 99432（龙里卫，1390–1670），原注「今贵州省龙里县城龙山镇」。卫城西北另有龙里长官司，CHGIS 放在约 14 公里外，不是这里。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

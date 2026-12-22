@@ -1,0 +1,100 @@
+{
+  "id": "songpan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "松潘",
+      "trad": "松潘",
+      "pinyin": "Songpan",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "松潘卫",
+      "trad": "松潘衛",
+      "pinyin": "Songpan Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "松潘等处军民指挥使司",
+      "trad": "松潘等處軍民指揮使司",
+      "pinyin": "Songpan Dengchu Junmin Zhihuishisi",
+      "alias": true,
+      "note": "司名，1563 年以后只叫卫",
+      "begin": 1387,
+      "end": 1562
+    },
+    {
+      "name": "松州",
+      "trad": "松州",
+      "pinyin": "Songzhou",
+      "alias": true,
+      "note": "旧称，唐代到明初的州名",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "交川",
+      "trad": "交川",
+      "pinyin": "Jiaochuan",
+      "alias": true,
+      "note": "旧称，唐代的郡名",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "古松",
+      "trad": "古松",
+      "pinyin": "Gusong",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.5959,
+          32.642
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省松潘县进安镇",
+    "formerly": [
+      "四川松潘县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "松潘卫城，属四川，在岷江上游。《明史·地理志四》：「十三年八月罷衛。未幾，復置衛。二十年正月罷州，改衛爲松潘等處軍民指揮使司，屬四川都司。嘉靖四十二年罷軍民司，止爲衛」，「西有岷江」。坐标取 CHGIS SYS_ID 211245（松潘卫，1563–1729），原注「今四川省松潘县县治进安镇」。旧称照《明一统志》卷七十三「郡名」录：「交川〈唐名〉古松〈以産甘松故名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4",
+    "mytz-73"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "weiqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "威清",
+      "trad": "威清",
+      "pinyin": "Weiqing",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "威清卫",
+      "trad": "威清衛",
+      "pinyin": "Weiqing Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4676,
+          26.556
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省清镇市",
+    "formerly": [
+      "贵州清镇县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "威清卫城，在贵阳西面，清代改成清镇县（CHGIS 99155，同一点）。《明史·地理志七》：「威清衛洪武二十三年六月置，屬貴州都司」；《读史方舆纪要》卷一百二十三说「司東至貴陽府六十里」。坐标取 CHGIS SYS_ID 99438（威清卫，1390–1686），原注「今贵州省清镇市区」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "fyjy-123"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "mengmian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟缅",
+      "trad": "孟緬",
+      "pinyin": "Mengmian",
+      "begin": 1430,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "孟缅长官司",
+      "trad": "孟緬長官司",
+      "pinyin": "Mengmian Zhangguansi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1430,
+      "end": 1644
+    },
+    {
+      "name": "猛缅",
+      "trad": "猛緬",
+      "pinyin": "Mengmian",
+      "alias": true,
+      "note": "《明史·地理志》里的另一种写法",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.0882,
+          23.88
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省临沧市临翔区",
+    "formerly": [
+      "云南临沧县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "孟缅长官司的治所，属云南。《明史·地理志七》：「宣德五年六月以景東府之孟緬、孟梳地置，屬景東府，後直隸布政司。萬曆二十五年來屬」（来属云州，1582 年还叫大侯州），「有大猛麻、又有猛撒二土巡檢司，與猛緬稱爲『三猛』」。坐标取 CHGIS 县级 SYS_ID 45444（孟缅长官司，1430–1746），原注「云南省临沧县县城凤翔镇」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili7"
+  ]
+}

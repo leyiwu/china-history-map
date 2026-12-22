@@ -1,0 +1,63 @@
+{
+  "id": "anlong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安隆",
+      "trad": "安隆",
+      "pinyin": "Anlong",
+      "begin": 1403,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "安隆长官司",
+      "trad": "安隆長官司",
+      "pinyin": "Anlong Zhangguansi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1403,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3314,
+          24.7808
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区隆林各族自治县新州镇",
+    "formerly": [
+      "广西隆林县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "安隆长官司的治所，属广西，在泗城州西面。《明史·地理志六》：「元致和元年三月置安隆州，屬雲南行省。後廢爲寨，屬泗城州。洪武三十五年十二月置安隆長官司，仍屬泗城州，後直隸布政司」（洪武三十五年十二月大半已经在公历 1403 年）。坐标取 CHGIS SYS_ID 35481（安隆长官司，1403–1665），原注「今广西隆林县治」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

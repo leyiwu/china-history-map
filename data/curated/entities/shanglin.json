@@ -1,0 +1,64 @@
+{
+  "id": "shanglin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上林",
+      "trad": "上林",
+      "pinyin": "Shanglin",
+      "note": "泗城州西面的土司",
+      "begin": 1409,
+      "end": 1591,
+      "level": "土司治所"
+    },
+    {
+      "name": "上林长官司",
+      "trad": "上林長官司",
+      "pinyin": "Shanglin Zhangguansi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1409,
+      "end": 1591
+    }
+  ],
+  "states": [
+    {
+      "begin": 1409,
+      "end": 1591,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.6637,
+          24.3255
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区田林县定安镇",
+    "formerly": [
+      "广西田林县定安镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1409,
+      "end": 1591,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "上林长官司的治所，属广西，1582 年还在。《明史·地理志六》在泗城州下面说：「又西有上林長官司，永樂七年以州之上林洞置，直隸布政司，萬曆中，省入州」；省入的年份按 CHGIS 写到 1591 年。坐标取 CHGIS SYS_ID 35483（上林长官司，1409–1591），原注「今广西田林县西定安镇」。明代的柳州府和思恩军民府各有一个上林县，都不是这里。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

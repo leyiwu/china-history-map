@@ -1,0 +1,73 @@
+{
+  "id": "mangshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "芒市",
+      "trad": "芒市",
+      "pinyin": "Mangshi",
+      "begin": 1443,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "芒市长官司",
+      "trad": "芒市長官司",
+      "pinyin": "Mangshi Zhangguansi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1443,
+      "end": 1644
+    },
+    {
+      "name": "茫施",
+      "trad": "茫施",
+      "pinyin": "Mangshi",
+      "alias": true,
+      "note": "旧称，元代的路名",
+      "begin": 1443,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1443,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5864,
+          24.4412
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省芒市",
+    "formerly": [
+      "云南潞西县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1443,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "芒市长官司的治所，属云南。《明史·地理志七》：「正統八年四月改置，屬金齒軍民指揮司，後直隸布政司」。《明史·云南土司三》说这里就是「唐史所謂茫施蠻」，元代「立茫施路軍民總管府」；万历初年，长官放福和陇川的岳凤结亲，带缅甸兵来犯，事发被杀，「立舍目放緯領司事，轄於隴川」。坐标取 CHGIS SYS_ID 212005（芒市司，1443–1659），原注「今云南省潞西县芒市镇」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mingshi-315"
+  ]
+}

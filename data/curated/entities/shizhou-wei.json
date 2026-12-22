@@ -1,0 +1,82 @@
+{
+  "id": "shizhou-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "施州",
+      "trad": "施州",
+      "pinyin": "Shizhou",
+      "begin": 1381,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "施州卫",
+      "trad": "施州衛",
+      "pinyin": "Shizhou Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "清江",
+      "trad": "清江",
+      "pinyin": "Qingjiang",
+      "alias": true,
+      "note": "旧称，北周的名字；明代的清江县在江西",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "清化",
+      "trad": "清化",
+      "pinyin": "Qinghua",
+      "alias": true,
+      "note": "旧称，唐代的名字",
+      "begin": 1381,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.4786,
+          30.2723
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省恩施市",
+    "formerly": [
+      "湖北恩施县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "施州卫城，属湖广，管着周围的许多土司。《明史·地理志五》：「元施州，屬四川行省夔州路。洪武初省。十四年五月復置，屬夔州府。六月兼置施州衛軍民指揮使司，屬四川都司。十二月屬湖廣都司。後州廢，存衛」。坐标取 CHGIS SYS_ID 34313（施州卫，1390–1724），原注「今湖北省恩施市」。旧称照《明一统志》卷六十六「郡名」录：「清江〈後周名〉清化〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-66"
+  ]
+}

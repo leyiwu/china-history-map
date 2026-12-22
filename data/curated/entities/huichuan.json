@@ -1,0 +1,63 @@
+{
+  "id": "huichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "会川",
+      "trad": "會川",
+      "pinyin": "Huichuan",
+      "begin": 1392,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "会川卫",
+      "trad": "會川衛",
+      "pinyin": "Huichuan Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1392,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2418,
+          26.6667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省会理市",
+    "formerly": [
+      "四川会理县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-xingdusi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "会川卫城，属四川行都司，西南面是金沙江。《明史·地理志四》：「本會川守禦千戶所，洪武十五年置，屬建昌衛。二十五年六月升軍民千戶所。十一月升會川衛軍民指揮使司，屬四川都司。二十七年九月來屬」。坐标取 CHGIS SYS_ID 212073（会川卫，1392–1727），原注「今四川省会理县治」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "baojing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保靖",
+      "trad": "保靖",
+      "pinyin": "Baojing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "保靖宣慰司",
+      "trad": "保靖宣慰司",
+      "pinyin": "Baojing Xuanweisi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "保靖州军民宣慰使司",
+      "trad": "保靖州軍民宣慰使司",
+      "pinyin": "Baojing Zhou Junmin Xuanweishisi",
+      "alias": true,
+      "note": "司名，《明史·地理志》的写法",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "保静",
+      "trad": "保靜",
+      "pinyin": "Baojing",
+      "alias": true,
+      "note": "旧称，宋代的写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6481,
+          28.7086
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省保靖县迁陵镇",
+    "formerly": [
+      "湖南保靖县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "保靖宣慰司的治所，属湖广。《明史·地理志五》：「太祖丙午年二月置保靖州軍民安撫司。洪武元年九月改宣慰司。六年十二月升軍民宣慰使司，直隸湖廣行省，尋改屬都司」。坐标取 CHGIS SYS_ID 32809（保靖州军民宣慰司，1373–1725），原注「湖南保靖县驻地迁陵镇」。旧称照《明一统志》卷六十六「郡名」录：「保静〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili5",
+    "mytz-66"
+  ]
+}

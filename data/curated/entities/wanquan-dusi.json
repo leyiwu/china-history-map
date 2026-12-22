@@ -1,0 +1,71 @@
+{
+  "id": "wanquan-dusi",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "万全都司",
+      "trad": "萬全都司",
+      "pinyin": "Wanquan Dusi",
+      "begin": 1430,
+      "end": 1644,
+      "level": "都指挥使司"
+    },
+    {
+      "name": "万全都指挥使司",
+      "trad": "萬全都指揮使司",
+      "alias": true,
+      "note": "全称，《明史·地理志》以此为题",
+      "begin": 1430,
+      "end": 1644,
+      "level": "都指挥使司"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0515,
+          40.6104
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省张家口市一带",
+    "province": "河北",
+    "note": "按《明史·地理志》所列各卫（宣府三卫、万全左右卫、怀安卫、开平卫、龙门卫等）归纳"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "xuanfu",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "宣府一带的卫所归它管。《明史·地理志一》把它列在京师（北直隶）之下：「萬全都指揮使司元順寧府，屬上都路。洪武四年三月，府廢。宣德五年六月置司於此。領衛十五…守禦千戶所三…堡五。東南距京師三百五十里」。都司本是军事系统，本站把它算作北直隶下面的二级单位，地图上只画治所（宣府）。点借用 CHGIS 明代宣府镇的位置，见「宣府」。",
+  "sources": [
+    "mingshi-dili1",
+    "chgis-pref-pts"
+  ]
+}

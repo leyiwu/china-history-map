@@ -1,0 +1,74 @@
+{
+  "id": "suzhou-gansu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "肃州",
+      "trad": "肅州",
+      "pinyin": "Suzhou",
+      "begin": 1394,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "肃州卫",
+      "trad": "肅州衛",
+      "pinyin": "Suzhou Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "酒泉",
+      "trad": "酒泉",
+      "pinyin": "Jiuquan",
+      "alias": true,
+      "note": "旧称，汉代的郡名",
+      "begin": 1394,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5107,
+          39.7437
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省酒泉市肃州区",
+    "formerly": [
+      "甘肃酒泉县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "肃州卫城，属陕西行都司，西面是嘉峪关。《明史·地理志三》：「肅州衛元肅州路，屬甘肅行省。洪武二十七年十一月置衛。西有嘉峪山，其西麓即嘉峪關也」。坐标取 CHGIS SYS_ID 211891（肃州卫，1394–1723），原注「今甘肃省酒泉县」。《明一统志》卷三十七把「張掖武威酒泉西平〈俱漢名〉」一起录在陕西行都司的「郡名」里，酒泉就是这里，《读史方舆纪要》卷六十三：「武帝太初元年開置酒泉郡」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mytz-37",
+    "fyjy-63"
+  ]
+}

@@ -2539,7 +2539,7 @@
   },
   {
     "id": "mytz-72",
-    "title": "《明一统志》卷七十二（嘉定州、泸州、雅州、邛州、东川府、乌蒙府、乌撒府，郡名）",
+    "title": "《明一统志》卷七十二（嘉定州、泸州、雅州、邛州、东川府、乌蒙府、乌撒府、遵义府（播州）、永宁宣抚司，郡名）",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B772",
     "citation": "李贤等《明一统志》卷七十二。天顺五年（1461）成书；四库全书本，里面有后人补进去的嘉靖以后的内容。维基文库本。"
   },
@@ -2626,5 +2626,71 @@
     "title": "《读史方舆纪要》卷一百十五（新化州）",
     "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81%E4%BA%94",
     "citation": "顾祖禹《读史方舆纪要》卷一百十五。清初成书。维基文库本。"
+  },
+  {
+    "id": "mytz-37",
+    "title": "《明一统志》卷三十七（宁夏卫、洮州卫、岷州卫、靖虏卫、陕西行都司，郡名）",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B737",
+    "citation": "李贤等《明一统志》卷三十七。天顺五年（1461）成书；四库全书本，里面有后人补进去的嘉靖以后的内容。维基文库本。"
+  },
+  {
+    "id": "mingshi-178",
+    "title": "《明史·余子俊传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7178",
+    "citation": "张廷玉等《明史》卷一百七十八，列传第六十六。维基文库点校本。"
+  },
+  {
+    "id": "fyjy-62",
+    "title": "《读史方舆纪要》卷六十二（宁夏各卫、靖虏卫）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E5%85%AD%E5%8D%81%E4%BA%8C",
+    "citation": "顾祖禹《读史方舆纪要》卷六十二。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-63",
+    "title": "《读史方舆纪要》卷六十三（河西各卫）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B8%89",
+    "citation": "顾祖禹《读史方舆纪要》卷六十三。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-64",
+    "title": "《读史方舆纪要》卷六十四（西宁卫）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E5%85%AD%E5%8D%81%E5%9B%9B",
+    "citation": "顾祖禹《读史方舆纪要》卷六十四。清初成书。维基文库本。"
+  },
+  {
+    "id": "mytz-73",
+    "title": "《明一统志》卷七十三（四川行都司、松潘卫、黎州安抚司，郡名）",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B773",
+    "citation": "李贤等《明一统志》卷七十三。天顺五年（1461）成书；四库全书本，里面有后人补进去的嘉靖以后的内容。维基文库本。"
+  },
+  {
+    "id": "mingshi-312",
+    "title": "《明史·四川土司二》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7312",
+    "citation": "张廷玉等《明史》卷三百十二，列传第二百，四川土司二。维基文库点校本。"
+  },
+  {
+    "id": "fyjy-123",
+    "title": "《读史方舆纪要》卷一百二十三（贵州各卫）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%BA%8C%E5%8D%81%E4%B8%89",
+    "citation": "顾祖禹《读史方舆纪要》卷一百二十三。清初成书。维基文库本。"
+  },
+  {
+    "id": "jqytz-499",
+    "title": "《嘉庆重修一统志》卷四百九十九至五百（贵阳府）",
+    "url": "https://zh.wikisource.org/zh/%E5%98%89%E6%85%B6%E9%87%8D%E4%BF%AE%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E5%9B%9B%E7%99%BE%E4%B9%9D%E5%8D%81%E4%B9%9D%E8%87%B3%E4%BA%94%E7%99%BE",
+    "citation": "清嘉庆二十五年（1820）敕撰。维基文库，四部丛刊续编本。"
+  },
+  {
+    "id": "mingshi-315",
+    "title": "《明史·云南土司三》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7315",
+    "citation": "张廷玉等《明史》卷三百十五，列传第二百三，云南土司三。维基文库点校本。"
+  },
+  {
+    "id": "fyjy-119",
+    "title": "《读史方舆纪要》卷一百十九（云南的土司）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81%E4%B9%9D",
+    "citation": "顾祖禹《读史方舆纪要》卷一百十九。清初成书。维基文库本。"
   }
 ]

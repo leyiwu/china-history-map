@@ -1,0 +1,63 @@
+{
+  "id": "xinglong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴隆",
+      "trad": "興隆",
+      "pinyin": "Xinglong",
+      "begin": 1389,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "兴隆卫",
+      "trad": "興隆衛",
+      "pinyin": "Xinglong Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9021,
+          26.8958
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省黄平县新州镇",
+    "formerly": [
+      "贵州黄平县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "兴隆卫城，在平越东面。《明史·地理志七》：「洪武二十二年六月置，屬貴州都司。萬曆二十九年來屬」（来属平越军民府）。坐标取 CHGIS SYS_ID 99449（兴隆卫，1389–1686），原注「今贵州省黄平县城新州镇」；今天的黄平县城就是兴隆卫城，1601 年设的黄平州在西北约 16 公里的旧州镇（CHGIS 99264）。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

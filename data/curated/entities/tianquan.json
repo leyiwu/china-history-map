@@ -1,0 +1,63 @@
+{
+  "id": "tianquan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "天全",
+      "trad": "天全",
+      "pinyin": "Tianquan",
+      "begin": 1374,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "天全六番招讨司",
+      "trad": "天全六番招討司",
+      "pinyin": "Tianquan Liufan Zhaotaosi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1374,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7573,
+          30.0696
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省天全县",
+    "formerly": [
+      "四川天全县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "天全六番招讨司的治所，属四川，在雅州西面。《明史·地理志四》：「天全六番招討司元六番招討司。洪武六年十二月改置，直隸四川布政司。二十一年二月改隸都司」（洪武六年十二月在公历已经是 1374 年初）。坐标取 CHGIS SYS_ID 211140（天全六番招讨司，1374–1651），原注「今四川省天全县治」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili4"
+  ]
+}

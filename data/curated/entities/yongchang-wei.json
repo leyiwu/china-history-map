@@ -1,0 +1,64 @@
+{
+  "id": "yongchang-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永昌",
+      "trad": "永昌",
+      "pinyin": "Yongchang",
+      "note": "陕西行都司的卫",
+      "begin": 1382,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "永昌卫",
+      "trad": "永昌衛",
+      "pinyin": "Yongchang Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.9693,
+          38.2462
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省永昌县",
+    "formerly": [
+      "甘肃永昌县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1393,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "永昌卫城，属陕西行都司。《明史·地理志三》：「永昌衛元永昌路，屬甘肅行省，至正三年七月改永昌等處宣慰司。洪武初廢。十五年三月置衛，屬陝西都司，後來屬」；哪年改属没有写，这里从行都司移到甘州的 1393 年算起。坐标取 CHGIS SYS_ID 211579（永昌卫，1370–1723）图形里的点，在今永昌县城；它的坐标字段偏西约 11 公里。《明一统志》没有录它的「郡名」。云南另有永昌府，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3"
+  ]
+}

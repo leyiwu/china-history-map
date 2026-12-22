@@ -1,0 +1,64 @@
+{
+  "id": "xintian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新添",
+      "trad": "新添",
+      "pinyin": "Xintian",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "新添卫",
+      "trad": "新添衛",
+      "pinyin": "Xintian Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.2396,
+          26.5857
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省贵定县",
+    "formerly": [
+      "贵州贵定县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "新添卫城，在龙里和平越之间。《明史·地理志七》：「洪武二十二年置新添千戶所，屬貴州衛。二十三年二月改爲新添衛，屬貴州都司。二十九年四月升軍民指揮使司」。坐标取 CHGIS SYS_ID 99435（新添卫，1390–1686）的坐标字段，就是今贵定县城；它的原注「今贵州省贵定县德新镇南」和图形里的点在北面约 4 公里。《嘉庆重修一统志》说贵定县「本朝康熙二十六年移縣治新添衞城」，CHGIS 从 1687 年起的贵定县（99150）也在这一点，所以取县城。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "jqytz-499"
+  ]
+}

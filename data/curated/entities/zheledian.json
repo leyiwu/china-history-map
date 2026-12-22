@@ -1,0 +1,64 @@
+{
+  "id": "zheledian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "者乐甸",
+      "trad": "者樂甸",
+      "pinyin": "Zheledian",
+      "begin": 1403,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "者乐甸长官司",
+      "trad": "者樂甸長官司",
+      "pinyin": "Zheledian Zhangguansi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1403,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.1067,
+          24.0088
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省镇沅彝族哈尼族拉祜族自治县恩乐镇",
+    "formerly": [
+      "云南镇沅县恩乐镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "者乐甸长官司的治所，属云南，在镇沅、元江、景东之间。《明史·地理志七》：「永樂元年正月析麓川平緬地置，直隸都司，後改隸布政司」；《明史·云南土司三》：「介於鎮沅、元江、景東間」。坐标取 CHGIS SYS_ID 45406（者乐甸长官司，1403–1726），原注「云南省镇沅彝族哈尼族拉祜自治县恩乐镇」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mingshi-315"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "pingyue",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平越",
+      "trad": "平越",
+      "pinyin": "Pingyue",
+      "begin": 1382,
+      "end": 1600,
+      "level": "卫城"
+    },
+    {
+      "name": "平越",
+      "trad": "平越",
+      "pinyin": "Pingyue",
+      "begin": 1601,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "平越卫",
+      "trad": "平越衛",
+      "pinyin": "Pingyue Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "平越军民府",
+      "trad": "平越軍民府",
+      "pinyin": "Pingyue Junminfu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1601,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5125,
+          26.7012
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省福泉市",
+    "formerly": [
+      "贵州福泉县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "平越卫城，1582 年还没有设府。《明史·地理志七》：「洪武十四年置平越守禦千戶所。十五年閏二月改爲平越衛。十七年二月升軍民指揮使司。領長官司五，屬四川布政司，尋屬貴州都司。萬曆二十九年四月置平越軍民府於衛城」。坐标取 CHGIS SYS_ID 211916（平越卫，1392–1671），原注「今贵州省福泉市城厢镇」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "lizhou-sichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黎州",
+      "trad": "黎州",
+      "pinyin": "Lizhou",
+      "begin": 1378,
+      "end": 1595,
+      "level": "土司治所"
+    },
+    {
+      "name": "黎州",
+      "trad": "黎州",
+      "pinyin": "Lizhou",
+      "note": "这时改成了守御千户所",
+      "begin": 1596,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "黎州安抚司",
+      "trad": "黎州安撫司",
+      "pinyin": "Lizhou Anfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1378,
+      "end": 1595
+    },
+    {
+      "name": "黎州守御军民千户所",
+      "trad": "黎州守禦軍民千戶所",
+      "pinyin": "Lizhou Shouyu Junmin Qianhusuo",
+      "alias": true,
+      "note": "所名",
+      "begin": 1596,
+      "end": 1644
+    },
+    {
+      "name": "沈黎",
+      "trad": "沈黎",
+      "pinyin": "Shenli",
+      "alias": true,
+      "note": "旧称，汉代的郡名",
+      "begin": 1378,
+      "end": 1644
+    },
+    {
+      "name": "沉黎",
+      "trad": "沉黎",
+      "pinyin": "Chenli",
+      "alias": true,
+      "note": "旧称，《读史方舆纪要》的写法",
+      "begin": 1378,
+      "end": 1644
+    },
+    {
+      "name": "汉源",
+      "trad": "漢源",
+      "pinyin": "Hanyuan",
+      "alias": true,
+      "note": "旧称，唐代的名字",
+      "begin": 1378,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1378,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.6212,
+          29.5815
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省汉源县清溪镇",
+    "formerly": [
+      "四川汉源县清溪镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1378,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "黎州安抚司的治所，属四川，在大渡河北面。《明史·地理志四》：「本黎州長官司，洪武九年七月置。十一年六月升安撫司，直隸布政司。萬曆二十四年降爲千戶所，直隸都司」。坐标取 CHGIS 县级 SYS_ID 96371（黎州安抚司，1378–1595），原注「今四川省汉源县北清溪镇」；CHGIS 府级的黎州安抚司（212402）在南面约 10 公里的九襄镇，两张表对不上，《读史方舆纪要》卷七十三说所城就在汉源废县（「今所治」），CHGIS 的汉源县（96368，715–1371）也在清溪镇，所以取清溪镇。旧称照《明一统志》卷七十三「郡名」录：「沈黎〈漢名〉漢源〈唐名〉」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili4",
+    "mytz-73",
+    "fyjy-73",
+    "chgis-pref-pts"
+  ]
+}

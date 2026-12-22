@@ -1,0 +1,63 @@
+{
+  "id": "chishui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赤水",
+      "trad": "赤水",
+      "pinyin": "Chishui",
+      "begin": 1388,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "赤水卫",
+      "trad": "赤水衛",
+      "pinyin": "Chishui Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.5789,
+          27.7264
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省叙永县赤水镇",
+    "formerly": [
+      "四川叙永县赤水镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "赤水卫城，属贵州，在赤水河边，今天归四川。《明史·地理志七》：「洪武二十一年十月置，北有雪山，上有關。東有赤水河，有赤水關」。坐标取 CHGIS SYS_ID 212029（赤水卫，1388–1686），原注「今四川省叙永县南赤水镇」。今天贵州的赤水市在下游，不是这里。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

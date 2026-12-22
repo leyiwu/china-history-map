@@ -1,0 +1,63 @@
+{
+  "id": "zhuanglang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "庄浪",
+      "trad": "莊浪",
+      "pinyin": "Zhuanglang",
+      "begin": 1372,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "庄浪卫",
+      "trad": "莊浪衛",
+      "pinyin": "Zhuanglang Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1372,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2571,
+          36.7349
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省永登县",
+    "formerly": [
+      "甘肃永登县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "庄浪卫城，属陕西行都司；行都司移到甘州以前就驻在这里。《明史·地理志三》：「莊浪衛洪武五年十一月以永昌地置。十二年正月置陝西行都指揮使司於衛城。二十六年，行都司徙於甘州。建文中，改衛爲守禦千戶所。洪武三十五年十月復改所爲衛，屬陝西都司，後來屬」；哪年改属没有写，这里从复卫的下一年（1403）算起。坐标取 CHGIS SYS_ID 211588（庄浪卫，1403–1662）图形里的点，在今永登县城，它的坐标字段是错的。《明一统志》没有录它的「郡名」。平凉府另有庄浪县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3"
+  ]
+}

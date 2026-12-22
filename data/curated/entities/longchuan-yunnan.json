@@ -1,0 +1,83 @@
+{
+  "id": "longchuan-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陇川",
+      "trad": "隴川",
+      "pinyin": "Longchuan",
+      "begin": 1444,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "陇川宣抚司",
+      "trad": "隴川宣撫司",
+      "pinyin": "Longchuan Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1444,
+      "end": 1644
+    },
+    {
+      "name": "陇把",
+      "trad": "隴把",
+      "pinyin": "Longba",
+      "alias": true,
+      "note": "治所的地名",
+      "begin": 1444,
+      "end": 1644
+    },
+    {
+      "name": "麓川",
+      "trad": "麓川",
+      "pinyin": "Luchuan",
+      "alias": true,
+      "note": "旧称：1441 年裁掉的麓川宣慰司管过这一带，它的司城在南面的孟卯，不在这里",
+      "begin": 1444,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1444,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.7879,
+          24.3348
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省陇川县陇把镇一带",
+    "formerly": [
+      "云南陇川县陇把镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1444,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "陇川宣抚司的治所，名义上属云南，1582 年归附了缅甸。《明史·地理志七》：「本麓川平緬軍民宣慰使司。正統六年廢，九年九月改置，治隴把」。《读史方舆纪要》卷一百十九引《通考》说隆庆「六年隴川叛目岳鳳亦附緬」；《明史·云南土司三》：「十一年，遊擊劉綎破隴川，鳳降」。坐标取 CHGIS 县级 SYS_ID 80281（陇川宣抚司，1444–1659），原注「云南陇川县西南二十八里陇把镇」；今天的陇把镇在这一点东南约 7 公里，原治在镇上还是在这一点，待考。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili7",
+    "fyjy-119",
+    "mingshi-315"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "yulin-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "榆林",
+      "trad": "榆林",
+      "pinyin": "Yulin",
+      "begin": 1470,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "榆林卫",
+      "trad": "榆林衛",
+      "pinyin": "Yulin Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1470,
+      "end": 1644
+    },
+    {
+      "name": "榆林镇",
+      "trad": "榆林鎮",
+      "pinyin": "Yulin Zhen",
+      "alias": true,
+      "note": "镇名",
+      "begin": 1470,
+      "end": 1644
+    },
+    {
+      "name": "延绥镇",
+      "trad": "延綏鎮",
+      "pinyin": "Yansui Zhen",
+      "alias": true,
+      "note": "镇名，成化年间从绥德州移到这里",
+      "begin": 1470,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1470,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7539,
+          38.2947
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省榆林市榆阳区",
+    "formerly": [
+      "陕西榆林县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1470,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "榆林卫城，属陕西，北面就是河套。《明史·地理志三》：「榆林衛成化六年三月以榆林川置。其城，正統二年所築也」，「大河三面環之，所謂河套也」。延绥镇原来在绥德州，《明史·余子俊传》：「自子俊徙鎮榆林，增衛益兵，拓城置戍」。坐标取 CHGIS SYS_ID 211405（榆林卫，1471–1723），原注「今陕西榆林县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3",
+    "mingshi-178"
+  ]
+}

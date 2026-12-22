@@ -1,0 +1,63 @@
+{
+  "id": "zhenfan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇番",
+      "trad": "鎮番",
+      "pinyin": "Zhenfan",
+      "begin": 1403,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "镇番卫",
+      "trad": "鎮番衛",
+      "pinyin": "Zhenfan Wei",
+      "alias": true,
+      "note": "卫名",
+      "begin": 1403,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.0904,
+          38.6233
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省民勤县",
+    "formerly": [
+      "甘肃民勤县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "镇番卫城，属陕西行都司。《明史·地理志三》：「鎮番衛本臨河衛，洪武中，以小河灘城置。三十年正月更名。建文中罷。永樂元年六月復置」。坐标取 CHGIS SYS_ID 212129（镇番卫，1397–1723），原注「今甘肃省民勤县治」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili3"
+  ]
+}
