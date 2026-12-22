@@ -122,12 +122,26 @@ for p, z, why in seeds:
 seeds = kept
 print(f"治所点 {len(seeds)} 个（本站记录 {n_site}、其余 {n_seed}，合并同一处的以后）；一级政区 {len(units)} 个")
 
-# 到这一年为止做过都城的（北京、南京）：打开时就写名字，一级政区的名字要让开
-capitals = [p for e in entities.values() if any(r["type"] == "capital_of" and r["begin"] <= YEAR for r in e.get("relations", []))
-            and (p := point_at(e))]
-
-# 其余的城：放大以后写名字，一级政区的名字那时也要让开
-towns = [p for e in entities.values() if e["kind"] in ("site", "pass") and exists(e) and (p := point_at(e)) and not any(p.equals(c) for c in capitals)]
+# 一级政区的名字要让开的城，按从哪一级开始写名字分开（src/periods.ts 的 topSeatFrom、secondSeatFrom、secondSeatLevels，src/config.ts 的
+# SHOW_FROM_ZOOM，那边改了这里要跟着改）。到这一年为止做过都城的（北京、南京）打开时就写名字，手机上打开是 3.2 级
+SQUARE_LEVELS = {"府城", "直隶州城"}
+capitals, unit_seats, second_seats, towns = [], [], [], []
+seats_of = {s: i for i in admins for s in rel_at(admins[i], "seat_of")}
+for i, e in entities.items():
+    p = point_at(e)
+    if e["kind"] not in ("site", "pass") or not exists(e) or p is None:
+        continue
+    if any(r["type"] == "capital_of" and r["begin"] <= YEAR for r in e.get("relations", [])):
+        capitals.append(p)
+    elif seats_of.get(i) in units:
+        unit_seats.append(p)
+    elif i in seats_of or any(n.get("level") in SQUARE_LEVELS for n in e["names"] if within(n)):
+        second_seats.append(p)
+    else:
+        towns.append(p)
+label_towns = [(3.2, capitals, 1000), (4, unit_seats, 100), (4.5, second_seats, 10), (5, towns, 1)]
+# 名字几个字：主名（不是别名）的第一个
+label_chars = {i: len(next(n["name"] for n in admins[i]["names"] if within(n) and not n.get("alias"))) for i in units}
 
 # 周边政权与民族的点：里面有这些点的空白是真的「外面」，不补
 polity_points = [p for e in entities.values() if e["kind"] == "regime" and exists(e) and (p := point_at(e))]
@@ -139,8 +153,8 @@ ranges = voronoi_ranges.build(
     close_deg=CLOSE_DEG,
     island_note_deg=4 * REACH_DEG,
     label_seats=label_seats,
-    label_avoid=capitals,
-    label_avoid_towns=towns,
+    label_towns=label_towns,
+    label_chars=label_chars,
     out_ranges=OUT,
     out_borders=GEN / f"sheng-borders-{YEAR}.geojson",
     range_changes=lambda z, filled: (

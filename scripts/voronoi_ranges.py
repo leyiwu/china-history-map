@@ -21,6 +21,7 @@ import math
 import zipfile
 from pathlib import Path
 
+import numpy as np
 import shapefile
 import shapely
 from shapely.geometry import LineString, MultiLineString, MultiPoint, Point, box, mapping, shape
@@ -32,8 +33,11 @@ SIMPLIFY_DEG = 0.01  # 简化容差（约 1 公里）
 GRID_DEG = 0.0001  # 坐标取到万分之一度（约 10 米）
 EXTEND_DEG = 0.05  # 界线在海岸处往海里多伸约 5 公里
 MIN_BORDER_DEG = 0.05  # 比约 5 公里还短的界线碎段不要
-LABEL_HALF_DEG = (2.0, 0.35)  # 打开时一级政区的名字大约占多大（经度、纬度，从中心算起的一半），用来看它有没有盖住都城
-LABEL_HALF_DEG_TOWN = (1.0, 0.25)  # 放大到开始写城名时占多大，用来看它有没有盖住别的城
+# 一级政区的名字放在哪里：挡住一座城的名字扣多少分由 label_towns 给；另外名字有多少落在范围外面、离边界多近也扣分，取扣得最少的
+LABEL_OUT_COST = 100  # 名字全在范围外面（按打开时的大小算，见 LABEL_OPEN_ZOOM）
+LABEL_EDGE_COST = 20  # 紧贴边界（在离边界最远的地方是 0）
+LABEL_EDGE_MIN = 0.3  # 离边界至少要有最远处的几成
+LABEL_OPEN_ZOOM = 3.65  # 电脑上打开时的级别（src/config.ts）
 BIG_ISLAND_DEG2 = 1.0  # 约 1.2 万平方公里以上、又没有治所点的岛，不分给任何一级政区
 FRAME = box(90, 5, 135, 50)
 
@@ -69,12 +73,49 @@ def merge_lines(parts):
     return [x for x in getattr(m, "geoms", [m]) if x is not None and x.length >= MIN_BORDER_DEG] if m else []
 
 
+def name_box(zoom, chars, lat):
+    """
+    一级政区的名字放大到 zoom 时会挡住多大一片（经度、纬度，从中心算起的一半）：城的点落在这个框里，城名往哪边摆都会碰上它。
+    字号照 src/theme.ts 的 zhouLabelSize、zhouLabelSpacing（3 级 15 像素、6 级 25 像素，字距 0.6 个字）和 src/MapView.tsx 的
+    siteLabel（城名 4 级 11 像素、5 级 12 像素，离点 0.7 个字），那边改了这里要跟着改
+    """
+    px_per_deg = 512 * 2**zoom / 360
+    size = 15 + 10 * min(max((zoom - 3) / 3, 0), 1)
+    town = 11 + max(zoom - 4, 0)
+    # 4：两个名字各留 2 像素的边；城名摆在点的上下时，字离点更近（MapLibre 按基线算，约 0.41 个字）；0.9：地图斜着看，南北压扁一点
+    return ((chars * 1.6 * size / 2 + 4 - 0.7 * town) / px_per_deg,
+            (1.2 * size / 2 + 4 - 0.41 * town) / (px_per_deg / math.cos(math.radians(lat)) * 0.9))
+
+
+def place_name(area, chars, towns):
+    """一级政区的名字（chars 个字）放在 area（一个面）里的哪一点：在 0.05 度一格的点里取扣分最少的。towns 见 build() 的 label_towns"""
+    x0, y0, x1, y1 = area.bounds
+    lat = (y0 + y1) / 2
+    xs, ys = (a.ravel() for a in np.meshgrid(np.arange(x0, x1, 0.05), np.arange(y0, y1, 0.05)))
+    shapely.prepare(area)
+    inside = shapely.contains_xy(area, xs, ys)
+    xs, ys = xs[inside], ys[inside]
+    edge = shapely.distance(area.boundary, shapely.points(xs, ys))
+    far = edge >= LABEL_EDGE_MIN * edge.max()
+    xs, ys, edge = xs[far], ys[far], edge[far]
+    cost = LABEL_EDGE_COST * (1 - edge / edge.max())
+    for zoom, points, weight in towns:
+        hx, hy = name_box(zoom, chars, lat)
+        for p in points:
+            cost += weight * ((abs(xs - p.x) < hx) & (abs(ys - p.y) < hy))
+    hx, hy = name_box(LABEL_OPEN_ZOOM, chars, lat)
+    spots = [(a * hx, b * hy) for a in np.linspace(-1, 1, 9) for b in (-1, 0, 1)]
+    cost += LABEL_OUT_COST * sum(~shapely.contains_xy(area, xs + dx, ys + dy) for dx, dy in spots) / len(spots)
+    i = int(np.argmin(cost))
+    return Point(xs[i], ys[i])
+
+
 def as_lines(lines):
     return mapping(lines[0] if len(lines) == 1 else MultiLineString(lines))
 
 
 def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, out_ranges, out_borders,
-          range_changes, unit_border_changes, regime_border, words, label_seats=None, label_avoid=(), label_avoid_towns=(), frame=FRAME):
+          range_changes, unit_border_changes, regime_border, words, label_seats=None, label_towns=(), label_chars=None, frame=FRAME):
     """
     seeds：[(点, 一级政区 id, 说明)]；radii：每个点外扩多少度
     unit_ids：一级政区 id（决定输出的顺序）
@@ -87,8 +128,9 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
     words：打印用的叫法 {"unit": "州", "regime": "汉"}
     label_seats：{一级政区 id: 治所点}，可不给。隔着海分成几块的，标签放在治所所在的那一块（如山东和辽东，标签要在山东）；
       没给的，放在最大的一块
-    label_avoid：标签不能盖住的点（都城：打开时就写着名字，一级政区的名字盖在上面，都城的名字就出不来）
-    label_avoid_towns：同上，放大以后才写名字的城；那时标签相对地图小得多，按小一号的框看
+    label_towns：[(从哪一级开始写名字, [点], 挡住一座扣多少分)]，可不给。一级政区的名字先摆，盖在城上，城名就出不来；
+      按城名刚开始写的那一级算名字占多大（再放大只会更小），取挡得最少的地方。不给的，放在离边界最远的一点
+    label_chars：{一级政区 id: 名字几个字}，给了 label_towns 就要给
     返回 {一级政区 id: 简化后的几何}
     """
     unit, regime = words["unit"], words["regime"]
@@ -214,18 +256,7 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
         parts = list(getattr(g, "geoms", [g]))
         seat = (label_seats or {}).get(z)
         main = min(parts, key=lambda x: x.distance(seat)) if seat is not None else max(parts, key=lambda x: x.area)
-        lp = polylabel(main, tolerance=0.05)
-        # 盖住城的：都城上面、下面各让开一个名字的高度，别的城让到不盖住为止，在剩下的地方里取离边界最远的一点
-        around = lambda p, hx, hy: box(p.x - hx, p.y - hy, p.x + hx, p.y + hy)
-        hx, hy = LABEL_HALF_DEG
-        covered = [p for p in label_avoid if around(p, hx, hy).contains(lp)]
-        town_boxes = [around(p, *LABEL_HALF_DEG_TOWN) for p in label_avoid_towns]
-        if covered or any(b.contains(lp) for b in town_boxes):
-            keep_off = unary_union([around(p, 1.3 * hx, 2 * hy) for p in covered] + town_boxes)
-            x0, y0, x1, y1 = main.bounds
-            spots = [Point(x0 + i * 0.05, y0 + j * 0.05) for i in range(int((x1 - x0) / 0.05) + 1) for j in range(int((y1 - y0) / 0.05) + 1)]
-            spots = [q for q in spots if main.contains(q) and not keep_off.contains(q)]
-            lp = max(spots, key=lambda q: main.boundary.distance(q))
+        lp = place_name(main, label_chars[z], label_towns) if label_towns else polylabel(main, tolerance=0.05)
         features.append({
             "type": "Feature",
             "id": z,
