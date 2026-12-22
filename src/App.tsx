@@ -87,7 +87,7 @@ export default function App() {
   const drawn = (f: (e: Entity) => boolean) => (view?.entities ?? []).some((e) => f(e) && !!stateAt(e, year));
   /**
    * 图上看不看得到二级治所的方框：治所那座城有自己的记录时，城的圆点画在同一处，盖住方框。
-   * 全都盖住的年代（1582 年只有两个都司，辽阳、甘州都有记录），图例不列方框
+   * 全都盖住的年代（1582 年的四个都司，治所都有自己的记录），图例不列方框
    */
   const seatSquares = useMemo(() => {
     const points = features.features.filter((f) => f.geometry.type === "Point");
