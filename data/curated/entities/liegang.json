@@ -1,0 +1,90 @@
+{
+  "id": "liegang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "烈港",
+      "trad": "烈港",
+      "pinyin": "Liegang",
+      "begin": 1552,
+      "end": 1644,
+      "level": "港"
+    },
+    {
+      "name": "沥港",
+      "trad": "瀝港",
+      "pinyin": "Ligang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1552,
+      "end": 1644
+    },
+    {
+      "name": "列港",
+      "trad": "列港",
+      "pinyin": "Liegang",
+      "alias": true,
+      "note": "《筹海图编》的另一种写法",
+      "begin": 1552,
+      "end": 1644
+    },
+    {
+      "name": "洌港",
+      "trad": "洌港",
+      "pinyin": "Liegang",
+      "alias": true,
+      "note": "《筹海图编》的另一种写法",
+      "begin": 1552,
+      "end": 1644
+    },
+    {
+      "name": "金塘山",
+      "trad": "金塘山",
+      "pinyin": "Jintang Shan",
+      "alias": true,
+      "nearby": true,
+      "note": "港所在的岛，今金塘岛",
+      "begin": 1552,
+      "end": 1644,
+      "level": "岛"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1552,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.8503,
+          30.064
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "chtb-5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省舟山市定海区金塘镇沥港"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1552,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-92"
+      ]
+    }
+  ],
+  "notes": "金塘岛上的港口，汪直离开双屿以后的据点，今天写作沥港。《筹海图编》卷五：嘉靖三十一年（1552）「王直移巢烈港」，「移泊金塘之烈港亡命之徒日益附之」（书里把汪直写作王直）。次年闰三月，俞大猷、汤克宽分两路进攻，俞大猷派人夜里放火烧营，汪直突围逃走。《读史方舆纪要》卷九十二也说这里「地形曲折，進剿爲難」。方位还有疑问：《纪要》说在定海「縣西北五十里。東出海，近金塘山」，今天的沥港却在镇海东北约 18 公里；金塘岛上叫这个名字的只有沥港，所以取它。坐标取底图（OpenStreetMap）上的沥港。",
+  "sources": [
+    "osm",
+    "chtb-5",
+    "fyjy-92"
+  ]
+}

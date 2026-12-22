@@ -1,0 +1,81 @@
+{
+  "id": "zhoushan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "舟山",
+      "trad": "舟山",
+      "pinyin": "Zhoushan",
+      "begin": 1387,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "舟山所",
+      "trad": "舟山所",
+      "pinyin": "Zhoushan Suo",
+      "alias": true,
+      "note": "驻在城里的中中、中左两个千户所，归定海卫管",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "昌国",
+      "trad": "昌國",
+      "pinyin": "Changguo",
+      "alias": true,
+      "note": "旧称，明初的昌国县，1387 年废；明代的昌国卫后来在象山县",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "定海",
+      "trad": "定海",
+      "pinyin": "Dinghai",
+      "alias": true,
+      "note": "清代才移到这里的名字，今定海区；明代的定海县在今宁波镇海",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.1011,
+          30.0152
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省舟山市定海区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "舟山岛上的所城，原来是昌国县的县城，在今天舟山的定海区。《明史·地理志五》定海县：「舟山中中千戶所，舟山中左千戶所，本元昌國州，洪武二年降爲縣，二十年六月，縣廢。改置」；《读史方舆纪要》卷九十二说废县是因为「懸居海島，易生寇盜，徙其民於內地」，两个所都在「昌國故縣城中。城周七里」。嘉靖三十五年（1556）徐海败死，余党逃到舟山，俞大猷「雪夜焚其柵，盡死」；第二年汪直来求互市，停在岛西北的岑港，被诱捕以后，余党「柵舟山，阻岑港而守」（《明史·胡宗宪传》）。《纪要》说汪直嘉靖四十二年在这里投降，年份和《明史》不合，这里照《明史》。嘉靖三十九年（1560）起宁绍参将驻在舟山（《古今图书集成·戎政典》卷三十五引《会典》）。坐标取 CHGIS SYS_ID 40751（昌国县，1369–1386），原注「治今舟山市定海区」。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-92",
+    "mingshi-dili5",
+    "mingshi-205",
+    "gjtsjc-rongzheng35"
+  ]
+}

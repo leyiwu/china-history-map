@@ -1,0 +1,82 @@
+{
+  "id": "haicheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "月港",
+      "trad": "月港",
+      "pinyin": "Yuegang",
+      "begin": 1506,
+      "end": 1565,
+      "level": "镇"
+    },
+    {
+      "name": "海澄",
+      "trad": "海澄",
+      "pinyin": "Haicheng",
+      "begin": 1566,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "海澄县",
+      "trad": "海澄縣",
+      "pinyin": "Haicheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1566,
+      "end": 1644
+    },
+    {
+      "name": "月港",
+      "trad": "月港",
+      "pinyin": "Yuegang",
+      "alias": true,
+      "note": "设县以前的名字，也是城边那个港的名字",
+      "begin": 1566,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1506,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8511,
+          24.4114
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-99"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省漳州市龙海区海澄镇",
+    "formerly": [
+      "福建省龙海县海澄"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1506,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "漳州府海边的县城，设县以前叫月港，漳州人私自出海做买卖多从这里走。《读史方舆纪要》卷九十九：「正德中土民私出月港航海貿易，諸番遂爲亂階」，港「接南溪，東北通海潮，其形如月」。嘉靖二十六年（1547），葡萄牙人「犯漳州之月港、浯嶼」（《明史·佛郎机传》）。哪年设县，几处说法不同：《明史·地理志六》「嘉靖四十五年十二月以龍溪縣之靖海館置，析漳浦縣地益之」，《纪要》「隆慶初始設縣治」，CHGIS 作 1567 年。嘉靖四十五年十二月换成西历已经是 1567 年初，本站按年号对年，记 1566 年。「隆慶五年濱月港爲縣城」（《纪要》），第二年（1572）筑好，周围三里多。坐标取 CHGIS SYS_ID 40332（海澄县，1567–1911），原注「福建省龙海县东南海澄」。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-99",
+    "mingshi-dili6",
+    "mingshi-325"
+  ]
+}

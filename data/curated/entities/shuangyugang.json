@@ -1,0 +1,63 @@
+{
+  "id": "shuangyugang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "双屿港",
+      "trad": "雙嶼港",
+      "pinyin": "Shuangyu Gang",
+      "begin": 1540,
+      "end": 1548,
+      "level": "港"
+    },
+    {
+      "name": "双屿",
+      "trad": "雙嶼",
+      "pinyin": "Shuangyu",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1540,
+      "end": 1548
+    }
+  ],
+  "states": [
+    {
+      "begin": 1540,
+      "end": 1548,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.05,
+          29.74
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "zhwiki-shuangyugang",
+        "osm"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省舟山市普陀区六横岛、佛渡岛之间的水道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1540,
+      "end": 1548,
+      "sourceIds": [
+        "mingshi-205"
+      ]
+    }
+  ],
+  "notes": "嘉靖年间海商、海盗聚集的港口，1548 年被官兵打下来填塞了，到 1582 年已经废了三十多年。《筹海图编》卷五：「嘉靖十九年賊首李光頭許棟引倭聚雙嶼港為巢」；《明史·朱纨传》也说「閩人李光頭、歙人許棟踞寧波之雙嶼為之主」，来做买卖的有倭人，也有佛郎机（葡萄牙人）。嘉靖二十七年（1548）四月，朱纨派卢镗等「搗雙嶼港賊巢平之」，五月「聚木石築寨港口」（《图编》卷五），许栋手下的汪直带着余众逃走（《朱纨传》）。《图编》写到附近的梅山港时说「雙嶼港先年為賊巢今填塞矣」。港在今六横岛和佛渡岛之间的水道一带（据维基百科「双屿港」，那里说 1524 年就兴起了），具体在哪一段说法不一；《读史方舆纪要》卷九十二说霩衢所「南至雙嶼港俱約五十里」，今天量只有二十来里，也对不上。图上只标大概，取底图（OpenStreetMap）上两座岛中间的水面。",
+  "sources": [
+    "zhwiki-shuangyugang",
+    "osm",
+    "mingshi-205",
+    "chtb-5",
+    "fyjy-92"
+  ]
+}

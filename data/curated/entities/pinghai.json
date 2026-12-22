@@ -1,0 +1,63 @@
+{
+  "id": "pinghai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平海",
+      "trad": "平海",
+      "pinyin": "Pinghai",
+      "begin": 1388,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "平海卫",
+      "trad": "平海衛",
+      "pinyin": "Pinghai Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2669,
+          25.1881
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-96"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省莆田市秀屿区平海镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1388,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "兴化府东面海边的卫城，1563 年平海卫大捷的地方。《明史·地理志六》莆田县：「東有平海衛，東南有守禦莆禧千戶所，俱洪武二十一年二月置」；《读史方舆纪要》卷九十六：「在府東九十里。洪武二十年置，并築衛城，周四里有奇」，早一年，这里照《明史》。嘉靖四十一年（1562）十一月，倭寇攻破兴化府城，「留兩月，破平海衛，據之」。次年四月，福建巡抚谭纶叫戚继光带中军，刘显在左，俞大猷在右，一起进攻；戚继光先攻了进去，「斬級二千二百，還被掠者三千人」（《明史·世宗本纪二》《戚继光传》）。坐标取 Wikidata Q11061127（今平海镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-96",
+    "mingshi-dili6",
+    "mingshi-18",
+    "mingshi-212"
+  ]
+}

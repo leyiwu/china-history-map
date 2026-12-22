@@ -1795,7 +1795,7 @@
   },
   {
     "id": "mingshi-323",
-    "title": "《明史·外国四·鸡笼》",
+    "title": "《明史·外国四·琉球、鸡笼》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7323",
     "citation": "张廷玉等《明史》卷三百二十三，列传第二百十一，外国四。维基文库点校本。"
   },
@@ -2749,7 +2749,7 @@
   },
   {
     "id": "mingshi-212",
-    "title": "《明史·戚继光传》",
+    "title": "《明史·俞大猷传、戚继光传》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7212",
     "citation": "张廷玉等《明史》卷二百十二，列传第一百。维基文库点校本。"
   },
@@ -2914,5 +2914,167 @@
     "title": "维基百科「明长城」",
     "url": "https://zh.wikipedia.org/wiki/%E6%98%8E%E9%95%BF%E5%9F%8E",
     "citation": "维基百科中文版「明长城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "mingshi-205",
+    "title": "《明史·朱纨、张经、胡宗宪等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7205",
+    "citation": "张廷玉等《明史》卷二百五，列传第九十三。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-322",
+    "title": "《明史·外国三·日本》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7322",
+    "citation": "张廷玉等《明史》卷三百二十二，列传第二百十，外国三。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-325",
+    "title": "《明史·外国六·佛郎机》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7325",
+    "citation": "张廷玉等《明史》卷三百二十五，列传第二百十三，外国六。维基文库点校本。"
+  },
+  {
+    "id": "fyjy-24",
+    "title": "《读史方舆纪要》卷二十四（苏州府、松江府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%9B%9B",
+    "citation": "顾祖禹《读史方舆纪要》卷二十四。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-91",
+    "title": "《读史方舆纪要》卷九十一（嘉兴府、湖州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B9%9D%E5%8D%81%E4%B8%80",
+    "citation": "顾祖禹《读史方舆纪要》卷九十一。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-92",
+    "title": "《读史方舆纪要》卷九十二（绍兴府、宁波府、台州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B9%9D%E5%8D%81%E4%BA%8C",
+    "citation": "顾祖禹《读史方舆纪要》卷九十二。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-96",
+    "title": "《读史方舆纪要》卷九十六（福州府、兴化府、福宁州）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B9%9D%E5%8D%81%E5%85%AD",
+    "citation": "顾祖禹《读史方舆纪要》卷九十六。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-99",
+    "title": "《读史方舆纪要》卷九十九（泉州府、漳州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B9%9D%E5%8D%81%E4%B9%9D",
+    "citation": "顾祖禹《读史方舆纪要》卷九十九。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-101",
+    "title": "《读史方舆纪要》卷一百一（广州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80",
+    "citation": "顾祖禹《读史方舆纪要》卷一百一。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-103",
+    "title": "《读史方舆纪要》卷一百三（惠州府、潮州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89",
+    "citation": "顾祖禹《读史方舆纪要》卷一百三。清初成书。维基文库本。"
+  },
+  {
+    "id": "chtb-4",
+    "title": "《筹海图编》卷四（福建）",
+    "url": "https://zh.wikisource.org/zh/%E7%B1%8C%E6%B5%B7%E5%9C%96%E7%B7%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B704",
+    "citation": "郑若曾《筹海图编》卷四。明嘉靖四十一年（1562）刊行（年份据 Wikidata Q64015450）；四库全书本，题胡宗宪撰。维基文库。"
+  },
+  {
+    "id": "chtb-5",
+    "title": "《筹海图编》卷五（浙江）",
+    "url": "https://zh.wikisource.org/zh/%E7%B1%8C%E6%B5%B7%E5%9C%96%E7%B7%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B705",
+    "citation": "郑若曾《筹海图编》卷五。明嘉靖四十一年（1562）刊行（年份据 Wikidata Q64015450）；四库全书本，题胡宗宪撰。维基文库。"
+  },
+  {
+    "id": "chtb-6",
+    "title": "《筹海图编》卷六（直隶）",
+    "url": "https://zh.wikisource.org/zh/%E7%B1%8C%E6%B5%B7%E5%9C%96%E7%B7%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B706",
+    "citation": "郑若曾《筹海图编》卷六。明嘉靖四十一年（1562）刊行（年份据 Wikidata Q64015450）；四库全书本，题胡宗宪撰。维基文库。"
+  },
+  {
+    "id": "chtb-9",
+    "title": "《筹海图编》卷九（大捷考）",
+    "url": "https://zh.wikisource.org/zh/%E7%B1%8C%E6%B5%B7%E5%9C%96%E7%B7%A8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B709",
+    "citation": "郑若曾《筹海图编》卷九。明嘉靖四十一年（1562）刊行（年份据 Wikidata Q64015450）；四库全书本，题胡宗宪撰。维基文库。"
+  },
+  {
+    "id": "gjtsjc-rongzheng35",
+    "title": "《古今图书集成·戎政典》卷三十五",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%8F%A4%E4%BB%8A%E5%9C%96%E6%9B%B8%E9%9B%86%E6%88%90/%E7%B6%93%E6%BF%9F%E5%BD%99%E7%B7%A8/%E6%88%8E%E6%94%BF%E5%85%B8/%E7%AC%AC035%E5%8D%B7",
+    "citation": "陈梦雷、蒋廷锡等《钦定古今图书集成·经济汇编·戎政典》第三十五卷，转引明代《会典》。维基文库。"
+  },
+  {
+    "id": "qingshigao-dili5",
+    "title": "《清史稿·地理志五》（江苏）",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B758",
+    "citation": "赵尔巽等《清史稿》卷五十八，志三十三，地理五。维基文库。用来核对清代的县城是明代的哪座城。"
+  },
+  {
+    "id": "qingshigao-dili12",
+    "title": "《清史稿·地理志十二》（浙江）",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B765",
+    "citation": "赵尔巽等《清史稿》卷六十五，志四十，地理十二。维基文库。用来核对清代的县城是明代的哪座城。"
+  },
+  {
+    "id": "zhwiki-shuangyugang",
+    "title": "维基百科「双屿港」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%8C%E5%B1%BF%E6%B8%AF",
+    "citation": "维基百科中文版「双屿港」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-taozhucheng",
+    "title": "维基百科「桃渚城」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E6%B8%9A%E5%9F%8E",
+    "citation": "维基百科中文版「桃渚城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zhangwan",
+    "title": "维基百科「漳湾镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BC%B3%E6%B9%BE%E9%95%87",
+    "citation": "维基百科中文版「漳湾镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-longtian",
+    "title": "维基百科「龙田镇 (福清市)」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E7%94%B0%E9%95%87_(%E7%A6%8F%E6%B8%85%E5%B8%82)",
+    "citation": "维基百科中文版「龙田镇 (福清市)」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wuyu",
+    "title": "维基百科「浯屿」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B5%AF%E5%B1%BF",
+    "citation": "维基百科中文版「浯屿」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-aomen",
+    "title": "维基百科「澳门历史」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E9%97%A8%E5%8E%86%E5%8F%B2",
+    "citation": "维基百科中文版「澳门历史」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jingdu",
+    "title": "维基百科「京都」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD",
+    "citation": "维基百科中文版「京都」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-benneng",
+    "title": "维基百科「本能寺之变」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9C%AC%E8%83%BD%E5%AF%BA%E4%B9%8B%E5%8F%98",
+    "citation": "维基百科中文版「本能寺之变」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shoulicheng",
+    "title": "维基百科「首里城」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A6%96%E9%87%8C%E5%9F%8E",
+    "citation": "维基百科中文版「首里城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-liuqiu",
+    "title": "维基百科「琉球国」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%90%89%E7%90%83%E5%9B%BD",
+    "citation": "维基百科中文版「琉球国」条目（2026-12 查阅）。二手资料。"
   }
 ]

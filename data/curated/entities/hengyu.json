@@ -1,0 +1,52 @@
+{
+  "id": "hengyu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "横屿",
+      "trad": "橫嶼",
+      "pinyin": "Hengyu",
+      "begin": 1561,
+      "end": 1644,
+      "level": "岛"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1561,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5967,
+          26.7308
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-zhangwan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省宁德市蕉城区漳湾镇横屿村一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1561,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-212"
+      ]
+    }
+  ],
+  "notes": "宁德县海边的小岛，1562 年戚继光入闽的第一仗打在这里。《明史·戚继光传》：宁德「距城十里有橫嶼，四面皆水路險隘，賊結大營其中。官軍不敢擊，相守逾年」；戚继光的兵「人持草一束，填壕進。大破其巢，斬首二千六百」，接着南下福清，去打牛田。照「逾年」往前推，从 1561 年算起。坐标取 Wikidata Q28804720（蕉城区的横屿岛），今天漳湾镇下面还有横屿村（维基百科「漳湾镇」）。那里离宁德旧城约 11 公里，比「十里」远一倍，现在也已经和陆地连成一片，是不是同一处待考，图上只标大概。",
+  "sources": [
+    "wikidata",
+    "zhwiki-zhangwan",
+    "mingshi-212"
+  ]
+}

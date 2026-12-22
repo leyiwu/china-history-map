@@ -1,0 +1,75 @@
+{
+  "id": "wangjiangjing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "王江泾",
+      "trad": "王江涇",
+      "pinyin": "Wangjiangjing",
+      "begin": 1366,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "王江泾市",
+      "trad": "王江涇市",
+      "pinyin": "Wangjiangjing Shi",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "王家泾",
+      "trad": "王家涇",
+      "pinyin": "Wangjiajing",
+      "alias": true,
+      "note": "《明史·兵志三》的写法",
+      "begin": 1366,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7106,
+          30.8822
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省嘉兴市秀洲区王江泾镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "嘉兴府城北面运河边的镇。嘉靖三十四年（1555）五月，总督张经调集几路兵马，和副总兵俞大猷在这里大败倭寇，「斬賊首一千九百餘級」，「自軍興來稱戰功第一」（《明史·张经传》）。月份，《明史》的本纪和列传都作五月，《筹海图编》卷九作四月；功劳，《读史方舆纪要》卷九十一只写了胡宗宪，《明史》说是赵文华「盡掩經功歸宗憲」。这里都照《明史》。《纪要》：「府北三十里。相傳以王、江二姓居此而名。今爲運河所經」；《明史·河渠志四》说运河「出杉青三閘，至王江涇鎮，松江運艘自東來會之」。《纪要》说这里设镇在明初，没有写哪一年，先和嘉兴一样从 1366 年算。坐标取镇上跨运河的长虹桥（Wikidata Q17498505）。",
+  "sources": [
+    "wikidata",
+    "fyjy-91",
+    "mingshi-dili5",
+    "mingshi-205",
+    "mingshi-18",
+    "chtb-9",
+    "mingshi-86",
+    "mingshi-91"
+  ]
+}

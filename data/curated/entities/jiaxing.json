@@ -46,17 +46,6 @@
       "note": "旧称",
       "begin": 1366,
       "end": 1644
-    },
-    {
-      "name": "王江泾",
-      "trad": "王江涇",
-      "pinyin": "Wangjiangjing",
-      "alias": true,
-      "nearby": true,
-      "note": "府城北面的镇，运河经过",
-      "begin": 1366,
-      "end": 1644,
-      "level": "镇"
     }
   ],
   "states": [

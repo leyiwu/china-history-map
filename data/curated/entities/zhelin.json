@@ -1,0 +1,73 @@
+{
+  "id": "zhelin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柘林",
+      "trad": "柘林",
+      "pinyin": "Zhelin",
+      "begin": 1554,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "柘林镇",
+      "trad": "柘林鎮",
+      "pinyin": "Zhelin Zhen",
+      "alias": true,
+      "note": "镇名；潮州府另有柘林寨",
+      "begin": 1554,
+      "end": 1644
+    },
+    {
+      "name": "柘林堡",
+      "trad": "柘林堡",
+      "pinyin": "Zhelin Bao",
+      "alias": true,
+      "note": "堡名",
+      "begin": 1555,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1554,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4693,
+          30.8322
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-24"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市奉贤区柘林镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1554,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "松江府海边的镇，嘉靖三十三年（1554）起是倭寇在江南的大本营：四月「賊首王直等巢柘林」（《筹海图编》卷六），「倭二萬餘據柘林川沙窪」（《明史·张经传》）。次年五月，从这里出去的一支在王江泾大败。《明史·地理志一》华亭县：「又東南有柘林鎮，嘉靖間築城戍守」；《读史方舆纪要》卷二十四：在府城「東南七十二里」，「因建堡置戍，城周四里，為防禦要沖」，哪一年筑的没有写。广东潮州府另有柘林寨（《地理志六》），不是这里。坐标取 Wikidata Q13695964（今柘林镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-24",
+    "mingshi-dili1",
+    "chtb-6",
+    "mingshi-205",
+    "mingshi-dili6"
+  ]
+}

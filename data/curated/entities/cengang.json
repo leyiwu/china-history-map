@@ -1,0 +1,64 @@
+{
+  "id": "cengang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "岑港",
+      "trad": "岑港",
+      "pinyin": "Cengang",
+      "begin": 1553,
+      "end": 1644,
+      "level": "港"
+    },
+    {
+      "name": "岑江",
+      "trad": "岑江",
+      "pinyin": "Cenjiang",
+      "alias": true,
+      "note": "驻这里的巡检司，《读史方舆纪要》写作岑江",
+      "begin": 1553,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1553,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9901,
+          30.0782
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省舟山市定海区岑港街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1553,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "舟山岛西北的港口。嘉靖三十六年（1557）十月，汪直带着日本人来求互市，「抵舟山之岑港」；胡宗宪把他诱捕以后，他的养子毛海峰等人「據岑港堅守」（《明史·日本传》）。俞大猷、戚继光围攻很久打不下来，都被革了职；次年七月，守的人才从岑港移到柯梅，造船出海，往南去抢掠福建（《俞大猷传》《戚继光传》）。更早的一条记事在嘉靖三十二年（1553）：「追擊於舟山岑港大敗之」（《筹海图编》卷五）；港名从哪年开始有待考，这里从这一年算起。《读史方舆纪要》卷九十二：「在舟山所西北。有巡司戍守，海口衛要處也」。坐标取 Wikidata Q11048190（今岑港街道）。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5",
+    "mingshi-322",
+    "mingshi-212",
+    "chtb-5"
+  ]
+}

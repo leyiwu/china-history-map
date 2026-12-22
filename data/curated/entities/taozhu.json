@@ -1,0 +1,74 @@
+{
+  "id": "taozhu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桃渚",
+      "trad": "桃渚",
+      "pinyin": "Taozhu",
+      "begin": 1387,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "桃渚所",
+      "trad": "桃渚所",
+      "pinyin": "Taozhu Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归海门卫管",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "桃渚城",
+      "trad": "桃渚城",
+      "pinyin": "Taozhu Cheng",
+      "alias": true,
+      "note": "今天的叫法",
+      "begin": 1443,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1443,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5338,
+          28.8289
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-taozhucheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省临海市桃渚镇城里村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "台州府海边的所城，归海门卫管，城墙今天还在。《明史·地理志五》临海县：「東北有桃渚前千戶所，洪武二十年九月置」；《读史方舆纪要》卷九十二作洪武三十年建，「築城周四里有奇，衛城及府治之藩翰也」。正统四年（1439）倭船「連破台州桃渚、寧波大嵩二千戶所」（《日本传》）；今天的城是正统八年（1443）建的（据维基百科「桃渚城」），以前的城在哪里待考，所以图上的点从 1443 年算起。嘉靖三十八年（1559）倭寇围城，谭纶、戚继光赶来解围（《筹海图编》卷五；《纪要》写在三十九年）。四十年（1561）「倭大掠桃渚、圻頭」，戚继光「扼桃渚，敗之龍山」，台州之战由此开始，「先後九戰皆捷」（《明史·戚继光传》）。坐标取 Wikidata Q11112339（桃渚城）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-taozhucheng",
+    "mingshi-dili5",
+    "fyjy-92",
+    "mingshi-322",
+    "chtb-5",
+    "mingshi-212"
+  ]
+}
