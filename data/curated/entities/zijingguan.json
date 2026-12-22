@@ -1,0 +1,65 @@
+{
+  "id": "zijingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "紫荆关",
+      "trad": "紫荊關",
+      "pinyin": "Zijingguan",
+      "begin": 1373,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "金坡关",
+      "trad": "金坡關",
+      "pinyin": "Jinpoguan",
+      "alias": true,
+      "note": "旧称，宋代的名字",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1714,
+          39.4238
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省易县紫荆关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "京师西南的关，在易州西边，和居庸关、倒马关合称内三关（《明史·地理志一》）。洪武六年（1373）「於紫荊關及蘆花嶺設千戶所守禦」（《兵志三》）。「宋人謂之金坡關」，后来因为山上多紫荆树才改了名（《读史方舆纪要》卷十）；「關城，正統初改築」（卷十二）。1449 年土木之变以后，「也先陷紫荊關」，接着就到了北京城下（《景帝本纪》）。万历元年（1573）起，保定总兵遇到警报就移驻这里（《职官志五》）。坐标取 Wikidata Q202848。",
+  "sources": [
+    "wikidata",
+    "mingshi-91",
+    "mingshi-dili1",
+    "fyjy-10",
+    "fyjy-12",
+    "mingshi-11",
+    "mingshi-76"
+  ]
+}

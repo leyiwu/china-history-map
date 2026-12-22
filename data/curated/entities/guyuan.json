@@ -1,0 +1,106 @@
+{
+  "id": "guyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "固原",
+      "trad": "固原",
+      "pinyin": "Guyuan",
+      "begin": 1452,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "固原镇",
+      "trad": "固原鎮",
+      "pinyin": "Guyuan Zhen",
+      "alias": true,
+      "note": "镇名",
+      "begin": 1501,
+      "end": 1644
+    },
+    {
+      "name": "陕西镇",
+      "trad": "陝西鎮",
+      "pinyin": "Shaanxi Zhen",
+      "alias": true,
+      "note": "镇名，就是固原镇",
+      "begin": 1501,
+      "end": 1644
+    },
+    {
+      "name": "固原州",
+      "trad": "固原州",
+      "pinyin": "Guyuan Zhou",
+      "alias": true,
+      "note": "州名，属平凉府",
+      "begin": 1502,
+      "end": 1644
+    },
+    {
+      "name": "固原卫",
+      "trad": "固原衛",
+      "pinyin": "Guyuan Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1468,
+      "end": 1644
+    },
+    {
+      "name": "原州",
+      "trad": "原州",
+      "pinyin": "Yuanzhou",
+      "alias": true,
+      "note": "旧称，唐代的州名",
+      "begin": 1452,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1452,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.276,
+          36.0157
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "宁夏回族自治区固原市原州区",
+    "formerly": [
+      "宁夏固原县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1452,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "固原镇的镇城，1582 年陕西总兵、总督陕西三边军务都驻在这里。《明史·地理志三》：「固原州本固原守禦千戶所，景泰三年以故原州城置。成化四年升爲衛。弘治十五年置州，屬府」，属平凉府；《兵志三》：「弘治十四年，設固原鎮」，这个镇也叫陕西镇（维基百科「九边」）。总督「開府固原，防秋駐花馬池」（《职官志二》）；陕西总兵「舊駐會城，後移駐固原」（《职官志五》），哪一年移来待考，嘉靖年间成书的《皇明九边考》卷十已经写「駐箚固原城」。这里是唐代的原州，「諱故爲固，後遂以名州」（《读史方舆纪要》卷五十八）。坐标取固原古城遗址（Wikidata Q10925831），和 CHGIS SYS_ID 200103（固原州，1502–1873）相差约 0.3 公里。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "mingshi-91",
+    "mingshi-73",
+    "mingshi-76",
+    "hmjbk-10",
+    "fyjy-58",
+    "zhwiki-jiubian",
+    "chgis-cnty"
+  ]
+}

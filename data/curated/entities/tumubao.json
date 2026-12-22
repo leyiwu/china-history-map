@@ -1,0 +1,83 @@
+{
+  "id": "tumubao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "土木堡",
+      "trad": "土木堡",
+      "pinyin": "Tumubao",
+      "begin": 1403,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "土木驿",
+      "trad": "土木驛",
+      "pinyin": "Tumu Yi",
+      "alias": true,
+      "note": "驿名",
+      "begin": 1403,
+      "end": 1644
+    },
+    {
+      "name": "统幕",
+      "trad": "統幕",
+      "pinyin": "Tongmu",
+      "alias": true,
+      "note": "旧称，相传是辽代的名字",
+      "begin": 1403,
+      "end": 1644
+    },
+    {
+      "name": "统漠镇",
+      "trad": "統漠鎮",
+      "pinyin": "Tongmo Zhen",
+      "alias": true,
+      "note": "旧称，《读史方舆纪要》的说法",
+      "begin": 1403,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6075,
+          40.38
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-18"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省怀来县土木镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wanquan-dusi",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "居庸关到宣府路上的驿站和城堡，属怀来卫。1449 年八月明英宗从大同退兵，「次土木，被圍。壬戌，師潰，死者數十萬」，自己也被瓦剌掳走，这就是土木之变（《明史·英宗前纪》）。《读史方舆纪要》卷十八：「永樂初，置堡於此」，哪一年没有写，这里从永乐元年算起，待考；那一仗以后「堡遂毀。嘉靖四十五年就故堡修築。隆慶三年復修治，周二里有奇」。名字的来历有两说。《明一统志》卷五说辽主在这里张过大幕，所以叫统幕，「俗訛為土墓」。《纪要》说「本名統漠鎮。唐末高開道據懷戎時所置，後訛爲土木」；高开道其实是隋末唐初的人（《旧唐书·高开道传》），「唐末」当有误。《明史·地理志一》和《纪要》都说堡在怀来卫西南，今天的土木村却在怀来旧城的西北约 7 公里（旧城已在官厅水库里，按 CHGIS SYS_ID 88271 图形里的点算），待考。坐标取 Wikidata Q1554916。",
+  "sources": [
+    "wikidata",
+    "fyjy-18",
+    "mingshi-10",
+    "mingshi-dili1",
+    "mytz-5",
+    "jts-55",
+    "chgis-cnty"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "piantouguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "偏头关",
+      "trad": "偏頭關",
+      "pinyin": "Piantouguan",
+      "begin": 1389,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "偏关",
+      "trad": "偏關",
+      "pinyin": "Pianguan",
+      "alias": true,
+      "note": "简称",
+      "begin": 1389,
+      "end": 1644
+    },
+    {
+      "name": "偏头所",
+      "trad": "偏頭所",
+      "pinyin": "Piantou Suo",
+      "alias": true,
+      "note": "驻在关城的守御千户所",
+      "begin": 1475,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.492,
+          39.4365
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-40"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省偏关县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "外三关里最西的一座，西边就是黄河，「其地東仰西伏，因名偏頭」（《读史方舆纪要》卷四十）。「洪武二十二年始建土城」，「萬曆二年復改築關城，周五里有餘」（同卷）；维基百科说洪武二十三年置所、开始建新城。《明史·地理志二》说成化十一年（1475）十二月才「置偏頭關守禦千戶所，與寧武、雁門爲三關」。嘉靖年间成书的《皇明九边考》卷六还写山西副总兵「駐箚偏頭關」；1541 年改设总兵，移到宁武关，只在冬天来这里防守（《明史·职官志五》）。1518 年九月明武宗到过这里，再渡过黄河去榆林（《武宗本纪》）。坐标取 Wikidata Q10888800，在今偏关县城。",
+  "sources": [
+    "wikidata",
+    "fyjy-40",
+    "mingshi-dili2",
+    "zhwiki-piantouguan",
+    "hmjbk-6",
+    "mingshi-76",
+    "mingshi-16"
+  ]
+}

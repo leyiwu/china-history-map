@@ -1,0 +1,83 @@
+{
+  "id": "shanhaiguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "山海关",
+      "trad": "山海關",
+      "pinyin": "Shanhaiguan",
+      "begin": 1381,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "山海卫",
+      "trad": "山海衛",
+      "pinyin": "Shanhai Wei",
+      "alias": true,
+      "note": "卫名，驻在关城里",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "榆关",
+      "trad": "榆關",
+      "pinyin": "Yuguan",
+      "alias": true,
+      "note": "旧称；旧关在西边，徐达移到这里",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "渝关",
+      "trad": "渝關",
+      "pinyin": "Yuguan",
+      "alias": true,
+      "note": "旧称，榆关的另一种写法",
+      "begin": 1381,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7536,
+          40.0092
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省秦皇岛市山海关区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "长城东头的关，北靠山，南临海，往东七十里就是辽东的广宁前屯卫（《读史方舆纪要》卷十）。《明史·地理志一》抚宁县：「東有山海關。洪武十四年九月置山海衛於此」；山海卫就在关城里（《纪要》卷十七）。旧关在抚宁县东二十里，叫榆关，也写作渝关：「本朝魏國公徐達移榆關於此，改今名」（《明一统志》卷五），移到旧关东边六十里（《纪要》卷十）。隆庆三年（1569）起由参将驻守（《古今图书集成·戎政典》卷三十四引《会典》）。1644 年四月李自成的兵「陣於關內，自北山亙海」，和吴三桂、清军决战（《明史·李自成传》）。坐标取 Wikidata Q1048381。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "fyjy-10",
+    "fyjy-17",
+    "mytz-5",
+    "gjtsjc-rongzheng34",
+    "mingshi-309"
+  ]
+}

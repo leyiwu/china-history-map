@@ -1,0 +1,74 @@
+{
+  "id": "santunying",
+  "kind": "site",
+  "names": [
+    {
+      "name": "三屯营",
+      "trad": "三屯營",
+      "pinyin": "Santunying",
+      "begin": 1450,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "蓟镇",
+      "trad": "薊鎮",
+      "pinyin": "Ji Zhen",
+      "alias": true,
+      "note": "镇名；总兵驻在这里，不在蓟州城",
+      "begin": 1548,
+      "end": 1644
+    },
+    {
+      "name": "蓟州镇",
+      "trad": "薊州鎮",
+      "pinyin": "Jizhou Zhen",
+      "alias": true,
+      "note": "镇名；总兵驻在这里，不在蓟州城",
+      "begin": 1548,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1450,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1982,
+          40.2145
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-17"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省迁西县三屯营镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1450,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-17"
+      ]
+    }
+  ],
+  "notes": "蓟州镇的镇城，1582 年镇守总兵官戚继光驻在这里：他「在鎮十六年，邊備修飭，薊門宴然」，张居正死后半年才调去广东（《明史·戚继光传》）。《职官志五》说镇守蓟州总兵官「隆慶二年，改為總理練兵事務兼鎮守，駐三屯營」。总兵哪年起驻三屯营，说法不一：嘉靖年间成书的《皇明九边考》卷三已经写「鎮守總兵官一員，駐箚三屯營城」；《读史方舆纪要》卷十七说「景泰中，勅征東大將軍駐此，以備三衛」；维基百科「九边」说是天顺年间。景泰中是哪一年待考，这里从景泰元年算起。城「周四里」，西北到喜峰口六十里（《纪要》卷十七）。「薊之稱鎮，自二十七年始」（《兵志三》），就是嘉靖二十七年（1548）；蓟州城在今天津市蓟州区。坐标取三屯营城址（Wikidata Q10865861）。",
+  "sources": [
+    "wikidata",
+    "fyjy-17",
+    "mingshi-212",
+    "mingshi-76",
+    "hmjbk-3",
+    "zhwiki-jiubian",
+    "mingshi-91"
+  ]
+}

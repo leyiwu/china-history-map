@@ -1,0 +1,78 @@
+{
+  "id": "gubeikou",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "古北口",
+      "trad": "古北口",
+      "pinyin": "Gubeikou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "密云后卫",
+      "trad": "密雲後衛",
+      "pinyin": "Miyun Houwei",
+      "alias": true,
+      "note": "驻在这里的卫",
+      "begin": 1397,
+      "end": 1644
+    },
+    {
+      "name": "虎北口",
+      "trad": "虎北口",
+      "pinyin": "Hubeikou",
+      "alias": true,
+      "note": "旧称，五代和辽的叫法",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1572,
+          40.6901
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市密云区古北口镇",
+    "formerly": [
+      "北京市密云县古北口镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "京师东北的关口，在密云县城东北。洪武九年（1376）「分兵守古北口、居庸關、喜峯口」（《明史·兵志三》）；维基百科说关城是洪武十一年建的；《地理志一》密云县：「北有古北口，洪武十二年九月置守禦千戶所於此。三十年改爲密雲後衛」。「兩崖壁立，中有路僅容一車」，也叫虎北口（《读史方舆纪要》卷十一）。1550 年八月「俺答大舉入寇，攻古北口，薊鎮兵潰」，五天后就到了北京城下（《明史·世宗本纪二》），史称庚戌之变。1582 年驻有参将，归蓟州镇管（《职官志五》）。坐标取今古北口镇（Wikidata Q174041）。",
+  "sources": [
+    "wikidata",
+    "mingshi-91",
+    "mingshi-dili1",
+    "zhwiki-gubeikou",
+    "fyjy-11",
+    "mingshi-18",
+    "zhwiki-andahan",
+    "mingshi-76"
+  ]
+}

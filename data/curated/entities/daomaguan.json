@@ -1,0 +1,63 @@
+{
+  "id": "daomaguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "倒马关",
+      "trad": "倒馬關",
+      "pinyin": "Daomaguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "常山关",
+      "trad": "常山關",
+      "pinyin": "Changshanguan",
+      "alias": true,
+      "note": "旧称，汉代的名字，一说",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6311,
+          39.0887
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-14"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省唐县倒马关乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "内三关里最南的一座，在唐县西北的山里。有上城、下城，「相去三里許」（《读史方舆纪要》卷十）；「上城，洪武初建」（卷十四），哪一年没有写，这里从洪武元年算起，待考。《明史·地理志一》定州条却说「景泰二年置關，與紫荊、居庸爲內三關」。今天的倒马关村是上城还是下城，也待考。《纪要》卷十说汉代叫鸿上关，「漢時亦名常山關」；《明一统志》卷二把鸿山关另列一处，所以「常山关」只算一说。坐标取今倒马关乡（Wikidata Q10888275）。",
+  "sources": [
+    "wikidata",
+    "fyjy-14",
+    "mingshi-dili1",
+    "fyjy-10",
+    "mytz-2"
+  ]
+}

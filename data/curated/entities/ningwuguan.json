@@ -1,0 +1,94 @@
+{
+  "id": "ningwuguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "宁武关",
+      "trad": "寧武關",
+      "pinyin": "Ningwuguan",
+      "begin": 1450,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "山西镇",
+      "trad": "山西鎮",
+      "pinyin": "Shanxi Zhen",
+      "alias": true,
+      "note": "镇名",
+      "begin": 1541,
+      "end": 1644
+    },
+    {
+      "name": "太原镇",
+      "trad": "太原鎮",
+      "pinyin": "Taiyuan Zhen",
+      "alias": true,
+      "note": "镇名，就是山西镇；总兵不驻太原",
+      "begin": 1541,
+      "end": 1644
+    },
+    {
+      "name": "三关镇",
+      "trad": "三關鎮",
+      "pinyin": "Sanguan Zhen",
+      "alias": true,
+      "note": "镇名，就是山西镇",
+      "begin": 1541,
+      "end": 1644
+    },
+    {
+      "name": "宁武所",
+      "trad": "寧武所",
+      "pinyin": "Ningwu Suo",
+      "alias": true,
+      "note": "驻在关城的守御千户所",
+      "begin": 1450,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1450,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2989,
+          39.001
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2",
+        "fyjy-40"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省宁武县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1450,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "外三关中间的一座。1582 年山西镇的总兵平时驻在这里：「舊為副總兵，嘉靖二十年改設，駐甯武關。防秋移駐陽方口，防冬移駐偏關」（《明史·职官志五》）；《兵志三》说「太原總兵治偏頭」，像是改设以前的事。山西镇也叫太原镇、三关镇（维基百科「九边」）。「景泰元年創築今關」（《读史方舆纪要》卷四十），维基百科说成化三年（1467）才建成。守御千户所，《明史·地理志二》说也是景泰元年置的，《纪要》说是弘治十一年（1498）。1644 年周遇吉在这里抵抗李自成，城破以后巷战而死（《明史·周遇吉传》）。坐标取 Wikidata Q10132342，在今宁武县城。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-40",
+    "mingshi-76",
+    "mingshi-91",
+    "zhwiki-ningwuguan",
+    "zhwiki-jiubian",
+    "mingshi-268"
+  ]
+}

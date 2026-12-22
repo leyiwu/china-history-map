@@ -1,0 +1,75 @@
+{
+  "id": "yanmenguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "雁门关",
+      "trad": "雁門關",
+      "pinyin": "Yanmenguan",
+      "begin": 1374,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "雁门所",
+      "trad": "雁門所",
+      "pinyin": "Yanmen Suo",
+      "alias": true,
+      "note": "驻在关城的守御千户所",
+      "begin": 1379,
+      "end": 1644
+    },
+    {
+      "name": "西陉关",
+      "trad": "西陘關",
+      "pinyin": "Xixingguan",
+      "alias": true,
+      "note": "旧称，唐代的关名；旧关在今关西边",
+      "begin": 1374,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8633,
+          39.1869
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "zhwiki-yanmenguan",
+        "fyjy-40"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省代县雁门关镇",
+    "formerly": [
+      "山西省代县雁门关乡"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "代州北边山上的关，和宁武关、偏头关合称外三关（《读史方舆纪要》卷三十九）。「鴈門關城，洪武七年築，周二里有奇」（卷四十）；《明史·地理志二》代州：「其北爲雁門關，有雁門守禦千戶所，洪武十二年十月置」。唐代的关在今关西边几里，叫西陉关，也叫雁门关，元代废了（《纪要》卷三十九、四十）。离代州多远，《明一统志》说三十里，《纪要》一处说十五里，一处说四十里。坐标取维基百科「雁门关」。",
+  "sources": [
+    "zhwiki-yanmenguan",
+    "fyjy-40",
+    "fyjy-39",
+    "mingshi-dili2",
+    "mytz-19"
+  ]
+}

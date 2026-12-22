@@ -1,0 +1,76 @@
+{
+  "id": "juyongguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "居庸关",
+      "trad": "居庸關",
+      "pinyin": "Juyongguan",
+      "begin": 1370,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "隆庆卫",
+      "trad": "隆慶衛",
+      "pinyin": "Longqing Wei",
+      "alias": true,
+      "note": "驻在关城的卫，隆庆元年（1567）改名延庆卫",
+      "begin": 1402,
+      "end": 1566
+    },
+    {
+      "name": "延庆卫",
+      "trad": "延慶衛",
+      "pinyin": "Yanqing Wei",
+      "alias": true,
+      "note": "驻在关城的卫，和延庆州不在一处",
+      "begin": 1567,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0686,
+          40.2878
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市昌平区南口镇",
+    "formerly": [
+      "北京市昌平县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "京师西北的关，和紫荆关、倒马关合称内三关。《明史·地理志一》延庆州：「關口有居庸關守禦千戶所，洪武三年置。建文四年，燕王改爲隆慶衛，隆慶元年曰延慶衛」；《读史方舆纪要》卷十说永乐二年（1404）才置卫，这里照《明史》。「關門南北相距四十里」（《纪要》卷十），北口就是八达岭。1449 年七月明英宗亲征瓦剌，从这里经过；1517 年八月明武宗微服要出关，「巡關御史張欽閉關拒命，乃還」，过了二十来天才出去；1644 年三月守将唐通投降，李自成从这里进来，两天后就到了北京城下（《明史》本纪）。坐标取 Wikidata Q1330063。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "fyjy-10",
+    "mingshi-10",
+    "mingshi-16",
+    "mingshi-24"
+  ]
+}
