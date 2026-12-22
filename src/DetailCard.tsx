@@ -19,6 +19,7 @@ type Props = {
 const NOT_DRAWN: Partial<Record<Kind, string>> = {
   region: "区域称谓没有明确边界，地图上不画范围。",
   river: "河道还没有画在地图上。",
+  wall: "还没有找到能公开使用、又标明年代的走向数据，地图上没有画线。",
 };
 
 const REL_LABEL = { seat_of: "治所", part_of: "隶属", controlled_by: "控制者", capital_of: "都城" } as const;
