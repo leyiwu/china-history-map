@@ -84,7 +84,7 @@ src/                   # 前端代码
 npm install                     # 安装前端依赖（需要 Node.js，已用 Homebrew 安装）
 npm run dev                     # 先生成数据，再启动开发服务器 http://localhost:5173
 npm run build                   # 生成数据 → 类型检查 → 生产构建 → check:public
-npm run build:data              # 只校验并生成 src/generated/entities.json（构建时由 Vite 输出成带内容指纹的 assets/entities-<指纹>.json）
+npm run build:data              # 只校验并生成数据，一个年代一个文件夹：src/generated/<年份>/data-<年份>.json
 npm run typecheck               # 类型检查
 node scripts/check-live.mjs https://leyiwu.me/china-history-map/   # 核对线上每个文件和本地 dist/ 是否一致（部署工作流最后一步会自动跑）
 python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt   # 数据脚本环境
@@ -100,5 +100,7 @@ node scripts/mingshi_dili.mjs   # 整理《明史·地理志》（卷40–46）�
 
 - 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的 CHGIS 多边形，属于 public 层；现在没有，见该目录 README）、`data/curated/generated/`（本站生成的几何，如各州范围）
 - 部署：push 到 main 后 GitHub Actions 自动构建并发布到 GitHub Pages（`.github/workflows/deploy.yml`）。最后一步用 `scripts/check-live.mjs` 核对线上每个文件和本次构建是否一致，对不上就让工作流失败
-- `src/generated/` 是生成的数据文件，不进 git。前端用 `?url` 引入它，构建后文件名带内容指纹。不要放回 `public/` 的固定地址：GitHub Pages 的 CDN 不认查询参数，2026-12-13 固定地址的 `data/entities.json` 被发成 0 字节，用同一个提交重新部署也没换掉
+- `src/generated/` 是生成的数据文件，不进 git，一个年代一个文件夹。网页先下载选中的年代，再在后台把别的年代下好（`src/useEraData.ts`）。整份的 `src/generated/entities.json` 只给本机的核对脚本用，不发布
+- 录入时不用管一个地方进哪个文件夹，`npm run build:data` 按记录里的年份分（`src/years.ts` 的 `erasOf`）：两个年代都有的，两个文件夹各放一份；哪个年代都没有的，放进最近的年代。一条关系在哪个年代有效，两头的主名就都要写到那一年，不然报错；分完还会拼回去和整份比，不一样也报错
+- 年代文件用 `?url` 引入，构建后文件名带内容指纹（`assets/data-1582-<指纹>.json`）。不要放回 `public/` 的固定地址：GitHub Pages 的 CDN 不认查询参数，2026-12-13 固定地址的 `data/entities.json` 被发成 0 字节，用同一个提交重新部署也没换掉
 - 开发模式下地图对象挂在 `window.__map`，只用于调试
