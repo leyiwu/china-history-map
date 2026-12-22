@@ -6,7 +6,7 @@ import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
-import { buildSearch, existsAt, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { buildSearch, existsAt, formatYear, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
@@ -122,10 +122,13 @@ export default function App() {
    * 选中的地方在新年代也有就留着，没有就关掉详情卡；给了 sel 就换成选中它，等新年代的数据算好再飞过去（见下面 flyNext）。
    */
   const flyNext = useRef<string | null>(null);
-  /** 要换去、数据还没到的年代：图先留在原来的年代，到了再换 */
+  /** 要换去、数据还没到的年代：年代按钮写「正在打开」，图先留在原来的年代，到了再换 */
   const [opening, setOpening] = useState<Period | null>(null);
+  /** 要换去、数据没下载下来的年代：说一声，再点一次会重新下载 */
+  const [unopened, setUnopened] = useState<Period | null>(null);
   const switchPeriod = useCallback(
     (p: Period, sel?: string) => {
+      setUnopened(null);
       if (!parts.has(p)) {
         setOpening(p);
         load(p);
@@ -152,7 +155,10 @@ export default function App() {
   useEffect(() => {
     if (!opening) return;
     if (parts.has(opening)) switchPeriod(opening);
-    else if (failed.includes(opening)) setOpening(null);
+    else if (failed.includes(opening)) {
+      setOpening(null);
+      setUnopened(opening);
+    }
   }, [opening, parts, failed, switchPeriod]);
   useEffect(() => {
     const id = flyNext.current;
@@ -170,6 +176,25 @@ export default function App() {
     setQuery("");
   };
   const firstOther = hits.findIndex((h) => h.period !== period);
+  /** 别的年代没到齐时，搜索结果里缺它们的地名：在最后说一声 */
+  const rest = PERIODS.some((p) => !parts.has(p) && !failed.includes(p)) ? (
+    "别的年代还在下载…"
+  ) : failed.length > 0 ? (
+    <button className="retry" onClick={() => failed.forEach((p) => load(p))}>
+      「{failed.map(periodLabel).join("」「")}」的地名没有下载下来，点这里再试一次
+    </button>
+  ) : null;
+  /** 哪个年代的数据没下载下来，读者又正要看它，才说；后台下的不打扰 */
+  const trouble = failed.includes(period) ? (
+    "数据没有加载完整，可能是网站刚更新。请过几分钟再刷新。"
+  ) : unopened && failed.includes(unopened) ? (
+    <>
+      {formatYear(unopened.year)} 年的数据没有下载下来，再点一次试试。网站刚更新过的话，请刷新网页。
+      <button className="close" onClick={() => setUnopened(null)} aria-label="关掉提示">×</button>
+    </>
+  ) : selectedId && !selected && failed.length > 0 ? (
+    `没有打开链接里的地方：${failed.map((p) => formatYear(p.year)).join("、")} 年的数据没有下载下来。请刷新网页再试。`
+  ) : null;
 
   // 从 URL 打开时，地图就绪后飞到选中的地点。那个地点在别的年代的，等那个年代到了再飞；这期间读者点开了别处，就不飞了
   const flewInitial = useRef(false);
@@ -276,15 +301,24 @@ export default function App() {
                   </Fragment>
                 );
               })}
+              {rest && <li className="hits-rest">{rest}</li>}
             </ul>
           )}
           {query && hits.length === 0 && search && (
             <div className="hits empty">
-              没有找到「{query}」。目前收录了{PERIODS.map((p) => p.coverage).join("；")}；缺的地方欢迎在 GitHub 上提出。
+              {rest ? (
+                <>
+                  {periodLabel(period)} 没有找到「{query}」。{rest}
+                </>
+              ) : (
+                <>
+                  没有找到「{query}」。目前收录了{PERIODS.map((p) => p.coverage).join("；")}；缺的地方欢迎在 GitHub 上提出。
+                </>
+              )}
             </div>
           )}
         </div>
-        <PeriodPicker period={period} onChange={(p) => switchPeriod(p)} />
+        <PeriodPicker period={period} opening={opening} onChange={(p) => switchPeriod(p)} />
         <nav className="menu">
           <button onClick={togglePanel} className={panelOpen ? "on" : ""} aria-pressed={panelOpen}>图层</button>
           <button onClick={toggleLegend} className={legendOpen ? "on" : ""} aria-pressed={legendOpen}>图例</button>
@@ -293,7 +327,7 @@ export default function App() {
         </nav>
       </header>
 
-      {failed.includes(period) && <div className="error">数据没有加载完整，可能是网站刚更新。请过几分钟再刷新。</div>}
+      {trouble && <div className="error" role="alert">{trouble}</div>}
 
       <MapView
         initialView={initial.view}

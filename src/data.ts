@@ -17,16 +17,20 @@ if (import.meta.hot) import.meta.hot.accept(() => location.reload());
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** 下载一个年代的数据。拿到空文件、坏文件或网络出错时，绕过浏览器缓存再试两次 */
+/** 出过错的年代：浏览器可能存着那份坏文件，再下载时都绕过缓存 */
+const spoiled = new Set<Period>();
+
+/** 下载一个年代的数据。拿到空文件、坏文件或网络出错时，再试两次 */
 async function fetchPeriod(p: Period): Promise<Dataset> {
   const url = DATA_URLS[`./generated/${p.year}/data-${p.year}.json`];
   for (let attempt = 0; attempt < 3; attempt++) {
     if (attempt) await sleep(1500 * attempt);
     try {
-      const res = await fetch(url, attempt ? { cache: "reload" } : undefined);
+      const res = await fetch(url, spoiled.has(p) ? { cache: "reload" } : undefined);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return JSON.parse(await res.text()) as Dataset;
     } catch (e) {
+      spoiled.add(p);
       console.error(`加载 ${p.year} 年的数据失败（第 ${attempt + 1} 次）`, e);
     }
   }

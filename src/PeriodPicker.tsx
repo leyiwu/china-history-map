@@ -1,12 +1,20 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { PERIODS, periodLabel, type Period } from "./periods";
+import { formatYear } from "./years";
+
+type Props = {
+  period: Period;
+  /** 点了、数据还在下载的年代：到了才换，这期间按钮上写「正在打开」 */
+  opening: Period | null;
+  onChange: (p: Period) => void;
+};
 
 /**
  * 顶栏的年代（PLAN.md §2.5：年份选择器放在搜索框旁边）。
  * 只有一个年代时就是一块字，和以前一样；有几个年代时是个按钮，点开是按年份排的年代列表，点一个就切过去。
  * 2026-12-15 和用户商定：年代多到四五个时，换成地图底部的时间轴，到时只换这个组件。
  */
-export function PeriodPicker({ period, onChange }: { period: Period; onChange: (p: Period) => void }) {
+export function PeriodPicker({ period, opening, onChange }: Props) {
   const many = PERIODS.length > 1;
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
@@ -34,12 +42,21 @@ export function PeriodPicker({ period, onChange }: { period: Period; onChange: (
 
   const current = (
     <>
-      <span className="era-main">
-        {periodLabel(period)}
-        <em>{period.era}</em>
+      <span className={opening ? "era-main era-opening" : "era-main"}>
+        {opening ? (
+          <>
+            正在打开 {formatYear(opening.year)}
+            <span className="era-name"> · {opening.name}</span>…
+          </>
+        ) : (
+          <>
+            {periodLabel(period)}
+            <em>{period.era}</em>
+          </>
+        )}
         {many && <span className="era-caret" aria-hidden="true">▾</span>}
       </span>
-      <span className="era-note">{period.note}</span>
+      <span className="era-note">{opening && opening !== period ? `图上还是 ${periodLabel(period)}，下载好就换过去。` : period.note}</span>
     </>
   );
 
