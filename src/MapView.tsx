@@ -587,7 +587,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     type: "symbol",
     source: "hist",
     layout: {
-      "symbol-sort-key": ["get", "rank"],
+      // 同一档里，画方框的城让都司的治所先摆（4.6 级时宣府的名字曾被旁边的保安挤掉）
+      "symbol-sort-key": ["case", ["has", "square"], 2.5, ["get", "rank"]],
       "text-field": ["get", "name"],
       "text-font": font,
       // 都城的名字大一号
