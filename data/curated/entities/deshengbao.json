@@ -1,0 +1,62 @@
+{
+  "id": "deshengbao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "得胜堡",
+      "trad": "得勝堡",
+      "pinyin": "Deshengbao",
+      "begin": 1541,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "镇羌堡",
+      "trad": "鎮羌堡",
+      "pinyin": "Zhenqiangbao",
+      "alias": true,
+      "nearby": true,
+      "note": "得胜堡旁边的另一座堡，马市也设在那里",
+      "begin": 1545,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1541,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2354,
+          40.3918
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省大同市新荣区得胜村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1541,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-44"
+      ]
+    }
+  ],
+  "notes": "大同镇北边的城堡，和蒙古互市的地方。《读史方舆纪要》卷四十四：「得勝堡府北五十里。嘉靖二十年置，萬曆二年增修，周三里有奇」；隆庆五年（1571）马市谈成，原来定在威虏堡，「俺酋以威虜無水，改市得勝堡」。1582 年北东路参将驻在这里（《古今图书集成·戎政典》卷三十四引《会典》）。《纪要》说镇羌堡「在得勝堡西。嘉靖二十四年置」，今天的镇羌堡村却在得胜村北边约 1.6 公里，待考。坐标取今得胜村（OpenStreetMap）。",
+  "sources": [
+    "osm",
+    "fyjy-44",
+    "gjtsjc-rongzheng34"
+  ]
+}

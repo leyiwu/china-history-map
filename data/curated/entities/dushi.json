@@ -1,0 +1,80 @@
+{
+  "id": "dushi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "独石",
+      "trad": "獨石",
+      "pinyin": "Dushi",
+      "begin": 1430,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "开平卫",
+      "trad": "開平衛",
+      "pinyin": "Kaiping Wei",
+      "alias": true,
+      "note": "驻这里的卫，从开平故城移来",
+      "begin": 1430,
+      "end": 1644
+    },
+    {
+      "name": "独石堡",
+      "trad": "獨石堡",
+      "pinyin": "Dushibao",
+      "alias": true,
+      "note": "堡名",
+      "begin": 1430,
+      "end": 1644
+    },
+    {
+      "name": "独石口",
+      "trad": "獨石口",
+      "pinyin": "Dushikou",
+      "alias": true,
+      "note": "今天的名字",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7152,
+          41.3116
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省赤城县独石口镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wanquan-dusi",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "宣府镇最北的城，开平卫驻在这里。《明史·地理志一》：「開平衛本獨石堡，宣德五年築。六月自開平故城移衛，置於此」；开平故城就是元代的上都（《明一统志》卷五）。《读史方舆纪要》卷十八：「孤懸北路，稱爲絕塞。正統末，陷於乜先。景泰三年恢復。屢次增築，萬歷十年復加修治，城周六里有奇。上北路參將駐此」；万历十年就是 1582 年。又引《边防考》：「獨石尤爲全鎮咽喉」。坐标取今独石口镇（Wikidata Q5316882）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "fyjy-18",
+    "mytz-5"
+  ]
+}

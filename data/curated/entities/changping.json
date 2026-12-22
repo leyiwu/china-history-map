@@ -1,0 +1,94 @@
+{
+  "id": "changping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌平",
+      "trad": "昌平",
+      "pinyin": "Changping",
+      "begin": 1452,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "昌平州",
+      "trad": "昌平州",
+      "pinyin": "Changping Zhou",
+      "alias": true,
+      "note": "州名，正德八年（1513）由县升州",
+      "begin": 1513,
+      "end": 1644
+    },
+    {
+      "name": "昌平镇",
+      "trad": "昌平鎮",
+      "pinyin": "Changping Zhen",
+      "alias": true,
+      "note": "镇名，不在九边之内",
+      "begin": 1559,
+      "end": 1644
+    },
+    {
+      "name": "昌镇",
+      "trad": "昌鎮",
+      "pinyin": "Chang Zhen",
+      "alias": true,
+      "note": "镇名，就是昌平镇",
+      "begin": 1559,
+      "end": 1644
+    },
+    {
+      "name": "永安城",
+      "trad": "永安城",
+      "pinyin": "Yong'ancheng",
+      "alias": true,
+      "note": "城名",
+      "begin": 1452,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1452,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2255,
+          40.2197
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市昌平区",
+    "formerly": [
+      "北京市昌平县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1452,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "顺天府的州城，皇陵在它北边，居庸关在西北。《明史·地理志一》：「正德元年七月陞爲州，旋罷。八年復升爲州。舊治白浮圖城，景泰元年築永安城於東，三年遷縣治焉。北有天壽山，成祖以下陵寢咸在」。嘉靖三十八年（1559）「以提督改為鎮守總兵，駐昌平城」（《职官志五》），管居庸关、黄花镇一带，叫昌平镇，不算在九边里，1582 年还是这样。1644 年三月李自成过了居庸关，先攻下昌平，第二天到了北京城下（《庄烈帝本纪二》）。坐标取今昌平城区（Wikidata Q393485）。",
+  "minorLabel": true,
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "mingshi-76",
+    "zhwiki-jiubian",
+    "mingshi-24"
+  ]
+}

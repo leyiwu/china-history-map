@@ -1,0 +1,65 @@
+{
+  "id": "badaling",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "八达岭",
+      "trad": "八達嶺",
+      "pinyin": "Badaling",
+      "begin": 1505,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "居庸北口",
+      "trad": "居庸北口",
+      "pinyin": "Juyong Beikou",
+      "alias": true,
+      "note": "旧称，元代的名字",
+      "begin": 1505,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1505,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0069,
+          40.3542
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "zhwiki-badaling"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市延庆区八达岭镇",
+    "formerly": [
+      "北京市延庆县八达岭镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1505,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "居庸关的北口，「東南去居庸上關十七里」。「元人以此爲居庸北口。上有城，設官兵戍守」，又引《山水记》：「昔人謂居庸之險，不在關城，而在八達嶺也」（《读史方舆纪要》卷十七）。嘉靖四十三年（1564）起有守备驻在岭上（《古今图书集成·戎政典》卷三十四引《会典》）。维基百科说这一段长城建于弘治十八年（1505），同一条里另一处写 1504 年；关城西门的匾额「北门锁钥」就是 1582 年刻的。坐标取维基百科「八达岭」。",
+  "minorLabel": true,
+  "sources": [
+    "zhwiki-badaling",
+    "mingshi-dili1",
+    "fyjy-17",
+    "gjtsjc-rongzheng34"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "zhangjiakou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "张家口堡",
+      "trad": "張家口堡",
+      "pinyin": "Zhangjiakoubao",
+      "begin": 1429,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "张家口",
+      "trad": "張家口",
+      "pinyin": "Zhangjiakou",
+      "alias": true,
+      "note": "简称",
+      "begin": 1429,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1429,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8727,
+          40.8198
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-18"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省张家口市桥西区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wanquan-dusi",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "宣府镇北边的城堡，和蒙古互市的地方。《读史方舆纪要》卷十八：「東南至鎮城四十四里。宣德四年築，嘉靖十二年、萬歷二年增築。堡周四里」，「堡爲互市之所，關防最密」；镇城就是宣府。堡归万全右卫管：「東有張家口堡」（《明史·地理志一》）。隆庆五年（1571）俺答封贡，总督王崇古提议开市的地方，「宣府應於萬全右衞、張家口邊外」（《鞑靼传》）。坐标取 Wikidata Q10292150，在今张家口市区里。",
+  "sources": [
+    "wikidata",
+    "fyjy-18",
+    "mingshi-dili1",
+    "mingshi-327"
+  ]
+}

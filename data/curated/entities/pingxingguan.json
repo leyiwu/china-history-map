@@ -1,0 +1,75 @@
+{
+  "id": "pingxingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "平刑关",
+      "trad": "平刑關",
+      "pinyin": "Pingxingguan",
+      "begin": 1511,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "平型关",
+      "trad": "平型關",
+      "pinyin": "Pingxingguan",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1511,
+      "end": 1644
+    },
+    {
+      "name": "瓶形寨",
+      "trad": "瓶形寨",
+      "pinyin": "Pingxingzhai",
+      "alias": true,
+      "note": "旧称，宋代的寨名",
+      "begin": 1511,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1511,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9236,
+          39.3209
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-40"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省繁峙县平型关镇和灵丘县交界的山梁",
+    "formerly": [
+      "山西省繁峙县横涧乡"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1511,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "内长城上的关口，在繁峙县和灵丘县之间，今天写作平型关。《读史方舆纪要》卷四十：「縣東百四十里，路通靈丘縣。本名瓶形寨」，又引《边防考》：「堡城正德六年築，嘉靖二十四年、萬曆九年增脩，周二里有奇」。天顺五年（1461）成书的《明一统志》卷十九已经写这里有巡检司，关口更早就有，哪年设的待考；这里从筑堡城的 1511 年算起。1582 年归山西镇的北楼口参将管（《古今图书集成·戎政典》卷三十四引《会典》）。坐标取山梁上的关口（Wikidata Q7195851）；平型关村在它西南约 2 公里。",
+  "sources": [
+    "wikidata",
+    "fyjy-40",
+    "mingshi-dili2",
+    "mytz-19",
+    "gjtsjc-rongzheng34"
+  ]
+}

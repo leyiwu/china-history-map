@@ -1,0 +1,74 @@
+{
+  "id": "yanghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳和",
+      "trad": "陽和",
+      "pinyin": "Yanghe",
+      "begin": 1393,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "阳和卫",
+      "trad": "陽和衛",
+      "pinyin": "Yanghe Wei",
+      "alias": true,
+      "note": "驻这里的卫",
+      "begin": 1393,
+      "end": 1644
+    },
+    {
+      "name": "高山卫",
+      "trad": "高山衛",
+      "pinyin": "Gaoshan Wei",
+      "alias": true,
+      "note": "宣德元年移来同城的卫，后来另筑新城",
+      "begin": 1426,
+      "end": 1534
+    }
+  ],
+  "states": [
+    {
+      "begin": 1393,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.7399,
+          40.3603
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省阳高县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1393,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "大同东北面的卫城。隆庆四年（1570）起，总督宣大、山西军务移驻这里（《明史·职官志二》），1582 年也是。《地理志二》：「陽和衛元白登縣，屬大同路。洪武初，縣廢。二十六年二月置衛。宣德元年徙高山衛來同治」；《读史方舆纪要》卷四十四说洪武三十一年（1398）才置，这里照《明史》。1449 年七月，土木之变前一个月，明军在这里和瓦剌交战，「敗沒」（《英宗前纪》）；1517 年九月明武宗到阳和，十月「小王子犯陽和，掠應州」，武宗「親督諸軍禦之，戰五日」（《武宗本纪》）。高山卫哪年搬走，《明史》没有说；《纪要》说「天順六年分置，嘉靖十四年，改建今城」，在大同府西三十里，这个别名只记到 1534 年。坐标取今阳高县城（Wikidata Q1169571）；CHGIS SYS_ID 95071（阳和卫，1393–1645）偏东南约 2 公里。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "mingshi-73",
+    "fyjy-44",
+    "mingshi-10",
+    "mingshi-16",
+    "chgis-cnty"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "yipianshi",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "一片石",
+      "trad": "一片石",
+      "pinyin": "Yipianshi",
+      "begin": 1560,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "九门水口",
+      "trad": "九門水口",
+      "pinyin": "Jiumen Shuikou",
+      "alias": true,
+      "note": "又名",
+      "begin": 1560,
+      "end": 1644
+    },
+    {
+      "name": "九门口",
+      "trad": "九門口",
+      "pinyin": "Jiumenkou",
+      "alias": true,
+      "note": "今天的名字",
+      "begin": 1560,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1560,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7439,
+          40.1176
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-17"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省秦皇岛市海港区和辽宁省绥中县交界的九门口",
+    "formerly": [
+      "河北省抚宁县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1560,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "山海关北边约 12 公里的关口，河水从城墙下的水门流过，今天叫九门口。《明史·地理志一》抚宁县：「東有一片石口，一名九門水口」；《读史方舆纪要》卷十七：「縣東七十里……有關城」。筑关的年份待考，查到最早有年份的事是「嘉靖三十九年朵顏酋影克勾虜把都兒犯一片石，戍將郭琥敗卻之」（同卷），这里从那一年（1560）算起。1644 年四月李自成攻山海关，「以別將從一片石越關外」（《明史·李自成传》），带兵的是降将唐通（维基百科「一片石之战」）。坐标取九门口（Wikidata Q1398264）。",
+  "minorLabel": true,
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "fyjy-17",
+    "mingshi-309",
+    "zhwiki-yipianshi",
+    "zhwiki-jiumenkou"
+  ]
+}

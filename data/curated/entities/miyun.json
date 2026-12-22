@@ -1,0 +1,65 @@
+{
+  "id": "miyun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "密云",
+      "trad": "密雲",
+      "pinyin": "Miyun",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "檀州",
+      "trad": "檀州",
+      "pinyin": "Tanzhou",
+      "alias": true,
+      "note": "旧称，隋到元的州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8365,
+          40.375
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市密云区",
+    "formerly": [
+      "北京市密云县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "顺天府的县城，《明史》说正德元年（1506）起归昌平州管。嘉靖二十九年（1550）俺答打到北京城下以后设了蓟辽总督，「開府密雲，轄順天、保定、遼東三巡撫」（《明史·职官志二》），1582 年总督也在这里。《明史·地理志一》：「元檀州，後置縣，爲州治。洪武元年十一月省縣入州。十二月復置縣，省州入焉」；檀州是隋代设的（《读史方舆纪要》卷十一）。同卷说「萬曆四年於城東復築新城」，和旧城相连，「督臣統兵駐焉」。坐标取今密云城区（Wikidata Q1022269）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "mingshi-73",
+    "fyjy-11"
+  ]
+}

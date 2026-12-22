@@ -1,0 +1,72 @@
+{
+  "id": "shahubao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "杀胡堡",
+      "trad": "殺胡堡",
+      "pinyin": "Shahubao",
+      "begin": 1544,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "杀虎口",
+      "trad": "殺虎口",
+      "pinyin": "Shahukou",
+      "alias": true,
+      "note": "《明史》的写法，也是今天的名字",
+      "begin": 1544,
+      "end": 1644
+    },
+    {
+      "name": "杀胡口",
+      "trad": "殺胡口",
+      "pinyin": "Shahukou",
+      "alias": true,
+      "note": "一说，明代也有这个叫法",
+      "begin": 1544,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1544,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.311,
+          40.242
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省右玉县右卫镇杀虎口村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1544,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-44"
+      ]
+    }
+  ],
+  "notes": "大同右卫西北的城堡，出边去归化城的路口，后来叫杀虎口。《读史方舆纪要》卷四十四：「在右衛西北四十里。嘉靖二十三年置，萬曆二年增修，周二里」，「邊外歸化城、昭君墓，即酋首駐牧。隆慶五年，設市場於此，爲往來之孔道」；归化城是俺答的城，就是今呼和浩特（《清史稿·地理志七》）。《明史·地理志二》写作「殺虎口」。「杀胡口」这个叫法，只在今天的文章里查到（《山西晚报》2020 年的报道），明代的书里没有找到，待考。坐标取今杀虎口村（Wikidata Q14072317）。",
+  "sources": [
+    "wikidata",
+    "fyjy-44",
+    "mingshi-dili2",
+    "qingshigao-dili7",
+    "sxwb-shahukou"
+  ]
+}
