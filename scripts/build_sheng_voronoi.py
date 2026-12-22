@@ -1,8 +1,8 @@
 """按治所点推算 1582 年（万历十年）两京十三司的约略范围（泰森多边形法）。
 
 输入：
-  - data/curated/entities/*.json：两京十三司（没有上级的行政辖区）和它们的治所；辽东都司、陕西行都司（part_of → 布政使司）和它们的治所；
-    隶属它们的城（如辽东的卫城）
+  - data/curated/entities/*.json：两京十三司（没有上级的行政辖区）和它们的治所；四个都司、行都司（part_of → 一级政区）和它们的治所；
+    隶属它们的城（府、直隶州、卫、土司的治所，辽东的卫城）
   - data/local/ming-seeds-1582.geojson：《明史·地理志》的府州县和卫所、土司 1582 年的治所点（scripts/build_ming_seeds.py 生成，只留本机）。
     大多取自 CHGIS V6 1582 年的点；CHGIS 缺的，用清代同一座城或同名治所的点补，靠近省界的二十来处再用今天县城的位置（Wikidata）补
   - data/raw/natural-earth/ne_10m_land.zip：海岸线（公有领域，见该目录 README）
@@ -72,7 +72,7 @@ def point_at(e):
 
 
 admins = {i: e for i, e in entities.items() if e["kind"] == "admin" and exists(e)}
-# 一级政区（两京十三司）：没有上级的行政辖区；隶属它们的行政辖区（两个都司）是二级
+# 一级政区（两京十三司）：没有上级的行政辖区；隶属它们的行政辖区（四个都司、行都司）是二级
 units = sorted(i for i, e in admins.items() if not rel_at(e, "part_of"))
 top = {i: i for i in units}
 for i, e in admins.items():
@@ -146,7 +146,7 @@ ranges = voronoi_ranges.build(
     range_changes=lambda z, filled: (
         "约略范围，本站生成：用治所点做泰森多边形，治所点是《明史·地理志》的府州县、卫所、土司 1582 年的位置"
         "（大多取自 CHGIS V6，只用来推算，不在地图上画；CHGIS 缺这一年的，用它清代同一座城或同名治所的点补，靠近省界的二十来处用今天县城的位置补），"
-        "加上本站录的治所和辽东的卫城；每块按治所 1582 年的隶属归两京十三司，再合并，"
+        "加上本站逐条录的治所和城（各省、都司的治所，府、直隶州、卫、土司的治所，辽东的卫城）；每块按治所 1582 年的隶属归两京十三司，再合并，"
         f"用 Natural Earth 海岸线和「治所外扩约 {REACH_KM[REACH_BY_UNIT.get(z, REACH_DEG)]} 公里」的范围裁剪；隔着海分到对岸、又和对岸别的一级政区相连的小块，并给对岸那个"
         + ("；被明和海围住、在外扩范围以外的空白，按最近的治所补上" if filled else "")
         + "。"),
