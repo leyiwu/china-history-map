@@ -11,6 +11,15 @@
       "level": "关"
     },
     {
+      "name": "鴈门关",
+      "trad": "鴈門關",
+      "pinyin": "Yanmenguan",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
       "name": "雁门所",
       "trad": "雁門所",
       "pinyin": "Yanmen Suo",

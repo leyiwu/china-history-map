@@ -11,6 +11,15 @@
       "level": "关"
     },
     {
+      "name": "甯武关",
+      "trad": "甯武關",
+      "pinyin": "Ningwuguan",
+      "alias": true,
+      "note": "《明史·职官志》的写法",
+      "begin": 1450,
+      "end": 1644
+    },
+    {
       "name": "山西镇",
       "trad": "山西鎮",
       "pinyin": "Shanxi Zhen",
