@@ -17,7 +17,7 @@
   3. 河西也不设府县，用 CHGIS 的卫所点；陕西行都司算进陕西，四川行都司算进四川，万全都司算进北直隶（都按《明史·地理志》）
   4. 云南边外只算 CHGIS 1582 年有点的土司；孟养、木邦、缅甸、八百、老挝没有点，不在范围里；孟琏有点，可是 1582 年没有这个司，
      不算（build_ming_seeds.py 的 NOT_IN_1582）
-  5. 贴着边墙的堡（得胜堡、杀胡堡等）不是治所，不算；山海关、古北口、倒马关驻着卫和守御千户所，CHGIS 没有它们的点，用本站的记录补，
+  5. 贴着边墙的堡（得胜堡、杀胡堡等）和沿海的港口、岛、镇（烈港、普陀山、王江泾等）不是治所，不算；山海关、古北口、倒马关驻着卫和守御千户所，CHGIS 没有它们的点，用本站的记录补，
      关口就在边上，只外扩一点（PASS_SEATS）
 北边、西边的外缘只是治所外扩出来的，不是长城，也不是辽东边墙。
 
@@ -49,6 +49,8 @@ REACH_KM = {0.4: 45, 0.7: 75}  # 写在说明里的公里数（按南北方向�
 # 堡不当治所：得胜堡、杀胡堡这样外扩 0.4 度，范围会伸到边墙外面去，多出来的全在 CHGIS 的外缘以外。
 # 凤凰城照旧算，定辽右卫驻在那里，附近没有别的点
 FORT_SEATS = {"fenghuangcheng"}
+# 沿海的港口、岛、镇、村也不是治所，南澳城驻的是副总兵，和堡一样不算；这里写的是主名的级别
+NOT_SEAT = {"堡城", "港", "岛", "镇", "地名", "城"}
 # 关口本来不当治所。这三座驻着山海卫、密云后卫、倒马关守御千户所，CHGIS 没有点，不补的话关口会落在邻省或者外缘外面
 PASS_SEATS = {"shanhaiguan", "gubeikou", "daomaguan"}
 PASS_REACH_DEG, PASS_REACH_KM = 0.1, 11
@@ -108,8 +110,8 @@ for i, e in admins.items():
         if i in units:
             label_seats[i] = p
 for i, e in entities.items():
-    fort = main_name(e).get("level") == "堡城" and i not in FORT_SEATS
-    if (i in PASS_SEATS or (e["kind"] == "site" and not fort)) and (p := point_at(e)):
+    other = main_name(e).get("level") in NOT_SEAT and i not in FORT_SEATS
+    if (i in PASS_SEATS or (e["kind"] == "site" and not other)) and (p := point_at(e)):
         for t in rel_at(e, "part_of"):
             if t in top:
                 why = f"{i}（本站记录，隶属 {t}）"
