@@ -139,7 +139,7 @@ for i, e in entities.items():
         second_seats.append(p)
     else:
         towns.append(p)
-label_towns = [(3.2, capitals, 1000), (4, unit_seats, 100), (4.5, second_seats, 10), (5, towns, 1)]
+label_towns = [(3.2, capitals, 1000), (4, unit_seats, 100), (4.5, second_seats, 20), (5, towns, 10)]
 # 名字几个字：主名（不是别名）的第一个
 label_chars = {i: len(next(n["name"] for n in admins[i]["names"] if within(n) and not n.get("alias"))) for i in units}
 
