@@ -5,27 +5,44 @@ import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
 import type { Period } from "./periods";
 import { existsAt, formatYear, gone, mainNames, notYet, periodsNearSpan, stateAt, within } from "./years";
 import { KIND_LABEL, PRECISION_LABEL, TOWN_LEVELS } from "./config";
-// 数据文件由 scripts/build-data.mjs 生成。用 ?url 引入，构建时 Vite 把它输出成带内容指纹的 assets/entities-<指纹>.json，
-// 数据一改地址就变（2026-12-13 线上固定地址的 data/entities.json 被 GitHub Pages 发成 0 字节，重新部署也换不掉）
-import DATA_URL from "./generated/entities.json?url";
-
 export { existsAt, formatYear, gone, notYet, stateAt };
+
+/**
+ * 各年代的数据文件由 scripts/build-data.mjs 生成，一个年代一个文件夹。用 ?url 引入，构建时 Vite 把它们输出成带内容指纹的
+ * assets/data-<年份>-<指纹>.json，数据一改地址就变（2026-12-13 线上固定地址的 data/entities.json 被 GitHub Pages 发成 0 字节，重新部署也换不掉）
+ */
+const DATA_URLS = import.meta.glob<string>("./generated/*/data-*.json", { query: "?url", import: "default", eager: true });
+// 只在开发时有用：重新生成了数据（npm run build:data），就刷新网页换上新的
+if (import.meta.hot) import.meta.hot.accept(() => location.reload());
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-/** 读数据。拿到空文件、坏文件或网络出错时，绕过浏览器缓存再试两次；还不行就给读者一句中文提示 */
-export async function loadDataset(): Promise<Dataset> {
+/** 下载一个年代的数据。拿到空文件、坏文件或网络出错时，绕过浏览器缓存再试两次 */
+async function fetchPeriod(p: Period): Promise<Dataset> {
+  const url = DATA_URLS[`./generated/${p.year}/data-${p.year}.json`];
   for (let attempt = 0; attempt < 3; attempt++) {
     if (attempt) await sleep(1500 * attempt);
     try {
-      const res = await fetch(DATA_URL, attempt ? { cache: "reload" } : undefined);
+      const res = await fetch(url, attempt ? { cache: "reload" } : undefined);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return JSON.parse(await res.text()) as Dataset;
     } catch (e) {
-      console.error(`加载数据失败（第 ${attempt + 1} 次）`, e);
+      console.error(`加载 ${p.year} 年的数据失败（第 ${attempt + 1} 次）`, e);
     }
   }
-  throw new Error("数据没有加载完整，可能是网站刚更新。请过几分钟再刷新。");
+  throw new Error(`${p.year} 年的数据没有下载下来`);
+}
+
+const downloads = new Map<Period, Promise<Dataset>>();
+/** 一个年代的数据：几处同时要时只下载一次；没下载下来的，下次再要会重新下载 */
+export function loadPeriod(p: Period): Promise<Dataset> {
+  let d = downloads.get(p);
+  if (!d) {
+    d = fetchPeriod(p);
+    d.catch(() => downloads.delete(p));
+    downloads.set(p, d);
+  }
+  return d;
 }
 
 /**
@@ -39,21 +56,6 @@ export function periodData(data: Dataset, p: Period): Dataset {
     entities: data.entities.map((e) => (e.states.every((s) => ok(s.generatedFile)) ? e : { ...e, states: e.states.filter((s) => ok(s.generatedFile)) })),
     borders: data.borders.filter((b) => ok(b.generatedFile)),
   };
-}
-
-/**
- * 开发时检查：年代配置里列出的生成文件，数据里都要有；数据里生成的几何，也都要列进某个年代（没列的哪个年代都不画）。
- * 返回要提醒的话，没有问题时是空的。
- */
-export function checkPeriodFiles(data: Dataset, periods: Period[]): string[] {
-  const used = new Set<string>();
-  for (const e of data.entities) for (const s of e.states) if (s.generatedFile) used.add(s.generatedFile);
-  for (const b of data.borders) if (b.generatedFile) used.add(b.generatedFile);
-  const listed = new Set(periods.flatMap((p) => p.generated));
-  return [
-    ...[...listed].filter((f) => !used.has(f)).map((f) => `periods.ts 的 generated 列了 ${f}，但数据里没有这个文件生成的几何`),
-    ...[...used].filter((f) => !listed.has(f)).map((f) => `生成的几何 ${f} 没有列进任何年代的 generated，地图上不会画`),
-  ];
 }
 
 /** 飞过去、画圈、显示坐标用的位置：当年的位置；以后才有的地方，取它最早的位置；已经没有的，取它最后的位置 */
@@ -71,7 +73,7 @@ export const nameAt = (e: Entity, year: number): NameRecord =>
   e.names[0];
 
 /** 按离当前年代的远近排（当前年代在最前）；一样近的早的在前 */
-const nearestFirst = (ps: Period[], current: Period) =>
+export const nearestFirst = (ps: Period[], current: Period) =>
   [...ps].sort((a, b) => Math.abs(a.year - current.year) - Math.abs(b.year - current.year) || a.year - b.year);
 
 /** 离当前年代最近的年代；一样近的取早的 */
@@ -238,8 +240,9 @@ const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(y
  * 所有年代的名字都能搜到（设计原则 8）。每条结果归到一个年代：当前年代有这个地方，就归当前年代；
  * 没有的，归最近的、有这个地方的年代；哪个年代都没有的，归离它的年份最近的年代（如巴丘 200–280 归 196，算「以后才有」）。
  * 结果的名字、精度和年代提示都按它归的那个年代算。别的年代的结果排在当前年代的后面。
+ * loaded 是数据已经到了的年代：还没到的，手上只有和别的年代共用的几处，不全，先不列。
  */
-export function buildSearch(data: Dataset, periods: Period[]) {
+export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] = periods) {
   const entities = data.entities;
   const byId = new Map(entities.map((e) => [e.id, e]));
   // 每个年代看得到的记录（本站生成的几何只用这个年代自己的，见 periodData）
@@ -389,6 +392,7 @@ export function buildSearch(data: Dataset, periods: Period[]) {
       }
     }
     return hits
+      .filter((h) => loaded.includes(h.period))
       .map((h, i) => ({ h, i }))
       .sort((a, b) => a.h.rank - b.h.rank || a.i - b.i)
       .slice(0, 30)

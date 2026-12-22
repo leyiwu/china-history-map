@@ -1,6 +1,6 @@
-// 把 data/curated/ 里的手工数据校验后，生成前端用的 src/generated/entities.json，
-// 再按年代分开，一个年代一个文件夹：src/generated/<年份>/data-<年份>.json。
-// 前端用 ?url 引入它（src/data.ts），构建时 Vite 输出成带内容指纹的 assets/entities-<指纹>.json：
+// 把 data/curated/ 里的手工数据校验后，生成前端用的数据，一个年代一个文件夹：src/generated/<年份>/data-<年份>.json。
+// 网页先下载选中的年代，再在后台下载别的（src/useEraData.ts）。整份的 src/generated/entities.json 只给本机的核对脚本用，不发布。
+// 前端用 ?url 引入（src/data.ts），构建时 Vite 输出成带内容指纹的 assets/data-<年份>-<指纹>.json：
 // 数据一改地址就变，浏览器和 CDN 不会拿旧的缓存。
 // 另外带上本站生成的界线（data/curated/generated/ 里 properties.border 有值的要素，如州界）。
 // 规则（见 CLAUDE.md）：每条历史数据必须有来源；精度必须标注；年份是整数，不能是 0。

@@ -6,10 +6,11 @@ import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
-import { buildSearch, checkPeriodFiles, existsAt, loadDataset, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { buildSearch, existsAt, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
-import type { Dataset, Entity, Source } from "./types";
+import type { Entity, Source } from "./types";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
 // y 是年代：没有 y 的（以前分享出去的链接都没有）进默认年代，配置里没有的年份进最近的年代（见 periods.ts 的 periodFor）
@@ -48,8 +49,7 @@ export default function App() {
   const initial = useRef(readUrl()).current;
   const [period, setPeriod] = useState(() => periodFor(initial.y));
   const year = period.year;
-  const [data, setData] = useState<Dataset | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const { parts, failed, load, data } = useEraData(period);
   const [selectedId, setSelectedId] = useState<string | null>(initial.sel);
   const [visibility, setVisibility] = useState(DEFAULT_VIS);
   const [exaggeration, setExaggeration] = useState(1.5);
@@ -67,22 +67,24 @@ export default function App() {
   const viewRef = useRef<ViewState>(initial.view);
 
   useEffect(() => {
-    loadDataset()
-      .then((d) => {
-        // 开发时提醒：年代配置的 generated 和生成的几何对不上（漏列的文件哪个年代都不画）
-        if (import.meta.env.DEV) for (const w of checkPeriodFiles(d, PERIODS)) console.warn(w);
-        setData(d);
-      })
-      .catch((e) => setError(e instanceof Error ? e.message : String(e)));
     // 网址里的年份配置里没有的，进了最近的年代：网址也改成那个年代
     if (initial.y !== null && initial.y !== period.year) writeUrl(initial.sel, null, period.year);
   }, []);
 
-  // 这个年代看得到的数据：本站生成的范围和界线只用这个年代自己的（periods.ts 的 generated）
-  const view = useMemo(() => (data ? periodData(data, period) : null), [data, period]);
-  const byId = useMemo(() => new Map<string, Entity>((view?.entities ?? []).map((e) => [e.id, e])), [view]);
+  // 图上画的、图例列的只用这个年代自己的那一份：别的年代在后台到了，图不用重画。
+  // 本站生成的范围和界线也只用这个年代自己的（periods.ts 的 generated）
+  const own = parts.get(period);
+  const view = useMemo(() => (own ? periodData(own, period) : null), [own, period]);
+  // 选中的地方、详情卡里的关系可能在别的年代，要查已经到了的全部
+  const byId = useMemo(() => new Map<string, Entity>((data ? periodData(data, period).entities : []).map((e) => [e.id, e])), [data, period]);
   const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
-  const features = useMemo(() => snapshotFeatures(view?.entities ?? [], period, view?.borders), [view, period]);
+  const selected = selectedId ? byId.get(selectedId) ?? null : null;
+  /** 选中的地方不在这个年代的那一份里（这一年还没有，或者已经没有了）：平时不画，选中时添上，好圈出它的位置 */
+  const guest = selected && view && !view.entities.some((e) => e.id === selected.id) ? selected : null;
+  const features = useMemo(
+    () => snapshotFeatures([...(view?.entities ?? []), ...(guest ? [guest] : [])], period, view?.borders),
+    [view, period, guest],
+  );
   /** 这一年地图上有没有画某一类东西（图例只列有的） */
   const drawn = (f: (e: Entity) => boolean) => (view?.entities ?? []).some((e) => f(e) && !!stateAt(e, year));
   /**
@@ -95,9 +97,8 @@ export default function App() {
     const cities = new Set(points.filter((f) => f.properties?.kind === "site").map(at));
     return points.some((f) => f.properties?.tier === "jun" && !cities.has(at(f)));
   }, [features]);
-  // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代
-  const search = useMemo(() => (data ? buildSearch(data, PERIODS) : null), [data]);
-  const selected = selectedId ? byId.get(selectedId) ?? null : null;
+  // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代。别的年代到了，它们的结果接在后面
+  const search = useMemo(() => (data ? buildSearch(data, PERIODS, [...parts.keys()]) : null), [data, parts]);
 
   useEffect(() => setHits(search && query ? search(query, period) : []), [query, search, period]);
 
@@ -121,8 +122,17 @@ export default function App() {
    * 选中的地方在新年代也有就留着，没有就关掉详情卡；给了 sel 就换成选中它，等新年代的数据算好再飞过去（见下面 flyNext）。
    */
   const flyNext = useRef<string | null>(null);
+  /** 要换去、数据还没到的年代：图先留在原来的年代，到了再换 */
+  const [opening, setOpening] = useState<Period | null>(null);
   const switchPeriod = useCallback(
     (p: Period, sel?: string) => {
+      if (!parts.has(p)) {
+        setOpening(p);
+        load(p);
+        return;
+      }
+      setOpening(null);
+      if (p === period) return;
       const cur = selectedId ? byId.get(selectedId) : undefined;
       const keep = sel ?? (cur && existsAt(cur, p.year) ? cur.id : null);
       setPeriod(p);
@@ -136,8 +146,14 @@ export default function App() {
         }
       }
     },
-    [byId, selectedId],
+    [byId, selectedId, parts, load, period],
   );
+  // 要换去的年代到了就换；没下载下来就留在原来的年代
+  useEffect(() => {
+    if (!opening) return;
+    if (parts.has(opening)) switchPeriod(opening);
+    else if (failed.includes(opening)) setOpening(null);
+  }, [opening, parts, failed, switchPeriod]);
   useEffect(() => {
     const id = flyNext.current;
     if (!id || !map) return;
@@ -155,13 +171,13 @@ export default function App() {
   };
   const firstOther = hits.findIndex((h) => h.period !== period);
 
-  // 从 URL 打开时，地图就绪后飞到选中的地点
+  // 从 URL 打开时，地图就绪后飞到选中的地点。那个地点在别的年代的，等那个年代到了再飞；这期间读者点开了别处，就不飞了
   const flewInitial = useRef(false);
   useEffect(() => {
-    if (!map || !data || flewInitial.current) return;
+    if (!map || !selected || flewInitial.current) return;
     flewInitial.current = true;
-    if (initial.sel && !new URLSearchParams(location.search).get("c")) select(initial.sel);
-  }, [map, data, initial.sel, select]);
+    if (selected.id === initial.sel && !new URLSearchParams(location.search).get("c")) select(initial.sel);
+  }, [map, selected, initial.sel, select]);
 
   // 海拔：直接读这个点的地形瓦片（与地图视角、地形夸张无关）
   useEffect(() => {
@@ -277,7 +293,7 @@ export default function App() {
         </nav>
       </header>
 
-      {error && <div className="error">{error}</div>}
+      {failed.includes(period) && <div className="error">数据没有加载完整，可能是网站刚更新。请过几分钟再刷新。</div>}
 
       <MapView
         initialView={initial.view}

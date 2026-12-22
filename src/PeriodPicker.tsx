@@ -65,7 +65,7 @@ export function PeriodPicker({ period, onChange }: { period: Period; onChange: (
                 onClick={() => {
                   setOpen(false);
                   button.current?.focus();
-                  if (p !== period) onChange(p);
+                  onChange(p);
                 }}
               >
                 <span className="era-row-main">
