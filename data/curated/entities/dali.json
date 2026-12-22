@@ -1,0 +1,73 @@
+{
+  "id": "dali",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大理",
+      "trad": "大理",
+      "pinyin": "Dali",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "大理府",
+      "trad": "大理府",
+      "pinyin": "Dali Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "太和",
+      "trad": "太和",
+      "pinyin": "Taihe",
+      "alias": true,
+      "note": "附郭县；和南直隶的太和县同名",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.1598,
+          25.695
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省大理市大理镇",
+    "formerly": [
+      "云南大理县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "大理府城，属云南，在点苍山和洱海之间。《明史·地理志七》：「大理府元大理路。洪武十五年三月爲府」；附郭县太和「西有點蒼山。東有西洱河，一名洱海」。坐标取 CHGIS SYS_ID 211977（大理府，1382–1911），原注「今云南省大理县治」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "xundian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "寻甸",
+      "trad": "尋甸",
+      "pinyin": "Xundian",
+      "begin": 1528,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "寻甸府",
+      "trad": "尋甸府",
+      "pinyin": "Xundian Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1528,
+      "end": 1644
+    },
+    {
+      "name": "仁德",
+      "trad": "仁德",
+      "pinyin": "Rende",
+      "alias": true,
+      "note": "旧称，元代的名字",
+      "begin": 1528,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1528,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.254,
+          25.5626
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省寻甸回族彝族自治县",
+    "formerly": [
+      "云南寻甸县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1528,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "寻甸府城，属云南。《明史·地理志七》：「洪武十六年十月辛未升爲仁德軍民府。丁丑改尋甸軍民府。成化十二年改爲尋甸府。舊治在東。今治在鳳梧山下，嘉靖七年十月徙」，所以这个位置从 1528 年算起。坐标取 CHGIS SYS_ID 212147（寻甸府，1528–1668），原注「今云南省寻甸县治」。旧称照《明一统志》卷八十七「郡名」录：「仁德〈元名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

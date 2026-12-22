@@ -1,0 +1,63 @@
+{
+  "id": "dukang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "都康",
+      "trad": "都康",
+      "pinyin": "Dukang",
+      "begin": 1399,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "都康州",
+      "trad": "都康州",
+      "pinyin": "Dukang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1399,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1399,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0845,
+          23.1081
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区天等县都康乡",
+    "formerly": [
+      "广西天等县都康乡"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1399,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "都康州城，直隶广西布政司的土州。《明史·地理志六》：「都康州元屬田州路。洪武二年屬田州府，後爲夷僚所據。建文元年復置，直隸布政司」。坐标取 CHGIS SYS_ID 212187（都康州，1399–1663），原注「今广西天等县西北都康乡」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "guishun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "归顺",
+      "trad": "歸順",
+      "pinyin": "Guishun",
+      "begin": 1522,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "归顺州",
+      "trad": "歸順州",
+      "pinyin": "Guishun Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1522,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1522,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4139,
+          23.0595
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区靖西市旧州",
+    "formerly": [
+      "广西靖西县旧州圩村"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1522,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "归顺州城，直隶广西布政司的土州。《明史·地理志六》：「歸順州元屬鎮安路。洪武初，廢爲洞。弘治九年八月復置，屬鎮安府。嘉靖初，直隸布政司」，这里从嘉靖元年（1522）算起。坐标取 CHGIS SYS_ID 212183（归顺州，1522–1643），原注「今广西靖西县南旧州圩村」；今靖西城区在它北面约 9 公里，CHGIS 把 1644 年以后的州治放在那里。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "chgis-cnty"
+  ]
+}

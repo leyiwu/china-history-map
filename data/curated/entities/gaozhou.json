@@ -1,0 +1,92 @@
+{
+  "id": "gaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高州",
+      "trad": "高州",
+      "pinyin": "Gaozhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "高州府",
+      "trad": "高州府",
+      "pinyin": "Gaozhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "茂名",
+      "trad": "茂名",
+      "pinyin": "Maoming",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1381,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高凉",
+      "trad": "高涼",
+      "pinyin": "Gaoliang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "高兴",
+      "trad": "高興",
+      "pinyin": "Gaoxing",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8538,
+          21.9192
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省高州市",
+    "formerly": [
+      "广东高州县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "高州府城，属广东。《明史·地理志六》：「高州府元高州路，屬海北海南道，治電白。洪武元年爲府。七年十一月降爲州。九年四月復爲府。後徙治茂名」；附郭县是茂名，「洪武七年十一月省，十四年五月復置」。坐标取 CHGIS SYS_ID 33004（高州府，1376–1911），原注「广东省高州县」。旧称照《明一统志》卷八十一「郡名」录：「高涼〈漢因山名〉高興〈吳名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-81"
+  ]
+}

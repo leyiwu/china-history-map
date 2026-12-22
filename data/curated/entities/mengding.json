@@ -1,0 +1,72 @@
+{
+  "id": "mengding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟定",
+      "trad": "孟定",
+      "pinyin": "Mengding",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "孟定府",
+      "trad": "孟定府",
+      "pinyin": "Mengding Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "孟定御夷府",
+      "trad": "孟定御夷府",
+      "pinyin": "Mengding Yuyi Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.088,
+          23.5641
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省耿马傣族佤族自治县孟定镇",
+    "formerly": [
+      "云南耿马县孟定镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "孟定御夷府城，属云南。《明史·地理志七》：「孟定御夷府元孟定路，至元三十一年四月置。洪武十五年三月爲府」，「東北距布政司十八程」。坐标取 CHGIS SYS_ID 211935（孟定府，1382–1658），原注「云南省耿马傣族佤族自治县西六十五里孟定镇」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

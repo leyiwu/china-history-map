@@ -1,0 +1,91 @@
+{
+  "id": "yao-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "姚安",
+      "trad": "姚安",
+      "pinyin": "Yao'an",
+      "begin": 1394,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "姚安府",
+      "trad": "姚安府",
+      "pinyin": "Yao'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "姚安军民府",
+      "trad": "姚安軍民府",
+      "pinyin": "Yao'an Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "姚州",
+      "trad": "姚州",
+      "pinyin": "Yaozhou",
+      "alias": true,
+      "note": "附郭的州",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "弄栋",
+      "trad": "弄棟",
+      "pinyin": "Nongdong",
+      "alias": true,
+      "note": "旧称，汉代的名字",
+      "begin": 1394,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.2425,
+          25.5137
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省姚安县",
+    "formerly": [
+      "云南姚安县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "姚安军民府城，属云南。《明史·地理志七》：「姚安軍民府元姚安路。洪武十五年三月爲府。二十七年四月升軍民府」；附郭的是姚州。CHGIS 把 1393 年以前的府治放在今城东面约 2 公里，所以这个位置从 1394 年算起。坐标取 CHGIS SYS_ID 211951（姚安府，1394–1769），原注「云南省姚安县城栋川镇」。旧称照《明一统志》卷八十七「郡名」录：「㺯棟〈漢名〉」，㺯就是弄字。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

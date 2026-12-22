@@ -1,0 +1,81 @@
+{
+  "id": "yuanjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "元江",
+      "trad": "元江",
+      "pinyin": "Yuanjiang",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "元江府",
+      "trad": "元江府",
+      "pinyin": "Yuanjiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "元江军民府",
+      "trad": "元江軍民府",
+      "pinyin": "Yuanjiang Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "奉化州",
+      "trad": "奉化州",
+      "pinyin": "Fenghua Zhou",
+      "alias": true,
+      "note": "附郭的州，嘉靖年间由因远罗必甸长官司改设",
+      "begin": 1522,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.0029,
+          23.5968
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省元江哈尼族彝族傣族自治县",
+    "formerly": [
+      "云南元江县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "元江军民府城，属云南，在元江边。《明史·地理志七》：「元江軍民府元元江路。洪武十五年三月爲府。永樂初，升軍民府」；附郭的奉化州「本因遠羅必甸長官司，洪武十八年四月置。嘉靖中，改州」，「東南有元江，亦曰禮社江」。坐标取 CHGIS SYS_ID 211996（元江府，1382–1769），原注「今云南省元江县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

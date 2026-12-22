@@ -1,0 +1,55 @@
+{
+  "id": "jiangzhou-guangxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江州",
+      "trad": "江州",
+      "pinyin": "Jiangzhou",
+      "note": "广西的土州",
+      "begin": 1387,
+      "end": 1644,
+      "level": "直隶州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.383,
+          22.3162
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区崇左市江州区江州镇",
+    "formerly": [
+      "广西崇左县江州镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "江州州城，直隶广西布政司的土州。《明史·地理志六》：「江州元屬思明路。洪武二十年直隸布政司」。坐标取 CHGIS SYS_ID 212189（江州，1483–1643），原注「今广西崇左县南江州镇」。《明一统志》没有录它的「郡名」。元代的江州路就是明代的九江府，东汉的江州县在今重庆，都不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

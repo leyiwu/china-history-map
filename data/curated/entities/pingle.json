@@ -1,0 +1,73 @@
+{
+  "id": "pingle",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平乐",
+      "trad": "平樂",
+      "pinyin": "Pingle",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "平乐府",
+      "trad": "平樂府",
+      "pinyin": "Pingle Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "昭潭",
+      "trad": "昭潭",
+      "pinyin": "Zhaotan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6467,
+          24.6354
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区平乐县",
+    "formerly": [
+      "广西平乐县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "平乐府城，属广西，在漓江边。《明史·地理志六》：「平樂府，元大德五年十一月置。洪武元年因之」；附郭县也叫平乐，「西北有灕江，又北有樂川水，東經昭潭流合焉」。坐标取 CHGIS SYS_ID 212162（平乐府，1301–1911），原注「今广西平乐县治」。旧称照《明一统志》卷八十四「郡名」录：「昭潭〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-84"
+  ]
+}

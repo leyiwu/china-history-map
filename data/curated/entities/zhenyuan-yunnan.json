@@ -1,0 +1,63 @@
+{
+  "id": "zhenyuan-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇沅",
+      "trad": "鎮沅",
+      "pinyin": "Zhenyuan",
+      "begin": 1406,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "镇沅府",
+      "trad": "鎮沅府",
+      "pinyin": "Zhenyuan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1406,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.8852,
+          23.8718
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省镇沅彝族哈尼族拉祜族自治县按板镇",
+    "formerly": [
+      "云南镇沅县按板镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1406,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "镇沅府城，属云南。《明史·地理志七》：「鎮沅府本鎮沅州。洪武三十五年十二月置。永樂四年四月升爲府」。坐标取 CHGIS SYS_ID 211959（镇沅府，1406–1769），原注「云南省镇沅县按板镇老城」。《明一统志》没有录它的「郡名」。贵州的镇远府读音相近，是另一处。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

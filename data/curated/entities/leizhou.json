@@ -1,0 +1,83 @@
+{
+  "id": "leizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "雷州",
+      "trad": "雷州",
+      "pinyin": "Leizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "雷州府",
+      "trad": "雷州府",
+      "pinyin": "Leizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "海康",
+      "trad": "海康",
+      "pinyin": "Haikang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "雷阳",
+      "trad": "雷陽",
+      "pinyin": "Leiyang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0879,
+          20.902
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省雷州市",
+    "formerly": [
+      "广东海康县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "雷州府城，属广东，在雷州半岛东岸。《明史·地理志六》：「雷州府元雷州路，屬海北海南道宣慰司。洪武元年爲府」；附郭县是海康，「東濱海」。坐标取 CHGIS SYS_ID 33019（雷州府，1368–1911），原注「广东省海康县」。《明一统志》卷八十二「郡名」录：「海康〈唐名〉雷陽〈郡在雷水之陽故名…〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-82"
+  ]
+}

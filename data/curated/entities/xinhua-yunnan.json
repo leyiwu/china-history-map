@@ -1,0 +1,83 @@
+{
+  "id": "xinhua-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "马龙他郎甸",
+      "trad": "馬龍他郎甸",
+      "pinyin": "Malong Talang Dian",
+      "note": "长官司，弘治八年（1495）改成新化州",
+      "begin": 1384,
+      "end": 1494,
+      "level": "土司治所"
+    },
+    {
+      "name": "新化",
+      "trad": "新化",
+      "pinyin": "Xinhua",
+      "note": "云南的州",
+      "begin": 1495,
+      "end": 1590,
+      "level": "直隶州城"
+    },
+    {
+      "name": "新化",
+      "trad": "新化",
+      "pinyin": "Xinhua",
+      "note": "云南的州",
+      "begin": 1591,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "新化州",
+      "trad": "新化州",
+      "pinyin": "Xinhua Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1495,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.856,
+          24.109
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省新平彝族傣族自治县新化乡",
+    "formerly": [
+      "云南新平县新化乡"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1384,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "新化州城，1582 年是直隶云南布政司的州，万历十九年（1591）才归临安府。《明史·地理志七》：「新化州本馬龍他郎甸長官司。洪武十七年四月置，直隸布政司。弘治八年改爲新化州。萬曆十九年來屬」；《读史方舆纪要》卷一百十五：「新化城，今州城。舊爲長官司治，本無城垣，明嘉靖五年建土城」。同一卷说州东北的阿怒甸、喇乌得箐「俱近新平縣界」，可见州在新平县的西边。CHGIS SYS_ID 212135（新化州，1501–1590），原注「今云南省新平县西北新华镇」，坐标却在新平县城东北约 10 公里，和自己的注对不上；这里改用县城西北面今新化乡的位置（Wikidata Q11081267），州城的确切位置待考。《明一统志》没有录它的「郡名」。湖广宝庆府另有新化县，不是这里。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "fyjy-115"
+  ]
+}

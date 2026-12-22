@@ -1,0 +1,83 @@
+{
+  "id": "huizhou-guangdong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "惠州",
+      "trad": "惠州",
+      "pinyin": "Huizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "惠州府",
+      "trad": "惠州府",
+      "pinyin": "Huizhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "归善",
+      "trad": "歸善",
+      "pinyin": "Guishan",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "梁化",
+      "trad": "梁化",
+      "pinyin": "Lianghua",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3894,
+          23.0903
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省惠州市惠城区",
+    "formerly": [
+      "广东惠州市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "惠州府城，属广东，在东江边。《明史·地理志六》：「惠州府元惠州路，屬廣東道宣慰司。洪武元年爲府」；附郭县是归善，「東有東江，自江西安遠縣流入府境」。坐标取 CHGIS SYS_ID 33051（惠州府，1368–1911），原注「广东省惠州市」。《明一统志》卷八十「郡名」录：「梁化〈梁名〉龍川〈隋名〉海豐〈唐名〉博羅〈宋名〉」。明代的惠州府另有龙川、海丰、博罗三个县，所以后三个没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-80"
+  ]
+}

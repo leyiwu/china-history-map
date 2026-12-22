@@ -1,0 +1,73 @@
+{
+  "id": "weiyuan-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "威远",
+      "trad": "威遠",
+      "pinyin": "Weiyuan",
+      "note": "云南的州",
+      "begin": 1402,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "威远州",
+      "trad": "威遠州",
+      "pinyin": "Weiyuan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1402,
+      "end": 1644
+    },
+    {
+      "name": "威远御夷州",
+      "trad": "威遠御夷州",
+      "pinyin": "Weiyuan Yuyi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1402,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1402,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6996,
+          23.4991
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省景谷傣族彝族自治县",
+    "formerly": [
+      "云南景谷县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1402,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "威远御夷州城，直隶云南布政司的土州。《明史·地理志七》：「洪武十五年三月仍爲威遠州，屬楚雄府。十七年升爲府，後廢。三十五年十二月復置州，直隸布政司」，「西北有威遠江」。坐标取 CHGIS SYS_ID 80617（威远御夷州，1402–1724），原注「云南省景谷县城威远镇」。《明一统志》没有录它的「郡名」。四川嘉定州另有威远县，不是这里。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili7"
+  ]
+}

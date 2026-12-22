@@ -1,0 +1,92 @@
+{
+  "id": "chengjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "澂江",
+      "trad": "澂江",
+      "pinyin": "Chengjiang",
+      "begin": 1570,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "澂江府",
+      "trad": "澂江府",
+      "pinyin": "Chengjiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1570,
+      "end": 1644
+    },
+    {
+      "name": "澄江",
+      "trad": "澄江",
+      "pinyin": "Chengjiang",
+      "alias": true,
+      "note": "澂江的另一种写法",
+      "begin": 1570,
+      "end": 1644
+    },
+    {
+      "name": "澄江府",
+      "trad": "澄江府",
+      "pinyin": "Chengjiang Fu",
+      "alias": true,
+      "note": "府名的另一种写法",
+      "begin": 1570,
+      "end": 1644
+    },
+    {
+      "name": "河阳",
+      "trad": "河陽",
+      "pinyin": "Heyang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1570,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1570,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.9163,
+          24.6731
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省澄江市",
+    "formerly": [
+      "云南澄江县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1570,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "澂江府城，属云南，在抚仙湖北岸。府城搬过几次，《明史·地理志七》：「舊治在西。洪武中，遷繡球山上。弘治中，又遷縣東金蓮山。正德十三年又遷縣東暘溥山麓。嘉靖二十年又遷金蓮山南。隆慶四年又遷舞鳳山下，即今治」，所以这个位置从 1570 年算起；附郭县河阳「南有撫仙湖」。坐标取 CHGIS SYS_ID 211982（澂江府，1382–1911），它没有分开记这几次搬迁，原注「今云南省澄江县」。旧称照《明一统志》卷八十六「郡名」录：「河陽〈蒙氏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-86"
+  ]
+}

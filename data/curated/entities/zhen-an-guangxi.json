@@ -1,0 +1,63 @@
+{
+  "id": "zhen-an-guangxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇安",
+      "trad": "鎮安",
+      "pinyin": "Zhen'an",
+      "begin": 1369,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "镇安府",
+      "trad": "鎮安府",
+      "pinyin": "Zhen'an Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6085,
+          23.332
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区德保县",
+    "formerly": [
+      "广西德保县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "镇安府城，属广西。《明史·地理志六》：「鎮安府元鎮安路。洪武二年爲府。西有鎮安舊城。洪武二年徙於廢凍州，即今治也」。坐标取 CHGIS SYS_ID 212195（镇安府，1369–1662），原注「今广西德保县治」。《明一统志》没有录它的「郡名」。陕西西安府另有镇安县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

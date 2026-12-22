@@ -1,0 +1,72 @@
+{
+  "id": "zhenkang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇康",
+      "trad": "鎮康",
+      "pinyin": "Zhenkang",
+      "begin": 1409,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "镇康州",
+      "trad": "鎮康州",
+      "pinyin": "Zhenkang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1409,
+      "end": 1644
+    },
+    {
+      "name": "镇康御夷州",
+      "trad": "鎮康御夷州",
+      "pinyin": "Zhenkang Yuyi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1409,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1409,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.3869,
+          24.1269
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省永德县永康镇",
+    "formerly": [
+      "云南永德县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1409,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "镇康御夷州城，直隶云南布政司的土州。《明史·地理志七》：「鎮康御夷州元鎮康路。洪武十五年三月爲府。十七年降爲州，後廢，以其地屬灣甸州。永樂七年七月復置，直隸布政司」。坐标取 CHGIS SYS_ID 212013（镇康州，1409–1658），原注「今云南省永德县东北三十五里旧城」。《明一统志》没有录它的「郡名」。今天的镇康县在西面，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

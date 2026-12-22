@@ -1,0 +1,101 @@
+{
+  "id": "zhaoqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "肇庆",
+      "trad": "肇慶",
+      "pinyin": "Zhaoqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "肇庆府",
+      "trad": "肇慶府",
+      "pinyin": "Zhaoqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "高要",
+      "trad": "高要",
+      "pinyin": "Gaoyao",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "端州",
+      "trad": "端州",
+      "pinyin": "Duanzhou",
+      "alias": true,
+      "note": "旧称，隋唐的州名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "古端",
+      "trad": "古端",
+      "pinyin": "Guduan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "信安",
+      "trad": "信安",
+      "pinyin": "Xin'an",
+      "alias": true,
+      "note": "旧称，隋代的名字；衢州也有这个旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4532,
+          23.0569
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省肇庆市端州区",
+    "formerly": [
+      "广东肇庆市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "肇庆府城，属广东，在西江北岸。《明史·地理志六》：「肇慶府元肇慶路，屬廣江道。洪武元年爲府」；附郭县是高要，「城南有西江」。坐标取 CHGIS SYS_ID 33025（肇庆府，1368–1911），原注「广东省肇庆市」。旧称照《明一统志》卷八十一「郡名」录：「信安〈隋名〉古端〈隋唐置端州因名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-81"
+  ]
+}

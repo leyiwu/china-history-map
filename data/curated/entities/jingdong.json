@@ -1,0 +1,73 @@
+{
+  "id": "jingdong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "景东",
+      "trad": "景東",
+      "pinyin": "Jingdong",
+      "begin": 1384,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "景东府",
+      "trad": "景東府",
+      "pinyin": "Jingdong Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1384,
+      "end": 1644
+    },
+    {
+      "name": "开南",
+      "trad": "開南",
+      "pinyin": "Kainan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1384,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.8363,
+          24.4521
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省景东彝族自治县",
+    "formerly": [
+      "云南景东县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1384,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "景东府城，属云南。《明史·地理志七》：「景東府元至順二年二月置。洪武十五年閏二月因之。三月降爲州，屬楚雄府。十七年正月仍升爲府」。坐标取 CHGIS SYS_ID 211928（景东府，1384–1769），原注「云南省景东县县城锦屏镇」。旧称照《明一统志》卷八十七「郡名」录：「開南〈元名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "xunzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浔州",
+      "trad": "潯州",
+      "pinyin": "Xunzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "浔州府",
+      "trad": "潯州府",
+      "pinyin": "Xunzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "桂平",
+      "trad": "桂平",
+      "pinyin": "Guiping",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "浔江",
+      "trad": "潯江",
+      "pinyin": "Xunjiang",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0718,
+          23.3942
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区桂平市",
+    "formerly": [
+      "广西桂平县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "浔州府城，属广西，在黔江、郁江汇合的地方。《明史·地理志六》：「潯州府，元潯州路。洪武元年爲府」；附郭县桂平「西北有大藤峽。北有黔江，一名北江，亦曰右江，南有鬱江，一名南江，亦曰左江，至城東匯爲潯江」。坐标取 CHGIS SYS_ID 212172（浔州府，1368–1911），原注「今广西桂平县治」。旧称照《明一统志》卷八十五「郡名」录：「桂平〈梁名〉潯江〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-85"
+  ]
+}

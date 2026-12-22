@@ -1,0 +1,81 @@
+{
+  "id": "wuding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武定",
+      "trad": "武定",
+      "pinyin": "Wuding",
+      "begin": 1569,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "武定府",
+      "trad": "武定府",
+      "pinyin": "Wuding Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1569,
+      "end": 1644
+    },
+    {
+      "name": "武定军民府",
+      "trad": "武定軍民府",
+      "pinyin": "Wuding Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1569,
+      "end": 1644
+    },
+    {
+      "name": "和曲州",
+      "trad": "和曲州",
+      "pinyin": "Hequ Zhou",
+      "alias": true,
+      "note": "附郭的州",
+      "begin": 1569,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1569,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.3983,
+          25.5358
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省武定县",
+    "formerly": [
+      "云南武定县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1569,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "武定军民府城，属云南。《明史·地理志七》：「武定府元武定路。洪武十五年三月爲府，尋升軍民府。隆慶三年閏六月徙治獅子山。萬曆中，罷稱軍民」，所以这个位置从 1569 年算起；附郭的是和曲州，「隆慶三年十二月徙州爲府附郭」。坐标取 CHGIS SYS_ID 211947（武定府，1569–1769），原注「云南省武定县城近城镇」。《明一统志》没有录它的「郡名」。山东济南府另有武定州，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

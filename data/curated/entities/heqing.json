@@ -1,0 +1,82 @@
+{
+  "id": "heqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鹤庆",
+      "trad": "鶴慶",
+      "pinyin": "Heqing",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "鹤庆府",
+      "trad": "鶴慶府",
+      "pinyin": "Heqing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "鹤庆军民府",
+      "trad": "鶴慶軍民府",
+      "pinyin": "Heqing Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "鹤川",
+      "trad": "鶴川",
+      "pinyin": "Hechuan",
+      "alias": true,
+      "note": "旧称，唐代的名字",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.1793,
+          26.5594
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省鹤庆县",
+    "formerly": [
+      "云南鹤庆县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "鹤庆军民府城，属云南。《明史·地理志七》：「鶴慶軍民府元鶴慶路。洪武十五年三月爲府。三十年十一月升軍民府」，「東南有漾共江，即鶴川」。坐标取 CHGIS SYS_ID 211926（鹤庆府，1382–1769），原注「云南省鹤庆县县城鹤城镇」。旧称照《明一统志》卷八十七「郡名」录：「鶴川〈唐時名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "shaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "韶州",
+      "trad": "韶州",
+      "pinyin": "Shaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "韶州府",
+      "trad": "韶州府",
+      "pinyin": "Shaozhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "曲江",
+      "trad": "曲江",
+      "pinyin": "Qujiang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "韶阳",
+      "trad": "韶陽",
+      "pinyin": "Shaoyang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "广兴",
+      "trad": "廣興",
+      "pinyin": "Guangxing",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6034,
+          24.8102
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省韶关市浈江区",
+    "formerly": [
+      "广东韶关市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "韶州府城，属广东，在浈水、武水汇合的地方。《明史·地理志六》：「韶州府元韶州路，屬廣東道宣尉司。洪武元年爲府」；附郭县曲江「湞水在東，東南有曹溪水，西有武水，俱流入焉，抱城回曲，故謂之曲江」。坐标取 CHGIS SYS_ID 33039（韶州府，1368–1911），原注「广东省韶关市」。《明一统志》卷七十九「郡名」录：「始興〈吳置〉廣興〈劉宋名〉韶陽〈在府韶石山南故名〉」。明代的南雄府另有始兴县，在府城东面，所以「始興」没有录成别名。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-79"
+  ]
+}

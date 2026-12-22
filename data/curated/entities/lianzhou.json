@@ -1,0 +1,83 @@
+{
+  "id": "lianzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "廉州",
+      "trad": "廉州",
+      "pinyin": "Lianzhou",
+      "begin": 1381,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "廉州府",
+      "trad": "廉州府",
+      "pinyin": "Lianzhou Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "合浦",
+      "trad": "合浦",
+      "pinyin": "Hepu",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1381,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "珠官",
+      "trad": "珠官",
+      "pinyin": "Zhuguan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1381,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.19,
+          21.6701
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区合浦县",
+    "formerly": [
+      "广西合浦县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "廉州府城，明代属广东，今属广西。《明史·地理志六》：「廉州府元廉州路，屬海北海南道宣慰司。洪武元年爲府。七年十一月降爲州。九年四月屬雷州府。十四年五月復爲府」；附郭县合浦「東南濱海，亦曰珠母海，以海中有珠池也」。东汉的合浦郡治在它东北约 40 公里，是另一处。坐标取 CHGIS SYS_ID 33011（廉州府，1381–1911），原注「广西合浦县」。旧称照《明一统志》卷八十二「郡名」录：「合浦〈漢名〉珠官〈吳名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-82"
+  ]
+}

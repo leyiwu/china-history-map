@@ -1,0 +1,72 @@
+{
+  "id": "wandian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "湾甸",
+      "trad": "灣甸",
+      "pinyin": "Wandian",
+      "begin": 1405,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "湾甸州",
+      "trad": "灣甸州",
+      "pinyin": "Wandian Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1405,
+      "end": 1644
+    },
+    {
+      "name": "湾甸御夷州",
+      "trad": "灣甸御夷州",
+      "pinyin": "Wandian Yuyi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1405,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1405,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.3444,
+          24.4736
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昌宁县湾甸傣族乡",
+    "formerly": [
+      "云南昌宁县湾甸"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1405,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "湾甸御夷州城，直隶云南布政司的土州。《明史·地理志七》：「灣甸御夷州本灣甸長官司。永樂元年正月析麓川平緬地置，直隸都司。三年四月升爲州，直隸布政司」。坐标取 CHGIS SYS_ID 211944（湾甸州，1405–1658），原注「云南省昌宁县西南八十四里湾甸」；这个点在今湾甸傣族乡驻地南面约 7 公里，确切位置待考。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

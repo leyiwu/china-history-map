@@ -1,0 +1,101 @@
+{
+  "id": "qujing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曲靖",
+      "trad": "曲靖",
+      "pinyin": "Qujing",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "曲靖府",
+      "trad": "曲靖府",
+      "pinyin": "Qujing Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "曲靖军民府",
+      "trad": "曲靖軍民府",
+      "pinyin": "Qujing Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "南宁",
+      "trad": "南寧",
+      "pinyin": "Nanning",
+      "alias": true,
+      "note": "附郭县；和广西的南宁府同名",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "石城",
+      "trad": "石城",
+      "pinyin": "Shicheng",
+      "alias": true,
+      "note": "旧称，南诏的名字；明代的石城县在江西和广东",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "兴古",
+      "trad": "興古",
+      "pinyin": "Xinggu",
+      "alias": true,
+      "note": "旧称，蜀汉的郡名；普安州也有这个旧称",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7962,
+          25.4943
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省曲靖市麒麟区",
+    "formerly": [
+      "云南曲靖市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "曲靖军民府城，属云南。《明史·地理志七》：「曲靖府元曲靖路。洪武十五年三月爲府。二十七年四月升爲軍民府」；附郭县是南宁。坐标取 CHGIS SYS_ID 211986（曲靖府，1382–1911），原注「今云南省曲靖市」。旧称照《明一统志》卷八十七「郡名」录：「興古〈蜀漢名〉南寧〈唐名〉石城〈蒙氏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

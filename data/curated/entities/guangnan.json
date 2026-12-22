@@ -1,0 +1,64 @@
+{
+  "id": "guangnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广南",
+      "trad": "廣南",
+      "pinyin": "Guangnan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "广南府",
+      "trad": "廣南府",
+      "pinyin": "Guangnan Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0628,
+          24.0496
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省广南县",
+    "formerly": [
+      "云南广南县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "广南府城，属云南。《明史·地理志七》：「廣南府元廣南西路宣撫司。洪武十五年十一月改置廣南府」。坐标取 CHGIS SYS_ID 211984（广南府，1383–1911），原注「今云南省广南县」。《明一统志》卷八十七「郡名」只有「廣南〈元名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

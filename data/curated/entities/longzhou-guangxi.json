@@ -1,0 +1,54 @@
+{
+  "id": "longzhou-guangxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙州",
+      "trad": "龍州",
+      "pinyin": "Longzhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "直隶州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8505,
+          22.3513
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区龙州县",
+    "formerly": [
+      "广西龙州县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "龙州州城，直隶广西布政司的土州，在左江上游。《明史·地理志六》：「龍州元龍州萬戶府。洪武二年七月仍爲州，屬太平府。九年六月直隸布政司。南有龍江，自交址廣源州流入，即麗江也」。坐标取 CHGIS SYS_ID 212188（龙州，1369–1643），原注「今广西龙州县治」。《明一统志》没有录它的「郡名」。四川的龙安府在嘉靖四十五年以前也叫龙州，是另一处。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

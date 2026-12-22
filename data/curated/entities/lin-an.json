@@ -1,0 +1,92 @@
+{
+  "id": "lin-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临安",
+      "trad": "臨安",
+      "pinyin": "Lin'an",
+      "note": "云南的府",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "临安府",
+      "trad": "臨安府",
+      "pinyin": "Lin'an Fu",
+      "alias": true,
+      "note": "府名，属云南",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "建水",
+      "trad": "建水",
+      "pinyin": "Jianshui",
+      "alias": true,
+      "note": "附郭的建水州",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "建水州",
+      "trad": "建水州",
+      "pinyin": "Jianshui Zhou",
+      "alias": true,
+      "note": "附郭的州",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "秀山",
+      "trad": "秀山",
+      "pinyin": "Xiushan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8223,
+          23.6245
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省建水县",
+    "formerly": [
+      "云南建水县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "临安府城，属云南。《明史·地理志七》：「臨安府元臨安路。洪武十五年正月爲府」；附郭的是建水州，「元時府在州北，洪武中移府治此」。坐标取 CHGIS SYS_ID 80261（临安府，1382–1911），原注「今云南省建水县城」。《明一统志》卷八十六「郡名」录：「通海建水〈俱蒙氏名〉秀山〈段氏名〉」。明代的临安府另有通海县，所以「通海」没有录成别名。浙江杭州府另有临安县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-86"
+  ]
+}

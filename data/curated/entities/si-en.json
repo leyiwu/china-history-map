@@ -1,0 +1,72 @@
+{
+  "id": "si-en",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思恩",
+      "trad": "思恩",
+      "pinyin": "Si'en",
+      "begin": 1528,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "思恩府",
+      "trad": "思恩府",
+      "pinyin": "Si'en Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1528,
+      "end": 1644
+    },
+    {
+      "name": "思恩军民府",
+      "trad": "思恩軍民府",
+      "pinyin": "Si'en Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1528,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1528,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2051,
+          23.4279
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区南宁市武鸣区府城镇",
+    "formerly": [
+      "广西武鸣县府城镇"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1528,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "思恩军民府城，属广西。《明史·地理志六》：「正統四年十月升爲府。六年十一月升軍民府。舊治在府西北。正統七年遷府東北之喬利。嘉靖七年七月又遷武緣縣止戈裏之荒田驛」，所以这个位置从 1528 年算起。坐标取 CHGIS SYS_ID 212182（思恩府，1528–1911），原注「今广西武鸣县北府城镇」。《明一统志》没有录它的「郡名」。明代的庆远府另有思恩县，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6"
+  ]
+}

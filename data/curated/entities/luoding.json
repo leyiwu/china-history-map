@@ -1,0 +1,83 @@
+{
+  "id": "luoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泷水",
+      "trad": "瀧水",
+      "pinyin": "Shuangshui",
+      "note": "万历五年（1577）升州以前的县名",
+      "begin": 1368,
+      "end": 1576,
+      "level": "县"
+    },
+    {
+      "name": "罗定",
+      "trad": "羅定",
+      "pinyin": "Luoding",
+      "begin": 1577,
+      "end": 1644,
+      "level": "直隶州城"
+    },
+    {
+      "name": "罗定州",
+      "trad": "羅定州",
+      "pinyin": "Luoding Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1577,
+      "end": 1644
+    },
+    {
+      "name": "平原",
+      "trad": "平原",
+      "pinyin": "Pingyuan",
+      "alias": true,
+      "note": "旧称，隋代的名字；明代的平原县在山东",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.5704,
+          22.7669
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省罗定市",
+    "formerly": [
+      "广东罗定县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "罗定州城，直隶广东布政司，万历五年（1577）才由泷水县升成州。《明史·地理志六》：「羅定州元瀧水縣，屬德慶路。洪武元年屬德慶州。萬曆五年五月升爲羅定州，直隸布政司」；「西南有瀧水，源出瑤境」。坐标取 CHGIS SYS_ID 33058（罗定州，1577–1911），原注「广东省罗定县」；CHGIS 的泷水县（SYS_ID 42632，1304–1576）也在这里。旧称照《明一统志》卷八十一「郡名」录：「平原〈隋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-81",
+    "chgis-cnty"
+  ]
+}

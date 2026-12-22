@@ -1,0 +1,101 @@
+{
+  "id": "nanning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南宁",
+      "trad": "南寧",
+      "pinyin": "Nanning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "南宁府",
+      "trad": "南寧府",
+      "pinyin": "Nanning Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "宣化",
+      "trad": "宣化",
+      "pinyin": "Xuanhua",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "晋兴",
+      "trad": "晉興",
+      "pinyin": "Jinxing",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "朗宁",
+      "trad": "朗寧",
+      "pinyin": "Langning",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "alias": true,
+      "note": "旧称，宋代的名字；明代叫永宁的府州县有好几处，都不在这里",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3122,
+          22.8058
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区南宁市",
+    "formerly": [
+      "广西南宁市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "南宁府城，属广西，在郁江边。《明史·地理志六》：「南寧府，元南寧路。洪武元年爲府」；附郭县宣化「東有崑崙山，上有崑崙關」，「城西南有大江，即鬱江」。坐标取 CHGIS SYS_ID 212178（南宁府，1368–1911），原注「今广西南宁市」。旧称照《明一统志》卷八十五「郡名」录：「晉興〈晉名〉朗寧〈唐名〉永寧〈宋名〉」。云南曲靖府的附郭县也叫南宁，是另一处。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-85"
+  ]
+}

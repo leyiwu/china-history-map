@@ -1,0 +1,102 @@
+{
+  "id": "yongchang-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金齿",
+      "trad": "金齒",
+      "pinyin": "Jinchi",
+      "note": "金齿军民指挥使司，嘉靖元年（1522）复置永昌府以前的名字",
+      "begin": 1391,
+      "end": 1521
+    },
+    {
+      "name": "永昌",
+      "trad": "永昌",
+      "pinyin": "Yongchang",
+      "note": "云南的府",
+      "begin": 1522,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "永昌府",
+      "trad": "永昌府",
+      "pinyin": "Yongchang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1522,
+      "end": 1644
+    },
+    {
+      "name": "永昌军民府",
+      "trad": "永昌軍民府",
+      "pinyin": "Yongchang Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1522,
+      "end": 1644
+    },
+    {
+      "name": "保山",
+      "trad": "保山",
+      "pinyin": "Baoshan",
+      "alias": true,
+      "note": "附郭县，嘉靖三年（1524）才设",
+      "begin": 1524,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "哀牢",
+      "trad": "哀牢",
+      "pinyin": "Ailao",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1391,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1391,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.1668,
+          25.1122
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省保山市隆阳区",
+    "formerly": [
+      "云南保山县",
+      "云南保山市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1391,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "永昌军民府城，属云南。《明史·地理志七》：「洪武十五年三月屬布政司。十八年二月兼置金齒衛，屬都司。二十三年十二月省府，升衛爲金齒軍民指揮使司。嘉靖元年十月罷軍民司，止爲衛，復置永昌軍民府」（洪武二十三年十二月在公历已经是 1391 年初）；附郭县保山，「嘉靖三年三月改二所爲保山縣」。东汉永昌郡治在它东北约 10 公里，是另一处。坐标取 CHGIS SYS_ID 211990（永昌府，1382–1911），原注「今云南省保山市城区」。旧称照《明一统志》卷八十七「郡名」录：「哀牢〈古名〉永昌〈漢名〉」。陕西行都司另有永昌卫，在今甘肃，不是这里。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "chuxiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "楚雄",
+      "trad": "楚雄",
+      "pinyin": "Chuxiong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "楚雄府",
+      "trad": "楚雄府",
+      "pinyin": "Chuxiong Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "威楚",
+      "trad": "威楚",
+      "pinyin": "Weichu",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.5429,
+          25.0331
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省楚雄市",
+    "formerly": [
+      "云南楚雄市"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "楚雄府城，属云南。《明史·地理志七》：「楚雄府元威楚開南路。洪武十五年三月改爲楚雄府」；附郭县也叫楚雄，「元曰威楚。洪武十五年二月更名」。坐标取 CHGIS SYS_ID 80052（楚雄府，1382–1911），原注「云南省楚雄市」。旧称照《明一统志》卷八十六「郡名」录：「威楚〈段氏名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-86"
+  ]
+}

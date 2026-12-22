@@ -1,0 +1,83 @@
+{
+  "id": "nanxiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南雄",
+      "trad": "南雄",
+      "pinyin": "Nanxiong",
+      "begin": 1368,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "南雄府",
+      "trad": "南雄府",
+      "pinyin": "Nanxiong Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "保昌",
+      "trad": "保昌",
+      "pinyin": "Baochang",
+      "alias": true,
+      "note": "附郭县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "凌江",
+      "trad": "淩江",
+      "pinyin": "Lingjiang",
+      "alias": true,
+      "note": "雅称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3021,
+          25.1188
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省南雄市",
+    "formerly": [
+      "广东南雄县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "南雄府城，属广东，在大庾岭南面。《明史·地理志六》：「南雄府元南雄路，屬廣東道。洪武元年爲府」；附郭县保昌「大庾嶺在北，亦曰梅嶺，上有梅關，湞水所出」。坐标取 CHGIS SYS_ID 33041（南雄府，1368–1805），原注「广东省南雄县」。《明一统志》卷八十「郡名」录：「淩江〈因淩皓得名詳見名宦〉保昌〈宋名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili6",
+    "mytz-80"
+  ]
+}

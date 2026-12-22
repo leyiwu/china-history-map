@@ -1,0 +1,73 @@
+{
+  "id": "menghua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒙化",
+      "trad": "蒙化",
+      "pinyin": "Menghua",
+      "begin": 1448,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "蒙化府",
+      "trad": "蒙化府",
+      "pinyin": "Menghua Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1448,
+      "end": 1644
+    },
+    {
+      "name": "阳瓜",
+      "trad": "陽瓜",
+      "pinyin": "Yanggua",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1448,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1448,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3089,
+          25.23
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省巍山彝族回族自治县",
+    "formerly": [
+      "云南巍山县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1448,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "蒙化府城，属云南。《明史·地理志七》：「蒙化府元蒙化州，屬大理路。洪武十五年三月因之。正統十三年六月升爲府」。坐标取 CHGIS SYS_ID 211933（蒙化府，1448–1769），原注「云南省巍山县县城文华镇（巍城镇）」。旧称照《明一统志》卷八十六「郡名」录：「陽瓜〈唐名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-86"
+  ]
+}

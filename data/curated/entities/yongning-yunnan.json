@@ -1,0 +1,64 @@
+{
+  "id": "yongning-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "note": "云南的府",
+      "begin": 1406,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "永宁府",
+      "trad": "永寧府",
+      "pinyin": "Yongning Fu",
+      "alias": true,
+      "note": "府名，属云南",
+      "begin": 1406,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.6593,
+          27.7598
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省宁蒗彝族自治县永宁镇",
+    "formerly": [
+      "云南宁蒗县永宁乡"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1406,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "永宁府城，属云南，在泸沽湖西北。《明史·地理志七》：「永寧府元永寧州，屬麗江路。洪武十五年三月屬北勝府。十七年屬鶴慶府。二十九年改屬瀾滄衛。永樂四年四月升爲府」，「東有瀘沽湖」。坐标取 CHGIS SYS_ID 212004（永宁府，1406–1769），原注「今云南省宁蒗县西北永宁乡」。《明一统志》没有录它的「郡名」。四川另有永宁宣抚司，贵州另有永宁州。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

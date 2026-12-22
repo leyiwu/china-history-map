@@ -1,0 +1,55 @@
+{
+  "id": "guangxi-fu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广西府",
+      "trad": "廣西府",
+      "pinyin": "Guangxi Fu",
+      "note": "云南的府，和广西布政司同名",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7632,
+          24.5298
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省泸西县",
+    "formerly": [
+      "云南泸西县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "广西府城，属云南，和广西布政司只是同名，所以图上写的是全名。《明史·地理志七》：「廣西府元廣西路。洪武十五年三月爲府。西有阿盧山」。坐标取 CHGIS SYS_ID 211971（广西府，1382–1769），原注「今云南省泸西县」。《明一统志》没有录它的「郡名」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7"
+  ]
+}

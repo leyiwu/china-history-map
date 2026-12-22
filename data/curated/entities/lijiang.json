@@ -1,0 +1,82 @@
+{
+  "id": "lijiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "丽江",
+      "trad": "麗江",
+      "pinyin": "Lijiang",
+      "begin": 1382,
+      "end": 1644,
+      "level": "府城"
+    },
+    {
+      "name": "丽江府",
+      "trad": "麗江府",
+      "pinyin": "Lijiang Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "丽江军民府",
+      "trad": "麗江軍民府",
+      "pinyin": "Lijiang Junmin Fu",
+      "alias": true,
+      "note": "府名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "通安州",
+      "trad": "通安州",
+      "pinyin": "Tong'an Zhou",
+      "alias": true,
+      "note": "附郭的州",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.233,
+          26.8758
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-pref-pts",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省丽江市古城区",
+    "formerly": [
+      "云南丽江县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "丽江军民府城，属云南。《明史·地理志七》：「麗江軍民府元麗江路宣撫司。洪武十五年三月爲府。三十年十一月升軍民府」；附郭的是通安州，「西北有玉龍山，一名雪嶺。又有金沙江，古名麗水」。坐标取 CHGIS SYS_ID 211987（丽江府，1382–1911），原注「今云南省丽江县大研镇」。《明一统志》卷八十七「郡名」只有「麗江〈元名〉」。",
+  "sources": [
+    "chgis-pref-pts",
+    "mingshi-dili7",
+    "mytz-87"
+  ]
+}
