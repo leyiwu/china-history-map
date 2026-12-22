@@ -1,4 +1,4 @@
-import { formatYear } from "./data";
+import { formatYear } from "./years";
 
 /**
  * 年代：地图的时间断面。一个年代一项，PERIODS 按年份从早到晚排。

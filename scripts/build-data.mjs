@@ -1,11 +1,13 @@
-// 把 data/curated/ 里的手工数据校验后，生成前端用的 src/generated/entities.json。
+// 把 data/curated/ 里的手工数据校验后，生成前端用的 src/generated/entities.json，
+// 再按年代分开，一个年代一个文件夹：src/generated/<年份>/data-<年份>.json。
 // 前端用 ?url 引入它（src/data.ts），构建时 Vite 输出成带内容指纹的 assets/entities-<指纹>.json：
 // 数据一改地址就变，浏览器和 CDN 不会拿旧的缓存。
 // 另外带上本站生成的界线（data/curated/generated/ 里 properties.border 有值的要素，如州界）。
 // 规则（见 CLAUDE.md）：每条历史数据必须有来源；精度必须标注；年份是整数，不能是 0。
-import { existsSync, readFileSync, readdirSync, writeFileSync, mkdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { runnerImport } from "vite";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CUR = join(ROOT, "data/curated");
@@ -22,6 +24,12 @@ const CONFIDENCES = new Set(["documented", "approximate", "contested"]);
 
 const errors = [];
 const fail = (where, msg) => errors.push(`${where}: ${msg}`);
+/** 有错就全列出来，停下 */
+const stopIfWrong = () => {
+  if (!errors.length) return;
+  console.error("数据校验失败：\n  " + errors.join("\n  "));
+  process.exit(1);
+};
 
 const sources = JSON.parse(readFileSync(join(CUR, "sources.json"), "utf8"));
 const sourceIds = new Set(sources.map((s) => s.id));
@@ -44,7 +52,8 @@ for (const d of ["extracts", "generated"]) {
 }
 
 const entities = [];
-for (const f of readdirSync(join(CUR, "entities")).filter((f) => f.endsWith(".json"))) {
+// 按文件名排：搜索里打分相同的结果，先后靠它（src/years.ts 的 mergeData 按同样的先后拼回去）
+for (const f of readdirSync(join(CUR, "entities")).filter((f) => f.endsWith(".json")).sort()) {
   const v = JSON.parse(readFileSync(join(CUR, "entities", f), "utf8"));
   for (const e of Array.isArray(v) ? v : [v]) {
     if (e.id && f !== `${e.id}.json`) errors.push(`${f}: 文件名应为 ${e.id}.json`);
@@ -157,11 +166,53 @@ for (const [key, feat] of Object.entries(extracts)) {
   });
 }
 
-if (errors.length) {
-  console.error("数据校验失败：\n  " + errors.join("\n  "));
-  process.exit(1);
-}
+stopIfWrong();
 
-mkdirSync(OUT, { recursive: true });
+// ---- 按年代分文件夹 ----
+// 年代的配置、一条记录放进哪几个年代、几个文件夹怎么拼回去，都和网页用同一份代码（TypeScript，由 Vite 转了再读）
+const fromSrc = async (f) => (await runnerImport(join(ROOT, "src", f), { root: ROOT, configFile: false, logLevel: "error" })).module;
+const { PERIODS } = await fromSrc("periods.ts");
+const { erasOf, mergeData, within } = await fromSrc("years.ts");
+const erasById = new Map(entities.map((e) => [e.id, erasOf(e, PERIODS)]));
+
+// 年代配置里列的生成文件，数据里都要有；生成的几何也都要列进某个年代，不然哪个年代都不画，也放不进任何文件夹
+const listed = new Set(PERIODS.flatMap((p) => p.generated));
+const drawn = new Set([...entities.flatMap((e) => e.states), ...borders].flatMap((x) => x.generatedFile ?? []));
+for (const f of listed) if (!drawn.has(f)) fail("src/periods.ts", `generated 列了 ${f}，但数据里没有这个文件生成的几何`);
+for (const f of drawn) if (!listed.has(f)) fail("src/periods.ts", `生成的几何 ${f} 没有列进任何年代的 generated，地图上不会画`);
+// 图上城的等级靠关系算，每个年代只看自己的文件夹：关系在某个年代有效，两头在那个年代都要有
+for (const e of entities)
+  for (const r of e.relations)
+    for (const p of PERIODS.filter((p) => within(r, p.year)))
+      for (const id of [e.id, r.target])
+        if (!erasById.get(id).includes(p)) fail(e.id, `关系→${r.target} 在 ${p.year} 年有效，但 ${id} 的主名不到这一年`);
+stopIfWrong();
+
+// 几个年代共用的地方（如建业和南京）每个文件夹里都有；来源表和界线只放自己用到的
+const fileOf = (p) => join(OUT, String(p.year), `data-${p.year}.json`);
+const cites = (es, bs) => new Set([...es.flatMap((e) => [e.sources, ...[...e.states, ...e.relations].map((x) => x.sourceIds)]), ...bs.map((b) => b.sourceIds)].flat());
+const sizes = PERIODS.map((p) => {
+  const es = entities.filter((e) => erasById.get(e.id).includes(p));
+  const bs = borders.filter((b) => (b.generatedFile ? p.generated.includes(b.generatedFile) : within(b, p.year)));
+  const cited = cites(es, bs);
+  const text = JSON.stringify({ entities: es, sources: sources.filter((s) => cited.has(s.id)), borders: bs });
+  mkdirSync(dirname(fileOf(p)), { recursive: true });
+  writeFileSync(fileOf(p), text);
+  return `${p.year} 年 ${es.length} 条、${Math.round(Buffer.byteLength(text) / 1000)} KB`;
+});
+// 配置里已经没有的年代，文件夹要删掉，不然会一起发布
+for (const d of readdirSync(OUT)) if (/^-?\d+$/.test(d) && !PERIODS.some((p) => String(p.year) === d)) rmSync(join(OUT, d), { recursive: true });
 writeFileSync(join(OUT, "entities.json"), JSON.stringify({ entities, sources, borders }));
-console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源，${borders.length} 条界线 → src/generated/entities.json`);
+
+// 读回来拼上，和整份比：少了、变了、记录的先后不一样，都停下来，不发布
+const back = mergeData(PERIODS.map((p) => JSON.parse(readFileSync(fileOf(p), "utf8"))));
+const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const wrong = "分进各年代的文件夹再拼回去，和原来不一样";
+const at = entities.findIndex((e, k) => !same(e, back.entities[k]));
+if (at >= 0 || back.entities.length !== entities.length) fail(entities[at]?.id ?? "记录", `${wrong}（原来 ${entities.length} 条，拼回去 ${back.entities.length} 条，从这一条开始对不上）`);
+const lost = (all, got) => all.filter((x) => !same(x, got.find((y) => y.id === x.id)));
+const cited = cites(entities, borders);
+for (const x of [...lost(borders, back.borders), ...lost(sources.filter((s) => cited.has(s.id)), back.sources)]) fail(x.id, wrong);
+stopIfWrong();
+
+console.log(`build-data：${entities.length} 条记录，${sources.length} 个来源，${borders.length} 条界线 → src/generated/（${sizes.join("；")}）`);

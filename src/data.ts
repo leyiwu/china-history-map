@@ -3,10 +3,13 @@ import * as OpenCC from "opencc-js/t2cn";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
 import type { Period } from "./periods";
+import { existsAt, formatYear, gone, mainNames, notYet, periodsNearSpan, stateAt, within } from "./years";
 import { KIND_LABEL, PRECISION_LABEL, TOWN_LEVELS } from "./config";
 // 数据文件由 scripts/build-data.mjs 生成。用 ?url 引入，构建时 Vite 把它输出成带内容指纹的 assets/entities-<指纹>.json，
 // 数据一改地址就变（2026-12-13 线上固定地址的 data/entities.json 被 GitHub Pages 发成 0 字节，重新部署也换不掉）
 import DATA_URL from "./generated/entities.json?url";
+
+export { existsAt, formatYear, gone, notYet, stateAt };
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -24,8 +27,6 @@ export async function loadDataset(): Promise<Dataset> {
   }
   throw new Error("数据没有加载完整，可能是网站刚更新。请过几分钟再刷新。");
 }
-
-const within = (o: { begin: number; end: number }, year: number) => o.begin <= year && year <= o.end;
 
 /**
  * 一个年代看得到的数据：本站生成的几何（各级政区的约略范围、界线）只用这个年代配置里列出的文件（periods.ts 的 generated），
@@ -54,25 +55,6 @@ export function checkPeriodFiles(data: Dataset, periods: Period[]): string[] {
     ...[...used].filter((f) => !listed.has(f)).map((f) => `生成的几何 ${f} 没有列进任何年代的 generated，地图上不会画`),
   ];
 }
-
-export const stateAt = (e: Entity, year: number): GeoState | undefined => e.states.find((s) => within(s, year));
-
-const mainNames = (e: Entity) => e.names.filter((n) => !n.alias && !n.seat);
-
-/** 这一年还没有、以后才有的地方：主名都从这一年以后开始 */
-export const notYet = (e: Entity, year: number) => {
-  const main = mainNames(e);
-  return main.length > 0 && main.every((n) => n.begin > year);
-};
-
-/** 这一年已经没有的地方：主名到这一年以前都结束了 */
-export const gone = (e: Entity, year: number) => {
-  const main = mainNames(e);
-  return main.length > 0 && main.every((n) => n.end < year);
-};
-
-/** 这一年在不在（按主名的年份） */
-export const existsAt = (e: Entity, year: number) => mainNames(e).some((n) => within(n, year));
 
 /** 飞过去、画圈、显示坐标用的位置：当年的位置；以后才有的地方，取它最早的位置；已经没有的，取它最后的位置 */
 export const placeAt = (e: Entity, year: number): GeoState | undefined =>
@@ -104,14 +86,6 @@ export function periodOfSpan(span: { begin: number; end: number }, current: Peri
   return near.includes(current) ? current : nearestPeriod(near, current);
 }
 
-/** 离一段年份最近的年代，在这段年份里的算零距离；一样近的都算 */
-export function periodsNearSpan(span: { begin: number; end: number }, periods: Period[]): Period[] {
-  const dist = (p: Period) => (p.year < span.begin ? span.begin - p.year : p.year > span.end ? p.year - span.end : 0);
-  const best = Math.min(...periods.map(dist));
-  return periods.filter((p) => dist(p) === best);
-}
-
-export const formatYear = (y: number) => (y < 0 ? `前${-y}` : `${y}`);
 export const formatRange = (b: number, e: number) => (b === e ? formatYear(b) : `${formatYear(b)}–${formatYear(e)}`);
 
 /** 地图标签：主名称，加上要括注的别名，如「沛（小沛）」 */
