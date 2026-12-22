@@ -183,6 +183,8 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         rank,
         // 画方框的城；都城、一级治所等级更高，照旧画圆点
         ...(rank === 2 && isSeatCity(e, p) ? { square: true } : {}),
+        // 名字避开圆点的年代，同一档里关口的名字先摆：不然 5 级时山海关的名字会让给旁边的前屯卫
+        ...(p.namesAvoidDots && e.kind === "pass" ? { first: true } : {}),
       },
       geometry: s.geometry,
     });
