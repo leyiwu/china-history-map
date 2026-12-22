@@ -37,6 +37,28 @@
       "note": "雅称",
       "begin": 1367,
       "end": 1644
+    },
+    {
+      "name": "上海",
+      "trad": "上海",
+      "pinyin": "Shanghai",
+      "alias": true,
+      "nearby": true,
+      "note": "府城东北面的县，今上海市区",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上海县",
+      "trad": "上海縣",
+      "pinyin": "Shanghai Xian",
+      "alias": true,
+      "nearby": true,
+      "note": "县名",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
     }
   ],
   "states": [

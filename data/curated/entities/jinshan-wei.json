@@ -1,0 +1,86 @@
+{
+  "id": "jinshan-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金山卫",
+      "trad": "金山衛",
+      "pinyin": "Jinshan Wei",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "金山",
+      "trad": "金山",
+      "pinyin": "Jinshan",
+      "alias": true,
+      "note": "《明史》里的简称；镇江的江边另有金山",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "小官场",
+      "trad": "小官場",
+      "pinyin": "Xiaoguanchang",
+      "alias": true,
+      "note": "筑城的地方原来的名字，《明史·兵志三》这样写",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "小官镇",
+      "trad": "小官鎮",
+      "pinyin": "Xiaoguan Zhen",
+      "alias": true,
+      "note": "就是小官场，《读史方舆纪要》这样写",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3186,
+          30.7296
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市金山区金山卫镇",
+    "formerly": [
+      "上海市金山县金山卫"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "松江府海边的大城，「衛城周十二里，為府境東南之險，當浙、直要衝」（《读史方舆纪要》卷二十四）。《明史·地理志一》华亭县：「東南有金山衛，又東有青村守禦千戶所，俱洪武二十年二月置」；《兵志三》说建在「松江之小官場」。卫名来自对面海里的金山。嘉靖三十二年（1553）起江南副总兵驻在这里，四十三年（1564）移到吴淞（《职官志五》）。三十四年（1555）三月，广西田州瓦氏等几路土兵先到，总督张经叫他们「分屯金山衛、閔港、乍浦，掎賊三面」，围住柘林一带的倭寇，等永顺、保靖的兵到了再打（《张经传》）。清代的金山县起先就设在这座城里，《清史稿·地理志五》：「初治衛城，尋徙洙涇鎮」。坐标取 CHGIS SYS_ID 40488（金山县，1731–1758），原注「上海金山县南金山卫」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1",
+    "fyjy-24",
+    "mingshi-91",
+    "mingshi-76",
+    "mingshi-205",
+    "qingshigao-dili5"
+  ]
+}

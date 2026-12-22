@@ -1,0 +1,54 @@
+{
+  "id": "baishuiyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "白水洋",
+      "trad": "白水洋",
+      "pinyin": "Baishuiyang",
+      "begin": 1561,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1561,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9043,
+          28.8984
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "chtb-9"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省临海市白水洋镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1561,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-92"
+      ]
+    }
+  ],
+  "notes": "台州府城西面的村镇，1561 年台州之战，戚继光在这里围歼倭寇。《筹海图编》卷九：五月，两千多倭寇避开府城往仙居走，戚继光带一千五百人赶到上风岭设伏，把他们打散，逃走的「奔白水洋朱家」，官兵围住放火，「賊盡死」。卷五也说「圍於白水洋民居火攻之賊遂盡絶」。《读史方舆纪要》卷九十二写在台州府临海县下面：「圍之於白水洋民居，焚而殪之」。《明史·戚继光传》没有提这个地名，只说「邀擊之仙居，道無脫者」。地名从哪年开始有待考，这里从那一年算起。坐标取底图（OpenStreetMap）上的白水洋镇，打仗的村子在哪里待考。",
+  "sources": [
+    "osm",
+    "chtb-9",
+    "chtb-5",
+    "fyjy-92",
+    "mingshi-212"
+  ]
+}

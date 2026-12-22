@@ -1,0 +1,91 @@
+{
+  "id": "putuoshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "普陀山",
+      "trad": "普陀山",
+      "pinyin": "Putuo Shan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "岛"
+    },
+    {
+      "name": "普陀",
+      "trad": "普陀",
+      "pinyin": "Putuo",
+      "alias": true,
+      "note": "简称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "补陀落迦山",
+      "trad": "補陀落迦山",
+      "pinyin": "Butuoluojia Shan",
+      "alias": true,
+      "note": "梵文名字的音译，《读史方舆纪要》这样写",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "普陀落伽山",
+      "trad": "普陀落伽山",
+      "pinyin": "Putuoluojia Shan",
+      "alias": true,
+      "note": "《明史·地理志》的写法",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "梅岑山",
+      "trad": "梅岑山",
+      "pinyin": "Meicen Shan",
+      "alias": true,
+      "note": "别名，相传来自汉代的梅福",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.385,
+          30.0097
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省舟山市普陀区普陀山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "舟山东面的小岛，观音的道场。《明一统志》卷四十六：「寶陀寺〈在補陀落迦山世傳觀音現像於此」。《读史方舆纪要》卷九十二说它「在故昌國縣東百五十里海中」，「往時日本、高麗、新羅諸國皆由此取道，以候風信」。嘉靖三十二年（1553）八月，倭寇「登普陀依險為巢」，俞大猷等人分几路登山，「俘馘無遺」（《筹海图编》卷五）；第二年倭寇又占了这里，俞大猷再攻，「半登，賊突出，殺武舉火斌等三百人」（《明史·俞大猷传》）。坐标取 Wikidata Q716232（普陀山）。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5",
+    "mytz-46",
+    "chtb-5",
+    "mingshi-212"
+  ]
+}

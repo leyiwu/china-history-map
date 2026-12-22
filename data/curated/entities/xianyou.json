@@ -1,0 +1,64 @@
+{
+  "id": "xianyou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仙游",
+      "trad": "仙遊",
+      "pinyin": "Xianyou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仙游县",
+      "trad": "仙遊縣",
+      "pinyin": "Xianyou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.6837,
+          25.3646
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省仙游县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "兴化府西面的县城。嘉靖四十三年（1564）二月，倭寇的余部会合新来的一万多人「圍仙游三日」，戚继光「擊敗之城下，又追敗之王倉坪」（《明史·戚继光传》）；《世宗本纪二》：「倭犯仙遊，總兵官戚繼光大敗之，福建倭平」。王仓坪在南面的同安县（《读史方舆纪要》卷九十九）。《明史·地理志六》：仙游在兴化「府西」；《纪要》卷九十六：「府西八十里」，城墙嘉靖二年「改用石砌，七年始成。周六里有奇」。坐标取 CHGIS SYS_ID 40300（仙游县，742–1911），原注「福建省仙游县」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili6",
+    "mingshi-212",
+    "mingshi-18",
+    "fyjy-96",
+    "fyjy-99"
+  ]
+}

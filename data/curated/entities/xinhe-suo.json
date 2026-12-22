@@ -1,0 +1,62 @@
+{
+  "id": "xinhe-suo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新河",
+      "trad": "新河",
+      "pinyin": "Xinhe",
+      "begin": 1386,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "新河所",
+      "trad": "新河所",
+      "pinyin": "Xinhe Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归海门卫管；运河上另有南阳新河",
+      "begin": 1386,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1386,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4516,
+          28.4757
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省温岭市新河镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1386,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "台州府太平县海边的所城，归海门卫管。《明史·地理志五》太平县：「東北有新河千戶所，洪武十九年十二月置」；《读史方舆纪要》卷九十二作洪武二十年建，「城周四里有奇。所去松門、隘頑、黃巖各五十里，所謂適中之地也」。年份这里照《明史》。嘉靖四十年（1561）四月台州之战，倭寇从东面的周洋港上岸，二十六日「擁衆薄城下攻城」；佥事唐尧臣和戚继光的部将迎战，倭寇「潰亂傷甚」，夜里退走（《筹海图编》卷九）。接着就是台州城外花街和白水洋两仗。坐标取 Wikidata Q11083154（今新河镇），所城在镇上哪里待考。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5",
+    "chtb-9"
+  ]
+}

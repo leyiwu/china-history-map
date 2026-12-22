@@ -1,0 +1,71 @@
+{
+  "id": "niutian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "牛田",
+      "trad": "牛田",
+      "pinyin": "Niutian",
+      "begin": 1562,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "牛田场",
+      "trad": "牛田場",
+      "pinyin": "Niutian Chang",
+      "alias": true,
+      "note": "盐场名",
+      "begin": 1562,
+      "end": 1644
+    },
+    {
+      "name": "龙田",
+      "trad": "龍田",
+      "pinyin": "Longtian",
+      "alias": true,
+      "note": "今名",
+      "begin": 1562,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1562,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.465,
+          25.5988
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-longtian"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省福清市龙田镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1562,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-96"
+      ]
+    }
+  ],
+  "notes": "福清东南海边的盐场，1562 年戚继光入闽的第二仗。《明史·戚继光传》：倭寇「新至者營牛田，而酋長營興化，東南互為聲援」；戚继光打下横屿，「乘勝至福清，搗敗牛田賊，覆其巢」，接着追到兴化。《读史方舆纪要》卷九十六：「牛田場鹽課司，在縣東南三十里」；又说「嘉靖三十四年倭攻鎮東衛，參將戚繼光大破之於此」，可是他四十一年（1562）才到福建，年份恐怕有误，这里照《明史》。今天的龙田镇原来就叫牛田，当地话里还这么叫（据维基百科「龙田镇」）。坐标取 Wikidata Q11181680（龙田镇）。地名从哪年开始有待考，这里从 1562 年算起。",
+  "sources": [
+    "wikidata",
+    "zhwiki-longtian",
+    "mingshi-212",
+    "fyjy-96"
+  ]
+}

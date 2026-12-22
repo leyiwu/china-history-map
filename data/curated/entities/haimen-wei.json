@@ -1,0 +1,71 @@
+{
+  "id": "haimen-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海门",
+      "trad": "海門",
+      "pinyin": "Haimen",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "海门卫",
+      "trad": "海門衛",
+      "pinyin": "Haimen Wei",
+      "alias": true,
+      "note": "驻这里的卫；扬州府另有海门县",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "椒江",
+      "trad": "椒江",
+      "pinyin": "Jiaojiang",
+      "alias": true,
+      "note": "城北的江名，也是今天的区名",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4404,
+          28.6734
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省台州市椒江区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "台州湾口的卫城，椒江从城北入海，上通台州、黄岩两座城。《明史·地理志五》说海门卫「洪武二十年二月置」；《读史方舆纪要》卷九十二：「府東九十里」，「築城周七里有奇。嘉靖三十二年重修。領所四，衛爲浙東門户，三面阻水，倭易登泊」。桃渚、新河两个所都归它管。明初浙江的备倭都司就驻在这里，《筹海图编》卷五：「國初全浙設備倭都司一員而獨駐守海門其所係之重可知」。扬州府的通州另有海门县，不是这里。坐标取 Wikidata Q11151403（今海门街道）。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5",
+    "chtb-5"
+  ]
+}

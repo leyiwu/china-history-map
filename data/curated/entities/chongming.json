@@ -1,0 +1,119 @@
+{
+  "id": "chongming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇明",
+      "trad": "崇明",
+      "pinyin": "Chongming",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "崇明县",
+      "trad": "崇明縣",
+      "pinyin": "Chongming Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "平洋沙",
+      "trad": "平洋沙",
+      "pinyin": "Pingyang Sha",
+      "alias": true,
+      "nearby": true,
+      "note": "《读史方舆纪要》说 1554 年的县城建在这片沙洲上；《明史·地理志》说 1585 年才搬到这里",
+      "begin": 1554,
+      "end": 1584,
+      "level": "地名"
+    },
+    {
+      "name": "平阳沙",
+      "trad": "平陽沙",
+      "pinyin": "Pingyang Sha",
+      "alias": true,
+      "nearby": true,
+      "note": "就是平洋沙，《读史方舆纪要》另一处这样写",
+      "begin": 1554,
+      "end": 1584,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1529,
+      "end": 1553,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.376,
+          31.8182
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    },
+    {
+      "begin": 1554,
+      "end": 1584,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2049,
+          31.8132
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    },
+    {
+      "begin": 1585,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3899,
+          31.6276
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市崇明区",
+    "formerly": [
+      "上海市崇明县"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "长江口沙洲上的县城，沙洲常被水冲塌，县城跟着搬。《明史·地理志一》：「舊治在縣東北曰東沙，爲海所圮。永樂十九年、嘉靖八年、三十三年三遷，亦俱圮於水。萬曆十三年遷於平洋沙巡檢司，即今治也」。1582 年的县城，就是嘉靖三十三年（1554）搬去的那一处。《读史方舆纪要》卷二十四的说法不大一样：1554 年的城就在平洋沙（一处说嘉靖三十二年移来，一处说二十九年选址、三十三年筑城），万历十四年改建到长沙。嘉靖三十三年四月，倭寇「陷崇明，知縣唐一岑死之」（《明史·世宗本纪二》）；《纪要》却说这一年倭寇「攻新城東門，不能陷，乃却」。坐标取 CHGIS SYS_ID 40388、40389、40390（崇明县，1529–1553、1554–1584、1585–1911），1582 年在 40389，原注「今上海市崇明县西北部三星乡以西」；1529 年以前的城址没有录。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1",
+    "fyjy-24",
+    "mingshi-18"
+  ]
+}

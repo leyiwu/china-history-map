@@ -1,0 +1,89 @@
+{
+  "id": "xiamen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "厦门",
+      "trad": "廈門",
+      "pinyin": "Xiamen",
+      "begin": 1394,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "中左所",
+      "trad": "中左所",
+      "pinyin": "Zhongzuo Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归永宁卫管",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "嘉禾屿",
+      "trad": "嘉禾嶼",
+      "pinyin": "Jiahe Yu",
+      "alias": true,
+      "note": "岛名",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "鹭屿",
+      "trad": "鷺嶼",
+      "pinyin": "Lu Yu",
+      "alias": true,
+      "note": "岛的别名，见《读史方舆纪要》",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "夏门",
+      "trad": "夏門",
+      "pinyin": "Xiamen",
+      "alias": true,
+      "note": "《筹海图编》四库全书本的写法",
+      "begin": 1394,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0867,
+          24.458
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-99"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省厦门市思明区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "同安县海岛上的所城。《明史·地理志六》同安县：「又西南有永寧中左千戶所，在嘉禾嶼，即廈門也，洪武二十七年二月置」（永宁卫在泉州海边，和四川的永宁卫不是一处）。《读史方舆纪要》卷九十九：「築城戍守，周二里有奇」；岛「舊嘗產嘉禾，因名。一名鷺嶼，一名廈門，廣袤五十餘里」。浯屿的水寨后来搬进了厦门，《筹海图编》卷四说「不知何年」，《纪要》说在成化年间。嘉靖三十八年（1559）官兵在所城西面的白石头澳打败过倭寇（《纪要》引《海防考》）。坐标取 Wikidata Q10875473（中左守御千户所城）。",
+  "sources": [
+    "wikidata",
+    "fyjy-99",
+    "mingshi-dili6",
+    "chtb-4"
+  ]
+}

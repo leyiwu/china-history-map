@@ -27,6 +27,15 @@
       "note": "《明史·兵志三》的写法",
       "begin": 1366,
       "end": 1644
+    },
+    {
+      "name": "王江镇",
+      "trad": "王江鎮",
+      "pinyin": "Wangjiang Zhen",
+      "alias": true,
+      "note": "明初设镇时的名字，见《读史方舆纪要》",
+      "begin": 1366,
+      "end": 1644
     }
   ],
   "states": [

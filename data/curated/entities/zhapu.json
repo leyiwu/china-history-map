@@ -1,0 +1,96 @@
+{
+  "id": "zhapu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乍浦",
+      "trad": "乍浦",
+      "pinyin": "Zhapu",
+      "begin": 1386,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "乍浦所",
+      "trad": "乍浦所",
+      "pinyin": "Zhapu Suo",
+      "alias": true,
+      "note": "驻这里的守御千户所",
+      "begin": 1386,
+      "end": 1644
+    },
+    {
+      "name": "沈家庄",
+      "trad": "沈家莊",
+      "pinyin": "Shenjiazhuang",
+      "alias": true,
+      "nearby": true,
+      "note": "平湖县城东面，1556 年徐海死在这里，见《读史方舆纪要》",
+      "begin": 1556,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "沈庄",
+      "trad": "沈莊",
+      "pinyin": "Shenzhuang",
+      "alias": true,
+      "nearby": true,
+      "note": "就是沈家庄，《明史·胡宗宪传》这样写",
+      "begin": 1556,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "梁庄",
+      "trad": "梁莊",
+      "pinyin": "Liangzhuang",
+      "alias": true,
+      "nearby": true,
+      "note": "徐海离开乍浦以后扎营的地方，《明史·世宗本纪》说他败在这里；确切的位置待考",
+      "begin": 1556,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1386,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0911,
+          30.6058
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省平湖市乍浦镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1386,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "杭州湾北岸的所城，在海盐、平湖两县交界的海边。《明史·地理志五》海盐县：「東北有守禦乍浦千戶所，東南有澉浦守禦千戶所，俱洪武十九年十月置」；《读史方舆纪要》卷九十一写在平湖县下面：「縣東南二十里，與海鹽縣接界」，「明朝洪武中築城浦上，以爲備禦」。嘉靖三十五年（1556），徐海领一万多人攻乍浦，又去围桐乡。胡宗宪用计让他和同伙陈东、麻叶翻了脸；他带五百人离开乍浦，「別營梁莊」，官兵随即烧了乍浦的营寨。后来他搬到沈庄，在那里被围，「投水死」（《明史·胡宗宪传》）。《世宗本纪二》记的是七月「胡宗憲破倭於乍浦」，八月「胡宗憲襲破海賊徐海於梁莊」。坐标取 Wikidata Q1021805（今乍浦镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-91",
+    "mingshi-dili5",
+    "mingshi-205",
+    "mingshi-18"
+  ]
+}

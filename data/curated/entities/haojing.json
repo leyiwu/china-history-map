@@ -1,0 +1,89 @@
+{
+  "id": "haojing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "濠镜",
+      "trad": "濠鏡",
+      "pinyin": "Haojing",
+      "begin": 1535,
+      "end": 1644,
+      "level": "港"
+    },
+    {
+      "name": "澳门",
+      "trad": "澳門",
+      "pinyin": "Aomen",
+      "alias": true,
+      "note": "今名",
+      "begin": 1535,
+      "end": 1644
+    },
+    {
+      "name": "壕镜",
+      "trad": "壕鏡",
+      "pinyin": "Haojing",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1535,
+      "end": 1644
+    },
+    {
+      "name": "濠镜澳",
+      "trad": "濠鏡澳",
+      "pinyin": "Haojing Ao",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1535,
+      "end": 1644
+    },
+    {
+      "name": "香山澳",
+      "trad": "香山澳",
+      "pinyin": "Xiangshan Ao",
+      "alias": true,
+      "note": "《明史·佛郎机传》里的另一个叫法",
+      "begin": 1535,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1535,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5473,
+          22.198
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-325"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "澳门特别行政区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1535,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-325"
+      ]
+    }
+  ],
+  "notes": "香山县南面的海港，就是澳门，1582 年住着葡萄牙人（《明史》叫佛郎机）。《明史·佛郎机传》：「壕鏡在香山縣南虎跳門外」。外国商船互市的地方，嘉靖十四年（1535）移到这里：「指揮黃慶納賄，請於上官，移之壕鏡，歲輸課二萬金，佛郎機遂得混入」，后来「築室建城，雄踞海畔，若一國然」。葡萄牙人哪一年住进来，还有 1553、1557 两说（据维基百科「澳门历史」），这里照《明史》从 1535 年算起。《读史方舆纪要》卷一百一写作「濠鏡澳」。坐标取 Wikidata Q1334373（澳门半岛）。",
+  "sources": [
+    "wikidata",
+    "mingshi-325",
+    "zhwiki-aomen",
+    "fyjy-101"
+  ]
+}

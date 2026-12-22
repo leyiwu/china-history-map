@@ -1,0 +1,92 @@
+{
+  "id": "wusong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吴淞",
+      "trad": "吳淞",
+      "pinyin": "Wusong",
+      "begin": 1386,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "吴淞所",
+      "trad": "吳淞所",
+      "pinyin": "Wusong Suo",
+      "alias": true,
+      "note": "驻这里的吴淞江守御千户所",
+      "begin": 1386,
+      "end": 1644
+    },
+    {
+      "name": "呉淞所",
+      "trad": "呉淞所",
+      "pinyin": "Wusong Suo",
+      "alias": true,
+      "note": "吴淞所，《筹海图编》四库全书本的写法",
+      "begin": 1386,
+      "end": 1644
+    },
+    {
+      "name": "宝山",
+      "trad": "寶山",
+      "pinyin": "Baoshan",
+      "alias": true,
+      "note": "清代设在这座城里的县，今宝山区；明代另有宝山所，在嘉定县东南八十里",
+      "begin": 1386,
+      "end": 1644
+    },
+    {
+      "name": "吴淞口",
+      "trad": "吳淞口",
+      "pinyin": "Wusong Kou",
+      "alias": true,
+      "nearby": true,
+      "note": "所城南面的江口，今黄浦江入长江的地方",
+      "begin": 1386,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1554,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4873,
+          31.4079
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-24"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市宝山区友谊路街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1386,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "吴淞江口的所城，管江南水陆防务的副总兵驻在这里。《明史·地理志一》嘉定县：「又東南有吳淞江守禦千戶所，洪武十九年置」。海潮冲刷，旧城「東北隅漸傾入海」；嘉靖三十二年（1553）「倭寇突犯，舊城潰。明年改築新城，周七百二十丈」（《读史方舆纪要》卷二十四）。图上的点是新城，旧城在哪里待考。嘉靖四十三年（1564），江南副总兵从金山卫「改駐吳淞，專管江南水陸兵務」（《古今图书集成·戎政典》卷三十五引《会典》）；《纪要》说三十八年就「命總兵官專駐吳淞」了。清代的宝山县就设在这座城里：《清史稿·地理志五》「故嘉定縣吳淞所」。坐标取 CHGIS SYS_ID 40394（宝山县，1724–1911），原注「今上海宝山区友谊街道」。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-24",
+    "mingshi-dili1",
+    "gjtsjc-rongzheng35",
+    "qingshigao-dili5"
+  ]
+}
