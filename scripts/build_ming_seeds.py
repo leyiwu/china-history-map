@@ -24,7 +24,7 @@
      《明史》写了万历十一年以后才设的不这样补。宣府一带的卫堡清代改了县名，按《清史稿》对（LATER_NAME）；
      CHGIS 从头到尾都没有的，只补靠近省界、影响省界走向的二十来处，用今天同名县城的位置（MODERN_SEAT，Wikidata）
   5. CHGIS 1582 年有、《明史》名单里对不上的点：落在哪个 CHGIS 府级多边形里，就算哪个府、哪个省（列进清单）；
-     多边形也对不上《明史》的府的，看 POLYGON_PROVINCE，再没有就不用
+     多边形也对不上《明史》的府的，看 POLYGON_PROVINCE，再没有就不用；《明史》说 1582 年已经裁掉的，见 NOT_IN_1582
 坐标取 CHGIS 记录里的 X_COOR、Y_COOR 字段（同 build_county_seeds.py）；字段不对、图形里的点才对的几条见 SHAPE_POINT。
 辽东都司没有 CHGIS 点，用本站逐条整理的卫城记录（在 build_sheng_voronoi.py 里加），不在这里。
 """
@@ -76,6 +76,13 @@ POLYGON_PROVINCE: dict[str, tuple[str | None, str]] = {
 POINT_PROVINCE: dict[int, tuple[str, str]] = {
     200159: ("sichuan-buzhengsi", "重安长官司：《明史·地理志七》甕安：「又有重安長官司，永樂四年九月置，俱屬播州宣慰司，"
                                   "萬曆二十九年四月俱省入甕安縣」；CHGIS 的点落在平越卫的多边形里"),
+}
+
+# CHGIS 1582 年有点、《明史》说这一年没有的，不用：SYS_ID → 依据。
+# 府级多边形照旧归省：check_sheng_1582.py 比的是 CHGIS 的说法，这块会列在「CHGIS 有、本站在明以外的」里
+NOT_IN_1582: dict[int, str] = {
+    212145: "孟琏长官司：《明史·云南土司三》「嘉靖中，孟璉與孟養、孟密諸部仇殺數十年，司廢。至萬歷十三年，隴川平，復設」；"
+            "CHGIS 府级是 1406–1708 年一条，县级的两条也断开（45440 到 1527 年，45441 从 1584 年起）",
 }
 
 # 坐标字段不对、图形里的点才对的（别的记录对不上时相反，是图形不对，见 build_county_seeds.py）：SYS_ID → 依据。用图形里的点。
@@ -207,14 +214,14 @@ def main() -> None:
     ms = json.loads(UNITS.read_text(encoding="utf-8"))
 
     # CHGIS 1582 年有效的县级点、府级点；1582 年以后才开始的另放
-    pts, later_pts = [], []
+    pts, later_pts, gone = [], [], []
     for zname, level in (("v6_time_cnty_pts_utf_wgs84.zip", "县级"), ("v6_time_pref_pts_utf_wgs84.zip", "府级")):
         for rec, shp in read_zip_shapes(zname):
             if not valid_in(rec, YEAR) and not YEAR < rec["BEG_YR"] <= 1911:
                 continue
             use_field = rec["X_COOR"] and rec["Y_COOR"] and rec["SYS_ID"] not in SHAPE_POINT
             pt = Point(rec["X_COOR"], rec["Y_COOR"]) if use_field else Point(shp.points[0])
-            (pts if valid_in(rec, YEAR) else later_pts).append(
+            (later_pts if not valid_in(rec, YEAR) else gone if rec["SYS_ID"] in NOT_IN_1582 else pts).append(
                 {"sys_id": rec["SYS_ID"], "name": rec["NAME_CH"], "type": rec["TYPE_CH"], "level": level,
                  "beg": rec["BEG_YR"], "end": rec["END_YR"], "pt": pt, "key": key(rec["NAME_CH"])})
     by_key: dict[tuple[str, str], list[dict]] = {}
@@ -472,7 +479,8 @@ def main() -> None:
         if us:
             u = us[0]
             pgn_top[g["sys_id"]] = [{"prov": u["prov"], "name": u["top"], "unit": u["name"]}]
-    extra, dropped, extra_ids = [], [], set()
+    extra, extra_ids = [], set()
+    dropped = [f"CHGIS {p['sys_id']} {p['name']}（{p['type']}）：1582 年没有（{NOT_IN_1582[p['sys_id']]}）" for p in gone]
     for p in pts:
         if p["sys_id"] in used:
             continue
@@ -544,7 +552,7 @@ def main() -> None:
     lines.append(f"《明史·地理志》府州县等 {n_units} 个、府级 {len(tops)} 个；找到治所点 "
                  f"{len(seeds) - len(extra)} 个（其中 {len(later_used)} 个用 CHGIS 清代的点、{len(modern_used)} 个用今天县城的位置补；府治 {sum(1 for s in seeds if s['properties']['basis'] == '府治')}），"
                  f"对不上 {len(unmatched)} 个；CHGIS 1582 年有、《明史》名单里没有、按多边形归府的 {len(extra)} 个，"
-                 f"不用的 {len(dropped)} 个（CHGIS 1582 年共 {len(pts)} 个点）")
+                 f"不用的 {len(dropped)} 个（CHGIS 1582 年共 {len(pts) + len(gone)} 个点）")
     per = {}
     for f in seeds:
         per[f["properties"]["prov"]] = per.get(f["properties"]["prov"], 0) + 1
