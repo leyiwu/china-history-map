@@ -29,6 +29,8 @@ type Props = {
   initialView: ViewState;
   features: FeatureCollection<Geometry>;
   seatFrom: SeatFrom;
+  /** 城名避开别处的圆点、方框：随年代变，见 periods.ts */
+  namesAvoidDots: boolean;
   /** 地图署名里的历史数据部分（引用文字、推算方法、史料）：随年代变 */
   attribution: string[];
   selectedId: string | null;
@@ -91,6 +93,8 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   // 替圆点、方框占位的看不见的图标，和它们同一级出现（用处见 addHistoricalLayers 里的河名）
   "hist-site-keepout": { base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]], tiers: byRank },
   "jun-keepout": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
+  // 同样的占位，小一号，摆在城名前面：城名避开别处的圆点、方框（只有一些年代打开，见 periods.ts 的 namesAvoidDots）
+  "hist-site-dodge": { base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]], tiers: byRank },
 };
 const groupIds = (g: string) => [...GROUPS[g].tiers.map((t) => `${g}-${t.key}`), `${g}-sel`];
 const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
@@ -105,6 +109,8 @@ const HIST_LAYERS = {
   histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
+/** 名字避开圆点时，这几层找不到空位也照写，可以压住别处的圆点：都城、一级治所、二级政区 */
+const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds("jun-label")];
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
 const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-river-label", "hist-canal-hit", "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
 
@@ -150,7 +156,7 @@ export function MapView(props: Props) {
         map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
         addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
         readyRef.current = true;
-        applyVisibility(map, propsRef.current.visibility);
+        applyVisibility(map, propsRef.current.visibility, propsRef.current.namesAvoidDots);
         applySelection(map, propsRef.current.selectedId);
         updateMeasure(map, propsRef.current.measurePoints);
         propsRef.current.onMapReady(map);
@@ -220,8 +226,8 @@ export function MapView(props: Props) {
     container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   }, [attribution]);
   useEffect(() => {
-    if (mapRef.current && readyRef.current) applyVisibility(mapRef.current, props.visibility);
-  }, [props.visibility]);
+    if (mapRef.current && readyRef.current) applyVisibility(mapRef.current, props.visibility, props.namesAvoidDots);
+  }, [props.visibility, props.namesAvoidDots]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) applySelection(mapRef.current, props.selectedId);
   }, [props.selectedId]);
@@ -610,7 +616,14 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, 0.6], "text-anchor": "top" },
     paint: { "text-color": THEME.junLabel, "text-halo-color": PAPER, "text-halo-width": 1.5 },
   });
-  addGroup(map, seat, "hist-site-label", siteLabel, ["r1", "r0", "sel"]);
+  addGroup(map, seat, "hist-site-label", siteLabel, ["r1", "r0"]);
+  // 圆点、方框先占位，底下各层的名字就写不到它们上面；选中的那个名字在最上面，不受影响。
+  // 占到离中心 4.5 像素：自己的名字最近也有约 5 像素，碰不到自己的占位
+  const dodge = { ...keepout, layout: { ...keepout.layout, "icon-padding": 4 } };
+  addGroup(map, seat, "hist-site-dodge", dodge, byRank.map((t) => t.key));
+  // 选中的圆点什么名字都不能压，包括 MAY_COVER_DOTS 的几层
+  addGroup(map, seat, "hist-site-dodge", { ...dodge, layout: { ...dodge.layout, "icon-allow-overlap": false } }, ["sel"]);
+  addGroup(map, seat, "hist-site-label", siteLabel, ["sel"]);
   map.addLayer({
     id: "zhou-label",
     type: "symbol",
@@ -671,7 +684,7 @@ const SEA_LAYERS = ["water", "water_name_point_label"];
 const seaOnly = ["in", ["get", "class"], ["literal", ["ocean", "sea"]]];
 const origFilters = new Map<string, unknown>();
 
-function applyVisibility(map: MLMap, v: LayerVisibility) {
+function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean) {
   for (const layer of map.getStyle().layers) {
     const g = modernGroupOf(layer);
     if (!g) continue;
@@ -689,10 +702,14 @@ function applyVisibility(map: MLMap, v: LayerVisibility) {
     for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
   };
   for (const [key, ids] of Object.entries(HIST_LAYERS)) show(ids, v[key as keyof LayerVisibility]);
-  // 占位只为河名服务。打开现代底图时不占：不然圆点附近的今地名也会被挤掉，读者就没法对照古今了
+  // 替河名占的位。打开现代底图时不占：不然圆点附近的今地名也会被挤掉，读者就没法对照古今了
   const keepout = v.histRivers && !v.modernBase;
   show(groupIds("hist-site-keepout"), keepout && v.histSites);
   show(groupIds("jun-keepout"), keepout && v.histJun);
+  // 替城名占的位，打开现代底图时也不占
+  const dodge = namesAvoidDots && v.histSites && !v.modernBase;
+  show(groupIds("hist-site-dodge"), dodge);
+  for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
 }
 
 function applySelection(map: MLMap, id: string | null) {

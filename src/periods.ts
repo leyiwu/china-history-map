@@ -34,6 +34,11 @@ export type Period = {
      */
     secondSeatLevels?: RegExp;
   };
+  /**
+   * 城名要不要避开别处的圆点、方框：地方录得密的年代打开（1582 年的长城沿线，名字会压住旁边的圆点）。
+   * 避不开的先不写，放大了再写。不写这一条，名字就只避开名字
+   */
+  namesAvoidDots?: boolean;
   /** 图层面板和图例里只属于这个年代的字样 */
   labels: {
     /** 图层面板：一级政区（范围、界线和名字一起开关） */
@@ -131,6 +136,7 @@ export const PERIODS: Period[] = [
       // 府和直隶州只录了城，不画范围：按泰森多边形试推过，和 CHGIS 的府级范围比，府的重合率中位数 72%，卫只有 36%
       secondSeatLevels: /^(府城|直隶州城)$/,
     },
+    namesAvoidDots: true,
     labels: {
       topLayer: "两京十三司（约略范围）",
       secondSeat: "都司治所",
