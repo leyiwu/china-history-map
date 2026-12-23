@@ -437,7 +437,7 @@ export default function App() {
               {drawn((e) => e.kind === "canal") && <li><span className="sw sw-canal" />运河（推定示意）</li>}
               {drawn((e) => e.kind === "lake" && !e.prominence) && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
               {drawn((e) => e.kind === "lake" && !!e.prominence) && <li><span className="sw sw-lake" />湖（大小待考的，只标位置）</li>}
-              {drawn((e) => e.kind === "mountain") && <li><span className="sw sw-peak" />名山（大一点的是五岳）</li>}
+              {period.labels.mountains && drawn((e) => e.kind === "mountain") && <li><span className="sw sw-peak" />{period.labels.mountains}</li>}
             </>
           )}
           {hasWall && visibility.histWall && <li><span className="sw sw-wall" />今天还在的长城遗迹，各个朝代的都有</li>}

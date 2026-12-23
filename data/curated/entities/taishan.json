@@ -29,6 +29,44 @@
       "level": "五岳",
       "alias": true,
       "note": "五岳之一"
+    },
+    {
+      "name": "泰山",
+      "trad": "泰山",
+      "pinyin": "Taishan",
+      "begin": 25,
+      "end": 220,
+      "level": "五岳"
+    },
+    {
+      "name": "岱山",
+      "trad": "岱山",
+      "pinyin": "Daishan",
+      "begin": 25,
+      "end": 220,
+      "level": "五岳",
+      "alias": true,
+      "note": "《郡国志》：「岱山在西北」"
+    },
+    {
+      "name": "岱宗",
+      "trad": "岱宗",
+      "pinyin": "Daizong",
+      "begin": 25,
+      "end": 220,
+      "level": "五岳",
+      "alias": true,
+      "note": "《风俗通义》：「一曰岱宗」"
+    },
+    {
+      "name": "东岳",
+      "trad": "東嶽",
+      "pinyin": "Dongyue",
+      "begin": 25,
+      "end": 220,
+      "level": "五岳",
+      "alias": true,
+      "note": "五岳之一"
     }
   ],
   "states": [
@@ -48,6 +86,24 @@
         "wikidata"
       ],
       "geometryChanges": "取今天的位置（Wikidata Q216059）"
+    },
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1,
+          36.2667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "hhs-jgz3",
+        "fsty-10",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q216059）"
     }
   ],
   "modern": {
@@ -55,7 +111,7 @@
     "province": "山东"
   },
   "prominence": 1,
-  "notes": "《明史·地理志》泰安州（济南府）：「北有泰山，即岱宗也，亦曰東嶽，汶水出焉」。朝廷祭祀的五岳之一（《明史·礼志》）。",
+  "notes": "东汉：《郡国志》博县（泰山郡）：「有泰山廟。岱山在西北」。五岳里排第一：「故為五嶽之長」（应劭《风俗通义》）。 明代：《明史·地理志》泰安州（济南府）：「北有泰山，即岱宗也，亦曰東嶽，汶水出焉」。朝廷祭祀的五岳之一（《明史·礼志》）。",
   "novelNotes": [
     {
       "book": "水浒传",
@@ -63,6 +119,8 @@
     }
   ],
   "sources": [
+    "hhs-jgz3",
+    "fsty-10",
     "mingshi-dili2",
     "mingshi-49",
     "wikidata"

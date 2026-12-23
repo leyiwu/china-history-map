@@ -8,6 +8,31 @@
       "pinyin": "Bohai",
       "begin": 1368,
       "end": 1644
+    },
+    {
+      "name": "勃海",
+      "trad": "勃海",
+      "pinyin": "Bohai",
+      "begin": 25,
+      "end": 220
+    },
+    {
+      "name": "渤海",
+      "trad": "渤海",
+      "pinyin": "Bohai",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "后来的写法"
+    },
+    {
+      "name": "沧海",
+      "trad": "滄海",
+      "pinyin": "Canghai",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "曹操《步出夏门行》：「東臨碣石，以觀滄海」"
     }
   ],
   "states": [
@@ -26,13 +51,31 @@
         "mytz-25"
       ],
       "geometryChanges": "名字写在这片海的中间"
+    },
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.85,
+          38.6
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hanshu-6"
+      ],
+      "geometryChanges": "名字写在这片海的中间"
     }
   ],
   "modern": {
     "name": "今渤海"
   },
-  "notes": "《明一统志》辽东都司：「海之傍出者為渤，遼東延袤二千里，其南皆臨渤海」。",
+  "notes": "东汉：当时写作「勃海」，《汉书·武帝纪》：「東臨勃海，望祠蓬萊」。曹操的《步出夏门行》「東臨碣石，以觀滄海」（《宋书·乐志》），一般认为说的也是这片海。 明代：《明一统志》辽东都司：「海之傍出者為渤，遼東延袤二千里，其南皆臨渤海」。",
   "sources": [
+    "hanshu-6",
+    "songshu-21",
     "mytz-25"
   ]
 }

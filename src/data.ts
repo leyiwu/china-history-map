@@ -174,7 +174,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
       s.geometry.coordinates.forEach((at, i) => words("range", at, { name: [...name][i] }));
       continue;
     }
-    const prominence = e.prominence && { prominence: e.prominence };
+    const prominence = e.prominence && { prominence: s.prominence ?? e.prominence };
     const rank = ranks.get(e.id) ?? otherRank(e, year);
     features.push({
       type: "Feature",

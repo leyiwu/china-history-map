@@ -43,6 +43,8 @@ export type GeoState = {
   nameSpots?: [lng: number, lat: number, angle: number, side: 1 | -1][];
   /** 范围待考的湖：图标周围画一团水色，只说那里有一片大水，不是湖岸。写半径，公里 */
   haloKm?: number;
+  /** 这一段年份里的主次和记录上写的不一样时才写：大茂山在东汉是五岳里的恒山，打开就有；到明代只是一座名山 */
+  prominence?: Entity["prominence"];
   /** 几何是本站生成的（data/curated/generated/ 里的文件名，不带 .geojson）：只在把这个文件列进配置的年代画，见 periods.ts */
   generatedFile?: string;
 };

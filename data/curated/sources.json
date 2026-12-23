@@ -3250,5 +3250,23 @@
     "title": "OpenStreetMap 上今天还在的长城",
     "url": "https://www.openstreetmap.org/copyright",
     "citation": "© OpenStreetMap contributors，ODbL 1.0 许可。图上的长城遗迹照它画（2026-12 取），小弯抹平了；改编以后的文件 wall-remains.geojson 也用 ODbL。"
+  },
+  {
+    "id": "fsty-10",
+    "title": "《风俗通义·山泽》",
+    "url": "https://zh.wikisource.org/zh/%E9%A2%A8%E4%BF%97%E9%80%9A%E7%BE%A9/10",
+    "citation": "应劭《风俗通义》卷十，东汉末成书。维基文库本。"
+  },
+  {
+    "id": "hanshu-6",
+    "title": "《汉书·武帝纪》",
+    "url": "https://zh.wikisource.org/zh/%E6%BC%A2%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7006",
+    "citation": "班固《汉书》卷六。维基文库点校本。"
+  },
+  {
+    "id": "songshu-21",
+    "title": "《宋书·乐志三》",
+    "url": "https://zh.wikisource.org/zh/%E5%AE%8B%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B721",
+    "citation": "沈约《宋书》卷二十一，志第十一。录有曹操的《步出夏门行》。维基文库点校本。"
   }
 ]

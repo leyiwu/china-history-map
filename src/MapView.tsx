@@ -797,8 +797,13 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   // 替城名占的位，打开现代底图时也不占
   const dodge = namesAvoidDots && v.histSites && !v.modernBase;
   show(groupIds("hist-site-dodge"), dodge);
-  show(groupIds("land-dodge"), dodge && v.histRivers);
+  show(groupIds("land-dodge"), keepout);
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
+  // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
+  // 图标占的位只挡河名；山名等圆点、河名都摆好了再写，写不下的，放大了再写
+  const move = (ids: string[], before: string) => ids.forEach((id) => map.moveLayer(id, before));
+  move(groupIds("land-dodge"), namesAvoidDots ? "hist-site-dodge-sel" : "jun-keepout-all");
+  move(GROUPS["land-label"].tiers.map((t) => `land-label-${t.key}`), namesAvoidDots ? "land-label-sel" : "hist-river-label");
 }
 
 function applySelection(map: MLMap, id: string | null) {
