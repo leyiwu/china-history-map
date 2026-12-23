@@ -94,6 +94,8 @@ export default function App() {
     () => snapshotFeatures([...(view?.entities ?? []), ...(guest ? [guest] : [])], period, view?.borders),
     [view, period, guest],
   );
+  /** 照今天的河道画成实线的河，图例里也画实线 */
+  const solid = period.solidRivers ? " sw-solid" : "";
   /** 这一年地图上有没有画某一类东西（图例只列有的） */
   const drawn = (f: (e: Entity) => boolean) => (view?.entities ?? []).some((e) => f(e) && !!stateAt(e, year));
   /**
@@ -424,12 +426,16 @@ export default function App() {
           {/* 河道、湖泽只在这一年有的时候才列 */}
           {visibility.histRivers && (
             <>
-              {drawn((e) => e.kind === "river" && !e.lineColor) && <li><span className="sw sw-river" />河道（推定示意）</li>}
+              {drawn((e) => e.kind === "river" && !e.lineColor) && (
+                <li><span className={`sw sw-river${solid}`} />{period.solidRivers ? "河（照今天的河道画）" : "河道（推定示意）"}</li>
+              )}
               {(view?.entities ?? []).filter((e) => e.lineColor && stateAt(e, year)).map((e) => (
-                <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}`} />{nameAt(e, year).name}（推定示意）</li>
+                <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}${solid}`} />{nameAt(e, year).name}{period.solidRivers ? "" : "（推定示意）"}</li>
               ))}
               {drawn((e) => e.kind === "canal") && <li><span className="sw sw-canal" />运河（推定示意）</li>}
-              {drawn((e) => e.kind === "lake") && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
+              {drawn((e) => e.kind === "lake" && !e.prominence) && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
+              {drawn((e) => e.kind === "lake" && !!e.prominence) && <li><span className="sw sw-lake" />湖（大小待考的，只标位置）</li>}
+              {drawn((e) => e.kind === "mountain") && <li><span className="sw sw-peak" />名山（大一点的是五岳）</li>}
             </>
           )}
         </ul>
