@@ -3,6 +3,8 @@ import { flushSync } from "react-dom";
 
 /** 往下拖过多少像素，松手就收起来 */
 const FAR = 70;
+/** 动了多少像素才算拖。点一下、长按选字的时候手指也会抖一两个像素，不能当成拖 */
+const STILL = 4;
 
 /**
  * 手机上详情卡从底部弹出来（styles.css 里 720 像素以下那一段），可以用手指拖：
@@ -42,7 +44,7 @@ export function useSheet(card: RefObject<HTMLElement | null>, folded: boolean, o
       if (!from) return;
       by = e.touches[0].clientY - from.y;
       if (!dragging) {
-        if (!by) return;
+        if (Math.abs(by) < STILL) return;
         if (!head.contains(e.target as Node) && !(by > 0 && body.scrollTop <= 0)) {
           from = null; // 是在滚动正文
           return;
