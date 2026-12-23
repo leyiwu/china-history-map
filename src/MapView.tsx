@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import * as maplibregl from "maplibre-gl";
-import type { GeoJSONSource, LayerSpecification, LngLatLike, Map as MLMap, PointLike, StyleSpecification } from "maplibre-gl";
+import type { GeoJSONSource, LayerSpecification, LngLatLike, Map as MLMap, MapGeoJSONFeature, Point, PointLike, StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // MapLibre 6 在运行时按自己的文件位置拼出 Web Worker 地址，打包后这个文件不会被复制。
 // 用 ?url 让 Vite 把 worker 当作静态资源输出，再告诉 MapLibre 去哪里加载。
@@ -114,7 +114,14 @@ const HIST_LAYERS = {
 /** 名字避开圆点时，这几层找不到空位也照写，可以压住别处的圆点：都城、一级治所、二级政区 */
 const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds("jun-label")];
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
-const CLICKABLE = [...SITE_LAYERS, "frontier-dot", "frontier-label", ...groupIds("jun-point"), "hist-river-label", "hist-canal-hit", "hist-river", "hist-river-yellow", "lake-dot", "lake-label", "jun-fill", "regime-label", "zhou-fill"];
+// 能点的分三类（怎么挑见 pointedAt）：记号；写在记号、河道旁边的名字；线和范围。
+// 省名、州名、「汉」算在范围里：字大、占的地方宽，附近有城的先算城
+const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot", "lake-dot"];
+const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label"];
+const AREAS = ["zhou-label", "regime-label", "hist-canal-hit", "hist-river", "hist-river-yellow", "jun-fill", "zhou-fill"];
+/** 点偏几个像素也算：手指粗，鼠标准 */
+const FINGER = matchMedia("(pointer: coarse)");
+const reach = () => (FINGER.matches ? 12 : 4);
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -187,12 +194,11 @@ export function MapView(props: Props) {
           else p.onMeasureClick([e.lngLat.lng, e.lngLat.lat]);
           return;
         }
-        const hits = hitsAt(map, e.point, CLICKABLE);
-        p.onSelect(hits.length ? String(hits[0].properties?.id) : null, [e.lngLat.lng, e.lngLat.lat]);
+        p.onSelect(pointedAt(map, e.point), [e.lngLat.lng, e.lngLat.lat]);
       });
       // 鼠标移到能点的东西上时变成手形，移开时恢复（测距时是十字）
       map.on("mousemove", (e) => {
-        const over = hitsAt(map, e.point, CLICKABLE).length > 0;
+        const over = pointedAt(map, e.point) !== null;
         map.getCanvas().style.cursor = over ? "pointer" : propsRef.current.measuring ? "crosshair" : "";
       });
       map.on("moveend", () => {
@@ -253,6 +259,33 @@ function hitsAt(map: MLMap, where: PointLike | [PointLike, PointLike], layers: s
   return map
     .queryRenderedFeatures(where, { layers: layers.filter((l) => map.getLayer(l)) })
     .filter((f) => z >= (f.layer.minzoom ?? 0) && z < (f.layer.maxzoom ?? Infinity));
+}
+
+/**
+ * 点的是哪个地方。先看正点着的记号、名字，没有就一圈一圈往外找，先碰到谁算谁；
+ * 附近都没有，才是点着的河，或者省、州、郡的范围
+ */
+function pointedAt(map: MLMap, at: Point): string | null {
+  const within = (r: number, layers: string[]) =>
+    hitsAt(map, r ? [[at.x - r, at.y - r], [at.x + r, at.y + r]] : at, layers);
+  if (within(reach(), [...MARKS, ...NAMES]).length)
+    for (let r = 0; r <= reach(); r += 4) {
+      const marks = within(r, MARKS);
+      const names = within(r, NAMES);
+      const mark = nearest(map, at, marks);
+      // 圆点先于名字。湖泽的符号大，写在它上面的地名先算
+      const hit = mark && !(names.length && mark.layer.id === "lake-dot") ? mark : names[0];
+      if (hit) return String(hit.properties?.id);
+    }
+  const areas = within(0, AREAS);
+  return areas.length ? String(areas[0].properties?.id) : null;
+}
+
+/** 几个记号里离得最近的。有争议的地方有几个候选点，按最近的那个算 */
+function nearest(map: MLMap, at: Point, marks: MapGeoJSONFeature[]): MapGeoJSONFeature | undefined {
+  const away = ({ geometry: g }: MapGeoJSONFeature) =>
+    Math.min(...(g.type === "Point" ? [g.coordinates] : g.type === "MultiPoint" ? g.coordinates : []).map((c) => map.project(c as [number, number]).dist(at)));
+  return marks.sort((a, b) => away(a) - away(b))[0];
 }
 
 /**
