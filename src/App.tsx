@@ -60,6 +60,8 @@ export default function App() {
   const [hits, setHits] = useState<SearchHit[]>([]);
   const [elevation, setElevation] = useState<number | null>(null);
   const [map, setMap] = useState<MLMap | null>(null);
+  /** 自己的数据到了（或者没下载下来）才建地图：一建地图就会去下底图和地形，慢网上会和自己的数据抢。建了就一直留着 */
+  const [begun, setBegun] = useState(false);
   // 电脑上默认显示图例、收起图层；手机上都收起（从菜单打开，在底部弹出）
   const [panelOpen, setPanelOpen] = useState(false);
   const [legendOpen, setLegendOpen] = useState(!NARROW);
@@ -84,6 +86,7 @@ export default function App() {
   // 本站生成的范围和界线也只用这个年代自己的（periods.ts 的 generated）
   const own = parts.get(period);
   const view = useMemo(() => (own ? periodData(own, period) : null), [own, period]);
+  if (!begun && (own || failed.includes(period))) setBegun(true);
   // 选中的地方、详情卡里的关系可能在别的年代，要查已经到了的全部
   const byId = useMemo(() => new Map<string, Entity>((data ? periodData(data, period).entities : []).map((e) => [e.id, e])), [data, period]);
   const sources = useMemo(() => new Map<string, Source>((data?.sources ?? []).map((s) => [s.id, s])), [data]);
@@ -365,7 +368,7 @@ export default function App() {
 
       {trouble && <div className="error" role="alert">{trouble}</div>}
 
-      <MapView
+      {begun && <MapView
         initialView={initial.view}
         features={features}
         seatFrom={{ top: period.admin.topSeatFrom, second: period.admin.secondSeatFrom }}
@@ -380,7 +383,7 @@ export default function App() {
         onMeasureClick={onMeasureClick}
         onViewChange={onViewChange}
         onMapReady={setMap}
-      />
+      />}
 
       <div className="dock">
       <div className={`panel${panelOpen ? "" : " hidden"}`}>

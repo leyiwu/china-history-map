@@ -49,6 +49,7 @@ type Props = {
 };
 
 maplibregl.setWorkerUrl(workerUrl);
+maplibregl.prewarm(); // 地图库的后台脚本现在就开始下，不等到建地图（App 里要等自己的数据到了才建）
 
 // 颜色和字体来自风格（src/theme.ts）
 const INK = THEME.ink;
