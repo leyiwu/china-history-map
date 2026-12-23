@@ -60,6 +60,10 @@ input, button { font-family: inherit; }
   background: transparent; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;
 }
 .search input:focus { outline: none; border-bottom: 2px solid var(--accent); padding-bottom: 7px; }
+/* 手机、平板上不能小于 16 像素：iPhone 点进字更小的输入框，会自动把整页放大，离开也不缩回去，页面就能左右拖动 */
+@media (max-width: 720px), (pointer: coarse) {
+  .search input { font-size: 16px; padding-right: 4px; text-overflow: ellipsis; }
+}
 .hits { position: absolute; top: 46px; left: 0; right: 0; margin: 0; padding: 6px; list-style: none; max-height: 60vh; overflow-y: auto; }
 .hits.empty { padding: 12px; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }
 .hits button {
