@@ -78,6 +78,17 @@
       "begin": 1429,
       "end": 1644,
       "level": "钞关"
+    },
+    {
+      "name": "西湖",
+      "trad": "西湖",
+      "pinyin": "Xihu",
+      "alias": true,
+      "nearby": true,
+      "note": "府城西面的湖，《明一统志》说「周回三十里」",
+      "begin": 1366,
+      "end": 1644,
+      "level": "湖泽"
     }
   ],
   "states": [
