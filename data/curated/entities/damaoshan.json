@@ -1,0 +1,63 @@
+{
+  "id": "damaoshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "大茂山",
+      "trad": "大茂山",
+      "pinyin": "Damaoshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "恒岳",
+      "trad": "恆嶽",
+      "pinyin": "Hengyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明史》：「即恆嶽也」"
+    },
+    {
+      "name": "神仙山",
+      "trad": "神仙山",
+      "pinyin": "Shenxianshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4658,
+          39.0275
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q10937754）"
+    }
+  ],
+  "modern": {
+    "name": "今神仙山，也叫大茂山",
+    "province": "河北"
+  },
+  "prominence": 3,
+  "notes": "《明史·地理志》唐县（保定府）：「西北有大茂山，即恆嶽也」；曲阳县（真定府定州）：「恆山在西北」。 1582 年，朝廷祭北岳还在曲阳，说的就是这一座；浑源的那座见**恒山**的详情卡。",
+  "sources": [
+    "mingshi-dili1",
+    "wikidata"
+  ]
+}

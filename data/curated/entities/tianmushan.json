@@ -1,0 +1,43 @@
+{
+  "id": "tianmushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "天目山",
+      "trad": "天目山",
+      "pinyin": "Tianmushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4238,
+          30.3495
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm"
+      ],
+      "geometryChanges": "取今天西天目山的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今天目山",
+    "province": "浙江"
+  },
+  "prominence": 3,
+  "notes": "《明史·地理志》於潜县（杭州府）：「北有天目山，浮溪出焉」；临安县：「西有天目山，亦曰東天目，其在於潛境者爲西天目」。",
+  "sources": [
+    "mingshi-dili5",
+    "osm"
+  ]
+}

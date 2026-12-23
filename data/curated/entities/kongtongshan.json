@@ -1,0 +1,45 @@
+{
+  "id": "kongtongshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "崆峒山",
+      "trad": "崆峒山",
+      "pinyin": "Kongtongshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5203,
+          35.5494
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili3",
+        "mytz-35",
+        "osm"
+      ],
+      "geometryChanges": "取今天主峰的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今崆峒山",
+    "province": "甘肃"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》平凉县（平凉府）：「西有崆峒山」。《明一统志》：「在府城西三十里」。",
+  "sources": [
+    "mingshi-dili3",
+    "mytz-35",
+    "osm"
+  ]
+}

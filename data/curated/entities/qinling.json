@@ -1,0 +1,46 @@
+{
+  "id": "qinling",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "秦岭",
+      "trad": "秦嶺",
+      "pinyin": "Qinling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.6,
+            33.85
+          ],
+          [
+            108.35,
+            33.6
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mytz-32"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今秦岭",
+    "province": "陕西"
+  },
+  "notes": "《明一统志》西安府：「在藍田縣界，唐韓愈所謂雲横秦嶺家何在即此」。当时说的秦岭，只是蓝田县界上的一段；今天把东西几百公里的整条山都叫秦岭，图上的名字照今天的摆。",
+  "sources": [
+    "mytz-32"
+  ]
+}

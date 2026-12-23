@@ -1,0 +1,57 @@
+{
+  "id": "hengshan-beiyue",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "恒山",
+      "trad": "恆山",
+      "pinyin": "Hengshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳"
+    },
+    {
+      "name": "北岳",
+      "trad": "北嶽",
+      "pinyin": "Beiyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "五岳之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.726,
+          39.6717
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-dili1",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q1323539）"
+    }
+  ],
+  "modern": {
+    "name": "今恒山",
+    "province": "山西"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》浑源州（大同府）：「南有恆山，即北嶽也，與北直曲陽縣界」。五岳之一。 **北岳在哪里**：1582 年，朝廷祭北岳还在曲阳县（真定府定州），那边的恒山就是图上的**大茂山**。1586 年有人「請改祀北嶽於渾源州」，礼官没有同意：「仍祀曲陽是」（《明史·礼志》）。到清代顺治年间才改到这里（据维基百科「恒山」）。",
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-dili1",
+    "mingshi-49",
+    "zhwiki-hengshan",
+    "wikidata"
+  ]
+}

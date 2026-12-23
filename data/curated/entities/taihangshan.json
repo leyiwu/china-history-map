@@ -1,0 +1,50 @@
+{
+  "id": "taihangshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "太行山",
+      "trad": "太行山",
+      "pinyin": "Taihangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.8,
+            37.95
+          ],
+          [
+            113.97,
+            37.0
+          ],
+          [
+            113.75,
+            36.08
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mytz-28-2"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今太行山",
+    "province": "山西、河北、河南"
+  },
+  "notes": "《明一统志》怀庆府：「在府城北二十里，山勢綿亘數千里，雖各因地立名，其實皆名太行」。",
+  "sources": [
+    "mytz-28-2"
+  ]
+}

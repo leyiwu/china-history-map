@@ -1,0 +1,64 @@
+{
+  "id": "yiwulushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "医无闾山",
+      "trad": "醫無閭山",
+      "pinyin": "Yiwulüshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇"
+    },
+    {
+      "name": "医巫闾山",
+      "trad": "醫巫閭山",
+      "pinyin": "Yiwulüshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "北镇",
+      "trad": "北鎮",
+      "pinyin": "Beizhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "五镇之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7,
+          41.8
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "wikidata"
+      ],
+      "geometryChanges": "今天的位置（121.74, 41.7456，Wikidata Q28805207）顺着山往北挪了约 7 公里，图标才不压住广宁城"
+    }
+  ],
+  "modern": {
+    "name": "今医巫闾山",
+    "province": "辽宁"
+  },
+  "notes": "《明史·地理志》广宁卫（辽东都司）：「西有醫無閭山。南濱海」。五镇是和五岳一起由朝廷祭祀的五座山，这是其中的北镇（《明史·礼志》）。",
+  "prominence": 2,
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-49",
+    "wikidata"
+  ]
+}

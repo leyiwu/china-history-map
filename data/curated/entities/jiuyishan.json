@@ -1,0 +1,53 @@
+{
+  "id": "jiuyishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "九疑山",
+      "trad": "九疑山",
+      "pinyin": "Jiuyishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "九嶷山",
+      "trad": "九嶷山",
+      "pinyin": "Jiuyishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.0382,
+          25.2453
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm"
+      ],
+      "geometryChanges": "取今天三分石的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今九嶷山",
+    "province": "湖南"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》宁远县（永州府道州）：「南有九疑山，介衡、永、郴、道之間」。",
+  "sources": [
+    "mingshi-dili5",
+    "osm"
+  ]
+}

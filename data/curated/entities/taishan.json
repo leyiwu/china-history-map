@@ -1,0 +1,70 @@
+{
+  "id": "taishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "泰山",
+      "trad": "泰山",
+      "pinyin": "Taishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳"
+    },
+    {
+      "name": "岱宗",
+      "trad": "岱宗",
+      "pinyin": "Daizong",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "古名；《明史》：「即岱宗也」"
+    },
+    {
+      "name": "东岳",
+      "trad": "東嶽",
+      "pinyin": "Dongyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "五岳之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1,
+          36.2667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q216059）"
+    }
+  ],
+  "modern": {
+    "name": "今泰山",
+    "province": "山东"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》泰安州（济南府）：「北有泰山，即岱宗也，亦曰東嶽，汶水出焉」。朝廷祭祀的五岳之一（《明史·礼志》）。",
+  "novelNotes": [
+    {
+      "book": "水浒传",
+      "note": "第七十四回，燕青到泰安州的东岳庙打擂台。"
+    }
+  ],
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-49",
+    "wikidata"
+  ]
+}

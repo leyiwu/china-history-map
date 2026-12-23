@@ -1,0 +1,46 @@
+{
+  "id": "yinshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "阴山",
+      "trad": "陰山",
+      "pinyin": "Yinshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.6,
+            41.75
+          ],
+          [
+            110.6,
+            41.45
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "fyjy-61"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今阴山",
+    "province": "内蒙古"
+  },
+  "notes": "《读史方舆纪要》卷六十一说河套：「河之外，陰山橫亘。中外大限，常以此分」。",
+  "sources": [
+    "fyjy-61"
+  ]
+}

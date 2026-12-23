@@ -1,0 +1,64 @@
+{
+  "id": "yishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "沂山",
+      "trad": "沂山",
+      "pinyin": "Yishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇"
+    },
+    {
+      "name": "东镇",
+      "trad": "東鎮",
+      "pinyin": "Dongzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "五镇之一"
+    },
+    {
+      "name": "东泰山",
+      "trad": "東泰山",
+      "pinyin": "Dongtaishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "《明史》：「一名東泰山」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.6223,
+          36.1994
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q11137658）"
+    }
+  ],
+  "modern": {
+    "name": "今沂山",
+    "province": "山东"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》临朐县（青州府）：「東有沂山，一名東泰山，沭水、瀰水俱發源於此」。五镇是和五岳一起由朝廷祭祀的五座山，这是其中的东镇（《明史·礼志》）。",
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-49",
+    "wikidata"
+  ]
+}

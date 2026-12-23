@@ -1,0 +1,58 @@
+{
+  "id": "hengshan-nanyue",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "衡山",
+      "trad": "衡山",
+      "pinyin": "Hengshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳"
+    },
+    {
+      "name": "南岳",
+      "trad": "南嶽",
+      "pinyin": "Nanyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "五岳之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6847,
+          27.3017
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "mingshi-dili1",
+        "mytz-64",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q644965）"
+    }
+  ],
+  "modern": {
+    "name": "今衡山",
+    "province": "湖南"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》衡山县（衡州府）：「西有衡山，有七十二峯」。朝廷祭祀的五岳之一（《明史·礼志》）。 **另一座南岳**：庐州府霍山县的霍山，《明史》说也叫衡山、「又謂之南嶽也」。那是汉武帝时候的事，《明一统志》：「漢武帝移祭于霍山，至隋始復祭于此」。",
+  "sources": [
+    "mingshi-dili5",
+    "mingshi-dili1",
+    "mingshi-49",
+    "mytz-64",
+    "wikidata"
+  ]
+}

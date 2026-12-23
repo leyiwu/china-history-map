@@ -1,0 +1,67 @@
+{
+  "id": "wushan-xizhen",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "吴山",
+      "trad": "吳山",
+      "pinyin": "Wushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇"
+    },
+    {
+      "name": "吴岳",
+      "trad": "吳嶽",
+      "pinyin": "Wuyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "《明史》：「即吳嶽」"
+    },
+    {
+      "name": "西镇",
+      "trad": "西鎮",
+      "pinyin": "Xizhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "五镇之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.92,
+          34.66
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili3",
+        "mytz-34",
+        "osm"
+      ],
+      "geometryChanges": "只知约略：《明一统志》说在陇州「南八十里」，取今宝鸡新街镇西边的山（据维基百科「吴山 (宝鸡)」，镇的位置照 OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今吴山",
+    "province": "陕西"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》陇州（凤翔府）：「南有吳山，即吳嶽」。《明一统志》：「在隴州南八十里，今為西鎮山」。五镇是和五岳一起由朝廷祭祀的五座山，这是其中的西镇（《明史·礼志》）。",
+  "sources": [
+    "mingshi-dili3",
+    "mytz-34",
+    "mingshi-49",
+    "zhwiki-wushan",
+    "osm"
+  ]
+}

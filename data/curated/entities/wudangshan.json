@@ -1,0 +1,63 @@
+{
+  "id": "wudangshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "武当山",
+      "trad": "武當山",
+      "pinyin": "Wudangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "太岳太和山",
+      "trad": "太嶽太和山",
+      "pinyin": "Taiyue Taiheshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "永乐年间的尊称"
+    },
+    {
+      "name": "太和山",
+      "trad": "太和山",
+      "pinyin": "Taiheshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "太岳太和山的简称"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.0039,
+          32.4008
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q4034）"
+    }
+  ],
+  "modern": {
+    "name": "今武当山",
+    "province": "湖北"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》均州（襄阳府）：「南有武當山，永樂中，尊爲太嶽太和山。山有二十七峯、三十六巖、二十四澗」。",
+  "sources": [
+    "mingshi-dili5",
+    "wikidata"
+  ]
+}

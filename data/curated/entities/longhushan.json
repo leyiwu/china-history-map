@@ -1,0 +1,49 @@
+{
+  "id": "longhushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "龙虎山",
+      "trad": "龍虎山",
+      "pinyin": "Longhushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9583,
+          28.1136
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili4",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q915410）"
+    }
+  ],
+  "modern": {
+    "name": "今龙虎山",
+    "province": "江西"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》贵溪县（广信府）：「西南有象山，又有龍虎山，上清宮在焉」。",
+  "novelNotes": [
+    {
+      "book": "水浒传",
+      "note": "第一回，洪太尉放走妖魔的地方，就是龙虎山的上清宫。"
+    }
+  ],
+  "sources": [
+    "mingshi-dili4",
+    "wikidata"
+  ]
+}

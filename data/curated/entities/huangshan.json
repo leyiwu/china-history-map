@@ -1,0 +1,53 @@
+{
+  "id": "huangshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "黄山",
+      "trad": "黃山",
+      "pinyin": "Huangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "黟山",
+      "trad": "黟山",
+      "pinyin": "Yishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明史》：「亦曰黟山」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1667,
+          30.125
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q36034）"
+    }
+  ],
+  "modern": {
+    "name": "今黄山",
+    "province": "安徽"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》歙县（徽州府）：「西北有黃山，亦曰黟山，新安江出焉」；太平县（宁国府）：「南有黃山，與歙縣分界」。",
+  "sources": [
+    "mingshi-dili1",
+    "wikidata"
+  ]
+}

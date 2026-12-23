@@ -1,0 +1,56 @@
+{
+  "id": "kuaijishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "会稽山",
+      "trad": "會稽山",
+      "pinyin": "Kuaijishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇"
+    },
+    {
+      "name": "南镇",
+      "trad": "南鎮",
+      "pinyin": "Nanzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "五镇之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.655,
+          29.865
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "mytz-45",
+        "osm"
+      ],
+      "geometryChanges": "取今天会稽山的中间一段：主峰香炉峰（120.6085, 29.9467，据 OpenStreetMap）往南约 10 公里，图标才不压住绍兴城"
+    }
+  ],
+  "modern": {
+    "name": "今会稽山",
+    "province": "浙江"
+  },
+  "notes": "《明史·地理志》山阴县（绍兴府）：「南有會稽山，其支山爲雲門山」；《明一统志》：「在府城東南一十二里」。五镇是和五岳一起由朝廷祭祀的五座山，这是其中的南镇（《明史·礼志》）。",
+  "prominence": 3,
+  "sources": [
+    "mingshi-dili5",
+    "mytz-45",
+    "mingshi-49",
+    "osm"
+  ]
+}

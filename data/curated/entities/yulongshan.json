@@ -1,0 +1,75 @@
+{
+  "id": "yulongshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "玉龙山",
+      "trad": "玉龍山",
+      "pinyin": "Yulongshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "雪山",
+      "trad": "雪山",
+      "pinyin": "Xueshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明一统志》的写法：「一名玉龍山」"
+    },
+    {
+      "name": "雪岭",
+      "trad": "雪嶺",
+      "pinyin": "Xueling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明史》：「一名雪嶺」"
+    },
+    {
+      "name": "玉龙雪山",
+      "trad": "玉龍雪山",
+      "pinyin": "Yulong Xueshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.175,
+          27.0983
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili7",
+        "mytz-87",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q1465660）"
+    }
+  ],
+  "modern": {
+    "name": "今玉龙雪山",
+    "province": "云南"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》通安州（丽江府）：「西北有玉龍山，一名雪嶺」。《明一统志》：「山顛積雪，經春不消」。",
+  "sources": [
+    "mingshi-dili7",
+    "mytz-87",
+    "wikidata"
+  ]
+}

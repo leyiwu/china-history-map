@@ -1,0 +1,43 @@
+{
+  "id": "maoshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "茅山",
+      "trad": "茅山",
+      "pinyin": "Maoshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3106,
+          31.7842
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q843614）"
+    }
+  ],
+  "modern": {
+    "name": "今茅山",
+    "province": "江苏"
+  },
+  "prominence": 3,
+  "notes": "《明史·地理志》句容县（应天府）：「南有茅山」；金坛县（镇江府）：「西有茅山」。",
+  "sources": [
+    "mingshi-dili1",
+    "wikidata"
+  ]
+}

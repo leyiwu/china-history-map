@@ -1,0 +1,49 @@
+{
+  "id": "liangshan-ming",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "梁山",
+      "trad": "梁山",
+      "pinyin": "Liangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0968,
+          35.7885
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mytz-23",
+        "osm"
+      ],
+      "geometryChanges": "取今天水泊梁山风景区的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今梁山",
+    "province": "山东"
+  },
+  "prominence": 3,
+  "notes": "《明一统志》：「在夀張縣南九十里」。山不高；山下的大水泊见**梁山泊**的详情卡，搜「梁山泊」能打开。",
+  "novelNotes": [
+    {
+      "book": "水浒传",
+      "note": "宋江等人的大寨就在这里。故事发生在北宋末年，那时候山四面都是水。"
+    }
+  ],
+  "sources": [
+    "mytz-23",
+    "osm"
+  ]
+}

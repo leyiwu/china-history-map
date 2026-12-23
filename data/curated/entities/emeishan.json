@@ -1,0 +1,43 @@
+{
+  "id": "emeishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "峨眉山",
+      "trad": "峨眉山",
+      "pinyin": "Emeishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.3325,
+          29.5197
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili4",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q134927）"
+    }
+  ],
+  "modern": {
+    "name": "今峨眉山",
+    "province": "四川"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》峨眉县（嘉定州）：「西南有峨眉山，有大峨、中峨、小峨」。",
+  "sources": [
+    "mingshi-dili4",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "wangwushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "王屋山",
+      "trad": "王屋山",
+      "pinyin": "Wangwushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2714,
+          35.1992
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm"
+      ],
+      "geometryChanges": "取今天主峰的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今王屋山",
+    "province": "河南、山西"
+  },
+  "prominence": 3,
+  "notes": "《明史·地理志》济源县（怀庆府）：「西有王屋山，接山西垣曲縣界，濟水出焉」。",
+  "sources": [
+    "mingshi-dili3",
+    "osm"
+  ]
+}

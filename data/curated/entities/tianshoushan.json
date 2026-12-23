@@ -1,0 +1,54 @@
+{
+  "id": "tianshoushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "天寿山",
+      "trad": "天壽山",
+      "pinyin": "Tianshoushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "十三陵",
+      "trad": "十三陵",
+      "pinyin": "Shisanling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "nearby": true,
+      "note": "今天的叫法，指山下的明代皇陵"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.243,
+          40.345
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm"
+      ],
+      "geometryChanges": "取明长陵（OpenStreetMap）背后、往北约 5 公里的山，图标才不压住昌平城"
+    }
+  ],
+  "modern": {
+    "name": "今明十三陵北面的山",
+    "province": "北京"
+  },
+  "notes": "《明史·地理志》昌平州（顺天府）：「北有天壽山，成祖以下陵寢咸在」。",
+  "prominence": 3,
+  "sources": [
+    "mingshi-dili1",
+    "osm"
+  ]
+}

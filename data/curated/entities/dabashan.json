@@ -1,0 +1,62 @@
+{
+  "id": "dabashan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "大巴山",
+      "trad": "大巴山",
+      "pinyin": "Dabashan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    },
+    {
+      "name": "巴山",
+      "trad": "巴山",
+      "pinyin": "Bashan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "note": "简称"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.0,
+            32.42
+          ],
+          [
+            108.05,
+            32.22
+          ],
+          [
+            109.1,
+            31.95
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-dili4",
+        "mytz-34"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今大巴山",
+    "province": "陕西、四川、重庆"
+  },
+  "notes": "《明史·地理志》巴州（保宁府）：「東北有小巴山，與漢中大巴山接」。《明一统志》汉中府：「春夏積雪不消」。",
+  "sources": [
+    "mingshi-dili4",
+    "mytz-34"
+  ]
+}

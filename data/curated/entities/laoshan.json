@@ -1,0 +1,53 @@
+{
+  "id": "laoshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "劳山",
+      "trad": "勞山",
+      "pinyin": "Laoshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "崂山",
+      "trad": "嶗山",
+      "pinyin": "Laoshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5917,
+          36.1917
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q1698782）"
+    }
+  ],
+  "modern": {
+    "name": "今崂山",
+    "province": "山东"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》即墨县（莱州府胶州）：「東南有勞山，在海濱」。",
+  "sources": [
+    "mingshi-dili2",
+    "wikidata"
+  ]
+}

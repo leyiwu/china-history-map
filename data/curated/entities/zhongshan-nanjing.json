@@ -1,0 +1,64 @@
+{
+  "id": "zhongshan-nanjing",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "钟山",
+      "trad": "鍾山",
+      "pinyin": "Zhongshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "紫金山",
+      "trad": "紫金山",
+      "pinyin": "Zijinshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "孝陵",
+      "trad": "孝陵",
+      "pinyin": "Xiaoling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "nearby": true,
+      "note": "明太祖的陵，在山的南坡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.862,
+          32.07
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm"
+      ],
+      "geometryChanges": "取今天紫金山的东半边（主峰头陀岭在 118.8372, 32.0726，据 OpenStreetMap），免得图标压住南京城的圆点"
+    }
+  ],
+  "modern": {
+    "name": "今紫金山",
+    "province": "江苏"
+  },
+  "notes": "《明史·地理志》上元县（应天府）：「東北有鐘山，山南有孝陵衛」。明太祖葬在这里，孝陵卫是守陵的卫。",
+  "prominence": 3,
+  "sources": [
+    "mingshi-dili1",
+    "osm"
+  ]
+}

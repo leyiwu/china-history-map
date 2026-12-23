@@ -1,0 +1,50 @@
+{
+  "id": "helanshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "贺兰山",
+      "trad": "賀蘭山",
+      "pinyin": "Helanshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            106.32,
+            39.65
+          ],
+          [
+            105.97,
+            38.85
+          ],
+          [
+            105.62,
+            38.05
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mytz-37"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今贺兰山",
+    "province": "宁夏、内蒙古"
+  },
+  "notes": "《明一统志》宁夏卫：「在衛城西六十里，丹崖翠峯，巍然峻大，盤踞數百里，寧夏倚以為固」。",
+  "sources": [
+    "mytz-37"
+  ]
+}

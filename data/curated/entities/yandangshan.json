@@ -1,0 +1,53 @@
+{
+  "id": "yandangshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "雁荡山",
+      "trad": "雁蕩山",
+      "pinyin": "Yandangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "北雁荡山",
+      "trad": "北雁蕩山",
+      "pinyin": "Bei Yandangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明史》的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.06,
+          28.37
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q21283576）"
+    }
+  ],
+  "modern": {
+    "name": "今雁荡山",
+    "province": "浙江"
+  },
+  "prominence": 3,
+  "notes": "《明史·地理志》乐清县（温州府）：「東有北雁蕩山」。平阳县另有一座「南雁蕩山」，图上没有画。",
+  "sources": [
+    "mingshi-dili5",
+    "wikidata"
+  ]
+}

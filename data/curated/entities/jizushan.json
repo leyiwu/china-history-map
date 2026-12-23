@@ -1,0 +1,53 @@
+{
+  "id": "jizushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "鸡足山",
+      "trad": "雞足山",
+      "pinyin": "Jizushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "九曲岩",
+      "trad": "九曲巖",
+      "pinyin": "Jiuquyan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明史》：「一名九曲巖」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3585,
+          25.9739
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili7",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q1574635）"
+    }
+  ],
+  "modern": {
+    "name": "今鸡足山",
+    "province": "云南"
+  },
+  "prominence": 3,
+  "notes": "《明史·地理志》宾川州（大理府）：「西有雞足山，一名九曲巖」。",
+  "sources": [
+    "mingshi-dili7",
+    "wikidata"
+  ]
+}

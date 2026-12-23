@@ -1,0 +1,43 @@
+{
+  "id": "qingchengshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "青城山",
+      "trad": "青城山",
+      "pinyin": "Qingchengshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.605,
+          31.002
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili4",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q905536）"
+    }
+  ],
+  "modern": {
+    "name": "今青城山",
+    "province": "四川"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》灌县（成都府）：「又西南有青城山」。",
+  "sources": [
+    "mingshi-dili4",
+    "wikidata"
+  ]
+}

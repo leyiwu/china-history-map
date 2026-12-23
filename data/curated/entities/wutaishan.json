@@ -1,0 +1,49 @@
+{
+  "id": "wutaishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "五台山",
+      "trad": "五臺山",
+      "pinyin": "Wutaishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5669,
+          39.0814
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q120314）"
+    }
+  ],
+  "modern": {
+    "name": "今五台山",
+    "province": "山西"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》五台县（太原府代州）：「東北有五臺山」。",
+  "novelNotes": [
+    {
+      "book": "水浒传",
+      "note": "第四回，鲁智深就是在五台山的文殊院出家的。"
+    }
+  ],
+  "sources": [
+    "mingshi-dili2",
+    "wikidata"
+  ]
+}

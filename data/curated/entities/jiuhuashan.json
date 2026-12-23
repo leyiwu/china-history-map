@@ -1,0 +1,43 @@
+{
+  "id": "jiuhuashan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "九华山",
+      "trad": "九華山",
+      "pinyin": "Jiuhuashan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8044,
+          30.4822
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q1154854）"
+    }
+  ],
+  "modern": {
+    "name": "今九华山",
+    "province": "安徽"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》青阳县（池州府）：「西南有九華山」。",
+  "sources": [
+    "mingshi-dili1",
+    "wikidata"
+  ]
+}

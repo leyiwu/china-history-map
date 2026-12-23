@@ -2907,7 +2907,7 @@
     "id": "osm",
     "title": "OpenStreetMap",
     "url": "https://www.openstreetmap.org/",
-    "citation": "© OpenStreetMap 贡献者，ODbL 许可。只用来取今天村子的位置，具体地点写在各记录说明里。"
+    "citation": "© OpenStreetMap 贡献者，ODbL 许可。只用来取今天村子、山峰和湖面的位置，具体地点写在各记录说明里。"
   },
   {
     "id": "zhwiki-mingchangcheng",
@@ -3202,5 +3202,29 @@
     "title": "《读史方舆纪要》卷三十三（兖州府下）",
     "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%89",
     "citation": "顾祖禹《读史方舆纪要》卷三十三。清初成书。维基文库本。"
+  },
+  {
+    "id": "mingshi-49",
+    "title": "《明史·礼志三》（岳镇海渎山川之祀）",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B749",
+    "citation": "张廷玉等《明史》卷四十九，志第二十五，礼三。维基文库点校本。"
+  },
+  {
+    "id": "fyjy-61",
+    "title": "《读史方舆纪要》卷六十一（榆林镇）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E5%85%AD%E5%8D%81%E4%B8%80",
+    "citation": "顾祖禹《读史方舆纪要》卷六十一。清初成书。维基文库本。"
+  },
+  {
+    "id": "zhwiki-hengshan",
+    "title": "维基百科「恒山」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%81%92%E5%B1%B1",
+    "citation": "维基百科中文版「恒山」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wushan",
+    "title": "维基百科「吴山 (宝鸡)」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%90%B4%E5%B1%B1%20%28%E5%AE%9D%E9%B8%A1%29",
+    "citation": "维基百科中文版「吴山 (宝鸡)」条目（2026-12 查阅）。二手资料。"
   }
 ]

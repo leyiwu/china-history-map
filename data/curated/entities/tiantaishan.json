@@ -1,0 +1,43 @@
+{
+  "id": "tiantaishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "天台山",
+      "trad": "天台山",
+      "pinyin": "Tiantaishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1003,
+          29.2571
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm"
+      ],
+      "geometryChanges": "取今天最高处华顶山的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今天台山",
+    "province": "浙江"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》天台县（台州府）：「西有天台山。北有赤城山，又有石橋山，皆天台支阜也，其絕頂曰華頂峯」。",
+  "sources": [
+    "mingshi-dili5",
+    "osm"
+  ]
+}

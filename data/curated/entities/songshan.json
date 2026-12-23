@@ -1,0 +1,75 @@
+{
+  "id": "songshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "嵩山",
+      "trad": "嵩山",
+      "pinyin": "Songshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳"
+    },
+    {
+      "name": "中岳",
+      "trad": "中嶽",
+      "pinyin": "Zhongyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "五岳之一"
+    },
+    {
+      "name": "太室山",
+      "trad": "太室山",
+      "pinyin": "Taishishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "《明史》：「亦曰太室山」"
+    },
+    {
+      "name": "少室山",
+      "trad": "少室山",
+      "pinyin": "Shaoshishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "nearby": true,
+      "note": "嵩山西边的一座"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9603,
+          34.4847
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili3",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q1140980）"
+    }
+  ],
+  "modern": {
+    "name": "今嵩山",
+    "province": "河南"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》登封县（河南府）：「北有嵩山，即中嶽也，亦曰太室山。又西有少室山」。朝廷祭祀的五岳之一（《明史·礼志》）。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-49",
+    "wikidata"
+  ]
+}

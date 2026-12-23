@@ -1,0 +1,70 @@
+{
+  "id": "huashan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "华山",
+      "trad": "華山",
+      "pinyin": "Huashan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳"
+    },
+    {
+      "name": "太华",
+      "trad": "太華",
+      "pinyin": "Taihua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "《明史》：「亦曰太華」"
+    },
+    {
+      "name": "西岳",
+      "trad": "西嶽",
+      "pinyin": "Xiyue",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五岳",
+      "alias": true,
+      "note": "五岳之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0833,
+          34.4833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili3",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q112568）"
+    }
+  ],
+  "modern": {
+    "name": "今华山",
+    "province": "陕西"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》华阴县（西安府华州）：「南有華山，亦曰太華，即西嶽也」。朝廷祭祀的五岳之一（《明史·礼志》）。",
+  "novelNotes": [
+    {
+      "book": "水浒传",
+      "note": "第五十九回，宋江带人到西岳庙，救出关在华州的史进和鲁智深。"
+    }
+  ],
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-49",
+    "wikidata"
+  ]
+}

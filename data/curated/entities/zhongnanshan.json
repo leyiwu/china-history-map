@@ -1,0 +1,43 @@
+{
+  "id": "zhongnanshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "终南山",
+      "trad": "終南山",
+      "pinyin": "Zhongnanshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0455,
+          33.9244
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm"
+      ],
+      "geometryChanges": "取今天终南山主峰的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今终南山",
+    "province": "陕西"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》长安县（西安府）：「南有終南山。西南有太一山，又有子午谷，谷中有關」。它是**秦岭**在西安南边的一段。",
+  "sources": [
+    "mingshi-dili3",
+    "osm"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "huoshan-zhongzhen",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "霍山",
+      "trad": "霍山",
+      "pinyin": "Huoshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇"
+    },
+    {
+      "name": "霍太山",
+      "trad": "霍太山",
+      "pinyin": "Huotaishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "《明史》：「亦曰霍太山」"
+    },
+    {
+      "name": "中镇",
+      "trad": "中鎮",
+      "pinyin": "Zhongzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "五镇",
+      "alias": true,
+      "note": "五镇之一"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8619,
+          36.4422
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili2",
+        "osm"
+      ],
+      "geometryChanges": "取今天主峰老爷顶的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今霍山，也叫太岳山",
+    "province": "山西"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》霍州（平阳府）：「東南有霍山，亦曰霍太山」。五镇是和五岳一起由朝廷祭祀的五座山，这是其中的中镇（《明史·礼志》）。",
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-49",
+    "osm"
+  ]
+}

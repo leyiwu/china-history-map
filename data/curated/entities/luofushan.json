@@ -1,0 +1,43 @@
+{
+  "id": "luofushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "罗浮山",
+      "trad": "羅浮山",
+      "pinyin": "Luofushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0166,
+          23.283
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili6",
+        "osm"
+      ],
+      "geometryChanges": "取今天主峰飞云顶的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今罗浮山",
+    "province": "广东"
+  },
+  "prominence": 2,
+  "notes": "《明史·地理志》博罗县（惠州府）：「西北有羅浮山」。",
+  "sources": [
+    "mingshi-dili6",
+    "osm"
+  ]
+}

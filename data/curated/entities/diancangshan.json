@@ -1,0 +1,53 @@
+{
+  "id": "diancangshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "点苍山",
+      "trad": "點蒼山",
+      "pinyin": "Diancangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "苍山",
+      "trad": "蒼山",
+      "pinyin": "Cangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.03,
+          25.66
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili7",
+        "wikidata"
+      ],
+      "geometryChanges": "今天的位置（100.0981, 25.6489，Wikidata Q844493）往西挪了约 7 公里，在山的西坡，图标才不压住大理城"
+    }
+  ],
+  "modern": {
+    "name": "今苍山",
+    "province": "云南"
+  },
+  "notes": "《明史·地理志》太和县（大理府）：「西有點蒼山。東有西洱河，一名洱海」。",
+  "prominence": 2,
+  "sources": [
+    "mingshi-dili7",
+    "wikidata"
+  ]
+}

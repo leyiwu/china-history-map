@@ -1,0 +1,53 @@
+{
+  "id": "lushan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "庐山",
+      "trad": "廬山",
+      "pinyin": "Lushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "匡庐",
+      "trad": "匡廬",
+      "pinyin": "Kuanglu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明史》：「亦曰匡廬」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.925,
+          29.53
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili4",
+        "wikidata"
+      ],
+      "geometryChanges": "今天的位置（115.9733, 29.5725，Wikidata Q622616）往西南挪了约 7 公里，还在山上，图标才不压住九江城和南康城"
+    }
+  ],
+  "modern": {
+    "name": "今庐山",
+    "province": "江西"
+  },
+  "notes": "《明史·地理志》德化县（九江府）：「南有廬山，亦曰匡廬」；星子县（南康府）：「西北有廬山」。山在两个府的中间。",
+  "prominence": 1,
+  "sources": [
+    "mingshi-dili4",
+    "wikidata"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "wuyishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "武夷山",
+      "trad": "武夷山",
+      "pinyin": "Wuyishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9628,
+          27.6493
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili6",
+        "mytz-76",
+        "osm"
+      ],
+      "geometryChanges": "取今天大王峰的位置（OpenStreetMap）"
+    }
+  ],
+  "modern": {
+    "name": "今武夷山",
+    "province": "福建"
+  },
+  "prominence": 1,
+  "notes": "《明史·地理志》崇安县（建宁府）：「南有武夷山，中有清溪，九曲流入崇溪」。《明一统志》：「在崇安縣南三十里，周迴百餘里」。",
+  "sources": [
+    "mingshi-dili6",
+    "mytz-76",
+    "osm"
+  ]
+}

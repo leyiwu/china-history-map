@@ -1,0 +1,53 @@
+{
+  "id": "changbaishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "长白山",
+      "trad": "長白山",
+      "pinyin": "Changbaishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山"
+    },
+    {
+      "name": "白山",
+      "trad": "白山",
+      "pinyin": "Baishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "名山",
+      "alias": true,
+      "note": "《明一统志》：「所謂白山，即今之長白山也」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.0772,
+          41.9928
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mytz-25",
+        "wikidata"
+      ],
+      "geometryChanges": "取今天的位置（Wikidata Q107635）"
+    }
+  ],
+  "modern": {
+    "name": "今长白山",
+    "province": "吉林"
+  },
+  "prominence": 1,
+  "notes": "《明一统志》辽东都司的山川里写着它：「在三萬衞東北千餘里，横亘千里，其巔有潭，周八十里，淵深莫測，南流為鴨渌江，北流為混同江」。 图上只写名字，不上颜色，不画界线。",
+  "sources": [
+    "mytz-25",
+    "wikidata"
+  ]
+}

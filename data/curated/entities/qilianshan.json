@@ -1,0 +1,62 @@
+{
+  "id": "qilianshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "祁连山",
+      "trad": "祁連山",
+      "pinyin": "Qilianshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    },
+    {
+      "name": "天山",
+      "trad": "天山",
+      "pinyin": "Tianshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "note": "《明一统志》：「本名天山，匈奴呼天為祁連」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            98.0,
+            38.65
+          ],
+          [
+            99.6,
+            38.1
+          ],
+          [
+            101.1,
+            37.65
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-dili3",
+        "mytz-37"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今祁连山",
+    "province": "甘肃、青海"
+  },
+  "notes": "《明史·地理志》甘州左卫（陕西行都司）：「西南有祁連山」。《明一统志》：「在都司城西南一百里，山甚峻廣」。",
+  "sources": [
+    "mingshi-dili3",
+    "mytz-37"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "wuling",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "五岭",
+      "trad": "五嶺",
+      "pinyin": "Wuling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉"
+    },
+    {
+      "name": "大庾岭",
+      "trad": "大庾嶺",
+      "pinyin": "Dayuling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "nearby": true,
+      "note": "五岭之一，在南安府大庾县；《明史》：「亦名梅嶺」"
+    },
+    {
+      "name": "梅岭",
+      "trad": "梅嶺",
+      "pinyin": "Meiling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "nearby": true,
+      "note": "就是大庾岭，「上有關曰梅關」"
+    },
+    {
+      "name": "骑田岭",
+      "trad": "騎田嶺",
+      "pinyin": "Qitianling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "nearby": true,
+      "note": "《明史》：「五嶺之第二嶺也」，在郴州"
+    },
+    {
+      "name": "都庞岭",
+      "trad": "都龐嶺",
+      "pinyin": "Dupangling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "nearby": true,
+      "note": "《明史》：「五嶺之第三嶺也」，在永明县"
+    },
+    {
+      "name": "萌渚岭",
+      "trad": "萌渚嶺",
+      "pinyin": "Mengzhuling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "nearby": true,
+      "note": "《明史》：「五嶺之第四嶺也」，在江华县"
+    },
+    {
+      "name": "越城岭",
+      "trad": "越城嶺",
+      "pinyin": "Yuechengling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山脉",
+      "alias": true,
+      "nearby": true,
+      "note": "《明史》：「五嶺之最西嶺」，在桂林府兴安县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            111.3,
+            25.35
+          ],
+          [
+            112.95,
+            25.2
+          ]
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-dili6",
+        "mingshi-dili4",
+        "mingshi-dili5"
+      ],
+      "geometryChanges": "只写名字，不画范围：几个字顺着今天的山摆开，不是山脊线"
+    }
+  ],
+  "modern": {
+    "name": "今南岭",
+    "province": "江西、湖南、广东、广西"
+  },
+  "notes": "五座山岭合起来的名字，南边就是广东、广西。《明史·地理志》广东：「北至五嶺，與江西界」。",
+  "sources": [
+    "mingshi-dili6",
+    "mingshi-dili4",
+    "mingshi-dili5"
+  ]
+}
