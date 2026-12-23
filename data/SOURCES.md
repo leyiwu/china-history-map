@@ -14,6 +14,7 @@
 | AWS Terrain Tiles (Terrarium) | 3D 地形 | ✅ 直接可用，免注册；需附较长的署名 |
 | Mapterhorn | 3D 地形（备选） | 🟡 更新更精细的开源地形，许可还没核实清楚，作为备选 |
 | OpenFreeMap | 现代底图（县/村/路/河） | ✅ 直接可用，免 key；有中文字段 `name:zh` / `name:zh-Hans` |
+| Natural Earth | 海岸线、今天的河道 | ✅ 公有领域，免注册，可以改、可以再分发 |
 | Wikidata | 古地名坐标补充 | 🟡 CC0 可用，但古地名覆盖很稀疏，只能补充 |
 | CBDB | 古地名坐标与隶属关系 | 🟡 CC BY-NC-SA 4.0，有坐标字段和 CHGIS ID；文件约 140 MB，**下载前问你** |
 | 宋代数字地名录 (Digital Gazetteer of the Song Dynasty) | 宋代政区 | 🟡 CC BY-ND，**不允许改编**，只能参考或原样引用 |
@@ -184,6 +185,13 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 
 - 有版权，只做人工比对参考，不复制、不抓取
 - 注：CHGIS 的 `geo_src = FROM_TAN` 表示该记录与谭图比对过，可以作为我们的精度依据之一
+
+## 10. Natural Earth（海岸线、今天的河道）
+
+- https://www.naturalearthdata.com/ ，1:10m，公有领域（https://www.naturalearthdata.com/about/terms-of-use/ ）；下载地址在 `data/raw/natural-earth/README.md`
+- **陆地**：推算范围时裁掉海面，海岸线也用它
+- **河流中心线**：1582 年的河照它画示意线（`scripts/build_ming_rivers.py` → `data/curated/generated/rivers-1582.geojson`）。不是原样搬：抹平了小弯，明代走得不一样的几段按史书改
+- 用的时候发现的：数据粗，有几处画到了城的另一边；有断开的；没有北江上游（南雄到韶州），广州城南的珠江归在西江里，黄埔以下没有。这几处怎么补的，写在脚本里
 
 ---
 

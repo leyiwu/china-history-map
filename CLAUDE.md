@@ -96,6 +96,7 @@ node scripts/mingshi_dili.mjs   # 整理《明史·地理志》（卷40–46）�
 .venv/bin/python scripts/build_ming_seeds.py     # 给《明史》名单找 CHGIS 1582 年的治所点 → data/local/（只留本机，对不上的列在同名 .txt）
 .venv/bin/python scripts/build_sheng_voronoi.py  # 由治所点重新生成 1582 年两京十三司的约略范围、界线和「明」的范围
 .venv/bin/python scripts/check_sheng_1582.py     # 核对上一条：和 CHGIS 府级多边形逐省比，再对《明史》的四至（只打印）
+.venv/bin/python scripts/build_ming_rivers.py    # 由今天的河道（Natural Earth）重新生成 1582 年的河，并核对河在各城的哪一边；加了河边的城要再跑一次
 ```
 
 - 数据入口：`data/curated/entities/<id>.json`（手工记录，一个地点一个文件，文件名必须等于 id）、`data/curated/sources.json`（来源表）、`data/curated/extracts/`（按编号摘出的 CHGIS 多边形，属于 public 层；现在没有，见该目录 README）、`data/curated/generated/`（本站生成的几何，如各州范围）
