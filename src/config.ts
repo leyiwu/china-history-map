@@ -1,4 +1,6 @@
 // 年代（地图断面）的列表和只属于某个年代的说明在 periods.ts
+import type { Geometry } from "geojson";
+import type { Kind } from "./types";
 
 // 仅本地图层开关（完整 CHGIS 图层等）。生产构建必须为关闭状态，见 PLAN.md §6「数据分层」。
 // Phase 1 还没有仅本地图层，这里先留出开关。
@@ -35,6 +37,8 @@ export const SHOW_FROM_ZOOM = {
   place: 6,
   /** 次要地名（数据里的 minorLabel）的名字；它们的点和同一档的地名一起出现 */
   minorName: 7,
+  /** 山、岛、湖按主次（数据里的 prominence，1 到 4）：打开就有的、大约一个省的、大约一两个府的、再小的 */
+  land: [0, 5, 6.5, 7.5],
 };
 
 /**
@@ -42,6 +46,15 @@ export const SHOW_FROM_ZOOM = {
  * 有一项在这里面的，和关隘一起算县城一档；其余（山、山谷、渡口、地名等）算地名一档。
  */
 export const TOWN_LEVELS = ["县", "城", "官署", "关", "府城", "直隶州城", "州城", "卫城", "所城", "堡城", "土司治所"];
+
+/** 图标画大一点、深一点的山，按名称类别（level）认 */
+export const MAJOR_MOUNTAINS = "五岳";
+
+/**
+ * 海、岛、山脉占的地方大：搜到以后飞过去，停在看得全、也看得到名字的级别。别的地方照旧飞到近处（见 MapView.tsx 的 flyToGeometry）
+ */
+export const viewZoom = (kind: Kind, g: Geometry): number | undefined =>
+  kind === "sea" ? 5 : kind === "island" || (kind === "mountain" && g.type !== "Point") ? 6.5 : undefined;
 
 // 开源仓库：纠错、补充史料都在这里提 issue
 export const REPO_URL = "https://github.com/leyiwu/china-history-map";
@@ -63,6 +76,9 @@ export const KIND_LABEL: Record<string, string> = {
   canal: "运河",
   wall: "长城",
   battle: "战役",
+  mountain: "山",
+  sea: "海",
+  island: "岛",
 };
 
 export const PRECISION_LABEL: Record<string, { short: string; long: string }> = {

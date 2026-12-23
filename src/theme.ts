@@ -2,6 +2,9 @@
 // 赭石色点划线的州界、朱红的汉的外缘。
 // 以后要加别的风格（青绿山水、现代地图集），再加一个同样结构的对象，并做切换（见 docs/todo.md）。
 
+/** 缩放 3、6、9 级时的值 */
+type Zooms = [number, number, number];
+
 export type MapTheme = {
   name: string;
   /** 地图上的汉字用本机字体画（MapLibre 的 localIdeographFontFamily） */
@@ -37,6 +40,17 @@ export type MapTheme = {
   canalLabel: string;
   canalWidth: number;
   canalDash: number[];
+  /** 照今天河道画的河用实线（见 periods.ts 的 solidRivers）：缩放 3、6、9 级时的线宽，大河粗一点 */
+  riverSolid: { width: Zooms; big: Zooms; yellow: Zooms; yellowEdge: Zooms };
+  /** 画出湖面的湖：水色和岸线 */
+  lakeSurface: string;
+  lakeShore: string;
+  /** 山的图标（五岳的大一点、深一点）和山名 */
+  mountain: { fill: string; fillMajor: string; ink: string; label: string };
+  /** 山脉的名字（一个字一个字顺着山摆）、海名、岛名 */
+  range: string;
+  sea: string;
+  island: string;
   zhouLabel: string;
   zhouLabelOpacity: number;
   zhouLabelSpacing: number;
@@ -127,6 +141,13 @@ export const THEME: MapTheme = {
   canalLabel: "#17434e",
   canalWidth: 2.2,
   canalDash: [5, 1.5],
+  riverSolid: { width: [1, 1.7, 2.6], big: [1.7, 2.6, 3.5], yellow: [1.7, 2.8, 3.6], yellowEdge: [2.9, 4.4, 5.6] },
+  lakeSurface: "#c3d1cc",
+  lakeShore: "#4d5a55",
+  mountain: { fill: "#cfc7a6", fillMajor: "#b9b48f", ink: "#4c3b28", label: "#5a4630" },
+  range: "#6d573c",
+  sea: "#5d7d80",
+  island: "#3b2a1c",
   zhouLabel: "#3b2a1c",
   zhouLabelOpacity: 0.72,
   zhouLabelSpacing: 0.6,

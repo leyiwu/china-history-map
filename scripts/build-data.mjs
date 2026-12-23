@@ -13,7 +13,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CUR = join(ROOT, "data/curated");
 const OUT = join(ROOT, "src/generated");
 
-const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle"]);
+const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle", "mountain", "sea", "island"]);
 const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
 const LINE_COLORS = new Set(["yellow"]);
 const REGIME_COLORS = new Set(["red"]);
@@ -73,6 +73,10 @@ for (const e of entities) {
   if (e.lineColor !== undefined && !LINE_COLORS.has(e.lineColor)) fail(w, `lineColor 不合法：${e.lineColor}`);
   if (e.color !== undefined && (!REGIME_COLORS.has(e.color) || e.kind !== "regime")) fail(w, `color 不合法：${e.color}（只用于政权）`);
   if (e.minorLabel !== undefined && (e.minorLabel !== true || !["site", "pass"].includes(e.kind))) fail(w, "minorLabel 只能写 true，而且只用于 site、pass");
+  // 山、岛、湖的主次（见 src/types.ts）：单座的山和岛一定要写，湖可以不写；河只能写 1；山脉、海和别的都不写
+  const isRange = e.kind === "mountain" && e.states?.some((s) => s.geometry?.type === "LineString");
+  const levels = e.kind === "river" ? [undefined, 1] : e.kind === "lake" ? [undefined, 1, 2, 3, 4] : e.kind === "island" || (e.kind === "mountain" && !isRange) ? [1, 2, 3, 4] : [undefined];
+  if (!levels.includes(e.prominence)) fail(w, `prominence 不合法：${e.prominence}`);
   e.states ??= []; // 位置待考的记录可以没有 states
   e.relations ??= [];
   if (!e.sources?.length) fail(w, "没有来源");
@@ -105,10 +109,15 @@ for (const e of entities) {
         s.geometryChanges = feat.properties.changes;
         // 记录里手写的 labelPoint 优先（比如自动算的位置被别的符号挡住）
         if (feat.properties.labelPoint && !s.labelPoint) s.labelPoint = feat.properties.labelPoint;
+        if (feat.properties.nameSpots) s.nameSpots = feat.properties.nameSpots;
         if (generatedFileOf[s.geometry.ref]) s.generatedFile = generatedFileOf[s.geometry.ref];
         s.geometry = feat.geometry;
       }
     }
+    // 山脉的名字一个字写在一个点上
+    if (e.kind === "mountain" && s.geometry?.type === "LineString" && s.geometry.coordinates.length !== [...e.names[0].name].length) fail(w, `states[${i}] 是山脉，点数要和名字的字数一样`);
+    if (e.kind === "lake" && s.geometry?.type !== "Point" && !s.labelPoint) fail(w, `states[${i}] 画了湖面，要有 labelPoint（名字写在哪里）`);
+    if (s.haloKm !== undefined && !(e.kind === "lake" && s.geometry?.type === "Point" && s.haloKm > 0 && e.prominence)) fail(w, `states[${i}].haloKm 只用于分了主次、没有画湖面的湖`);
   }
   for (const r of e.relations ?? []) {
     const label = `relation→${r.target}`;

@@ -77,7 +77,8 @@ export function DetailCard({ ref, entity: e, period, byId, sources, elevation, f
     .filter(({ r }) => here(r))
     .sort((a, b) => a.r.begin - b.r.begin);
   const otherPeriods = PERIODS.filter((p) => other.includes(p));
-  const coord = s?.geometry.type === "Point" ? (s.geometry.coordinates as number[]) : null;
+  // 海、岛的点只是名字写在哪里，不列坐标、海拔；山的点不一定在最高处，不列海拔，免得当成山高
+  const coord = s?.geometry.type === "Point" && e.kind !== "sea" && e.kind !== "island" ? (s.geometry.coordinates as number[]) : null;
 
   return (
     <aside className={folded ? "card folded" : "card"} ref={ref}>
@@ -147,7 +148,7 @@ export function DetailCard({ ref, entity: e, period, byId, sources, elevation, f
             </dd>
           </>
         )}
-        {coord && (
+        {coord && e.kind !== "mountain" && (
           <>
             <dt>海拔</dt>
             <dd>{elevation === null ? "读取中…" : Number.isNaN(elevation) ? "暂时读不到" : `约 ${Math.round(elevation)} 米`}<div className="hint">取自现代地形数据，不是古代地面高度</div></dd>

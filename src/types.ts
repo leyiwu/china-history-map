@@ -1,6 +1,6 @@
 import type { Geometry } from "geojson";
 
-export type Kind = "site" | "admin" | "region" | "regime" | "pass" | "river" | "lake" | "road" | "canal" | "wall" | "battle";
+export type Kind = "site" | "admin" | "region" | "regime" | "pass" | "river" | "lake" | "road" | "canal" | "wall" | "battle" | "mountain" | "sea" | "island";
 export type Precision = "exact" | "approx" | "area" | "disputed";
 
 export type NameRecord = {
@@ -39,6 +39,10 @@ export type GeoState = {
   geometryChanges?: string;
   /** 多边形的标签位置（生成几何时算好） */
   labelPoint?: [number, number];
+  /** 大河的名字写在哪几处（生成几何时算好）：经度、纬度、字转多少度、写在河的上边（-1）还是下边（1）。第一处是打开全国图时写的 */
+  nameSpots?: [lng: number, lat: number, angle: number, side: 1 | -1][];
+  /** 范围待考的湖：图标周围画一团水色，只说那里有一片大水，不是湖岸。写半径，公里 */
+  haloKm?: number;
   /** 几何是本站生成的（data/curated/generated/ 里的文件名，不带 .geojson）：只在把这个文件列进配置的年代画，见 periods.ts */
   generatedFile?: string;
 };
@@ -78,6 +82,12 @@ export type Entity = {
    * 只影响地图上的名字，搜索和详情不受影响。
    */
   minorLabel?: boolean;
+  /**
+   * 山、岛、湖的主次：1 打开全国图就有，2、3、4 依次放大才出现（见 config.ts 的 SHOW_FROM_ZOOM.land）。山和岛一定要写。
+   * 湖不写的，图标一直画、名字放大才写（196 年）。河只写 1：大河粗一点，打开全国图就写名字。
+   * 山脉（线状，名字一个字一个点）和海不分主次，不写。
+   */
+  prominence?: 1 | 2 | 3 | 4;
   sources: string[];
 };
 

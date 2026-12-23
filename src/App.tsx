@@ -8,7 +8,7 @@ import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
 import { buildSearch, existsAt, formatYear, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { useEraData } from "./useEraData";
-import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL } from "./config";
+import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Entity, Source } from "./types";
 
@@ -126,7 +126,7 @@ export default function App() {
     if (!map || !goal || !g) return;
     const cover = coverBelow(map, card.current);
     if (goal.at) uncover(map, g.type === "Point" ? (g.coordinates as [number, number]) : goal.at, cover);
-    else flyToGeometry(map, g, cover, goal.keepZoom);
+    else flyToGeometry(map, g, cover, goal.keepZoom, e ? viewZoom(e.kind, g) : undefined);
   }, [goal, map]);
   // 手机转个方向，详情卡会从底部换到右边（或者反过来）：选中的地方重新放到看得见的那一块的正中；没有选中的，不用再让出地方
   useEffect(() => {

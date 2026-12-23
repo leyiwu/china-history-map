@@ -9,6 +9,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
+import { LAND_GROUPS, RIVER_NAMES, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, peakIcon, riverNames, solidRivers } from "./landscape";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -97,35 +98,39 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   "jun-keepout": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
   // 同样的占位，小一号，摆在城名前面：城名避开别处的圆点、方框（只有一些年代打开，见 periods.ts 的 namesAvoidDots）
   "hist-site-dodge": { base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]], tiers: byRank },
+  // 山、海、岛、湖（见 landscape.ts）
+  ...LAND_GROUPS,
 };
 const groupIds = (g: string) => [...GROUPS[g].tiers.map((t) => `${g}-${t.key}`), `${g}-sel`];
 const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
   ["all", GROUPS[g].base, t.filter, ["!=", ["get", "id"], selectedId ?? ""]] as never;
 const selFilter = (g: string, selectedId: string | null) => ["all", GROUPS[g].base, ["==", ["get", "id"], selectedId ?? ""]] as never;
 
+/** 山川湖海的各层，一起开关（land-dodge 看不见，只占位） */
+const LAND = [...WATERS, ...RIVER_NAMES, ...Object.keys(LAND_GROUPS).filter((g) => g !== "land-dodge").flatMap(groupIds)];
 const HIST_LAYERS = {
   // 州界、「汉」的外缘和底色都由各州而来，和州名一起开关
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
-  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "lake-dot", "lake-label"],
+  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "lake-dot", "lake-label", ...LAND],
   histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 /** 名字避开圆点时，这几层找不到空位也照写，可以压住别处的圆点：都城、一级治所、二级政区 */
 const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds("jun-label")];
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
-// 能点的：圆点和旗帜；写在它们和河道旁边的名字；湖泽的符号；省名、州名、「汉」；河和范围
+// 能点的：圆点和旗帜；写在它们和河道旁边的名字；湖、山的符号；省名、州名、「汉」、山脉名、海名；河和范围
 const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot"];
-const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label"];
-const LAKES = ["lake-dot"];
-const BIG_NAMES = ["zhou-label", "regime-label"];
-const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", "jun-fill", "zhou-fill"];
+const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label", ...groupIds("land-label"), ...RIVER_NAMES];
+const SYMBOLS = ["lake-dot", ...groupIds("land-icon")];
+const BIG_NAMES = ["zhou-label", "regime-label", ...groupIds("land-name")];
+const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", ...WATERS, ...groupIds("lake-extent"), "jun-fill", "zhou-fill"];
 /** 点的是谁：从左往右找，先找到谁就是谁。数字是点偏几个像素也算 */
 type Step = [number, string[]];
 const around = (r: number): Step[] => [[r, MARKS], [r, NAMES]];
-const MOUSE: Step[] = [...around(0), [0, LAKES], [0, BIG_NAMES], ...around(4), [0, AREAS]];
+const MOUSE: Step[] = [...around(0), [0, SYMBOLS], [0, BIG_NAMES], ...around(4), [0, AREAS]];
 // 手指粗，找得远一些。省名、州名占的地方宽，紧挨着手指有圆点的，先算圆点
-const FINGER: Step[] = [...around(0), [0, LAKES], ...around(4), [0, BIG_NAMES], ...around(8), ...around(12), [0, AREAS]];
+const FINGER: Step[] = [...around(0), [0, SYMBOLS], ...around(4), [0, BIG_NAMES], ...around(8), ...around(12), [0, AREAS]];
 const coarse = matchMedia("(pointer: coarse)");
 /** 选中的点套的红圈，外缘离圆点中心 17 像素；它的名字离中心 21 像素，写在圈外面 */
 const RING = { radius: 14, width: 3, name: 21 };
@@ -261,13 +266,14 @@ export function MapView(props: Props) {
 
 /**
  * 查鼠标下面能点的要素，只要已经画出来的：分档的层没到起始级别时不画，
- * 但 queryRenderedFeatures 仍会返回其中的圆点，点到、移到这些看不见的点上不算
+ * 但 queryRenderedFeatures 仍会返回其中的圆点，点到、移到这些看不见的点上不算。
+ * 靠不透明度收掉的层，看得见到哪一级写在 metadata 的 until 里（见 landscape.ts）
  */
 function hitsAt(map: MLMap, where: PointLike | [PointLike, PointLike], layers: string[]) {
   const z = map.getZoom();
   return map
     .queryRenderedFeatures(where, { layers: layers.filter((l) => map.getLayer(l)) })
-    .filter((f) => z >= (f.layer.minzoom ?? 0) && z < (f.layer.maxzoom ?? Infinity));
+    .filter((f) => z >= (f.layer.minzoom ?? 0) && z < ((f.layer.metadata as { until?: number } | undefined)?.until ?? f.layer.maxzoom ?? Infinity));
 }
 
 /** 点的是哪个地方，先后见 MOUSE、FINGER */
@@ -434,7 +440,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   };
   addGroup(map, seat, "jun-point", square);
   // 湖泽：只知所在县和方位，画一团淡水色示意，不画岸线
-  const isLake = ["==", ["get", "kind"], "lake"];
+  // 分了主次的湖（1582 年）另有画法，见 landscape.ts
+  const isLake = ["all", ["==", ["get", "kind"], "lake"], ["!", ["has", "prominence"]]];
   map.addLayer({
     id: "lake-halo",
     type: "circle",
@@ -448,17 +455,21 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "circle-pitch-alignment": "map",
     },
   });
+  addGroup(map, seat, "lake-extent", lakeExtent);
+  for (const l of lakeSurface) map.addLayer(l);
+  // 河：把史书提到的地方连起来的示意线，画成虚线；照今天的河道画的（1582 年）另有画法，见 landscape.ts
+  const isSketch = ["all", ["==", ["get", "kind"], "river"], ["!", ["has", "solid"]]];
   map.addLayer({
     id: "hist-river",
     type: "line",
     source: "hist",
-    filter: ["all", ["==", ["get", "kind"], "river"], ["!=", ["get", "lineColor"], "yellow"]] as never,
+    filter: ["all", isSketch, ["!=", ["get", "lineColor"], "yellow"]] as never,
     layout: { "line-cap": "round", "line-join": "round" },
     paint: { "line-color": THEME.river, "line-width": THEME.riverWidth, "line-dasharray": THEME.riverDash, "line-opacity": 0.9 },
   });
   // 黄色的河：底下一条细的深色描边，让黄色压在米色纸面和州色上也看得清；
   // 两层的虚线按像素对齐（line-dasharray 以线宽为单位，所以要按各自线宽换算）
-  const isYellowRiver = ["all", ["==", ["get", "kind"], "river"], ["==", ["get", "lineColor"], "yellow"]];
+  const isYellowRiver = ["all", isSketch, ["==", ["get", "lineColor"], "yellow"]];
   const dash = (w: number) => [6 / w, 4 / w];
   map.addLayer({
     id: "hist-river-yellow-edge",
@@ -476,6 +487,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": RIVER_YELLOW, "line-width": 3.5, "line-dasharray": dash(3.5) },
   });
+  for (const l of solidRivers) map.addLayer(l);
   // 运河画在河上面：明代徐州到清口借黄河行船，两条线重合，运河细一些，底下的黄色还看得见。
   // 线太细，手指点不中，下面垫一条看不见的宽线专门接点击
   map.addLayer({
@@ -501,6 +513,9 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     filter: ["==", ["get", "id"], ""],
     paint: { "line-color": THEME.selected, "line-width": 4, "line-opacity": 0.9 },
   });
+  // 山脉名、海名垫在所有的点和名字底下；选中的字变红
+  addGroup(map, seat, "land-name", landName(false), ["all"]);
+  addGroup(map, seat, "land-name", landName(true), ["sel"]);
   // 河名写在线旁边，不压河边的城。名字从最上面的层开始摆，这一层在城名、郡名、湖名底下，所以让它们先摆。
   // 河道、运河一直画，名字放大才写
   map.addLayer({
@@ -508,7 +523,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     type: "symbol",
     source: "hist",
     minzoom: Z.waterName,
-    filter: ["in", ["get", "kind"], ["literal", ["river", "canal"]]],
+    filter: ["any", isSketch, ["==", ["get", "kind"], "canal"]] as never,
     layout: {
       "symbol-placement": "line",
       "text-field": ["get", "name"],
@@ -527,6 +542,13 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-halo-width": 2,
     },
   });
+  for (const l of riverNames) map.addLayer(l);
+  // 山和湖的图标垫在城的圆点底下
+  for (const major of [false, true]) {
+    const id = major ? "peak-major" : "peak";
+    if (!map.hasImage(id)) map.addImage(id, peakIcon(major), { pixelRatio: 2 });
+  }
+  addGroup(map, seat, "land-icon", landIcon);
   // 圆点、方框不参与避让：给每一个配一个看不见的图标占住位置，河名就不会写到它们上面
   if (!map.hasImage("blank")) map.addImage("blank", { width: 1, height: 1, data: new Uint8Array(4) });
   const keepout = { type: "symbol", source: "hist", layout: { "icon-image": "blank", "icon-padding": 9, "icon-allow-overlap": true } };
@@ -594,6 +616,10 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     },
     paint: { "text-color": THEME.lakeLabel, "text-halo-color": PAPER, "text-halo-width": 2 },
   });
+  // 山、岛、湖的名字，和大河写在挑好的几处的名字：让城名先摆，比河名先摆
+  for (const l of bigRiverNames) map.addLayer(l);
+  addGroup(map, seat, "land-label", landLabel(), ["p4", "p3", "p2", "p1"]);
+  addGroup(map, seat, "land-label", landLabel(RING.name), ["sel"]);
   // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
   // 旗杆底端落在标点上；旗帜永远显示（不会被挤掉），但占位，名字会避开旗帜，放不下时才隐藏。
   // 有范围（多边形）的政权不插旗，画外缘（见 regime-border）
@@ -658,6 +684,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   // 占到离中心 4.5 像素：自己的名字最近也有约 5 像素，碰不到自己的占位
   const dodge = { ...keepout, layout: { ...keepout.layout, "icon-padding": 4 } };
   addGroup(map, seat, "hist-site-dodge", dodge, byRank.map((t) => t.key));
+  addGroup(map, seat, "land-dodge", { ...dodge, layout: { ...dodge.layout, "icon-padding": 5 } });
   // 选中的圆点什么名字都不能压，包括 MAY_COVER_DOTS 的几层
   addGroup(map, seat, "hist-site-dodge", { ...dodge, layout: { ...dodge.layout, "icon-allow-overlap": false } }, ["sel"]);
   addGroup(map, seat, "hist-site-label", { ...siteLabel, layout: { ...siteLabel.layout, "text-radial-offset": byNameSize((size) => RING.name / size) } }, ["sel"]);
@@ -765,6 +792,7 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   // 替城名占的位，打开现代底图时也不占
   const dodge = namesAvoidDots && v.histSites && !v.modernBase;
   show(groupIds("hist-site-dodge"), dodge);
+  show(groupIds("land-dodge"), dodge && v.histRivers);
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
 }
 
@@ -775,7 +803,7 @@ function applySelection(map: MLMap, id: string | null) {
     if (map.getLayer(`${g}-sel`)) map.setFilter(`${g}-sel`, selFilter(g, id));
   }
   map.setFilter("hist-selected-line", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]]);
-  map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["!=", ["get", "kind"], "label"], ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]);
+  map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["get", "kind"], ["literal", WORDS_ONLY]]], ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]);
   // 湖泽、旗帜没有单独画选中的那一层：选中时，名字从平时的地方让到红圈外面
   for (const [layer, usual, small, big] of [["lake-label", 1, 11, 14], ["frontier-label", 0.6, 14, 20]] as const) {
     const offset = (size: number) => ["case", ["==", ["get", "id"], id ?? ""], RING.name / size, usual];
@@ -802,11 +830,14 @@ export function coverBelow(map: MLMap, card: HTMLElement | null): number {
 /** 四边让出详情卡占的地方：地图把剩下那一块的正中当作自己的中心，之后倾斜、转动也绕着它 */
 const clearOfCard = (cover: number) => ({ top: 0, bottom: cover, left: 0, right: cover ? 0 : 380 });
 
-/** 去一个地方，放在看得见的那一块地图的正中。cover 见 coverBelow；keepZoom：点的放大级别不变 */
-export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom = false) {
+/**
+ * 去一个地方，放在看得见的那一块地图的正中。cover 见 coverBelow；keepZoom：点的放大级别不变；
+ * zoom：海、岛、山脉停在哪一级（见 config.ts 的 viewZoom），不写就飞到近处
+ */
+export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom = false, zoom?: number) {
   if (g.type === "Point") {
-    const zoom = keepZoom ? map.getZoom() : Math.max(map.getZoom(), 8.5);
-    map.flyTo({ center: g.coordinates as LngLatLike, zoom, essential: true, padding: clearOfCard(cover) });
+    const to = keepZoom ? map.getZoom() : (zoom ?? Math.max(map.getZoom(), 8.5));
+    map.flyTo({ center: g.coordinates as LngLatLike, zoom: to, essential: true, padding: clearOfCard(cover) });
     return;
   }
   const b = new maplibregl.LngLatBounds();
@@ -821,7 +852,7 @@ export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom =
     ...(cover
       ? { padding: { top: edge, bottom: cover + edge, left: edge, right: edge }, absolutePadding: true }
       : { padding: { top: 90, bottom: 60, left: 250, right: 420 } }),
-    maxZoom: 9.5,
+    maxZoom: zoom ?? 9.5,
     pitch: map.getPitch(),
   });
 }
