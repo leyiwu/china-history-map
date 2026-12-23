@@ -35,7 +35,7 @@ export async function buildStyle(): Promise<StyleSpecification> {
     if (l.type === "fill") {
       if (sl === "water") {
         l.paint["fill-color"] = PALETTE.water;
-        if (THEME.seaPattern) l.paint["fill-pattern"] = THEME.seaPattern.id; // 图案在 MapView 里按需画（styleimagemissing）
+        if (THEME.seaPattern) l.paint["fill-pattern"] = THEME.seaPattern.id; // 图案在 MapView 里画好加进来（style.load）
       }
       else if (sl === "building") l.paint["fill-color"] = PALETTE.building;
       else if (sl === "landcover" || sl === "landuse" || sl === "park") {

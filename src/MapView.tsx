@@ -143,9 +143,10 @@ export function MapView(props: Props) {
         hash: false,
         localIdeographFontFamily: THEME.labelFont,
       });
-      // 海面花纹（底图样式里引用，第一次用到时才画）
-      map.on("styleimagemissing", (e) => {
-        if (THEME.seaPattern && e.id === THEME.seaPattern.id && !map.hasImage(e.id)) map.addImage(e.id, wavesIcon(THEME.base.water, THEME.seaPattern.stroke), { pixelRatio: 2 });
+      // 海面花纹：底图样式里引用了它，样式一读完就加好，赶在瓦片来要之前。
+      // 等地图库报缺图（styleimagemissing）再加就晚了：先来要的几块拿不到，以后也不会重画，那几块海就一直空着
+      map.on("style.load", () => {
+        if (THEME.seaPattern) map.addImage(THEME.seaPattern.id, wavesIcon(THEME.base.water, THEME.seaPattern.stroke), { pixelRatio: 2 });
       });
       mapRef.current = map;
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
