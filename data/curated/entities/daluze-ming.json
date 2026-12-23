@@ -1,0 +1,66 @@
+{
+  "id": "daluze-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "大陆泽",
+      "trad": "大陸澤",
+      "pinyin": "Daluze",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "广阿泽",
+      "trad": "廣阿澤",
+      "pinyin": "Guang'eze",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《明史》：「亦曰廣阿」"
+    },
+    {
+      "name": "巨鹿泽",
+      "trad": "鉅鹿澤",
+      "pinyin": "Juluze",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《明史》：「北有鉅鹿澤，即隆平縣之大陸澤也」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.96,
+          37.43
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mytz-3",
+        "chgis-cnty"
+      ],
+      "geometryChanges": "只标一个点：取隆平（44959）、巨鹿（44906）、宁晋（44963）三座县城中间的地方（数字是 CHGIS 的 SYS_ID）：《明史》说湖在隆平县东北、巨鹿县北，《明一统志》说在宁晋县东南；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "湖已经消失，在今河北隆尧、巨鹿、宁晋之间",
+    "province": "河北"
+  },
+  "notes": "《明史·地理志》隆平县：「又東北有大陸澤，亦曰廣阿，漳水所匯」。16 世纪中叶，它南北还有约 50 公里长，东西约 15 公里；到 19 世纪末基本消失（据维基百科「大陆泽」）。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili1",
+    "mytz-3",
+    "chgis-cnty",
+    "zhwiki-daluze"
+  ]
+}

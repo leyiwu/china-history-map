@@ -1,0 +1,46 @@
+{
+  "id": "hongzehu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "洪泽湖",
+      "trad": "洪澤湖",
+      "pinyin": "Hongzehu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.71,
+          33.3075
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mingshi-84",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q1154914）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今洪泽湖",
+    "province": "江苏"
+  },
+  "notes": "《明史·地理志》盱眙县：「東北有洪澤湖，淮水之所匯也」。万历六年到七年（1578–1579），潘季驯在湖东边「築高家堰堤六十餘里」，挡住淮河的水。 **大小**：高家堰从 1580 年起加砌石墙，一直修到清代（据维基百科「洪泽湖大堤」）；1582 年湖有多大，待考。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-84",
+    "zhwiki-hongzehu-dadi",
+    "wikidata"
+  ]
+}

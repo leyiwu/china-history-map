@@ -1,0 +1,48 @@
+{
+  "id": "nanwanghu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "南旺湖",
+      "trad": "南旺湖",
+      "pinyin": "Nanwanghu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3616,
+          35.5849
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mytz-23",
+        "mingshi-dili2",
+        "fyjy-33",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：湖已经没有了，取今汶上县南旺镇的位置（Wikidata Q10908048），在汶上县城西南，和《明一统志》说的方位对得上；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "湖已经消失，在今山东汶上县南旺镇一带",
+    "province": "山东"
+  },
+  "notes": "《明一统志》说它「在汶上縣西南三十里」，「湖濶數十里」。这里是运河的最高处：永乐年间修会通河，「堰汶水西南流，悉入南旺湖」（《明史·地理志》），水从这里「分南北二流」（《方舆纪要》卷三十三），运粮船才过得去。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mytz-23",
+    "mingshi-dili2",
+    "fyjy-33",
+    "zhwiki-nanwanghu",
+    "wikidata"
+  ]
+}

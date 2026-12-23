@@ -1,0 +1,73 @@
+{
+  "id": "xihai-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "西海",
+      "trad": "西海",
+      "pinyin": "Xihai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "青海",
+      "trad": "青海",
+      "pinyin": "Qinghai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "当时的俗名；《明史》：「俗呼青海」"
+    },
+    {
+      "name": "青海湖",
+      "trad": "青海湖",
+      "pinyin": "Qinghaihu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "卑禾羌海",
+      "trad": "卑禾羌海",
+      "pinyin": "Beiheqianghai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名；《明史》：「亦名卑禾羌海」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.0,
+          37.0
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q201294）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今青海湖",
+    "province": "青海"
+  },
+  "notes": "《明史·地理志》西宁卫：「又西有西海，亦名卑禾羌海，俗呼青海」。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili3",
+    "wikidata"
+  ]
+}

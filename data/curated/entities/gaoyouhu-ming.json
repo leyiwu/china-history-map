@@ -1,0 +1,78 @@
+{
+  "id": "gaoyouhu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "高邮湖",
+      "trad": "高郵湖",
+      "pinyin": "Gaoyouhu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "甓社湖",
+      "trad": "甓社湖",
+      "pinyin": "Pishehu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "nearby": true,
+      "note": "其中的一个；《明一统志》：「在髙郵州西三十里」"
+    },
+    {
+      "name": "樊梁湖",
+      "trad": "樊梁湖",
+      "pinyin": "Fanlianghu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "nearby": true,
+      "note": "其中的一个，见《明史·地理志》"
+    },
+    {
+      "name": "新开湖",
+      "trad": "新開湖",
+      "pinyin": "Xinkaihu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "nearby": true,
+      "note": "其中的一个，见《明史·地理志》"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2,
+          32.8
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mingshi-85",
+        "mytz-12"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面西边的一点（照 OpenStreetMap 的水面），免得图标压住高邮城；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今高邮湖",
+    "province": "江苏、安徽"
+  },
+  "notes": "当时是挨在一起的几个湖。《明史·地理志》高邮州：「西北有樊梁、甓社、新開等湖」；《河渠志》合起来叫高邮湖。运河从湖边过，所以「築高郵湖堤二十餘里」护着运粮船。今天连成了一大片。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-85",
+    "mytz-12"
+  ]
+}

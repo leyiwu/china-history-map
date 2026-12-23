@@ -1,0 +1,51 @@
+{
+  "id": "erhai-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "洱海",
+      "trad": "洱海",
+      "pinyin": "Erhai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "西洱河",
+      "trad": "西洱河",
+      "pinyin": "Xi'erhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《明史》：「東有西洱河，一名洱海」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.13,
+          25.9
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面北边的一点（照 OpenStreetMap 的水面），免得图标压住大理城；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今云南洱海",
+    "province": "云南"
+  },
+  "notes": "《明史·地理志》太和县（大理）：「西有點蒼山。東有西洱河，一名洱海」，「中有三島、四洲、九曲」。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "sheyanghu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "射阳湖",
+      "trad": "射陽湖",
+      "pinyin": "Sheyanghu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.614,
+          33.3091
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mytz-13",
+        "mingshi-dili1",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天剩下的那一小片的位置（Wikidata Q10957248）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今江苏宝应、建湖、盐城一带，大部分已经成了陆地",
+    "province": "江苏"
+  },
+  "notes": "《明一统志》说它「在山陽縣東南七十里，與寶應、鹽城分湖為界」，是三个县之间的一片大湖。今天只剩约 8 平方公里（据维基百科「射阳湖」）；1582 年有多大，待考。 地图上只标一个点，不画湖面。",
+  "novelNotes": [
+    {
+      "book": "西游记",
+      "note": "一般认为作者是吴承恩。他是淮安府山阳县人，号射阳山人，1582 年去世（据维基百科「吴承恩」）。也有人认为书不是他写的。"
+    }
+  ],
+  "sources": [
+    "mytz-13",
+    "mingshi-dili1",
+    "zhwiki-sheyanghu",
+    "zhwiki-wuchengen",
+    "wikidata"
+  ]
+}

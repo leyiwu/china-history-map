@@ -1,0 +1,55 @@
+{
+  "id": "chaohu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "巢湖",
+      "trad": "巢湖",
+      "pinyin": "Chaohu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "焦湖",
+      "trad": "焦湖",
+      "pinyin": "Jiaohu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《明一统志》：「一名焦湖」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5227,
+          31.5282
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mytz-14",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q1062495）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今安徽巢湖",
+    "province": "安徽"
+  },
+  "notes": "《明史·地理志》合肥县（庐州）：「湖周四百餘里，中有姥山、孤山」。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili1",
+    "mytz-14",
+    "wikidata"
+  ]
+}

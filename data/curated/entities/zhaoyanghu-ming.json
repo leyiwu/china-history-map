@@ -1,0 +1,46 @@
+{
+  "id": "zhaoyanghu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "昭阳湖",
+      "trad": "昭陽湖",
+      "pinyin": "Zhaoyanghu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8365,
+          34.9946
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mingshi-85",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q11089016）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今昭阳湖，和南阳湖、独山湖、微山湖连在一起，合称南四湖",
+    "province": "山东、江苏"
+  },
+  "notes": "《明史·地理志》沛县：「昭陽湖在縣東」。运河原来从湖的西边走；1565 年「河大決沛縣，漫昭陽湖」（《河渠志》），运道淤了，后来在东边另开了南阳新河（见运河的详情卡）。 图上没有**微山湖**：它是万历年间黄河决口以后才形成的（据维基百科「微山湖」），1582 年有没有，待考。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-85",
+    "zhwiki-weishanhu",
+    "wikidata"
+  ]
+}

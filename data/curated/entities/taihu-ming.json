@@ -1,0 +1,73 @@
+{
+  "id": "taihu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "太湖",
+      "trad": "太湖",
+      "pinyin": "Taihu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "震泽",
+      "trad": "震澤",
+      "pinyin": "Zhenze",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名；《明一统志》：「禹貢謂之震澤」"
+    },
+    {
+      "name": "具区",
+      "trad": "具區",
+      "pinyin": "Juqu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名；《明史》：「亦曰具區，亦曰五湖」"
+    },
+    {
+      "name": "五湖",
+      "trad": "五湖",
+      "pinyin": "Wuhu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.15,
+          31.25
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mytz-8"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面正中的一点（照 OpenStreetMap 的水面）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今太湖",
+    "province": "江苏、浙江"
+  },
+  "notes": "《明史·地理志》吴县（苏州）：「湖縱廣三百八十三里，周三萬六千頃，跨蘇、常、嘉、湖四府之境」，「中有包山、莫釐山」。吴淞江从这里流出去，往东入海。 地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili1",
+    "mytz-8"
+  ]
+}
