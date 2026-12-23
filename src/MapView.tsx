@@ -439,14 +439,6 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     filter: junPoly as never,
     paint: { "line-color": THEME.junLine, "line-width": 1, "line-opacity": 0.7 },
   });
-  // 郡国治所用方框（传统舆图里府州画方框），和县城的圆点分开
-  if (!map.hasImage("jun-square")) map.addImage("jun-square", squareIcon(THEME.jun, PAPER), { pixelRatio: 2 });
-  const square = {
-    type: "symbol",
-    source: "hist",
-    layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95], "icon-allow-overlap": true },
-  };
-  addGroup(map, seat, "jun-point", square);
   // 湖泽：只知所在县和方位，画一团淡水色示意，不画岸线
   // 分了主次的湖（1582 年）另有画法，见 landscape.ts
   const isLake = ["all", ["==", ["get", "kind"], "lake"], ["!", ["has", "prominence"]]];
@@ -554,12 +546,27 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     },
   });
   for (const l of riverNames) map.addLayer(l);
-  // 山和湖的图标垫在城的圆点底下
+  // 山和湖的图标垫在城的圆点、方框底下
   for (const major of [false, true]) {
     const id = major ? "peak-major" : "peak";
     if (!map.hasImage(id)) map.addImage(id, peakIcon(major), { pixelRatio: 2 });
   }
   addGroup(map, seat, "land-icon", landIcon);
+  // 没分主次的湖泽（196 年）的符号：传统舆图的「水波 + 芦苇」，图标代替圆点，范围仍只用底下的光晕示意。
+  // 符号一直画、不挡别的名字（打开时许的名字曾被圃田泽的符号挤掉）
+  if (!map.hasImage("marsh")) map.addImage("marsh", marshIcon(), { pixelRatio: 2 });
+  map.addLayer({
+    id: "lake-dot",
+    type: "symbol",
+    source: "hist",
+    filter: isLake as never,
+    layout: {
+      "icon-image": "marsh",
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.6, 6, 0.9, 9, 1.2] as never,
+      "icon-allow-overlap": true,
+      "icon-ignore-placement": true,
+    },
+  });
   // 圆点、方框不参与避让：给每一个配一个看不见的图标占住位置，河名就不会写到它们上面
   if (!map.hasImage("blank")) map.addImage("blank", { width: 1, height: 1, data: new Uint8Array(4) });
   const keepout = { type: "symbol", source: "hist", layout: { "icon-image": "blank", "icon-padding": 9, "icon-allow-overlap": true } };
@@ -567,7 +574,15 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "hist-site-keepout", keepout);
   const isDisputed = ["==", ["get", "precision"], "disputed"];
   const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
+  // 郡国治所用方框（传统舆图里府州画方框），和县城的圆点分开
+  if (!map.hasImage("jun-square")) map.addImage("jun-square", squareIcon(THEME.jun, PAPER), { pixelRatio: 2 });
+  const square = {
+    type: "symbol",
+    source: "hist",
+    layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95], "icon-allow-overlap": true },
+  };
   // 方框先画，圆点画在上面：挨得近时（如汉阳和武昌）露出都城、省治的圆点
+  addGroup(map, seat, "jun-point", square);
   addGroup(map, seat, "hist-seat", square);
   addGroup(map, seat, "hist-site-approx", {
     type: "circle",
@@ -593,21 +608,6 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "circle-color": ["case", isDisputed, PAPER, PASS],
       "circle-stroke-color": ["case", isDisputed, DISPUTED, PAPER],
       "circle-stroke-width": 2,
-    },
-  });
-  // 湖泽符号：传统舆图的「水波 + 芦苇」，图标代替圆点，范围仍只用底下的光晕示意。
-  // 符号一直画、不挡别的名字（打开时许的名字曾被圃田泽的符号挤掉），而且画在城名底下
-  if (!map.hasImage("marsh")) map.addImage("marsh", marshIcon(), { pixelRatio: 2 });
-  map.addLayer({
-    id: "lake-dot",
-    type: "symbol",
-    source: "hist",
-    filter: isLake as never,
-    layout: {
-      "icon-image": "marsh",
-      "icon-size": ["interpolate", ["linear"], ["zoom"], 3, 0.6, 6, 0.9, 9, 1.2] as never,
-      "icon-allow-overlap": true,
-      "icon-ignore-placement": true,
     },
   });
   // 湖泽的名字和河名一起，放大才写；单独一层，才能从半级开始。写在符号的上下左右，不压符号
