@@ -122,6 +122,10 @@ const AREAS = ["zhou-label", "regime-label", "hist-canal-hit", "hist-river", "hi
 /** 点偏几个像素也算：手指粗，鼠标准 */
 const FINGER = matchMedia("(pointer: coarse)");
 const reach = () => (FINGER.matches ? 12 : 4);
+/** 选中的点套的红圈，外缘离圆点中心 17 像素；它的名字离中心 21 像素，写在圈外面 */
+const RING = { radius: 14, width: 3, name: 21 };
+/** 红圈和写在它下面的名字，从圆点中心往下占多少像素：不能被手机上的详情卡盖住 */
+const BELOW = 38;
 
 export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
@@ -622,6 +626,10 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   // 等级高的层在上面，名字先摆（都城、州治、郡国治所、县城关隘、其余地名），次要的地名最后摆，重叠时让位；
   // 次要地名那一层里先摆县城一档的。郡国的名字夹在中间：都城、州治的名字比它先摆（5 级时许、汉寿的名字曾被郡名挤掉），
   // 郡国治所和更低的城邑比它后摆，郡名总在方框下面，城名换到别的位置
+  // 城名的字号：[放大级别, 都城, 别的]。偏移以字号为单位，选中的名字离圆点多少像素要按它换算
+  const nameSizes = [[4, 14, 11], [5, 15, 12], [9, 17, 15]];
+  const byNameSize = (f: (size: number) => number) =>
+    ["interpolate", ["linear"], ["zoom"], ...nameSizes.flatMap(([z, big, small]) => [z, ["case", isCapital, f(big), f(small)]])];
   const siteLabel = {
     type: "symbol",
     source: "hist",
@@ -631,7 +639,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-field": ["get", "name"],
       "text-font": font,
       // 都城的名字大一号
-      "text-size": ["interpolate", ["linear"], ["zoom"], 4, ["case", isCapital, 14, 11], 5, ["case", isCapital, 15, 12], 9, ["case", isCapital, 17, 15]],
+      "text-size": byNameSize((size) => size),
       // 名字默认在点的下方；放不下时换到点的上方、两边或斜角（打开时许的名字要绕开豫州）
       "text-variable-anchor": ["top", "bottom", "right", "left", "top-right", "top-left", "bottom-right", "bottom-left"],
       "text-radial-offset": 0.7,
@@ -643,12 +651,14 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     },
   };
   addGroup(map, seat, "hist-site-label", siteLabel, ["minor", "r4", "r3", "r2"]);
-  addGroup(map, seat, "jun-label", {
+  const junLabel = (offset: number) => ({
     type: "symbol",
     source: "hist",
-    layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, 0.6], "text-anchor": "top" },
+    layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, offset], "text-anchor": "top" },
     paint: { "text-color": THEME.junLabel, "text-halo-color": PAPER, "text-halo-width": 1.5 },
   });
+  addGroup(map, seat, "jun-label", junLabel(0.6), ["all"]);
+  addGroup(map, seat, "jun-label", junLabel(1.5), ["sel"]);
   addGroup(map, seat, "hist-site-label", siteLabel, ["r1", "r0"]);
   // 圆点、方框先占位，底下各层的名字就写不到它们上面；选中的那个名字在最上面，不受影响。
   // 占到离中心 4.5 像素：自己的名字最近也有约 5 像素，碰不到自己的占位
@@ -656,7 +666,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "hist-site-dodge", dodge, byRank.map((t) => t.key));
   // 选中的圆点什么名字都不能压，包括 MAY_COVER_DOTS 的几层
   addGroup(map, seat, "hist-site-dodge", { ...dodge, layout: { ...dodge.layout, "icon-allow-overlap": false } }, ["sel"]);
-  addGroup(map, seat, "hist-site-label", siteLabel, ["sel"]);
+  addGroup(map, seat, "hist-site-label", { ...siteLabel, layout: { ...siteLabel.layout, "text-radial-offset": byNameSize((size) => RING.name / size) } }, ["sel"]);
   map.addLayer({
     id: "zhou-label",
     type: "symbol",
@@ -687,14 +697,17 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "icon-ignore-placement": false,
     },
   });
-  // 选中的点：套一个红圈
-  map.addLayer({
-    id: "hist-selected-point",
-    type: "circle",
-    source: "hist",
-    filter: ["all", ["==", ["get", "id"], ""], ["==", ["geometry-type"], "Point"]],
-    paint: { "circle-radius": 14, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": THEME.selected, "circle-stroke-width": 3 },
-  });
+  // 选中的点：套一个红圈。画在名字底下，旁边的地名从圈上过，也看得清
+  map.addLayer(
+    {
+      id: "hist-selected-point",
+      type: "circle",
+      source: "hist",
+      filter: ["all", ["==", ["get", "id"], ""], ["==", ["geometry-type"], "Point"]],
+      paint: { "circle-radius": RING.radius, "circle-color": "rgba(0,0,0,0)", "circle-stroke-color": THEME.selected, "circle-stroke-width": RING.width },
+    },
+    "lake-label",
+  );
   // 测距
   map.addLayer({
     id: "measure-line",
@@ -769,6 +782,11 @@ function applySelection(map: MLMap, id: string | null) {
   }
   map.setFilter("hist-selected-line", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]]);
   map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["!=", ["get", "kind"], "label"], ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]);
+  // 湖泽、旗帜没有单独画选中的那一层：选中时，名字从平时的地方让到红圈外面
+  for (const [layer, usual, small, big] of [["lake-label", 1, 11, 14], ["frontier-label", 0.6, 14, 20]] as const) {
+    const offset = (size: number) => ["case", ["==", ["get", "id"], id ?? ""], RING.name / size, usual];
+    map.setLayoutProperty(layer, "text-radial-offset", ["interpolate", ["linear"], ["zoom"], 3, offset(small), 7, offset(big)] as never);
+  }
 }
 
 function updateMeasure(map: MLMap, pts: [number, number][]) {
@@ -803,8 +821,8 @@ export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom =
     else if (Array.isArray(c)) c.forEach(walk);
   };
   walk((g as { coordinates: unknown }).coordinates);
-  // 手机上只露出一条，四周少留一点。absolutePadding：不把上一次让出的地方再加一遍（加起来放不下，地图库就不动了）
-  const edge = Math.min(24, (map.getContainer().clientHeight - cover) / 6);
+  // 手机上只露出一条，四周少留一点；几个候选点的，要放得下红圈和写在下面的名字。absolutePadding：不把上一次让出的地方再加一遍（加起来放不下，地图库就不动了）
+  const edge = Math.min(g.type === "MultiPoint" ? BELOW : 24, (map.getContainer().clientHeight - cover) / 6);
   map.fitBounds(b, {
     ...(cover
       ? { padding: { top: edge, bottom: cover + edge, left: edge, right: edge }, absolutePadding: true }
@@ -816,8 +834,7 @@ export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom =
 
 /** 在地图上点选的不飞过去。手机上弹出来的详情卡会盖住它，才把它挪到还看得见的那一条的正中；看得见的不动 */
 export function uncover(map: MLMap, at: LngLatLike, cover: number) {
-  const ring = 17; // 选中的圈有多大（见 hist-selected-point），也要露出来
-  if (cover && map.project(at).y > map.getContainer().clientHeight - cover - ring) map.easeTo({ center: at, padding: clearOfCard(cover) });
+  if (cover && map.project(at).y > map.getContainer().clientHeight - cover - BELOW) map.easeTo({ center: at, padding: clearOfCard(cover) });
 }
 
 /** 画湖泽图标：淡蓝底、三道水波、两丛芦苇（2 倍像素） */
