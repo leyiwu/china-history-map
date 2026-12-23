@@ -3244,5 +3244,11 @@
     "title": "Natural Earth 1:10m 湖泊（今天的湖面）",
     "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/",
     "citation": "Natural Earth，公有领域。1582 年的太湖、鄱阳湖、巢湖、西海照它画湖面，小弯抹平了。"
+  },
+  {
+    "id": "osm-wall",
+    "title": "OpenStreetMap 上今天还在的长城",
+    "url": "https://www.openstreetmap.org/copyright",
+    "citation": "© OpenStreetMap contributors，ODbL 1.0 许可。图上的长城遗迹照它画（2026-12 取），小弯抹平了；改编以后的文件 wall-remains.geojson 也用 ODbL。"
   }
 ]

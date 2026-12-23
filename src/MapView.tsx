@@ -9,7 +9,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
-import { LAND_GROUPS, RIVER_NAMES, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, peakIcon, riverNames, solidRivers } from "./landscape";
+import { LAND_GROUPS, RIVER_NAMES, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, peakIcon, riverNames, solidRivers, wallRemains } from "./landscape";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -20,6 +20,7 @@ export type LayerVisibility = {
   histJun: boolean;
   histFrontier: boolean;
   histRivers: boolean;
+  histWall: boolean;
 };
 
 export type ViewState = { center: [number, number]; zoom: number; pitch: number; bearing: number };
@@ -113,6 +114,7 @@ const HIST_LAYERS = {
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
   histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "lake-dot", "lake-label", ...LAND],
+  histWall: ["wall-hit", "wall"],
   histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
@@ -124,7 +126,7 @@ const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot"];
 const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label", ...groupIds("land-label"), ...RIVER_NAMES];
 const SYMBOLS = ["lake-dot", ...groupIds("land-icon")];
 const BIG_NAMES = ["zhou-label", "regime-label", ...groupIds("land-name")];
-const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", ...WATERS, ...groupIds("lake-extent"), "jun-fill", "zhou-fill"];
+const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", ...WATERS, ...groupIds("lake-extent"), "wall-hit", "jun-fill", "zhou-fill"];
 /** 点的是谁：从左往右找，先找到谁就是谁。数字是点偏几个像素也算 */
 type Step = [number, string[]];
 const around = (r: number): Step[] => [[r, MARKS], [r, NAMES]];
@@ -505,13 +507,16 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": THEME.canal, "line-width": THEME.canalWidth, "line-dasharray": THEME.canalDash },
   });
-  // 选中的线（河、州的外框）画在城的圆点和名字底下，红线不从城名上划过
+  for (const l of wallRemains) map.addLayer(l);
+  // 选中的线（河、长城、州的外框）画在城的圆点和名字底下，红线不从城名上划过
   map.addLayer({
     id: "hist-selected-line",
     type: "line",
     source: "hist",
     filter: ["==", ["get", "id"], ""],
-    paint: { "line-color": THEME.selected, "line-width": 4, "line-opacity": 0.9 },
+    // 长城的小弯多，画细一点、拐角磨圆，不然缩小看是一串毛刺
+    layout: { "line-join": ["case", ["==", ["get", "kind"], "wall"], "round", "miter"] },
+    paint: { "line-color": THEME.selected, "line-width": ["case", ["==", ["get", "kind"], "wall"], 2.5, 4], "line-opacity": 0.9 },
   });
   // 山脉名、海名垫在所有的点和名字底下；选中的字变红
   addGroup(map, seat, "land-name", landName(false), ["all"]);

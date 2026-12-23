@@ -34,7 +34,7 @@ function writeUrl(sel: string | null, v: ViewState | null, year: number) {
 }
 
 // 周边政权与民族默认关着（地图上字太多），在「图层」里打开
-const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histFrontier: false };
+const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histWall: true, histFrontier: false };
 const NARROW = window.innerWidth < 720;
 
 /** 放大镜图标 */
@@ -98,6 +98,7 @@ export default function App() {
   const solid = period.solidRivers ? " sw-solid" : "";
   /** 这一年地图上有没有画某一类东西（图例只列有的） */
   const drawn = (f: (e: Entity) => boolean) => (view?.entities ?? []).some((e) => f(e) && !!stateAt(e, year));
+  const hasWall = drawn((e) => e.kind === "wall");
   /**
    * 图上看不看得到二级治所的方框：治所那座城有自己的记录时，城的圆点画在同一处，盖住方框。
    * 全都盖住的年代（1582 年的四个都司，治所都有自己的记录），图例不列方框
@@ -392,6 +393,7 @@ export default function App() {
         <label><input type="checkbox" checked={visibility.histSites} onChange={() => toggleVis("histSites")} /> 城邑、关隘、战场</label>
         <label><input type="checkbox" checked={visibility.histFrontier} onChange={() => toggleVis("histFrontier")} /> 周边政权与民族</label>
         <label><input type="checkbox" checked={visibility.histRivers} onChange={() => toggleVis("histRivers")} /> {period.labels.water}</label>
+        {hasWall && <label><input type="checkbox" checked={visibility.histWall} onChange={() => toggleVis("histWall")} /> 长城遗迹</label>}
         <h3>地形</h3>
         <label className="range">
           夸张 {exaggeration.toFixed(1)}×
@@ -438,6 +440,7 @@ export default function App() {
               {drawn((e) => e.kind === "mountain") && <li><span className="sw sw-peak" />名山（大一点的是五岳）</li>}
             </>
           )}
+          {hasWall && visibility.histWall && <li><span className="sw sw-wall" />今天还在的长城遗迹，各个朝代的都有</li>}
         </ul>
         <p className="legend-note">{period.labels.zoomHint}</p>
       </div>

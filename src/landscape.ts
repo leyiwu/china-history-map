@@ -1,5 +1,5 @@
-// 山、山脉、海、岛、湖面，和照今天河道画的河：每一层怎么画。谁压着谁在 MapView.tsx 的 addHistoricalLayers 里排。
-// 它们和河湖一起开关（图层面板的「河湖」那一项）。没有录山海的年代，这些层是空的。
+// 山、山脉、海、岛、湖面、照今天河道画的河，和长城遗迹：每一层怎么画。谁压着谁在 MapView.tsx 的 addHistoricalLayers 里排。
+// 除了长城遗迹，都和河湖一起开关（图层面板的「河湖」那一项）。没有录山海的年代，这些层是空的。
 import type { LayerSpecification } from "maplibre-gl";
 import { SHOW_FROM_ZOOM } from "./config";
 import { THEME } from "./theme";
@@ -70,6 +70,20 @@ export const solidRivers = [
   line("river-solid", ["!", isYellow], THEME.river, zooms(["case", isBig, B[0], W[0]], ["case", isBig, B[1], W[1]], ["case", isBig, B[2], W[2]]), 0.85),
   line("river-solid-yellow-edge", isYellow, THEME.riverYellowEdge, zooms(...E), 0.75),
   line("river-solid-yellow", isYellow, THEME.riverYellow, zooms(...Y)),
+] as unknown as LayerSpecification[];
+
+/** 今天还在的长城遗迹（另有一个开关）：细虚线，不写名字。和河一样，下面垫一条看不见的宽线接点击 */
+const isWall = ["==", kind, "wall"];
+export const wallRemains = [
+  { id: "wall-hit", type: "line", source: "hist", filter: isWall, paint: { "line-opacity": 0, "line-width": 12 } },
+  {
+    id: "wall",
+    type: "line",
+    source: "hist",
+    filter: isWall,
+    layout: { "line-join": "round" },
+    paint: { "line-color": THEME.wall.color, "line-width": zooms(...THEME.wall.width), "line-dasharray": ["step", ["zoom"], ["literal", [1, 0]], 5, ["literal", THEME.wall.dash]], "line-opacity": 0.8 },
+  },
 ] as unknown as LayerSpecification[];
 
 const riverText = { "text-color": ["case", isYellow, THEME.riverYellowLabel, THEME.riverLabel], "text-halo-color": PAPER };

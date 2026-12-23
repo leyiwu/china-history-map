@@ -40,6 +40,8 @@ export type MapTheme = {
   canalLabel: string;
   canalWidth: number;
   canalDash: number[];
+  /** 今天还在的长城遗迹：断断续续的细线 */
+  wall: { color: string; width: Zooms; dash: number[] };
   /** 照今天河道画的河用实线（见 periods.ts 的 solidRivers）：缩放 3、6、9 级时的线宽，大河粗一点 */
   riverSolid: { width: Zooms; big: Zooms; yellow: Zooms; yellowEdge: Zooms };
   /** 画出湖面的湖：水色和岸线 */
@@ -95,6 +97,7 @@ export function applyThemeToCss(root: HTMLElement) {
     "--river-yellow": THEME.riverYellow,
     "--river-yellow-edge": THEME.riverYellowEdge,
     "--canal": THEME.canal,
+    "--wall": THEME.wall.color,
     "--zhou-border": THEME.zhouBorder.color,
     "--han-line": THEME.regime.red.line,
     "--han-band": THEME.regime.red.band,
@@ -141,6 +144,7 @@ export const THEME: MapTheme = {
   canalLabel: "#17434e",
   canalWidth: 2.2,
   canalDash: [5, 1.5],
+  wall: { color: "#5b4a3a", width: [1.2, 2.2, 3.4], dash: [1.6, 0.9] },
   riverSolid: { width: [1, 1.7, 2.6], big: [1.7, 2.6, 3.5], yellow: [1.7, 2.8, 3.6], yellowEdge: [2.9, 4.4, 5.6] },
   lakeSurface: "#c3d1cc",
   lakeShore: "#4d5a55",

@@ -194,6 +194,12 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 - **湖泊**：1582 年的太湖、鄱阳湖、巢湖、西海照它画湖面（`scripts/build_ming_lakes.py` → `data/curated/generated/lakes-1582.geojson`）。洞庭湖、洪泽湖、滇池、洱海的大小和明代差得多，没有用它的湖面
 - 用的时候发现的：数据粗，有几处画到了城的另一边；有断开的；没有北江上游（南雄到韶州），广州城南的珠江归在西江里，黄埔以下没有。这几处怎么补的，写在脚本里
 
+## 11. OpenStreetMap 的长城
+
+- https://www.openstreetmap.org/copyright ，ODbL 1.0：可以改、可以再分发，要写明 © OpenStreetMap contributors，改编出来的数据也得用 ODbL
+- 名字里有「长城」的线约 6,000 小段，2026-12-23 从 Overpass 接口取的；取法见 `data/raw/osm/README.md`
+- **长城遗迹**：接成一条线，放在单独的文件里（`scripts/build_wall_remains.py` → `data/curated/generated/wall-remains.geojson`）。大多没有写是哪一代修的，所以只当「今天还在的遗迹」画，不当 1582 年的走向
+
 ---
 
 ## 需要你做的事
