@@ -38,7 +38,8 @@ type Props = {
   exaggeration: number;
   measuring: boolean;
   measurePoints: [number, number][];
-  onSelect: (id: string | null) => void;
+  /** at 是点的位置（经纬度） */
+  onSelect: (id: string | null, at: [number, number]) => void;
   onMeasureClick: (p: [number, number], label?: string) => void;
   onViewChange: (v: ViewState) => void;
   onMapReady: (map: MLMap) => void;
@@ -186,7 +187,7 @@ export function MapView(props: Props) {
           return;
         }
         const hits = hitsAt(map, e.point, CLICKABLE);
-        p.onSelect(hits.length ? String(hits[0].properties?.id) : null);
+        p.onSelect(hits.length ? String(hits[0].properties?.id) : null, [e.lngLat.lng, e.lngLat.lat]);
       });
       // 鼠标移到能点的东西上时变成手形，移开时恢复（测距时是十字）
       map.on("mousemove", (e) => {
@@ -728,10 +729,24 @@ function updateMeasure(map: MLMap, pts: [number, number][]) {
   (map.getSource("measure") as GeoJSONSource | undefined)?.setData({ type: "FeatureCollection", features });
 }
 
-export function flyToGeometry(map: MLMap, g: Geometry) {
+/**
+ * 手机上详情卡从底部弹出，盖住地图的下半边：盖住多高（像素）。多高随内容和屏幕变，要等卡片画好了量。
+ * 电脑上卡片在右边，是 0。
+ */
+export function coverBelow(map: MLMap, card: HTMLElement | null): number {
+  const m = map.getContainer().getBoundingClientRect();
+  const c = card?.getBoundingClientRect();
+  return c && c.width > m.width - 1 ? m.bottom - c.top : 0;
+}
+
+/** 四边让出详情卡占的地方：地图把剩下那一块的正中当作自己的中心，之后倾斜、转动也绕着它 */
+const clearOfCard = (cover: number) => ({ top: 0, bottom: cover, left: 0, right: cover ? 0 : 380 });
+
+/** 去一个地方，放在看得见的那一块地图的正中。cover 见 coverBelow；keepZoom：点的放大级别不变 */
+export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom = false) {
   if (g.type === "Point") {
-    const narrow = map.getContainer().clientWidth < 720;
-    map.flyTo({ center: g.coordinates as LngLatLike, zoom: Math.max(map.getZoom(), 8.5), essential: true, padding: narrow ? { top: 0, bottom: 240, left: 0, right: 0 } : { top: 0, bottom: 0, left: 0, right: 380 } });
+    const zoom = keepZoom ? map.getZoom() : Math.max(map.getZoom(), 8.5);
+    map.flyTo({ center: g.coordinates as LngLatLike, zoom, essential: true, padding: clearOfCard(cover) });
     return;
   }
   const b = new maplibregl.LngLatBounds();
@@ -740,12 +755,21 @@ export function flyToGeometry(map: MLMap, g: Geometry) {
     else if (Array.isArray(c)) c.forEach(walk);
   };
   walk((g as { coordinates: unknown }).coordinates);
-  const narrow = map.getContainer().clientWidth < 720;
+  // 手机上只露出一条，四周少留一点。absolutePadding：不把上一次让出的地方再加一遍（加起来放不下，地图库就不动了）
+  const edge = Math.min(24, (map.getContainer().clientHeight - cover) / 6);
   map.fitBounds(b, {
-    padding: narrow ? { top: 80, bottom: 260, left: 30, right: 30 } : { top: 90, bottom: 60, left: 250, right: 420 },
+    ...(cover
+      ? { padding: { top: edge, bottom: cover + edge, left: edge, right: edge }, absolutePadding: true }
+      : { padding: { top: 90, bottom: 60, left: 250, right: 420 } }),
     maxZoom: 9.5,
     pitch: map.getPitch(),
   });
+}
+
+/** 在地图上点选的不飞过去。手机上弹出来的详情卡会盖住它，才把它挪到还看得见的那一条的正中；看得见的不动 */
+export function uncover(map: MLMap, at: LngLatLike, cover: number) {
+  const ring = 17; // 选中的圈有多大（见 hist-selected-point），也要露出来
+  if (cover && map.project(at).y > map.getContainer().clientHeight - cover - ring) map.easeTo({ center: at, padding: clearOfCard(cover) });
 }
 
 /** 画湖泽图标：淡蓝底、三道水波、两丛芦苇（2 倍像素） */

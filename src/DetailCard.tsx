@@ -1,3 +1,4 @@
+import type { Ref } from "react";
 import type { Entity, Kind, Source } from "./types";
 import { KIND_LABEL, PRECISION_LABEL, REPO_URL } from "./config";
 import { formatRange, formatYear, gone, nameAt, notYet, periodOfSpan, placeAt } from "./data";
@@ -5,6 +6,8 @@ import { PERIODS, periodLabel, placeUrl, type Period } from "./periods";
 import { rich } from "./rich";
 
 type Props = {
+  /** 整张卡片，好量它盖住地图多少 */
+  ref?: Ref<HTMLElement>;
   entity: Entity;
   /** 当前年代：名字、位置、关系都按这一年 */
   period: Period;
@@ -34,7 +37,7 @@ const issueUrl = (e: Entity, name: string, p: Period) => {
   return `${REPO_URL}/issues/new?${q}`;
 };
 
-export function DetailCard({ entity: e, period, byId, sources, elevation, onSelect, onClose }: Props) {
+export function DetailCard({ ref, entity: e, period, byId, sources, elevation, onSelect, onClose }: Props) {
   const year = period.year;
   const s = placeAt(e, year);
   const n = nameAt(e, year);
@@ -72,7 +75,7 @@ export function DetailCard({ entity: e, period, byId, sources, elevation, onSele
   const coord = s?.geometry.type === "Point" ? (s.geometry.coordinates as number[]) : null;
 
   return (
-    <aside className="card">
+    <aside className="card" ref={ref}>
       <button className="close" onClick={onClose} aria-label="关闭">
         ×
       </button>

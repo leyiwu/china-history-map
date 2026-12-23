@@ -1,7 +1,7 @@
 import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Map as MLMap } from "maplibre-gl";
 import distance from "@turf/distance";
-import { MapView, flyToGeometry, type LayerVisibility, type ViewState } from "./MapView";
+import { MapView, coverBelow, flyToGeometry, uncover, type LayerVisibility, type ViewState } from "./MapView";
 import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
@@ -102,26 +102,47 @@ export default function App() {
 
   useEffect(() => setHits(search && query ? search(query, period) : []), [query, search, period]);
 
+  /**
+   * 选中以后带读者去看的地方。放在 state 里，等详情卡和新年代的数据都画好了再去：
+   * 要放在看得见的那一块地图的正中，手机上得先量详情卡盖住多高。
+   * at：在地图上点选的（点的位置）、链接里带着视角的（视角的中心），不飞过去，只在会被详情卡盖住时挪开。
+   */
+  const [goal, setGoal] = useState<{ id: string; at?: [number, number]; keepZoom?: boolean } | null>(null);
+  const card = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const e = goal ? byId.get(goal.id) : null;
+    const g = e ? placeAt(e, year)?.geometry : null;
+    if (!map || !goal || !g) return;
+    const cover = coverBelow(map, card.current);
+    if (goal.at) uncover(map, g.type === "Point" ? (g.coordinates as [number, number]) : goal.at, cover);
+    else flyToGeometry(map, g, cover, goal.keepZoom);
+  }, [goal, map]);
+  // 手机转个方向，详情卡会从底部换到右边（或者反过来）：选中的地方重新放到看得见的那一块的正中；没有选中的，不用再让出地方
+  useEffect(() => {
+    const phone = matchMedia("(max-width: 720px)");
+    const turn = () => (selectedId ? setGoal({ id: selectedId, keepZoom: true }) : map?.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }));
+    phone.addEventListener("change", turn);
+    return () => phone.removeEventListener("change", turn);
+  }, [selectedId, map]);
+
+  /** 选中一个地方；在地图上点选的，给出点的位置 at（见上面的 goal） */
   const select = useCallback(
-    (id: string | null, fly = true) => {
+    (id: string | null, at?: [number, number]) => {
       setSelectedId(id);
       writeUrl(id, viewRef.current, year);
-      const e = id ? byId.get(id) : null;
-      const s = e ? placeAt(e, year) : null;
-      if (fly && map && s) flyToGeometry(map, s.geometry);
+      if (id) setGoal({ id, at });
       if (id && NARROW) {
         setPanelOpen(false);
         setLegendOpen(false);
       }
     },
-    [byId, map, year],
+    [year],
   );
 
   /**
    * 换年代：地图视角不动，好看同一块地方在别的年代是什么样。
-   * 选中的地方在新年代也有就留着，没有就关掉详情卡；给了 sel 就换成选中它，等新年代的数据算好再飞过去（见下面 flyNext）。
+   * 选中的地方在新年代也有就留着，没有就关掉详情卡；给了 sel 就换成选中它，再飞过去。
    */
-  const flyNext = useRef<string | null>(null);
   /** 要换去、数据还没到的年代：年代按钮写「正在打开」，图先留在原来的年代，到了再换 */
   const [opening, setOpening] = useState<Period | null>(null);
   /** 要换去、数据没下载下来的年代：说一声，再点一次会重新下载 */
@@ -142,7 +163,7 @@ export default function App() {
       setSelectedId(keep);
       writeUrl(keep, viewRef.current, p.year);
       if (sel) {
-        flyNext.current = sel;
+        setGoal({ id: sel });
         if (NARROW) {
           setPanelOpen(false);
           setLegendOpen(false);
@@ -160,14 +181,6 @@ export default function App() {
       setUnopened(opening);
     }
   }, [opening, parts, failed, switchPeriod]);
-  useEffect(() => {
-    const id = flyNext.current;
-    if (!id || !map) return;
-    flyNext.current = null;
-    const e = byId.get(id);
-    const s = e ? placeAt(e, year) : null;
-    if (s) flyToGeometry(map, s.geometry);
-  }, [byId, map, year]);
 
   /** 点搜索结果：当前年代的直接选中；别的年代的，先换到那个年代再选中 */
   const pick = (h: SearchHit) => {
@@ -197,12 +210,15 @@ export default function App() {
   ) : null;
 
   // 从 URL 打开时，地图就绪后飞到选中的地点。那个地点在别的年代的，等那个年代到了再飞；这期间读者点开了别处，就不飞了
+  // 链接里带着视角的（刷新网页，或者复制地址栏来的），视角照旧，只在手机上详情卡会盖住选中的地方时挪开
   const flewInitial = useRef(false);
   useEffect(() => {
     if (!map || !selected || flewInitial.current) return;
     flewInitial.current = true;
-    if (selected.id === initial.sel && !new URLSearchParams(location.search).get("c")) select(initial.sel);
-  }, [map, selected, initial.sel, select]);
+    if (selected.id !== initial.sel) return;
+    if (new URLSearchParams(location.search).get("c")) setGoal({ id: selected.id, at: initial.view.center });
+    else select(initial.sel);
+  }, [map, selected, initial, select]);
 
   // 海拔：直接读这个点的地形瓦片（与地图视角、地形夸张无关）
   useEffect(() => {
@@ -340,7 +356,7 @@ export default function App() {
         exaggeration={exaggeration}
         measuring={measuring}
         measurePoints={measurePoints}
-        onSelect={(id) => select(id, false)}
+        onSelect={select}
         onMeasureClick={onMeasureClick}
         onViewChange={onViewChange}
         onMapReady={setMap}
@@ -425,13 +441,14 @@ export default function App() {
 
       {selected && (
         <DetailCard
+          ref={card}
           entity={selected}
           period={period}
           byId={byId}
           sources={sources}
           elevation={elevation}
           onSelect={(id) => select(id)}
-          onClose={() => select(null, false)}
+          onClose={() => select(null)}
         />
       )}
     </div>
