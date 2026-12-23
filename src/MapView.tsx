@@ -167,8 +167,9 @@ export function MapView(props: Props) {
         localIdeographFontFamily: THEME.labelFont,
       });
       // 海面花纹：底图样式里引用了它，样式一读完就加好，赶在瓦片来要之前。
-      // 等地图库报缺图（styleimagemissing）再加就晚了：先来要的几块拿不到，以后也不会重画，那几块海就一直空着
-      map.on("style.load", () => {
+      // 等地图库报缺图（styleimagemissing）再加就晚了：先来要的几块拿不到，以后也不会重画，那几块海就一直空着。
+      // 只加一次：显卡重启以后 style.load 会再来，那时图片和图层地图库自己会补上，再加会报错
+      map.once("style.load", () => {
         if (THEME.seaPattern) map.addImage(THEME.seaPattern.id, wavesIcon(THEME.base.water, THEME.seaPattern.stroke), { pixelRatio: 2 });
       });
       mapRef.current = map;
@@ -177,14 +178,18 @@ export function MapView(props: Props) {
       attribRef.current = new SourceBar(propsRef.current.attribution);
       map.addControl(attribRef.current, "bottom-right");
       if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map; // 仅开发调试用
-      map.on("load", () => {
-        map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
+      // 历史图层的数据是自己的，样式一读完就画，不等底图和地形的瓦片下载
+      map.once("style.load", () => {
         addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
         readyRef.current = true;
         applyVisibility(map, propsRef.current.visibility, propsRef.current.namesAvoidDots);
         applySelection(map, propsRef.current.selectedId);
         updateMeasure(map, propsRef.current.measurePoints);
         propsRef.current.onMapReady(map);
+      });
+      // 地形起伏不急，等看得见的都下载完再加
+      map.once("load", () => {
+        map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
       });
       map.on("click", (e) => {
         const p = propsRef.current;
