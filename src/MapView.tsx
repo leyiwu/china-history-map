@@ -7,6 +7,7 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
+import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
 import { THEME } from "./theme";
 
@@ -119,7 +120,7 @@ export function MapView(props: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const readyRef = useRef(false);
-  const attribRef = useRef<maplibregl.AttributionControl | null>(null);
+  const attribRef = useRef<SourceBar | null>(null);
   const propsRef = useRef(props);
   propsRef.current = props;
 
@@ -149,12 +150,10 @@ export function MapView(props: Props) {
       mapRef.current = map;
       map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
       map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
-      attribRef.current = new maplibregl.AttributionControl({ compact: true, customAttribution: propsRef.current.attribution });
+      attribRef.current = new SourceBar(propsRef.current.attribution);
       map.addControl(attribRef.current, "bottom-right");
       if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map; // 仅开发调试用
       map.on("load", () => {
-        // 署名默认收起（点 ⓘ 展开）
-        container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
         map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
         addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
         readyRef.current = true;
@@ -222,10 +221,8 @@ export function MapView(props: Props) {
     const map = mapRef.current;
     if (!map || !readyRef.current || !attribRef.current) return;
     map.removeControl(attribRef.current);
-    attribRef.current = new maplibregl.AttributionControl({ compact: true, customAttribution: attribution.split("\n") });
+    attribRef.current = new SourceBar(attribution.split("\n"), attribRef.current.folded);
     map.addControl(attribRef.current, "bottom-right");
-    // 和打开时一样收起（点 ⓘ 展开）
-    container.current?.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   }, [attribution]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) applyVisibility(mapRef.current, props.visibility, props.namesAvoidDots);

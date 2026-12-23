@@ -214,6 +214,8 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 
 /* ---- 地图控件 ---- */
 .maplibregl-ctrl-attrib { font-size: 10.5px; }
+/* 电脑上写来源的长条展开时，不伸到左边的图例底下（手机上图例是从底部弹出来的） */
+@media (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 284px); } }
 .maplibregl-ctrl-group { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; box-shadow: none !important; }
 .maplibregl-ctrl-scale { font-family: inherit; background: rgba(243, 236, 220, 0.85); border-color: var(--rule); color: var(--rule); }
 
