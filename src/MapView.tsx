@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import * as maplibregl from "maplibre-gl";
-import type { GeoJSONSource, LngLatLike, Map as MLMap, PointLike } from "maplibre-gl";
+import type { GeoJSONSource, LayerSpecification, LngLatLike, Map as MLMap, PointLike, StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 // MapLibre 6 在运行时按自己的文件位置拼出 Web Worker 地址，打包后这个文件不会被复制。
 // 用 ?url 让 Vite 把 worker 当作静态资源输出，再告诉 MapLibre 去哪里加载。
@@ -129,6 +129,7 @@ export function MapView(props: Props) {
     buildStyle().then((style) => {
       if (cancelled || !container.current) return;
       const v = propsRef.current.initialView;
+      presetModern(style, propsRef.current.visibility);
       const map = new maplibregl.Map({
         container: container.current,
         style,
@@ -685,19 +686,35 @@ const SEA_LAYERS = ["water", "water_name_point_label"];
 const seaOnly = ["in", ["get", "class"], ["literal", ["ocean", "sea"]]];
 const origFilters = new Map<string, unknown>();
 
+/** 底图里现代的一层，按「图层」的开关画不画。海始终画，开关只管带不带河湖（filter）。不是现代的返回 null */
+function modernLayer(layer: LayerSpecification, v: LayerVisibility): { on: boolean; filter?: unknown } | null {
+  const g = modernGroupOf(layer);
+  if (!g) return null;
+  if (g !== "modern-water" || !SEA_LAYERS.includes(layer.id)) return { on: g === "modern-water" ? v.modernWater : v.modernBase };
+  if (!origFilters.has(layer.id)) origFilters.set(layer.id, (layer as { filter?: unknown }).filter ?? null);
+  const orig = origFilters.get(layer.id);
+  return { on: true, filter: v.modernWater ? orig : orig ? ["all", orig, seaOnly] : seaOnly };
+}
+
+/**
+ * 建地图以前，先按开关把现代的图层关好。不先关的话，底图会带着现代的城市、公路、国界画出来，
+ * 等全部下载完（load）才藏掉，打开网页时闪一下。
+ */
+function presetModern(style: StyleSpecification, v: LayerVisibility) {
+  for (const layer of style.layers) {
+    const m = modernLayer(layer, v);
+    if (!m) continue;
+    layer.layout = { ...layer.layout, visibility: m.on ? "visible" : "none" } as never;
+    if (m.filter) (layer as { filter?: unknown }).filter = m.filter;
+  }
+}
+
 function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean) {
   for (const layer of map.getStyle().layers) {
-    const g = modernGroupOf(layer);
-    if (!g) continue;
-    let on = g === "modern-water" ? v.modernWater : v.modernBase;
-    if (g === "modern-water" && SEA_LAYERS.includes(layer.id)) {
-      if (!origFilters.has(layer.id)) origFilters.set(layer.id, (layer as { filter?: unknown }).filter ?? null);
-      const orig = origFilters.get(layer.id);
-      if (v.modernWater) map.setFilter(layer.id, (orig ?? null) as never);
-      else map.setFilter(layer.id, (orig ? ["all", orig, seaOnly] : seaOnly) as never);
-      on = true; // 海始终显示
-    }
-    map.setLayoutProperty(layer.id, "visibility", on ? "visible" : "none");
+    const m = modernLayer(layer, v);
+    if (!m) continue;
+    if (m.filter !== undefined) map.setFilter(layer.id, m.filter as never);
+    map.setLayoutProperty(layer.id, "visibility", m.on ? "visible" : "none");
   }
   const show = (ids: string[], on: boolean) => {
     for (const id of ids) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", on ? "visible" : "none");
