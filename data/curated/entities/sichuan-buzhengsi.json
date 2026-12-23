@@ -50,6 +50,10 @@
         "chgis-cnty",
         "wikidata",
         "chgis-pref-pts"
+      ],
+      "labelPoint": [
+        104.9,
+        30.1
       ]
     }
   ],

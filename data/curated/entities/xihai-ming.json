@@ -46,28 +46,24 @@
       "begin": 1368,
       "end": 1644,
       "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.0,
-          37.0
-        ]
+        "ref": "lakes-1582#xihai-ming"
       },
       "precision": "area",
       "inferred": true,
       "sourceIds": [
         "mingshi-dili3",
-        "wikidata"
-      ],
-      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q201294）；当时的湖面范围和岸线待考"
+        "natural-earth-lakes"
+      ]
     }
   ],
   "modern": {
     "name": "今青海湖",
     "province": "青海"
   },
-  "notes": "《明史·地理志》西宁卫：「又西有西海，亦名卑禾羌海，俗呼青海」。 地图上只标一个点，不画湖面。",
+  "notes": "《明史·地理志》西宁卫：「又西有西海，亦名卑禾羌海，俗呼青海」。 湖面照今天的画，1582 年有多大，待考。",
+  "prominence": 1,
   "sources": [
     "mingshi-dili3",
-    "wikidata"
+    "natural-earth-lakes"
   ]
 }

@@ -5,7 +5,7 @@
   - data/curated/entities/*.json：1582 年的城和关口在哪里。河经过城边的地方画得细一些；「从城的哪一边过」也从城的位置量
 输出：
   - data/curated/generated/rivers-1582.geojson：一条河一个要素，编号就是记录的 id；
-    properties.changes 写明线是怎么画出来的，显示在详情卡里
+    properties.changes 写明线是怎么画出来的，显示在详情卡里；大河另有 properties.nameSpots：打开全国图时名字写在哪几处
 
 做法（每条河用哪几段，写在 RIVERS 里）：
   1. ne()：按编号取出今天的河道，从起点沿着线走到终点。河道在数据里是断开、分叉的，断开的接上，分叉的走最短的一条
@@ -46,6 +46,7 @@ JUMP_DEG = 0.6  # 前后两段隔得比这还远（约 60 公里），就是写�
 PASS_KM = 1.3  # 河从城边过，至少离这么远：再近，线就穿过城的圆点了
 CLOSE_KM = 1.1  # 今天的河道离城不到这么远的，也绕开
 CUT_KM = 2.5  # 绕城的时候，离城这么远以内原来的线换掉
+NAME_REACH_DEG = 0.5  # 大河的名字斜多少，看前后这么远的走向（约 50 公里）
 BEARING = {"北": 0, "东北": 45, "东": 90, "东南": 135, "南": 180, "西南": 225, "西": 270, "西北": 315}
 
 
@@ -82,12 +83,15 @@ HUANGHE_WHY = (
     "没有用的说法：祥符（开封）「城遂在河北」说的是正统十三年（1448）改道以后；阳武「北濱大河」、原武「下臨大河」说的也是更早的河道。"
 )
 
-# line：从上游到下游，一段一段接起来；sides：要挪的地方（城、《明史》说河在城的哪一边）；why：自己连的部分，写进详情卡
+# line：从上游到下游，一段一段接起来；sides：要挪的地方（城、《明史》说河在城的哪一边）；why：自己连的部分，写进详情卡；
+# back：线从下游往上游存。放大以后河名写在线的左手边，倒过来存就写到河的另一边；
+# names：大河的名字写在哪几处（经度、纬度，-1 写在河的上边、1 写在下边），挑的是旁边没有城名、省名的地方。第一处是打开全国图时写的
 RIVERS = {
     "dajiang-ming": {
         "line": [by("xuzhou-sichuan", "东", 1.7), ne([1159113509], (104.75, 28.80), (113.13, 29.46)), ne([1159113707], (113.13, 29.46), (119.61, 32.20)),
                  (119.80, 32.26), (120.00, 32.06), (120.15, 31.95), (120.30, 31.975), (120.52, 32.045), (120.70, 31.99), (120.90, 31.85), (121.10, 31.77), (121.25, 31.70)],
         "sides": [("luzhou-sichuan", "东"), ("jiangzhou", "南")],
+        "names": [(107.3, 29.8, 1), (110.0, 31.0, -1), (105.2, 28.8, 1), (117.35, 31.0, -1), (113.6, 29.95, 1), (116.3, 30.0, 1)],
         "why": "镇江以下今天的数据是江口的水面，没有线，沿着今天的江心用几个点连，只画到海门、太仓之间",
     },
     "minjiang-ming": {
@@ -109,14 +113,16 @@ RIVERS = {
                  ne([1159120145, 1159120137], (108.78, 41.00), (108.86, 40.91)), ne([1159120145, 1159120137], (108.86, 40.91), (108.68, 40.64)),
                  ne([1159124959], (108.68, 40.64), (110.27, 34.64)), ne([1159128895], (110.27, 34.64), (113.2139, 34.8666))],
         "exact": HUANGHE_LOWER,
+        "names": [(109.0, 40.7, 1), (115.25, 34.8, -1)],
         "why": HUANGHE_WHY,
     },
     "huaihe-ming": {
         "line": [(113.28, 32.38), (113.42, 32.36), ne([1159120817], (113.72, 32.42), (116.52, 32.50)), ne([1159119875, 1159119859], (116.52, 32.50), (118.46, 33.05)),
                  (118.62, 33.17), (118.75, 33.34), (118.93, 33.53)],
+        "names": [(115.6, 32.5, 1)],
         "why": "桐柏一段和盱眙到清口一段，今天的数据没有，用几个点连",
     },
-    "hanshui-ming": {"line": [ne([1159115755, 1159115735], (106.40, 33.07), (114.29, 30.57))], "sides": [("xiangyang", "北")]},
+    "hanshui-ming": {"line": [ne([1159115755, 1159115735], (106.40, 33.07), (114.29, 30.57))], "sides": [("xiangyang", "北")], "names": [(112.7, 31.0, -1)]},
     "weishui-ming": {"line": [ne([1159128281], (104.06, 34.99), (110.29, 34.62))]},
     "jingshui-ming": {"line": [ne([1159128347], (106.42, 35.43), (109.07, 34.47))]},
     "fenshui-ming": {"line": [ne([1159110581], (112.08, 38.86), (110.55, 35.46))]},
@@ -168,7 +174,8 @@ RIVERS = {
         "why": "利津以下照明代的走法连：《方舆纪要》卷三十一说河从利津县东流到县东北入海，铁门关在「縣北七十里」「以控濱海之險」；再往东的陆地大多是 1855 年以后黄河淤出来的",
     },
     "lancangjiang-ming": {"line": [ne([1159119517], (99.02, 27.60), (101.16, 21.56))]},
-    "lujiang-ming": {"line": [ne([1159112449], (98.72, 27.60), (98.72, 23.28))]},
+    # 和澜沧江并排往南流：线倒过来存，名字就写在西边，不夹在两条河中间
+    "lujiang-ming": {"line": [ne([1159112449], (98.72, 27.60), (98.72, 23.28))], "back": True},
     "wusongjiang-ming": {"line": [ne([1159123017], (120.63, 31.13), (121.51, 31.39))]},
 }
 
@@ -311,6 +318,18 @@ def off_by(raw, line, moved):
     return worst
 
 
+def name_spots(line, spots):
+    """大河的名字写在哪几处：河上离给的点最近的地方，字转多少度照河的走向（转得太多，字倒过来了，就反过来写）"""
+    s, out = LineString(line), []
+    for x, y, side in spots:
+        at = s.project(Point(x, y))
+        p, a, b = s.interpolate(at), s.interpolate(max(0, at - NAME_REACH_DEG)), s.interpolate(min(s.length, at + NAME_REACH_DEG))
+        east, north = km_xy((a.x, a.y), (b.x, b.y))
+        turn = (-math.degrees(math.atan2(north, east)) + 90) % 180 - 90
+        out.append([round(p.x, 3), round(p.y, 3), round(turn), side])
+    return out
+
+
 def main():
     today, towns, features, wrong = load_rivers(), load_towns(), [], []
     for rid, r in RIVERS.items():
@@ -346,8 +365,9 @@ def main():
         if r.get("why"):
             said.append(r["why"].rstrip("。"))
         features.append({
-            "type": "Feature", "id": rid, "properties": {"changes": "。".join(said) + "。"},
-            "geometry": {"type": "LineString", "coordinates": [list(p) for p in line]},
+            "type": "Feature", "id": rid,
+            "properties": {"changes": "。".join(said) + "。", **({"nameSpots": name_spots(line, r["names"])} if "names" in r else {})},
+            "geometry": {"type": "LineString", "coordinates": [list(p) for p in (line[::-1] if r.get("back") else line)]},
         })
         # 核对：城在河的哪一边
         s, rows = LineString(line), []

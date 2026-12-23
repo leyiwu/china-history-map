@@ -132,8 +132,8 @@ export const PERIODS: Period[] = [
     era: "万历十年",
     note: "政区按《明史·地理志》；地理志记到崇祯年间，万历十年以后的改动，已按 1582 年算。",
     // 两京十三司的约略范围、明的范围、它们之间的界线和明的外缘（scripts/build_sheng_voronoi.py、build_han_extent.py 生成），
-    // 河（scripts/build_ming_rivers.py 生成；运河是手工连的，在它自己的记录里）
-    generated: ["sheng-voronoi-1582", "ming-1582", "sheng-borders-1582", "rivers-1582"],
+    // 河（scripts/build_ming_rivers.py 生成；运河是手工连的，在它自己的记录里），几个湖的湖面（scripts/build_ming_lakes.py 生成）
+    generated: ["sheng-voronoi-1582", "ming-1582", "sheng-borders-1582", "rivers-1582", "lakes-1582"],
     admin: {
       // 两京（直隶）和十三布政使司；都司、行都司算二级
       top: /^(直隶|布政使司)$/,
@@ -143,6 +143,7 @@ export const PERIODS: Period[] = [
       secondSeatLevels: /^(府城|直隶州城)$/,
     },
     namesAvoidDots: true,
+    solidRivers: true,
     labels: {
       topLayer: "两京十三司（约略范围）",
       secondSeat: "都司治所",

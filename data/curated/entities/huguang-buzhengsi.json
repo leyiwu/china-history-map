@@ -49,6 +49,10 @@
         "mingshi-dili5",
         "chgis-cnty",
         "chgis-pref-pts"
+      ],
+      "labelPoint": [
+        110.85,
+        29.6
       ]
     }
   ],

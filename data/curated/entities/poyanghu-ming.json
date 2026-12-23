@@ -26,26 +26,24 @@
       "begin": 1368,
       "end": 1644,
       "geometry": {
-        "type": "Point",
-        "coordinates": [
-          116.25,
-          29.15
-        ]
+        "ref": "lakes-1582#poyanghu-ming"
       },
       "precision": "area",
       "inferred": true,
       "sourceIds": [
-        "mingshi-dili4"
-      ],
-      "geometryChanges": "只标一个点：取今天湖面中间的一点（照 OpenStreetMap 的水面）；当时的湖面范围和岸线待考"
+        "mingshi-dili4",
+        "natural-earth-lakes"
+      ]
     }
   ],
   "modern": {
     "name": "今鄱阳湖",
     "province": "江西"
   },
-  "notes": "《明史·地理志》新建县（南昌）：「東有鄱陽湖，即彭蠡也」；德化县（九江）说「湖中有大孤山」。赣江从南边流进来，「出湖口縣，入大江」。 地图上只标一个点，不画湖面。",
+  "notes": "《明史·地理志》新建县（南昌）：「東有鄱陽湖，即彭蠡也」；德化县（九江）说「湖中有大孤山」。赣江从南边流进来，「出湖口縣，入大江」。 湖面照今天的画，1582 年有多大，待考。",
+  "prominence": 1,
   "sources": [
-    "mingshi-dili4"
+    "mingshi-dili4",
+    "natural-earth-lakes"
   ]
 }

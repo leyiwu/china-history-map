@@ -1,0 +1,67 @@
+{
+  "id": "xihu-ming",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "西湖",
+      "trad": "西湖",
+      "pinyin": "Xihu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "钱塘湖",
+      "trad": "錢塘湖",
+      "pinyin": "Qiantanghu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名（据维基百科「西湖」）"
+    },
+    {
+      "name": "明圣湖",
+      "trad": "明聖湖",
+      "pinyin": "Mingshenghu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名（据维基百科「西湖」）"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1408,
+          30.2375
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "mytz-38",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q502371）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今杭州西湖",
+    "province": "浙江"
+  },
+  "prominence": 4,
+  "notes": "《明史·地理志》钱塘县（杭州府）：「西有西湖，源出武林泉」。《明一统志》说它「在府城西，周回三十里」。地图上只标一个点，不画湖面。",
+  "sources": [
+    "mingshi-dili5",
+    "mytz-38",
+    "zhwiki-xihu",
+    "wikidata"
+  ]
+}
