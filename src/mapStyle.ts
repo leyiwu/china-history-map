@@ -1,7 +1,9 @@
 import type { StyleSpecification, LayerSpecification } from "maplibre-gl";
+// 底图的样式清单（有哪些层、怎么画）：OpenFreeMap 的 Liberty，原样存一份。每次打开都去要的话，那边慢或打不开，历史图层也跟着出不来。
+// 许可见 public/licenses/liberty.txt，怎么换新的见 data/SOURCES.md §4
+import LIBERTY from "./liberty.json";
 import { THEME } from "./theme";
 
-const BASE_STYLE = "https://tiles.openfreemap.org/styles/liberty";
 export const TERRARIUM = "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png";
 const TERRAIN_ATTRIBUTION =
   '地形：<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank">SRTM、GMTED2010、ETOPO1 等（Mapzen Joerd / AWS Terrain Tiles）</a>';
@@ -18,7 +20,7 @@ export const modernGroupOf = (layer: LayerSpecification): ModernGroup | null => 
 };
 
 export async function buildStyle(): Promise<StyleSpecification> {
-  const style: StyleSpecification = await (await fetch(BASE_STYLE)).json();
+  const style = structuredClone(LIBERTY) as unknown as StyleSpecification;
   const layers: LayerSpecification[] = [];
   for (const layer of style.layers) {
     const l = { ...layer, paint: { ...(layer as { paint?: object }).paint }, layout: { ...(layer as { layout?: object }).layout } } as LayerSpecification & {

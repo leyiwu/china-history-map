@@ -100,6 +100,6 @@ python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements.txt
 
 ## 许可
 
-- 代码：[MIT](LICENSE)
+- 代码：[MIT](LICENSE)；底图样式 `src/liberty.json` 来自 OpenFreeMap，按[它的许可](public/licenses/liberty.txt)
 - 本项目整理的数据（`data/curated/`）：[CC BY-NC 4.0](LICENSE-DATA)，署名、非商业使用
 - 第三方数据按各自的许可；CHGIS 数据仅供非商业使用

@@ -145,9 +145,10 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 ## 4. 现代底图：OpenFreeMap
 
 - **网站**：https://openfreemap.org/
-- **样式 URL**：`https://tiles.openfreemap.org/styles/liberty`（实测可用）
+- **样式**：Liberty。`src/liberty.json` 是 `https://tiles.openfreemap.org/styles/liberty` 的原样副本（2026-12-23 取，43 KB），打开网页时不用先去要它；瓦片、图标和字体仍向他们要
+- **换新样式**：他们改了样式，这里不会自动跟着变。要换就跑 `curl -sSf https://tiles.openfreemap.org/styles/liberty -o src/liberty.json`，把画面再核对一遍（`src/mapStyle.ts` 按图层的名字改颜色、去掉不要的层），再改这里和 `public/licenses/liberty.txt` 里的日期
 - **免注册、免 API key、无请求限制**；服务按现状提供，可能变更
-- **许可**：代码 MIT；数据来自 OpenStreetMap（ODbL），必须署名：OpenFreeMap、© OpenMapTiles、© OpenStreetMap contributors
+- **许可**：代码 MIT；样式 Liberty 的代码是 BSD 三条款、外观是 CC BY，原文在 `public/licenses/liberty.txt`，跟着网站一起发布；数据来自 OpenStreetMap（ODbL）。必须署名：OpenFreeMap、© OpenMapTiles、© OpenStreetMap contributors
 - **矢量瓦片 schema**：OpenMapTiles，maxzoom 14；`place` 和 `boundary` 图层都有 `name:zh`、`name:zh-Hans`、`name:zh-Hant`，能做中文标注；`boundary` 有 `admin_level`（县级界在 OSM 中国一般是 level 6，Phase 1 实测确认）
 - 默认 liberty 样式用的是 `name:latin` / `name:nonlatin`，要改成中文，并按 PLAN.md 换成淡雅配色
 - **现代行政区划**：直接用这套瓦片的 `boundary` 图层，不再单独下载 GADM（GADM 是非商业许可，没必要多引入一个）
