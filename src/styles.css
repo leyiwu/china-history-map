@@ -214,6 +214,9 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 
 /* ---- 地图控件 ---- */
 .maplibregl-ctrl-attrib { font-size: 10.5px; }
+/* 手机上先只露写着 OpenStreetMap 的那一条，别的字缩成没有，点 ⓘ 才展开（src/SourceBar.ts） */
+.maplibregl-ctrl-attrib.brief .maplibregl-ctrl-attrib-inner { font-size: 0; }
+.maplibregl-ctrl-attrib.brief .osm { font-size: 10.5px; vertical-align: top; }
 /* 电脑上写来源的长条展开时，不伸到左边的图例底下（手机上图例是从底部弹出来的） */
 @media (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 284px); } }
 /* 手机横着拿，地图很矮：长条贴着底，放在缩放按钮左边，不叠在按钮上面，免得横在地图正中 */
