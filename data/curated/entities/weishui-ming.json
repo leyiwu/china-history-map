@@ -1,0 +1,48 @@
+{
+  "id": "weishui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "渭水",
+      "trad": "渭水",
+      "pinyin": "Weishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "渭河",
+      "trad": "渭河",
+      "pinyin": "Weihe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "今名，《明史》也用"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#weishui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今渭河",
+    "province": "甘肃、陕西"
+  },
+  "notes": "《明史·地理志》长安县：「北有渭水，源出鳥鼠山，流經縣界，至華陰入黃河」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "natural-earth-rivers"
+  ]
+}

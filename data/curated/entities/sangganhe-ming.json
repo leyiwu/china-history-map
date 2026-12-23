@@ -1,0 +1,71 @@
+{
+  "id": "sangganhe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "桑干河",
+      "trad": "桑乾河",
+      "pinyin": "Sangganhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "卢沟河",
+      "trad": "盧溝河",
+      "pinyin": "Lugouhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "北直隶境内的叫法"
+    },
+    {
+      "name": "浑河",
+      "trad": "渾河",
+      "pinyin": "Hunhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「西南有渾河，即桑乾」"
+    },
+    {
+      "name": "永定河",
+      "trad": "永定河",
+      "pinyin": "Yongdinghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "下游的今名，清代康熙年间改的"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#sangganhe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mingshi-dili2",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今桑干河、永定河",
+    "province": "山西、河北、北京"
+  },
+  "notes": "《明史·地理志》宛平县：「有桑乾河出山西馬邑縣，流千里入京師宛平縣境。出盧溝橋下，又東南分爲二」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：卢沟桥以下。那一段经常泛滥改道（据维基百科「永定河」）。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-dili2",
+    "zhwiki-yongdinghe",
+    "natural-earth-rivers"
+  ]
+}

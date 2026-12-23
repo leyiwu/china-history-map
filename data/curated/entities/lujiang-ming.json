@@ -1,0 +1,48 @@
+{
+  "id": "lujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "潞江",
+      "trad": "潞江",
+      "pinyin": "Lujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "怒江",
+      "trad": "怒江",
+      "pinyin": "Nujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "旧名，也是今名；《明史》：「又南有潞江，舊名怒江」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#lujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今怒江",
+    "province": "云南"
+  },
+  "notes": "《明史·地理志》潞江安抚司：「北有潞江，一名怒江，源出吐蕃雍望甸」。永昌（今保山）往西去腾冲，要过这条江。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili7",
+    "natural-earth-rivers"
+  ]
+}

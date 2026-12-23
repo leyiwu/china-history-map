@@ -1,0 +1,38 @@
+{
+  "id": "yalujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "鸭绿江",
+      "trad": "鴨綠江",
+      "pinyin": "Yalujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#yalujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今鸭绿江",
+    "province": "吉林、辽宁"
+  },
+  "notes": "《明史·地理志》定辽中卫（辽阳）：「又東有鴨綠江，東南入海」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili2",
+    "natural-earth-rivers"
+  ]
+}

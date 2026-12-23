@@ -1,0 +1,50 @@
+{
+  "id": "jinshajiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "金沙江",
+      "trad": "金沙江",
+      "pinyin": "Jinshajiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "马湖江",
+      "trad": "馬湖江",
+      "pinyin": "Mahujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "经过马湖府、到叙州会合大江的一段"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#jinshajiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7",
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今金沙江",
+    "province": "云南、四川"
+  },
+  "notes": "《明史·地理志》武定府和曲州：「北有金沙江，源出吐蕃共龍川犁牛石，下流經麗江、鶴慶二府，至本府北界」。往下进四川，叫马湖江，到叙州（今宜宾）「馬湖江來合焉」。今天把它算作长江的上源，明代的书把岷江算作上源，见「大江」「岷江」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：丽江府再往上的上游。",
+  "sources": [
+    "mingshi-dili7",
+    "mingshi-dili4",
+    "natural-earth-rivers"
+  ]
+}

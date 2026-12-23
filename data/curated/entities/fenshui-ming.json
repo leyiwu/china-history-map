@@ -1,0 +1,48 @@
+{
+  "id": "fenshui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "汾水",
+      "trad": "汾水",
+      "pinyin": "Fenshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "汾河",
+      "trad": "汾河",
+      "pinyin": "Fenhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "今名，《明史》也用"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1570,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#fenshui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今汾河",
+    "province": "山西"
+  },
+  "notes": "《明史·地理志》静乐县：「東北有管涔山，汾水所出」。进黄河的地方，1570 年往东北移到了河津：「汾水舊由滎河縣北睢丘入河，隆慶四年東徙，經縣西南葫蘆灘入河」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili2",
+    "natural-earth-rivers"
+  ]
+}

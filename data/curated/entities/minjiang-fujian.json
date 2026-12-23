@@ -1,0 +1,48 @@
+{
+  "id": "minjiang-fujian",
+  "kind": "river",
+  "names": [
+    {
+      "name": "闽江",
+      "trad": "閩江",
+      "pinyin": "Minjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "建江",
+      "trad": "建江",
+      "pinyin": "Jianjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「南有閩江，亦曰建江」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#minjiang-fujian"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今闽江",
+    "province": "福建"
+  },
+  "notes": "《明史·地理志》闽县：「南有閩江，亦曰建江，自南平縣流入府界」，「東南至五虎門，入於海」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：延平（今南平）以上的东溪、西溪，两条溪在延平合流。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

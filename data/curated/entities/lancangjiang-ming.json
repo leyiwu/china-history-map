@@ -1,0 +1,38 @@
+{
+  "id": "lancangjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "澜沧江",
+      "trad": "瀾滄江",
+      "pinyin": "Lancangjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#lancangjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今澜沧江",
+    "province": "云南"
+  },
+  "notes": "《明史·地理志》景东府：「西南有瀾滄江，源出金齒，流經府西南二百餘里，南注車裏，爲九龍江，下流入交址」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili7",
+    "natural-earth-rivers"
+  ]
+}

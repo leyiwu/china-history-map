@@ -1,0 +1,58 @@
+{
+  "id": "wujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "乌江",
+      "trad": "烏江",
+      "pinyin": "Wujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "涪陵江",
+      "trad": "涪陵江",
+      "pinyin": "Fulingjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "下游，到涪州进大江"
+    },
+    {
+      "name": "黔江",
+      "trad": "黔江",
+      "pinyin": "Qianjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「西南有涪陵江，亦曰黔江」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#wujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今乌江",
+    "province": "贵州、重庆"
+  },
+  "notes": "《明史·地理志》遵义县：「又東有烏江，源自貴州水西，即涪陵江上源」；到涪州城东进大江，「又南有涪陵江流合焉」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili4",
+    "natural-earth-rivers"
+  ]
+}

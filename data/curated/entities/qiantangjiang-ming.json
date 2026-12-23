@@ -1,0 +1,71 @@
+{
+  "id": "qiantangjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "钱塘江",
+      "trad": "錢塘江",
+      "pinyin": "Qiantangjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "浙江",
+      "trad": "浙江",
+      "pinyin": "Zhejiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「南有錢塘江，亦曰浙江」"
+    },
+    {
+      "name": "富春江",
+      "trad": "富春江",
+      "pinyin": "Fuchunjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "富阳一段"
+    },
+    {
+      "name": "新安江",
+      "trad": "新安江",
+      "pinyin": "Xin'anjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "上游，从徽州到严州"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#qiantangjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今钱塘江、富春江、新安江",
+    "province": "安徽、浙江"
+  },
+  "notes": "《明史·地理志》钱塘县：「南有錢塘江，亦曰浙江，有三源」，其中新安江「出南直歙縣」；三条「匯而東爲錢塘江，至會稽縣三江海口入海」。图上的上游只画了新安江。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **和今天不一样的地方**：江口。《明史》海宁县说赭山「與蕭山縣龕山相對，浙江經其中，東接大海，謂之海門」；后来江改走赭山北边（据维基百科「钱塘江」），南岸淤出了一大片地。线从两座山中间画过去。",
+  "sources": [
+    "mingshi-dili5",
+    "zhwiki-qiantangjiang",
+    "osm",
+    "natural-earth-rivers"
+  ]
+}

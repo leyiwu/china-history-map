@@ -1,0 +1,68 @@
+{
+  "id": "minjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "岷江",
+      "trad": "岷江",
+      "pinyin": "Minjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "汶江",
+      "trad": "汶江",
+      "pinyin": "Wenjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史·地理志》茂州条的写法"
+    },
+    {
+      "name": "都江",
+      "trad": "都江",
+      "pinyin": "Dujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "灌县一带的分支；《明史》：「又西有湔江，亦曰都江」"
+    },
+    {
+      "name": "玻璃江",
+      "trad": "玻璃江",
+      "pinyin": "Bolijiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "眉州一段；《明史》：「東有玻璃江，即大江也」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#minjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今岷江",
+    "province": "四川"
+  },
+  "notes": "明代的书把岷江当作大江的上源：《明史·地理志》茂州条从「汶江自松潘衛流入」说起，说它「迴環於四川、湖廣、江西三布政司及南直隸之地，入於海，幾七千餘里」；眉州、嘉定州各县条下干脆就叫它「大江」。到叙州（今宜宾）和金沙江会合。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：在灌县分出来、绕过成都的几条支流。",
+  "sources": [
+    "mingshi-dili4",
+    "natural-earth-rivers"
+  ]
+}

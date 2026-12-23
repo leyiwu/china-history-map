@@ -1,0 +1,48 @@
+{
+  "id": "xijiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "西江",
+      "trad": "西江",
+      "pinyin": "Xijiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "浔江",
+      "trad": "潯江",
+      "pinyin": "Xunjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "浔州到梧州一段"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#xijiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今西江、浔江",
+    "province": "广西、广东"
+  },
+  "notes": "《明史·地理志》南海县：「三江者，一曰西江，上流合黔、鬱、桂三水，自廣西梧州府流入；一曰北江，即湞水；一曰東江，即龍川水。俱與西江會，經番禺縣南，入於南海」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：浔州以上的黔江，桂林来的桂江。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

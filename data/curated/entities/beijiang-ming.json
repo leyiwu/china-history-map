@@ -1,0 +1,59 @@
+{
+  "id": "beijiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "北江",
+      "trad": "北江",
+      "pinyin": "Beijiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "浈水",
+      "trad": "湞水",
+      "pinyin": "Zhenshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「北江，即湞水」"
+    },
+    {
+      "name": "始兴江",
+      "trad": "始興江",
+      "pinyin": "Shixingjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "南雄到韶州一段；《明史》：「西有始興江，即湞水」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#beijiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今北江、浈江",
+    "province": "广东"
+  },
+  "notes": "《明史·地理志》保昌县（南雄）：大庾岭是「湞水所出」，往南「至番禺入海，謂之北江」。从江西翻过梅关到南雄，就坐船走这条江下广州（据维基百科「赣江」）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili6",
+    "zhwiki-ganjiang",
+    "natural-earth-rivers"
+  ]
+}

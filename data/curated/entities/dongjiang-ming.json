@@ -1,0 +1,48 @@
+{
+  "id": "dongjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "东江",
+      "trad": "東江",
+      "pinyin": "Dongjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "龙川水",
+      "trad": "龍川水",
+      "pinyin": "Longchuanshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「東江，即龍川水」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#dongjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今东江",
+    "province": "江西、广东"
+  },
+  "notes": "《明史·地理志》归善县（惠州）：「東有東江，自江西安遠縣流入府境，亦曰龍川江，西南至番禺縣，會西江入海」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

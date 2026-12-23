@@ -1,0 +1,60 @@
+{
+  "id": "jialingjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "嘉陵江",
+      "trad": "嘉陵江",
+      "pinyin": "Jialingjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "西汉水",
+      "trad": "西漢水",
+      "pinyin": "Xihanshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「南有嘉陵江，即西漢水」"
+    },
+    {
+      "name": "阆水",
+      "trad": "閬水",
+      "pinyin": "Langshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "保宁（阆中）一段"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#jialingjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今嘉陵江",
+    "province": "陕西、甘肃、四川、重庆"
+  },
+  "notes": "《明史·地理志》凤县：「北有嘉陵江，源出縣之嘉陵谷，下流至四川巴縣入於大江」；阆中县：「南有嘉陵江，即西漢水」，「亦曰閬水，又曰巴水」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-dili4",
+    "natural-earth-rivers"
+  ]
+}

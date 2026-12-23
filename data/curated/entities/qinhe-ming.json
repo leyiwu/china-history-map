@@ -1,0 +1,50 @@
+{
+  "id": "qinhe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "沁河",
+      "trad": "沁河",
+      "pinyin": "Qinhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "沁水",
+      "trad": "沁水",
+      "pinyin": "Qinshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史·地理志》也用"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#qinhe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-dili3",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今沁河",
+    "province": "山西、河南"
+  },
+  "notes": "《明史·地理志》阳城县：「東有沁河」；到武陟县进黄河，「大河在縣南。東有沁河，至南賈口入焉」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-dili3",
+    "natural-earth-rivers"
+  ]
+}

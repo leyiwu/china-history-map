@@ -1,0 +1,51 @@
+{
+  "id": "huaihe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "淮河",
+      "trad": "淮河",
+      "pinyin": "Huaihe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "淮水",
+      "trad": "淮水",
+      "pinyin": "Huaishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史·地理志》多作淮水"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#huaihe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "mingshi-dili1",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今淮河",
+    "province": "河南、安徽、江苏"
+  },
+  "notes": "《明史·地理志》桐柏县：「東有桐柏山，淮水所經，下流至南直安東縣入海，行二千三百餘里」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **和今天不一样的地方**：下游。当时黄河占了淮河的下游，淮河到清口就并进黄河，一起入海，所以线只画到清口，再往下看图上的黄河；今天的淮河出了洪泽湖，主要往南进长江（据维基百科「洪泽湖」）。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-dili1",
+    "zhwiki-hongzehu",
+    "natural-earth-rivers"
+  ]
+}

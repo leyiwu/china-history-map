@@ -1,0 +1,48 @@
+{
+  "id": "jingshui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "泾水",
+      "trad": "涇水",
+      "pinyin": "Jingshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "泾河",
+      "trad": "涇河",
+      "pinyin": "Jinghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "今名，《明史》也用"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#jingshui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今泾河",
+    "province": "宁夏、甘肃、陕西"
+  },
+  "notes": "《明史·地理志》泾阳县：「南有涇水，源自開頭山，流經縣界」，到高陵县进渭水。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "natural-earth-rivers"
+  ]
+}

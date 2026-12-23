@@ -1,0 +1,72 @@
+{
+  "id": "dajiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "大江",
+      "trad": "大江",
+      "pinyin": "Dajiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "长江",
+      "trad": "長江",
+      "pinyin": "Changjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "扬子江",
+      "trad": "揚子江",
+      "pinyin": "Yangzijiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "扬州、镇江一带的叫法，见《明一统志》"
+    },
+    {
+      "name": "浔阳江",
+      "trad": "潯陽江",
+      "pinyin": "Xunyangjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "九江一段；《明史》：「縣北濱大江，亦曰潯陽江」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#dajiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mingshi-dili4",
+        "mytz-12",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今长江",
+    "province": "四川、重庆、湖北、湖南、江西、安徽、江苏、上海"
+  },
+  "notes": "明代把长江叫大江。《明史·地理志》海门县：「海在東，大江於此入海」。明代的书把岷江当作它的上源，今天算金沙江；图上三条各写各的名字，「大江」从岷江、金沙江在叙州（今宜宾）会合的地方写起。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **和今天不一样的地方**：荆州到岳州一段弯多，今天的河道和当时未必一样；江口崇明、海门一带的沙洲也变了，线只画到海门、太仓之间。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-dili4",
+    "mytz-12",
+    "natural-earth-rivers"
+  ]
+}

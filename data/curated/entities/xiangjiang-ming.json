@@ -1,0 +1,48 @@
+{
+  "id": "xiangjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "湘江",
+      "trad": "湘江",
+      "pinyin": "Xiangjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "湘水",
+      "trad": "湘水",
+      "pinyin": "Xiangshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史·地理志》多作湘水"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#xiangjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今湘江",
+    "province": "广西、湖南"
+  },
+  "notes": "《明史·地理志》长沙县：「西有湘水，源出廣西興安縣」，往北「達青草湖，注洞庭湖，行二千五百餘里」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "natural-earth-rivers"
+  ]
+}

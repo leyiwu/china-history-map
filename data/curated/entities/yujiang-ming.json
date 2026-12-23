@@ -1,0 +1,58 @@
+{
+  "id": "yujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "郁江",
+      "trad": "鬱江",
+      "pinyin": "Yujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "左江",
+      "trad": "左江",
+      "pinyin": "Zuojiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "南宁以上的一段；《明史》：「經府城西南，曰左江」"
+    },
+    {
+      "name": "丽江",
+      "trad": "麗江",
+      "pinyin": "Lijiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "太平府一段，就是左江"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#yujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今郁江、邕江、左江",
+    "province": "广西"
+  },
+  "notes": "《明史·地理志》宣化县（南宁）：「城西南有大江，即鬱江」。到浔州城东和黔江会合，叫浔江，再往下是西江。上游画的是左江，当时也叫丽江。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：右江。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

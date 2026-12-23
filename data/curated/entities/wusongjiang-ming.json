@@ -1,0 +1,59 @@
+{
+  "id": "wusongjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "吴淞江",
+      "trad": "吳淞江",
+      "pinyin": "Wusongjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "松江",
+      "trad": "松江",
+      "pinyin": "Songjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「又南有吳淞江，亦曰松江」"
+    },
+    {
+      "name": "苏州河",
+      "trad": "蘇州河",
+      "pinyin": "Suzhouhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "今天上海市区一段的叫法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#wusongjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今吴淞江、苏州河，和黄浦江的末尾一段",
+    "province": "江苏、上海"
+  },
+  "notes": "《明史·地理志》吴县（苏州）：「又南有吳淞江，亦曰松江」，「自太湖分流，東入海」。当时黄浦等几条水「俱會吳淞江入海」（华亭县）；今天反过来，吴淞江流进黄浦江（据维基百科「吴淞江」）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "zhwiki-wusongjiang",
+    "natural-earth-rivers"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "daqinghe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "大清河",
+      "trad": "大清河",
+      "pinyin": "Daqinghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "济水",
+      "trad": "濟水",
+      "pinyin": "Jishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「有大清河在西北，即濟水故道」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#daqinghe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "fyjy-31",
+        "wikidata",
+        "osm",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今黄河在山东的下游一段",
+    "province": "山东"
+  },
+  "notes": "《明史·地理志》历城县（济南）：「有大清河在西北，即濟水故道」，往下「東北至利津入海」。今天的黄河就在这条河道里：1855 年黄河改道，才占了它（据维基百科「黄河三角洲」）。1582 年的黄河在南边，经徐州、淮安入海。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **和今天不一样的地方**：入海口。《方舆纪要》卷三十一说铁门关在利津「縣北七十里。舊置關於此，以控濱海之險」；再往东的陆地大多是 1855 年以后黄河淤出来的，所以线画到铁门关一带为止。",
+  "sources": [
+    "mingshi-dili2",
+    "fyjy-31",
+    "zhwiki-huanghe-sanjiaozhou",
+    "wikidata",
+    "osm",
+    "natural-earth-rivers"
+  ]
+}

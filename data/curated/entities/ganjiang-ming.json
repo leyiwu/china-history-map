@@ -1,0 +1,48 @@
+{
+  "id": "ganjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "赣江",
+      "trad": "贛江",
+      "pinyin": "Ganjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "章江",
+      "trad": "章江",
+      "pinyin": "Zhangjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史》：「亦曰章江」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#ganjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今赣江",
+    "province": "江西"
+  },
+  "notes": "《明史·地理志》赣县：章水、贡水「至城北，合流爲贛江」；南昌县：「西有贛江，自豐城縣流入，東北入鄱陽湖，出湖口縣，入大江，亦曰章江」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **没有画的**：赣州以上的章水和贡水。",
+  "sources": [
+    "mingshi-dili4",
+    "natural-earth-rivers"
+  ]
+}

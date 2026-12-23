@@ -1,0 +1,49 @@
+{
+  "id": "yuanjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "沅江",
+      "trad": "沅江",
+      "pinyin": "Yuanjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "沅水",
+      "trad": "沅水",
+      "pinyin": "Yuanshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "《明史·地理志》也用"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#yuanjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今沅江、清水江",
+    "province": "贵州、湖南"
+  },
+  "notes": "《明史·地理志》沅州：「南有沅江，其源出四川遵義縣，下流至沅江縣，入洞庭湖」。上源和今天说的不同：今天算从贵州都匀来的清水江（据维基百科「沅江」），图上照今天的画。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "zhwiki-yuanjiang",
+    "natural-earth-rivers"
+  ]
+}

@@ -17,7 +17,7 @@ export type Period = {
   /** 一句话说明政区按什么算的：顶栏、年代列表和「关于」页里显示 */
   note: string;
   /**
-   * 这个年代用的本站生成的几何：data/curated/generated/ 里的文件名，不带 .geojson（各级政区的约略范围、陆上的界线）。
+   * 这个年代用的本站生成的几何：data/curated/generated/ 里的文件名，不带 .geojson（各级政区的约略范围、陆上的界线、河）。
    * 只在这个年代画；没列在任何年代里的文件，哪个年代都不画。
    */
   generated: string[];
@@ -126,8 +126,9 @@ export const PERIODS: Period[] = [
     // 《明史·神宗本纪一》隆庆六年六月「甲子，即皇帝位。以明年為萬曆元年」：1573 年是万历元年，1582 年是万历十年
     era: "万历十年",
     note: "政区按《明史·地理志》；地理志记到崇祯年间，万历十年以后的改动，已按 1582 年算。",
-    // 两京十三司的约略范围、明的范围、它们之间的界线和明的外缘（scripts/build_sheng_voronoi.py、build_han_extent.py 生成）
-    generated: ["sheng-voronoi-1582", "ming-1582", "sheng-borders-1582"],
+    // 两京十三司的约略范围、明的范围、它们之间的界线和明的外缘（scripts/build_sheng_voronoi.py、build_han_extent.py 生成），
+    // 河（scripts/build_ming_rivers.py 生成；运河是手工连的，在它自己的记录里）
+    generated: ["sheng-voronoi-1582", "ming-1582", "sheng-borders-1582", "rivers-1582"],
     admin: {
       // 两京（直隶）和十三布政使司；都司、行都司算二级
       top: /^(直隶|布政使司)$/,

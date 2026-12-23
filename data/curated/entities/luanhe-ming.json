@@ -1,0 +1,52 @@
+{
+  "id": "luanhe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "滦河",
+      "trad": "灤河",
+      "pinyin": "Luanhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "定流河",
+      "trad": "定流河",
+      "pinyin": "Dingliuhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流",
+      "alias": true,
+      "note": "乐亭一段；《方舆纪要》：「即灤河之別名」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#luanhe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "fyjy-17",
+        "wikidata",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今滦河",
+    "province": "河北、内蒙古"
+  },
+  "notes": "《明史·地理志》卢龙县（永平）：「西有灤河，自開平流經縣境」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。 **和今天不一样的地方**：下游。《明史》说滦河在乐亭县西，原来分成两支入海，「景泰中，胡盧河塞，定流河獨自入海」；《方舆纪要》卷十七说它「至縣南四十里劉家墩入海」。今天的滦河在乐亭东北边入海。线照当时的画。",
+  "sources": [
+    "mingshi-dili1",
+    "fyjy-17",
+    "wikidata",
+    "natural-earth-rivers"
+  ]
+}
