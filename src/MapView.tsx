@@ -114,14 +114,19 @@ const HIST_LAYERS = {
 /** 名字避开圆点时，这几层找不到空位也照写，可以压住别处的圆点：都城、一级治所、二级政区 */
 const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds("jun-label")];
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
-// 能点的分三类（怎么挑见 pointedAt）：记号；写在记号、河道旁边的名字；线和范围。
-// 省名、州名、「汉」算在范围里：字大、占的地方宽，附近有城的先算城
-const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot", "lake-dot"];
+// 能点的：圆点和旗帜；写在它们和河道旁边的名字；湖泽的符号；省名、州名、「汉」；河和范围
+const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot"];
 const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label"];
-const AREAS = ["zhou-label", "regime-label", "hist-canal-hit", "hist-river", "hist-river-yellow", "jun-fill", "zhou-fill"];
-/** 点偏几个像素也算：手指粗，鼠标准 */
-const FINGER = matchMedia("(pointer: coarse)");
-const reach = () => (FINGER.matches ? 12 : 4);
+const LAKES = ["lake-dot"];
+const BIG_NAMES = ["zhou-label", "regime-label"];
+const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", "jun-fill", "zhou-fill"];
+/** 点的是谁：从左往右找，先找到谁就是谁。数字是点偏几个像素也算 */
+type Step = [number, string[]];
+const around = (r: number): Step[] => [[r, MARKS], [r, NAMES]];
+const MOUSE: Step[] = [...around(0), [0, LAKES], [0, BIG_NAMES], ...around(4), [0, AREAS]];
+// 手指粗，找得远一些。省名、州名占的地方宽，紧挨着手指有圆点的，先算圆点
+const FINGER: Step[] = [...around(0), [0, LAKES], ...around(4), [0, BIG_NAMES], ...around(8), ...around(12), [0, AREAS]];
+const coarse = matchMedia("(pointer: coarse)");
 /** 选中的点套的红圈，外缘离圆点中心 17 像素；它的名字离中心 21 像素，写在圈外面 */
 const RING = { radius: 14, width: 3, name: 21 };
 /** 红圈和写在它下面的名字，从圆点中心往下占多少像素：不能被手机上的详情卡盖住 */
@@ -265,28 +270,17 @@ function hitsAt(map: MLMap, where: PointLike | [PointLike, PointLike], layers: s
     .filter((f) => z >= (f.layer.minzoom ?? 0) && z < (f.layer.maxzoom ?? Infinity));
 }
 
-/**
- * 点的是哪个地方。先看正点着的记号、名字，没有就一圈一圈往外找，先碰到谁算谁；
- * 附近都没有，才是点着的河，或者省、州、郡的范围
- */
+/** 点的是哪个地方，先后见 MOUSE、FINGER */
 function pointedAt(map: MLMap, at: Point): string | null {
-  const within = (r: number, layers: string[]) =>
-    hitsAt(map, r ? [[at.x - r, at.y - r], [at.x + r, at.y + r]] : at, layers);
-  if (within(reach(), [...MARKS, ...NAMES]).length)
-    for (let r = 0; r <= reach(); r += 4) {
-      const marks = within(r, MARKS);
-      const names = within(r, NAMES);
-      const mark = nearest(map, at, marks);
-      // 圆点先于名字。湖泽的符号大，写在它上面的地名先算
-      const hit = mark && !(names.length && mark.layer.id === "lake-dot") ? mark : names[0];
-      if (hit) return String(hit.properties?.id);
-    }
-  const areas = within(0, AREAS);
-  return areas.length ? String(areas[0].properties?.id) : null;
+  for (const [r, layers] of coarse.matches ? FINGER : MOUSE) {
+    const hits = hitsAt(map, r ? [[at.x - r, at.y - r], [at.x + r, at.y + r]] : at, layers);
+    if (hits.length) return String((layers === MARKS ? nearest(map, at, hits) : hits[0]).properties?.id);
+  }
+  return null;
 }
 
 /** 几个记号里离得最近的。有争议的地方有几个候选点，按最近的那个算 */
-function nearest(map: MLMap, at: Point, marks: MapGeoJSONFeature[]): MapGeoJSONFeature | undefined {
+function nearest(map: MLMap, at: Point, marks: MapGeoJSONFeature[]): MapGeoJSONFeature {
   const away = ({ geometry: g }: MapGeoJSONFeature) =>
     Math.min(...(g.type === "Point" ? [g.coordinates] : g.type === "MultiPoint" ? g.coordinates : []).map((c) => map.project(c as [number, number]).dist(at)));
   return marks.sort((a, b) => away(a) - away(b))[0];
