@@ -6,7 +6,8 @@ const SECONDS = 5;
 
 /**
  * 右下角写数据来源的长条（地图库的署名控件），自己决定什么时候收成 ⓘ。照 OpenStreetMap 的指引：
- * 先展开给人看；读者拖动、缩放、点地图，或者点了 ⓘ，就收；都没有，满 5 秒再收。收了以后点 ⓘ 还能看。
+ * 先展开给人看；读者拖动、缩放、点地图，搜到一个地方飞过去，或者点了 ⓘ，就收；都没有，满 5 秒再收。
+ * 收了以后点 ⓘ 还能看。
  * https://osmfoundation.org/wiki/Licence/Attribution_Guidelines
  */
 export class SourceBar extends maplibregl.AttributionControl {
@@ -37,8 +38,9 @@ export class SourceBar extends maplibregl.AttributionControl {
       const at = osm?.getBoundingClientRect();
       if (at && !document.hidden && document.elementFromPoint(at.x + at.width / 2, at.y + at.height / 2) === osm && ++seen > SECONDS) fold();
     }, 1000);
-    // 读者自己动的才有 originalEvent；搜索以后飞过去的没有
-    const moved = (e: MapLibreEvent) => e.originalEvent && fold();
+    // 拖动、缩放有 originalEvent；搜索、点卡片里的链接以后飞过去的没有，看读者有没有在网页上动过手。
+    // 打开链接时地图自己飞过去的不算
+    const moved = (e: MapLibreEvent) => (e.originalEvent || navigator.userActivation?.hasBeenActive) && fold();
     map.on("movestart", moved);
     map.on("click", fold);
     // 点了 ⓘ：收、展由地图库管，这里不再管

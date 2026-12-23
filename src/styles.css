@@ -216,6 +216,12 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .maplibregl-ctrl-attrib { font-size: 10.5px; }
 /* 电脑上写来源的长条展开时，不伸到左边的图例底下（手机上图例是从底部弹出来的） */
 @media (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 284px); } }
+/* 手机横着拿，地图很矮：长条贴着底，放在缩放按钮左边，不叠在按钮上面，免得横在地图正中 */
+@media (max-height: 480px) {
+  .maplibregl-ctrl-bottom-right { display: flex; align-items: flex-end; }
+  .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 220px); }
+}
+@media (max-height: 480px) and (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 334px); } }
 .maplibregl-ctrl-group { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; box-shadow: none !important; }
 .maplibregl-ctrl-scale { font-family: inherit; background: rgba(243, 236, 220, 0.85); border-color: var(--rule); color: var(--rule); }
 
