@@ -1,0 +1,51 @@
+{
+  "id": "nanhai-sea",
+  "kind": "sea",
+  "names": [
+    {
+      "name": "南海",
+      "trad": "南海",
+      "pinyin": "Nanhai",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "涨海",
+      "trad": "漲海",
+      "pinyin": "Zhanghai",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "古名；《读史方舆纪要》：「舊志謂之漲海，即南海也」"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6,
+          19.9
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-dili6",
+        "mytz-80",
+        "fyjy-103"
+      ],
+      "geometryChanges": "名字写在这片海的中间"
+    }
+  ],
+  "modern": {
+    "name": "今南海"
+  },
+  "notes": "《明史·地理志》南海县（广州府）说西江等三条江「經番禺縣南，入於南海」。《明一统志》惠州府：「南海，在府城東南三百里」。",
+  "sources": [
+    "mingshi-dili6",
+    "mytz-80",
+    "fyjy-103"
+  ]
+}

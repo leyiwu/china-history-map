@@ -1,0 +1,38 @@
+{
+  "id": "bohai-sea",
+  "kind": "sea",
+  "names": [
+    {
+      "name": "渤海",
+      "trad": "渤海",
+      "pinyin": "Bohai",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.85,
+          38.6
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mytz-25"
+      ],
+      "geometryChanges": "名字写在这片海的中间"
+    }
+  ],
+  "modern": {
+    "name": "今渤海"
+  },
+  "notes": "《明一统志》辽东都司：「海之傍出者為渤，遼東延袤二千里，其南皆臨渤海」。",
+  "sources": [
+    "mytz-25"
+  ]
+}

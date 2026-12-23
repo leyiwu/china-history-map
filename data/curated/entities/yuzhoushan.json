@@ -1,0 +1,62 @@
+{
+  "id": "yuzhoushan",
+  "kind": "island",
+  "names": [
+    {
+      "name": "郁洲山",
+      "trad": "鬱洲山",
+      "pinyin": "Yuzhoushan",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "苍梧山",
+      "trad": "蒼梧山",
+      "pinyin": "Cangwushan",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "《明一统志》：「一名蒼梧山」"
+    },
+    {
+      "name": "云台山",
+      "trad": "雲臺山",
+      "pinyin": "Yuntaishan",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2892,
+          34.6539
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili1",
+        "mytz-13",
+        "wikidata"
+      ],
+      "geometryChanges": "名字写在岛的位置（Wikidata Q3323126）"
+    }
+  ],
+  "modern": {
+    "name": "今云台山，已经和陆地连上了",
+    "province": "江苏"
+  },
+  "prominence": 2,
+  "notes": "当时是海州东边海里的一个大岛。《明史·地理志》：「東北有鬱洲山，在海中，洪武初，置東海巡檢司於此」（维基文库的本子把这几句排到了安东县下面，看上下文说的是海州）。《明一统志》：「在朐山東北海中」。",
+  "sources": [
+    "mingshi-dili1",
+    "mytz-13",
+    "wikidata"
+  ]
+}

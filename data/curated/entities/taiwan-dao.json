@@ -1,0 +1,76 @@
+{
+  "id": "taiwan-dao",
+  "kind": "island",
+  "names": [
+    {
+      "name": "鸡笼山",
+      "trad": "雞籠山",
+      "pinyin": "Jilongshan",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "东番",
+      "trad": "東番",
+      "pinyin": "Dongfan",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "《明史》：「又名東番」"
+    },
+    {
+      "name": "北港",
+      "trad": "北港",
+      "pinyin": "Beigang",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "《明史》：「故名北港」"
+    },
+    {
+      "name": "台湾",
+      "trad": "台灣",
+      "pinyin": "Taiwan",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "今名；万历末年才有的叫法，《明史》：「稱台灣焉」"
+    },
+    {
+      "name": "台湾岛",
+      "trad": "台灣島",
+      "pinyin": "Taiwandao",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0,
+          23.77
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-323"
+      ],
+      "geometryChanges": "名字写在岛的中间"
+    }
+  ],
+  "modern": {
+    "name": "今台湾岛",
+    "province": "台湾"
+  },
+  "prominence": 1,
+  "notes": "书上这样写：《明史·外国传》：「雞籠山在彭湖嶼東北，故名北港，又名東番，去泉州甚邇」，「無君長，有十五社」；嘉靖末年，戚继光打败倭寇，「倭遁居於此」；到了「萬曆末，紅毛番泊舟於此」，才「稱台灣焉」。 图上只写名字，不上颜色，不画界线。名字写在岛的中间；鸡笼山这个名字当时具体指岛上的哪里，待考。",
+  "sources": [
+    "mingshi-323"
+  ]
+}

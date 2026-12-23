@@ -1,0 +1,62 @@
+{
+  "id": "penghu",
+  "kind": "island",
+  "names": [
+    {
+      "name": "彭湖屿",
+      "trad": "彭湖嶼",
+      "pinyin": "Penghuyu",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "澎湖",
+      "trad": "澎湖",
+      "pinyin": "Penghu",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "彭湖",
+      "trad": "彭湖",
+      "pinyin": "Penghu",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "彭湖屿的简称"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6,
+          23.57
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili6",
+        "mytz-89",
+        "fyjy-99"
+      ],
+      "geometryChanges": "名字写在岛的中间"
+    }
+  ],
+  "modern": {
+    "name": "今澎湖群岛",
+    "province": "台湾"
+  },
+  "prominence": 2,
+  "notes": "书上这样写：《明史·地理志》晋江县（泉州府）：「海中有彭湖嶼」。《明一统志》琉球国：「彭湖島，在國西，水行五日，地近福州泉州興化漳州四郡界」。 《读史方舆纪要》卷九十九说，洪武「二十年，盡徙嶼民，廢巡司，而墟其地」；万历「二十五年增設遊兵，春冬汛守」，那是 1597 年。 图上只写名字，不上颜色，不画界线。",
+  "sources": [
+    "mingshi-dili6",
+    "mytz-89",
+    "fyjy-99"
+  ]
+}

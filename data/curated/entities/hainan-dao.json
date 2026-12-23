@@ -1,0 +1,51 @@
+{
+  "id": "hainan-dao",
+  "kind": "island",
+  "names": [
+    {
+      "name": "海南",
+      "trad": "海南",
+      "pinyin": "Hainan",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "海南岛",
+      "trad": "海南島",
+      "pinyin": "Hainandao",
+      "begin": 1368,
+      "end": 1644,
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.4,
+          19.5
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "mingshi-dili6",
+        "mytz-82"
+      ],
+      "geometryChanges": "名字写在岛的中间"
+    }
+  ],
+  "modern": {
+    "name": "今海南岛",
+    "province": "海南"
+  },
+  "prominence": 1,
+  "notes": "岛上是琼州府，「領州三，縣十」（《明史·地理志》）。《明一统志》琼州府的土产里就这样叫它：「海南多此樹」。",
+  "sources": [
+    "mingshi-dili6",
+    "mytz-82"
+  ]
+}

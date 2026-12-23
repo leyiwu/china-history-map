@@ -1,0 +1,38 @@
+{
+  "id": "donghai-sea",
+  "kind": "sea",
+  "names": [
+    {
+      "name": "东海",
+      "trad": "東海",
+      "pinyin": "Donghai",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.3,
+          28.2
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "mingshi-322"
+      ],
+      "geometryChanges": "名字写在这片海的中间"
+    }
+  ],
+  "modern": {
+    "name": "今东海、黄海"
+  },
+  "notes": "《明史·日本传》说日本「以近東海日出而名也」。今天的黄海，当时也算在东海里；手边的明代书里没有见到黄海这个名字，图上不写。",
+  "sources": [
+    "mingshi-322"
+  ]
+}
