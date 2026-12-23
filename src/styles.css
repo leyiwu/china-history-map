@@ -64,7 +64,8 @@ input, button { font-family: inherit; }
 @media (max-width: 720px), (pointer: coarse) {
   .search input { font-size: 16px; padding-right: 4px; text-overflow: ellipsis; }
 }
-.hits { position: absolute; top: 46px; left: 0; right: 0; margin: 0; padding: 6px; list-style: none; max-height: 60vh; overflow-y: auto; }
+/* --seen 是看得见的高度（src/App.tsx）：手机弹出键盘时，列表不伸到键盘底下，最后几条才滚得出来 */
+.hits { position: absolute; top: 46px; left: 0; right: 0; margin: 0; padding: 6px; list-style: none; max-height: min(60vh, calc(var(--seen, 100vh) - 62px)); overflow-y: auto; }
 .hits.empty { padding: 12px; font-size: 13px; color: var(--ink-soft); line-height: 1.6; }
 .hits button {
   display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 7px 9px;

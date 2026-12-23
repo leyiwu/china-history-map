@@ -64,6 +64,15 @@ export default function App() {
   const [panelOpen, setPanelOpen] = useState(false);
   const [legendOpen, setLegendOpen] = useState(!NARROW);
   const [aboutOpen, setAboutOpen] = useState(false);
+  // 手机上弹出键盘，网页的高度不变，只是下半截被盖住。看得见的有多高，记在 --seen 里：搜索结果不伸到键盘底下（styles.css 的 .hits）
+  useEffect(() => {
+    const seen = window.visualViewport;
+    if (!seen) return;
+    const note = () => document.documentElement.style.setProperty("--seen", `${Math.round(seen.height)}px`);
+    note();
+    seen.addEventListener("resize", note);
+    return () => seen.removeEventListener("resize", note);
+  }, []);
   const viewRef = useRef<ViewState>(initial.view);
 
   useEffect(() => {
