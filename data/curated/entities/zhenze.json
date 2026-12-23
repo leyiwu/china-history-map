@@ -39,6 +39,44 @@
       "level": "湖泽",
       "alias": true,
       "note": "今名；郭璞注「縣南太湖也」"
+    },
+    {
+      "name": "太湖",
+      "trad": "太湖",
+      "pinyin": "Taihu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "震泽",
+      "trad": "震澤",
+      "pinyin": "Zhenze",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名；《明一统志》：「禹貢謂之震澤」"
+    },
+    {
+      "name": "具区",
+      "trad": "具區",
+      "pinyin": "Juqu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名；《明史》：「亦曰具區，亦曰五湖」"
+    },
+    {
+      "name": "五湖",
+      "trad": "五湖",
+      "pinyin": "Wuhu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "古名"
     }
   ],
   "states": [
@@ -60,15 +98,34 @@
         "chgis-cnty"
       ],
       "geometryChanges": "只标一个点：从所在县城向记载的方向移约 12 公里（没写方向的就标在县城旁）；湖泽的范围和岸线待考"
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "lakes-1582#zhenze"
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "mytz-8",
+        "natural-earth-lakes"
+      ],
+      "prominence": 1
     }
   ],
   "modern": {
-    "name": "今太湖"
+    "name": "今太湖",
+    "province": "江苏、浙江"
   },
-  "notes": "《续汉书·郡国志》吴郡吴县（吴县 CHGIS 40404）条：「震澤在西，後名具區澤」。只知道它在哪个县、在县城哪一边，具体范围待考，所以地图上只画一个点和一圈示意。注引《尔雅》「吳越之閒有具區」，郭璞曰「縣南太湖也」。位置取 Wikidata「太湖」（Q140712）的点。",
+  "notes": "东汉：《续汉书·郡国志》吴郡吴县（吴县 CHGIS 40404）条：「震澤在西，後名具區澤」。只知道它在哪个县、在县城哪一边，具体范围待考，所以 196 年的图上只画一个点和一圈示意。注引《尔雅》「吳越之閒有具區」，郭璞曰「縣南太湖也」。位置取 Wikidata「太湖」（Q140712）的点。 明代：《明史·地理志》吴县（苏州）：「湖縱廣三百八十三里，周三萬六千頃，跨蘇、常、嘉、湖四府之境」，「中有包山、莫釐山」。吴淞江从这里流出去，往东入海。 1582 年的图上，湖面照今天的画，当时有多大，待考。",
   "sources": [
     "hhs-jgz4",
     "wikidata",
-    "chgis-cnty"
+    "chgis-cnty",
+    "mingshi-dili1",
+    "mytz-8",
+    "natural-earth-lakes"
   ]
 }

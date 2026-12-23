@@ -67,6 +67,9 @@ export const placeAt = (e: Entity, year: number): GeoState | undefined =>
   stateAt(e, year) ??
   (notYet(e, year) ? [...e.states].sort((a, b) => a.begin - b.begin)[0] : gone(e, year) ? [...e.states].sort((a, b) => b.end - a.end)[0] : undefined);
 
+/** 山、岛、湖在这一年的主次（见 types.ts 的 prominence） */
+export const prominenceAt = (e: Entity, year: number) => stateAt(e, year)?.prominence ?? e.prominence;
+
 export const nameAt = (e: Entity, year: number): NameRecord =>
   mainNames(e).find((n) => within(n, year)) ??
   (notYet(e, year)
@@ -174,7 +177,8 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
       s.geometry.coordinates.forEach((at, i) => words("range", at, { name: [...name][i] }));
       continue;
     }
-    const prominence = e.prominence && { prominence: s.prominence ?? e.prominence };
+    const level = prominenceAt(e, year);
+    const prominence = level && { prominence: level };
     const rank = ranks.get(e.id) ?? otherRank(e, year);
     features.push({
       type: "Feature",

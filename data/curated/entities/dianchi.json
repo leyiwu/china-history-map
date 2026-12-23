@@ -9,6 +9,34 @@
       "begin": 25,
       "end": 280,
       "level": "湖泽"
+    },
+    {
+      "name": "滇池",
+      "trad": "滇池",
+      "pinyin": "Dianchi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "昆明池",
+      "trad": "昆明池",
+      "pinyin": "Kunmingchi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《明一统志》：「一名昆明池，一名滇南澤」"
+    },
+    {
+      "name": "滇南泽",
+      "trad": "滇南澤",
+      "pinyin": "Diannanze",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《明一统志》里的另一个名字"
     }
   ],
   "states": [
@@ -29,17 +57,41 @@
         "wikidata"
       ],
       "geometryChanges": "只标一个点：取今湖面的位置（Wikidata Q83640）；东汉时的湖面范围和岸线待考"
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.6714,
+          24.8006
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7",
+        "mytz-86",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q83640）；当时的湖面范围和岸线待考",
+      "haloKm": 16,
+      "prominence": 1
     }
   ],
   "modern": {
     "name": "今云南滇池",
     "province": "云南"
   },
-  "notes": "《后汉书·西南夷传》滇王条：益州郡「有池，周回二百餘裏，水源深廣，而末更淺狹，有似倒流，故謂之滇池」。益州郡治滇池县（CHGIS 45514，今晋宁晋城镇）。诸葛亮南征，《汉晋春秋》说七纵七禽之后「遂至滇池。南中平」（《三国志》卷三十五裴注引）。地图上只按今滇池的位置标一个点（Wikidata Q83640），当时的湖面范围待考。",
+  "notes": "东汉、三国：《后汉书·西南夷传》滇王条：益州郡「有池，周回二百餘裏，水源深廣，而末更淺狹，有似倒流，故謂之滇池」。益州郡治滇池县（CHGIS 45514，今晋宁晋城镇）。诸葛亮南征，《汉晋春秋》说七纵七禽之后「遂至滇池。南中平」（《三国志》卷三十五裴注引）。196 年的图上只按今滇池的位置标一个点（Wikidata Q83640），当时的湖面范围待考。 明代：《明史·地理志》昆明县（云南府）：「池在城南，週五百里，其西南爲海口，至武定府北，注於金沙江」。 **大小**：19 世纪初约 500 平方公里，今天约 290 平方公里（据维基百科「滇池」）；1582 年有多大，待考。 1582 年的图上只标一个点，周围一团水色是示意，不是湖岸。",
   "sources": [
     "hhs-86",
     "sgz-35",
     "wikidata",
-    "chgis-cnty"
+    "chgis-cnty",
+    "mingshi-dili7",
+    "mytz-86",
+    "zhwiki-dianchi"
   ]
 }

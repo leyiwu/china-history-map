@@ -26,9 +26,9 @@ SMALLEST_DEG2 = 0.0005  # 比这还小的岛和零碎水面不要（约 5 平方
 
 # 记录的 id →（Natural Earth 里的名字，湖名写在哪里：湖面中间）
 LAKES = {
-    "taihu-ming": ("Tai Hu", (120.15, 31.25)),
+    "zhenze": ("Tai Hu", (120.15, 31.25)),
     "poyanghu-ming": ("Poyang Hu", (116.25, 29.15)),
-    "chaohu-ming": ("Chao Hu", (117.5227, 31.5282)),
+    "chaohu": ("Chao Hu", (117.5227, 31.5282)),
     "xihai-ming": ("Qinghai Hu", (100.0, 37.0)),
 }
 

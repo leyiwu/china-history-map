@@ -43,7 +43,10 @@ export type GeoState = {
   nameSpots?: [lng: number, lat: number, angle: number, side: 1 | -1][];
   /** 范围待考的湖：图标周围画一团水色，只说那里有一片大水，不是湖岸。写半径，公里 */
   haloKm?: number;
-  /** 这一段年份里的主次和记录上写的不一样时才写：大茂山在东汉是五岳里的恒山，打开就有；到明代只是一座名山 */
+  /**
+   * 这一段年份里的主次，和记录上写的不一样时才写：大茂山在东汉是五岳里的恒山，打开就有，到明代只是一座名山；
+   * 太湖只在 1582 年分主次（196 年的湖都不分），记录上就不写，写在明代这一段
+   */
   prominence?: Entity["prominence"];
   /** 几何是本站生成的（data/curated/generated/ 里的文件名，不带 .geojson）：只在把这个文件列进配置的年代画，见 periods.ts */
   generatedFile?: string;
@@ -86,7 +89,7 @@ export type Entity = {
   minorLabel?: boolean;
   /**
    * 山、岛、湖的主次：1 打开全国图就有，2、3、4 依次放大才出现（见 config.ts 的 SHOW_FROM_ZOOM.land）。山和岛一定要写。
-   * 湖不写的，图标一直画、名字放大才写（196 年）。河只写 1：大河粗一点，打开全国图就写名字。
+   * 湖不写的，图标一直画、名字放大才写（196 年）；只在一个年代分主次的，写在那一段 states 里。河只写 1：大河粗一点，打开全国图就写名字。
    * 山脉（线状，名字一个字一个点）和海不分主次，不写。
    */
   prominence?: 1 | 2 | 3 | 4;

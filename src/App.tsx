@@ -6,7 +6,7 @@ import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
-import { buildSearch, existsAt, formatYear, nameAt, periodData, placeAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { buildSearch, existsAt, formatYear, nameAt, periodData, placeAt, prominenceAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
@@ -438,8 +438,8 @@ export default function App() {
                 <li key={e.id}><span className={`sw sw-river sw-river-${e.lineColor}${solid}`} />{nameAt(e, year).name}{period.solidRivers ? "" : "（推定示意）"}</li>
               ))}
               {drawn((e) => e.kind === "canal") && <li><span className="sw sw-canal" />运河（推定示意）</li>}
-              {drawn((e) => e.kind === "lake" && !e.prominence) && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
-              {drawn((e) => e.kind === "lake" && !!e.prominence) && <li><span className="sw sw-lake" />湖（大小待考的，只标位置）</li>}
+              {drawn((e) => e.kind === "lake" && !prominenceAt(e, year)) && <li><span className="sw sw-lake" />湖泽（只标位置，放大才写名字）</li>}
+              {drawn((e) => e.kind === "lake" && !!prominenceAt(e, year)) && <li><span className="sw sw-lake" />湖（大小待考的，只标位置）</li>}
               {period.labels.mountains && drawn((e) => e.kind === "mountain") && <li><span className="sw sw-peak" />{period.labels.mountains}</li>}
             </>
           )}
