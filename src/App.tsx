@@ -109,6 +109,8 @@ export default function App() {
    */
   const [goal, setGoal] = useState<{ id: string; at?: [number, number]; keepZoom?: boolean } | null>(null);
   const card = useRef<HTMLElement>(null);
+  /** 手机上详情卡收成一条了（见 useSheet.ts）。选中一个地方就展开 */
+  const [folded, setFolded] = useState(false);
   useEffect(() => {
     const e = goal ? byId.get(goal.id) : null;
     const g = e ? placeAt(e, year)?.geometry : null;
@@ -129,6 +131,7 @@ export default function App() {
   const select = useCallback(
     (id: string | null, at?: [number, number]) => {
       setSelectedId(id);
+      setFolded(false);
       writeUrl(id, viewRef.current, year);
       if (id) setGoal({ id, at });
       if (id && NARROW) {
@@ -138,6 +141,7 @@ export default function App() {
     },
     [year],
   );
+  const close = useCallback(() => select(null), [select]);
 
   /**
    * 换年代：地图视角不动，好看同一块地方在别的年代是什么样。
@@ -164,6 +168,7 @@ export default function App() {
       writeUrl(keep, viewRef.current, p.year);
       if (sel) {
         setGoal({ id: sel });
+        setFolded(false);
         if (NARROW) {
           setPanelOpen(false);
           setLegendOpen(false);
@@ -253,16 +258,19 @@ export default function App() {
   const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
   const toggleMeasure = () => {
     setMeasuring((m) => !m);
+    setFolded(true);
     setMeasurePoints([]);
     setMeasureLabels([]);
   };
-  // 手机上底部只放一个面板：打开一个就收起另一个
+  // 手机上底部只放一个面板：打开一个就收起另一个，详情卡也收成一条，不然面板压在它底下看不见。测距也收，好露出地图
   const togglePanel = () => {
     setPanelOpen((o) => !o);
+    setFolded(true);
     if (NARROW) setLegendOpen(false);
   };
   const toggleLegend = () => {
     setLegendOpen((o) => !o);
+    setFolded(true);
     if (NARROW) setPanelOpen(false);
   };
 
@@ -441,14 +449,17 @@ export default function App() {
 
       {selected && (
         <DetailCard
+          key={selected.id} // 换了地方，卡片从头显示，不停在上一张滚到的地方
           ref={card}
           entity={selected}
           period={period}
           byId={byId}
           sources={sources}
           elevation={elevation}
+          folded={folded}
+          onFold={setFolded}
           onSelect={(id) => select(id)}
-          onClose={() => select(null)}
+          onClose={close}
         />
       )}
     </div>

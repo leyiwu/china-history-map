@@ -164,6 +164,9 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   position: absolute; z-index: 3; top: calc(var(--bar-h) + 12px); right: 12px; bottom: 40px; width: 380px; overflow: auto;
   padding: 14px 18px 18px; font-size: 14px; line-height: 1.8;
 }
+/* 标题、正文分成两块，手机上才用得着（见下面手机那一段）；电脑上当它们不存在，整张卡片一起滚 */
+.card-head, .card-body { display: contents; }
+.grab { display: none; }
 .card .close { top: 6px; right: 8px; font-size: 22px; }
 .card-kind { font-size: 12px; color: var(--accent); letter-spacing: 3px; }
 .card h2 { font-size: 30px; margin: 2px 0; color: var(--ink); letter-spacing: 2px; }
@@ -258,7 +261,7 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 
 /* ---- 手机竖屏：菜单栏两行；图层、图例、详情卡从底部弹出 ---- */
 @media (max-width: 720px) {
-  :root { --bar-h: 88px; }
+  :root { --bar-h: 88px; --strip: 81px; }
   .menubar {
     display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "brand search search" "era era menu";
     align-items: center; gap: 0 10px; padding: 5px 10px 0;
@@ -275,13 +278,23 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .menu { grid-area: menu; }
   .menu button { font-size: 14px; letter-spacing: 1px; padding: 0 7px; }
   .menu button + button::before { margin: 0 7px 0 -7px; }
-  .dock { inset: auto 0 0 0; top: auto; width: auto; display: block; z-index: 6; }
-  .dock > * { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-height: 55vh; z-index: 6; }
+  .dock { inset: auto 0 0 0; top: auto; width: auto; display: block; z-index: 8; }
+  .dock > * { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-height: 55vh; }
   .panel, .legend-box { padding: 10px 16px 16px; font-size: 14px; }
   /* 图层排两栏，不然占的地方太高，看不见地图 */
   .panel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
   .panel h3, .panel .range, .panel label:has(+ h3) { grid-column: 1 / -1; }
-  .card { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 52vh; z-index: 7; }
+  /* 标题不动，正文在下面滚；往下拖收成只剩标题的一条（src/useSheet.ts） */
+  .card { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 52vh; z-index: 7; display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+  .card-head { display: block; position: relative; flex: none; padding: 14px 44px 4px 18px; }
+  .card-body { display: block; padding: 0 18px 18px; overflow-y: auto; overscroll-behavior: contain; }
+  .card h2 { font-size: 26px; line-height: 1.35; }
+  .card.folded { height: var(--strip); }
+  .card.folded .card-body { display: none; }
+  .card.folded h2 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .app:has(> .card.folded) [class*="maplibregl-ctrl-bottom"] { bottom: var(--strip); } /* 缩放按钮、比例尺让到那一条上面 */
+  .grab { display: block; position: absolute; top: 0; left: 50%; width: 96px; height: 44px; margin-left: -48px; padding: 0; border: 0; background: none; cursor: pointer; }
+  .grab::before { content: ""; position: absolute; top: 8px; left: 28px; width: 40px; height: 4px; border-radius: 2px; background: var(--line); }
   .measure-box { left: 8px; right: 8px; width: auto; transform: none; top: calc(var(--bar-h) + 8px); }
   .about { padding: 14px 16px; }
   .maplibregl-ctrl-bottom-right { bottom: 0; }

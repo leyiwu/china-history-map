@@ -1,19 +1,23 @@
-import type { Ref } from "react";
+import type { RefObject } from "react";
 import type { Entity, Kind, Source } from "./types";
 import { KIND_LABEL, PRECISION_LABEL, REPO_URL } from "./config";
 import { formatRange, formatYear, gone, nameAt, notYet, periodOfSpan, placeAt } from "./data";
 import { PERIODS, periodLabel, placeUrl, type Period } from "./periods";
 import { rich } from "./rich";
+import { useSheet } from "./useSheet";
 
 type Props = {
   /** 整张卡片，好量它盖住地图多少 */
-  ref?: Ref<HTMLElement>;
+  ref: RefObject<HTMLElement | null>;
   entity: Entity;
   /** 当前年代：名字、位置、关系都按这一年 */
   period: Period;
   byId: Map<string, Entity>;
   sources: Map<string, Source>;
   elevation: number | null;
+  /** 手机上往下拖，收成只剩名字的一条（见 useSheet.ts） */
+  folded: boolean;
+  onFold: (folded: boolean) => void;
   onSelect: (id: string) => void;
   onClose: () => void;
 };
@@ -37,7 +41,8 @@ const issueUrl = (e: Entity, name: string, p: Period) => {
   return `${REPO_URL}/issues/new?${q}`;
 };
 
-export function DetailCard({ ref, entity: e, period, byId, sources, elevation, onSelect, onClose }: Props) {
+export function DetailCard({ ref, entity: e, period, byId, sources, elevation, folded, onFold, onSelect, onClose }: Props) {
+  useSheet(ref, folded, onFold, onClose);
   const year = period.year;
   const s = placeAt(e, year);
   const n = nameAt(e, year);
@@ -75,18 +80,22 @@ export function DetailCard({ ref, entity: e, period, byId, sources, elevation, o
   const coord = s?.geometry.type === "Point" ? (s.geometry.coordinates as number[]) : null;
 
   return (
-    <aside className="card" ref={ref}>
-      <button className="close" onClick={onClose} aria-label="关闭">
-        ×
-      </button>
-      <div className="card-kind">
-        {KIND_LABEL[e.kind]}
-        {n.level ? ` · ${n.level}` : ""}
+    <aside className={folded ? "card folded" : "card"} ref={ref}>
+      <div className="card-head">
+        <button className="grab" aria-label={folded ? "展开详情" : "收起详情"} aria-expanded={!folded} />
+        <button className="close" onClick={onClose} aria-label="关闭">
+          ×
+        </button>
+        <div className="card-kind">
+          {KIND_LABEL[e.kind]}
+          {n.level ? ` · ${n.level}` : ""}
+        </div>
+        <h2>
+          {n.name}
+          {n.trad && n.trad !== n.name ? <span className="trad">{n.trad}</span> : null}
+        </h2>
       </div>
-      <h2>
-        {n.name}
-        {n.trad && n.trad !== n.name ? <span className="trad">{n.trad}</span> : null}
-      </h2>
+      <div className="card-body">
       {aliases.length > 0 && (
         <div className="aliases">
           又称：{aliases.map((a) => `${a.name}（${a.parts.join("；")}）`).join("、")}
@@ -245,6 +254,7 @@ export function DetailCard({ ref, entity: e, period, byId, sources, elevation, o
         >
           分享这个地点
         </button>
+      </div>
       </div>
     </aside>
   );
