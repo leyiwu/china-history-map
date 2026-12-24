@@ -5,6 +5,7 @@ import { MapView, coverBelow, flyToGeometry, uncover, type LayerVisibility, type
 import { DetailCard } from "./DetailCard";
 import type { CardSize } from "./useSheet";
 import { useDoubleTap } from "./useDoubleTap";
+import { withMixed } from "./mixedSearch";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
@@ -122,7 +123,7 @@ export default function App() {
     return points.some((f) => f.properties?.tier === "jun" && !cities.has(at(f)));
   }, [features]);
   // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代。别的年代到了，它们的结果接在后面
-  const search = useMemo(() => (data ? lazySearch(data, PERIODS, [...parts.keys()]) : null), [data, parts]);
+  const search = useMemo(() => (data ? withMixed(lazySearch(data, PERIODS, [...parts.keys()]), data.entities) : null), [data, parts]);
 
   useEffect(() => {
     const found = search && query ? search.find(query, period) : [];
