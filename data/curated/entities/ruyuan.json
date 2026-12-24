@@ -1,0 +1,61 @@
+{
+  "id": "ruyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乳源",
+      "trad": "乳源",
+      "pinyin": "Ruyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乳源县",
+      "trad": "乳源縣",
+      "pinyin": "Ruyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2749,
+          24.7779
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省乳源瑶族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "韶州府的县城，在府城西面（《明史·地理志六》：「乳源府西」）。1368 年县城迁到这里。坐标取今天的乳源瑶族自治县城（Wikidata Q762968）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

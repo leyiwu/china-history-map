@@ -1,0 +1,61 @@
+{
+  "id": "xinning-guangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新宁",
+      "trad": "新寧",
+      "pinyin": "Xinning",
+      "begin": 1498,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新宁县",
+      "trad": "新寧縣",
+      "pinyin": "Xinning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1498,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1498,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7811,
+          22.261
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省台山市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1498,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城西南面（《明史·地理志六》：「新寧府西南」）。1498 年设县。坐标取今天的台城街道（Wikidata Q7675898）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

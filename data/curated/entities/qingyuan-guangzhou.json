@@ -1,0 +1,61 @@
+{
+  "id": "qingyuan-guangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清远",
+      "trad": "清遠",
+      "pinyin": "Qingyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清远县",
+      "trad": "清遠縣",
+      "pinyin": "Qingyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0241,
+          23.705
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省清远市清城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城北面（《明史·地理志六》：「清遠府北」）。坐标取清远古城垣（Wikidata Q17029409）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

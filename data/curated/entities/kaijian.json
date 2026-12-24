@@ -1,0 +1,61 @@
+{
+  "id": "kaijian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开建",
+      "trad": "開建",
+      "pinyin": "Kaijian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "开建县",
+      "trad": "開建縣",
+      "pinyin": "Kaijian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7966,
+          23.746
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省封开县南丰镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhaoqing",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "肇庆府德庆州的县城，在州城北面（《明史·地理志六》写作「開建州西北」）。1369 年改属肇庆府。坐标取今天的南丰镇（Wikidata Q10906555）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pingnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平南",
+      "trad": "平南",
+      "pinyin": "Pingnan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平南县",
+      "trad": "平南縣",
+      "pinyin": "Pingnan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3868,
+          23.559
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区平南县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xunzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "浔州府的县城，在府城东面（《明史·地理志六》：「平南，府東」）。坐标取今天的平南街道（Wikidata Q11060696）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

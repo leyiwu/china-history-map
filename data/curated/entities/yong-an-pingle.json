@@ -1,0 +1,61 @@
+{
+  "id": "yong-an-pingle",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永安",
+      "trad": "永安",
+      "pinyin": "Yong'an",
+      "begin": 1477,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "永安州",
+      "trad": "永安州",
+      "pinyin": "Yong'an Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1477,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1477,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.5216,
+          24.2031
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区蒙山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingle",
+      "begin": 1492,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "平乐府的州城，在府城西南面，隔一百二十里（《明史·地理志六》：「東北距府百二十里」）。1477 年设州，1492 年改属平乐府。坐标取今天的蒙山县城（Wikidata Q568108）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

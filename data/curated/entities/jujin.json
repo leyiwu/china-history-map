@@ -1,0 +1,61 @@
+{
+  "id": "jujin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "巨津",
+      "trad": "巨津",
+      "pinyin": "Jujin",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "巨津州",
+      "trad": "巨津州",
+      "pinyin": "Jujin Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.6513,
+          27.3026
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省玉龙纳西族自治县巨甸镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lijiang",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "丽江军民府的州城，在府城西北面，隔三百里（《明史·地理志七》：「東南距府三百里」）。坐标取今天的巨甸镇（Wikidata Q11057799）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

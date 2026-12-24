@@ -1,0 +1,61 @@
+{
+  "id": "deqing-zhaoqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "德庆",
+      "trad": "德慶",
+      "pinyin": "Deqing",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "德庆州",
+      "trad": "德慶州",
+      "pinyin": "Deqing Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7803,
+          23.1449
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省德庆县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhaoqing",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "肇庆府的州城，在府城西面，隔二百十里（《明史·地理志六》：「東距府二百十里」）。元代是德庆路，1376 年改为州。坐标取今天的德庆县城（Wikidata Q1191993）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

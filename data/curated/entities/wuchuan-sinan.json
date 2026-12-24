@@ -1,0 +1,61 @@
+{
+  "id": "wuchuan-sinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "婺川",
+      "trad": "婺川",
+      "pinyin": "Wuchuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "婺川县",
+      "trad": "婺川縣",
+      "pinyin": "Wuchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8877,
+          28.5258
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省务川仡佬族苗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sinan",
+      "begin": 1414,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "思南府的县城，在府城北面（《明史·地理志七》：「婺川府北」）。1414 年改属思南府。坐标取今天的都濡街道（Wikidata Q14150790）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "huilai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "惠来",
+      "trad": "惠來",
+      "pinyin": "Huilai",
+      "begin": 1524,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "惠来县",
+      "trad": "惠來縣",
+      "pinyin": "Huilai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1524,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1524,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2908,
+          23.0322
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省惠来县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1524,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城西南面（《明史·地理志六》：「惠來府西南」）。1524 年设县。坐标取今天的惠来县城（Wikidata Q1346650）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

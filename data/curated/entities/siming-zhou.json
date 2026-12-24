@@ -1,0 +1,61 @@
+{
+  "id": "siming-zhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思明州",
+      "trad": "思明州",
+      "pinyin": "Siming Zhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.07,
+          22.14
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区宁明县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "siming",
+      "begin": 1369,
+      "end": 1587,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1588,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "思明府的州城，1588 年才改属太平府，在太平府城西南面，隔二百十里（《明史·地理志六》：「東北距府二百十里」）。坐标取今天的宁明县城（Wikidata Q59927）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

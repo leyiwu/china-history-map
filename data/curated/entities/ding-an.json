@@ -1,0 +1,70 @@
+{
+  "id": "ding-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定安",
+      "trad": "定安",
+      "pinyin": "Ding'an",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "定安县",
+      "trad": "定安縣",
+      "pinyin": "Ding'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    },
+    {
+      "name": "南建州",
+      "trad": "南建州",
+      "pinyin": "Nanjian Zhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3295,
+          19.7019
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省定安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府的县城，在府城南面（《明史·地理志六》：「安定府南」）。元代是南建州，1368 年由州改县。坐标取今天的定安县城（Wikidata Q1022249）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

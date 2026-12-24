@@ -1,0 +1,61 @@
+{
+  "id": "maha",
+  "kind": "site",
+  "names": [
+    {
+      "name": "麻哈",
+      "trad": "麻哈",
+      "pinyin": "Maha",
+      "begin": 1494,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "麻哈州",
+      "trad": "麻哈州",
+      "pinyin": "Maha Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1494,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1494,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5877,
+          26.494
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省麻江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "duyun",
+      "begin": 1494,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "都匀府的州城，在府城北面，隔六十里（《明史·地理志七》：「南距府六十里」）。1494 年由县升为州。坐标取今天的杏山街道（Wikidata Q11098461）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

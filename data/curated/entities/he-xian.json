@@ -1,0 +1,52 @@
+{
+  "id": "he-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "贺县",
+      "trad": "賀縣",
+      "pinyin": "He Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.66,
+          24.3281
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区贺州市八步区贺街镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingle",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平乐府的县城，在府城东南面（《明史·地理志六》：「賀府，東南」）。1377 年由州改县。坐标取临贺故城（Wikidata Q10877228）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

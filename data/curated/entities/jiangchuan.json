@@ -1,0 +1,61 @@
+{
+  "id": "jiangchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江川",
+      "trad": "江川",
+      "pinyin": "Jiangchuan",
+      "begin": 1382,
+      "end": 1634,
+      "level": "县"
+    },
+    {
+      "name": "江川县",
+      "trad": "江川縣",
+      "pinyin": "Jiangchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1634
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1634,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8056,
+          24.4267
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省玉溪市江川区江城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengjiang",
+      "begin": 1570,
+      "end": 1634,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "澂江府的县城，在府城西南面（《明史·地理志七》：「江川府西南」）。1634 年老县城「圮於水」，才搬到今天的江城镇。老县城在江城镇的南面（「南有故城」），确切位置待考。坐标取今天的江城镇（Wikidata Q11134097）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

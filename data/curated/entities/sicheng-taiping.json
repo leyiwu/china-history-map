@@ -1,0 +1,62 @@
+{
+  "id": "sicheng-taiping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思城",
+      "trad": "思城",
+      "pinyin": "Sicheng",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "思城州",
+      "trad": "思城州",
+      "pinyin": "Sicheng Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.091,
+          22.7406
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区大新县恩城乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城西北面，隔一百里（《读史方舆纪要》卷一百十：「府西北百里」；《明史·地理志六》写作五百里，和地图对不上）。坐标取今天的恩城乡（Wikidata Q11072993）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "fyjy-110"
+  ]
+}

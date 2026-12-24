@@ -1,0 +1,61 @@
+{
+  "id": "liucheng-liuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柳城",
+      "trad": "柳城",
+      "pinyin": "Liucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "柳城县",
+      "trad": "柳城縣",
+      "pinyin": "Liucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2544,
+          24.531
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区柳城县凤山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府的县城，在府城西北面（《明史·地理志六》：「柳城，府西北」）。1368 年县城迁到这里。坐标取今天的凤山镇（Wikidata Q10896256）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

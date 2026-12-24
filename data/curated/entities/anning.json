@@ -1,0 +1,61 @@
+{
+  "id": "anning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安宁",
+      "trad": "安寧",
+      "pinyin": "Anning",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "安宁州",
+      "trad": "安寧州",
+      "pinyin": "Anning Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.4694,
+          24.9199
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省安宁市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "云南府的州城，在府城西面，隔八十里（《明史·地理志七》：「東距府八十里」）。坐标取今天的连然街道（Wikidata Q6540098）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "taiping-zhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太平州",
+      "trad": "太平州",
+      "pinyin": "Taiping Zhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0978,
+          22.6446
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区大新县雷平镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城西北面，隔八十里（《明史·地理志六》：「東南距府八十里」）。坐标取今天的雷平镇（Wikidata Q14575938）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

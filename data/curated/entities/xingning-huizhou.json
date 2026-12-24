@@ -1,0 +1,61 @@
+{
+  "id": "xingning-huizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴宁",
+      "trad": "興寧",
+      "pinyin": "Xingning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴宁县",
+      "trad": "興寧縣",
+      "pinyin": "Xingning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7271,
+          24.1423
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省兴宁市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城东北面（《明史·地理志六》：「興寧府東北」）。1369 年改属惠州府。坐标取兴宁城墙（Wikidata Q15898924）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

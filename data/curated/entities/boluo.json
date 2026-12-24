@@ -1,0 +1,61 @@
+{
+  "id": "boluo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "博罗",
+      "trad": "博羅",
+      "pinyin": "Boluo",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "博罗县",
+      "trad": "博羅縣",
+      "pinyin": "Boluo Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2801,
+          23.1707
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省博罗县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城西北面（《明史·地理志六》：「博羅府西北」）。坐标取今天的博罗县城（Wikidata Q728269）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

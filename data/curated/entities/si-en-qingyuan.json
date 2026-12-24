@@ -1,0 +1,61 @@
+{
+  "id": "si-en-qingyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思恩",
+      "trad": "思恩",
+      "pinyin": "Si'en",
+      "begin": 1472,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "思恩县",
+      "trad": "思恩縣",
+      "pinyin": "Si'en Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1472,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1472,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2554,
+          24.8323
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区环江毛南族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyuan-guangxi",
+      "begin": 1472,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庆远府河池州的县城，在州城东北面（《明史·地理志六》：「思恩，州東北」）。1472 年县城迁到这里。坐标取今天的思恩镇（Wikidata Q11072576）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

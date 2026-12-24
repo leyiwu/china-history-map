@@ -1,0 +1,61 @@
+{
+  "id": "xuwen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "徐闻",
+      "trad": "徐聞",
+      "pinyin": "Xuwen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "徐闻县",
+      "trad": "徐聞縣",
+      "pinyin": "Xuwen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1714,
+          20.3292
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省徐闻县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "leizhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "雷州府的县城，在府城南面（《明史·地理志六》：「徐聞府南」）。坐标取今天的徐闻县城（Wikidata Q1374567）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

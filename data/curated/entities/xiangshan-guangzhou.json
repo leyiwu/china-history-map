@@ -1,0 +1,61 @@
+{
+  "id": "xiangshan-guangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "香山",
+      "trad": "香山",
+      "pinyin": "Xiangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "香山县",
+      "trad": "香山縣",
+      "pinyin": "Xiangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3736,
+          22.5267
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省中山市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城南面（《明史·地理志六》：「香山府南」）。坐标取铁城东门城墙遗址（Wikidata Q17028392）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

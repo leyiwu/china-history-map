@@ -1,0 +1,61 @@
+{
+  "id": "jielun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "结伦",
+      "trad": "結倫",
+      "pinyin": "Jielun",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "结伦州",
+      "trad": "結倫州",
+      "pinyin": "Jielun Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.2778,
+          23.2369
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区天等县进结镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城北面（《明史·地理志六》写作「西南距府三百三十里」）。坐标取今天的进结镇（Wikidata Q14576378）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

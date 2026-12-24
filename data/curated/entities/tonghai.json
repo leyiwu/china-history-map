@@ -1,0 +1,61 @@
+{
+  "id": "tonghai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "通海",
+      "trad": "通海",
+      "pinyin": "Tonghai",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "通海县",
+      "trad": "通海縣",
+      "pinyin": "Tonghai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7641,
+          24.1146
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省通海县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lin-an",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "临安府的县城，在府城西北面（《明史·地理志七》：「通海府西北」）。坐标取今天的秀山街道（Wikidata Q14189067）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

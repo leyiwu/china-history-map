@@ -1,0 +1,61 @@
+{
+  "id": "lianshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "连山",
+      "trad": "連山",
+      "pinyin": "Lianshan",
+      "begin": 1462,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "连山县",
+      "trad": "連山縣",
+      "pinyin": "Lianshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1462,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1462,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1817,
+          24.6993
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省连山壮族瑶族自治县太保镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1462,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府连州的县城，在州城西面（《明史·地理志六》：「連山州西」）。1370 年裁撤，1380 年复设，1462 年县城迁到这里。坐标取今天的太保镇（Wikidata Q10941007）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

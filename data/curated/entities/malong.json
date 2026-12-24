@@ -1,0 +1,61 @@
+{
+  "id": "malong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "马龙",
+      "trad": "馬龍",
+      "pinyin": "Malong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "马龙州",
+      "trad": "馬龍州",
+      "pinyin": "Malong Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.5761,
+          25.4339
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省曲靖市马龙区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qujing",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "曲靖府的州城，在府城西面，隔七十里（《明史·地理志七》：「東距府七十里」）。坐标取今天的通泉街道（Wikidata Q14183200）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

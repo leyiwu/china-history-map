@@ -1,0 +1,61 @@
+{
+  "id": "xing-an-guilin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴安",
+      "trad": "興安",
+      "pinyin": "Xing'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴安县",
+      "trad": "興安縣",
+      "pinyin": "Xing'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6669,
+          25.6027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区兴安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "桂林府的县城，在府城东北面（《明史·地理志六》写作「興安，府北」）。坐标取今天的兴安镇（Wikidata Q10894210）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

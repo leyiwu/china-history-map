@@ -1,0 +1,61 @@
+{
+  "id": "yongping-yongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永平",
+      "trad": "永平",
+      "pinyin": "Yongping",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永平县",
+      "trad": "永平縣",
+      "pinyin": "Yongping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.5295,
+          25.4637
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省永平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongchang-yunnan",
+      "begin": 1522,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "永昌军民府的县城，在府城东北面（《明史·地理志七》：「永平府東北」）。1522 年改属永昌军民府。坐标取今天的永平县城（Wikidata Q1200815）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

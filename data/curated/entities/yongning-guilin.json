@@ -1,0 +1,70 @@
+{
+  "id": "yongning-guilin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "begin": 1571,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "永宁州",
+      "trad": "永寧州",
+      "pinyin": "Yongning Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1571,
+      "end": 1644
+    },
+    {
+      "name": "古田",
+      "trad": "古田",
+      "pinyin": "Gutian",
+      "alias": true,
+      "note": "原来的县名，1571 年升州时改",
+      "begin": 1482,
+      "end": 1570
+    }
+  ],
+  "states": [
+    {
+      "begin": 1571,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7744,
+          25.1676
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区永福县百寿镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1571,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "桂林府的州城，在府城西面，隔一百五十里（《明史·地理志六》：「東距府百五十里」）。原来是古田县，1482 年县城迁到这里，1571 年升为永宁州。坐标取永宁州城（Wikidata Q11131494）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

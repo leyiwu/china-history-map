@@ -1,0 +1,61 @@
+{
+  "id": "dingyuan-chuxiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定远",
+      "trad": "定遠",
+      "pinyin": "Dingyuan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "定远县",
+      "trad": "定遠縣",
+      "pinyin": "Dingyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.5455,
+          25.3093
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省牟定县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuxiong",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "楚雄府的县城，在府城西北面（《明史·地理志七》：「定遠府西北」）。坐标取今天的共和镇（Wikidata Q10893800）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

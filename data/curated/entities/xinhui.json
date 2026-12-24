@@ -1,0 +1,61 @@
+{
+  "id": "xinhui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新会",
+      "trad": "新會",
+      "pinyin": "Xinhui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新会县",
+      "trad": "新會縣",
+      "pinyin": "Xinhui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0348,
+          22.5196
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省江门市新会区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城西南面（《明史·地理志六》：「新會府西南」）。坐标取今天的新会区（Wikidata Q1023903）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

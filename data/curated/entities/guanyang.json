@@ -1,0 +1,61 @@
+{
+  "id": "guanyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灌阳",
+      "trad": "灌陽",
+      "pinyin": "Guanyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灌阳县",
+      "trad": "灌陽縣",
+      "pinyin": "Guanyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1542,
+          25.4907
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区灌阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "桂林府全州的县城，在州城南面偏东（《明史·地理志六》：「灌陽州南少東」）。1394 年改属桂林府。坐标取今天的灌阳镇（Wikidata Q14472232）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "luorong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洛容",
+      "trad": "洛容",
+      "pinyin": "Luorong",
+      "begin": 1576,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "洛容县",
+      "trad": "洛容縣",
+      "pinyin": "Luorong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1576,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1576,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.601,
+          24.406
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区柳州市鱼峰区雒容镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1576,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府的县城，在府城东北面（《明史·地理志六》：「洛容，府東北」）。1576 年县城迁到这里。坐标取今天的雒容镇（Wikidata Q14458918）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

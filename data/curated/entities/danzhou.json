@@ -1,0 +1,61 @@
+{
+  "id": "danzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "儋州",
+      "trad": "儋州",
+      "pinyin": "Danzhou",
+      "begin": 1370,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "南宁军",
+      "trad": "南寧軍",
+      "pinyin": "Nanning Jun",
+      "alias": true,
+      "note": "旧称，元代的名字",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3452,
+          19.7453
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省儋州市中和镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "琼州府的州城，在府城西南面，隔三百七十里（《明史·地理志六》：「東北距府三百七十里」）。元代是南宁军，1368 年改为州。坐标取儋州故城（Wikidata Q56271793）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

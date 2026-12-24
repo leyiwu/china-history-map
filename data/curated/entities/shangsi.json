@@ -1,0 +1,61 @@
+{
+  "id": "shangsi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上思",
+      "trad": "上思",
+      "pinyin": "Shangsi",
+      "begin": 1388,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "上思州",
+      "trad": "上思州",
+      "pinyin": "Shangsi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9833,
+          22.15
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区上思县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanning",
+      "begin": 1505,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南宁府的州城，在府城西南面（《明史·地理志六》写作「東南距府三百里」，方向对不上）。洪武初年裁撤，1388 年复设，1505 年改属南宁府。坐标取今天的上思县城（Wikidata Q1355305）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

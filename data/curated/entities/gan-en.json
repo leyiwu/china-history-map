@@ -1,0 +1,61 @@
+{
+  "id": "gan-en",
+  "kind": "site",
+  "names": [
+    {
+      "name": "感恩",
+      "trad": "感恩",
+      "pinyin": "Gan'en",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "感恩县",
+      "trad": "感恩縣",
+      "pinyin": "Gan'en Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.6403,
+          18.8514
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省东方市感城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府崖州的县城，在州城西北面（《明史·地理志六》：「感恩州西北」）。坐标取今天的感城镇（Wikidata Q11073929）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

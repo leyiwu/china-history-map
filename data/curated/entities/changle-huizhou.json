@@ -1,0 +1,61 @@
+{
+  "id": "changle-huizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长乐",
+      "trad": "長樂",
+      "pinyin": "Changle",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长乐县",
+      "trad": "長樂縣",
+      "pinyin": "Changle Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6128,
+          24.0694
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省五华县华城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城东北面（《明史·地理志六》：「長樂府東北」）。1371 年改属惠州府；洪武初年搬到这里。坐标取今天的华城镇（Wikidata Q5924961）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

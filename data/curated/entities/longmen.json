@@ -1,0 +1,61 @@
+{
+  "id": "longmen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙门",
+      "trad": "龍門",
+      "pinyin": "Longmen",
+      "begin": 1493,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "龙门县",
+      "trad": "龍門縣",
+      "pinyin": "Longmen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1493,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1493,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2527,
+          23.7298
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省龙门县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1493,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城东面（《明史·地理志六》：「龍門府東」）。1493 年设县。坐标取今天的龙门县城（Wikidata Q924542）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

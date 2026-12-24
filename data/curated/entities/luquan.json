@@ -1,0 +1,61 @@
+{
+  "id": "luquan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "禄劝",
+      "trad": "祿勸",
+      "pinyin": "Luquan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "禄劝州",
+      "trad": "祿勸州",
+      "pinyin": "Luquan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.4666,
+          25.5571
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省禄劝彝族苗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuding",
+      "begin": 1569,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "武定府的州城，在府城东面，隔二十里（《明史·地理志七》：「西距府二十里」）。坐标取今天的禄劝彝族苗族自治县城（Wikidata Q1340714）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

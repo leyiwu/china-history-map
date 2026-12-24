@@ -1,0 +1,61 @@
+{
+  "id": "dengchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "邓川",
+      "trad": "鄧川",
+      "pinyin": "Dengchuan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "邓川州",
+      "trad": "鄧川州",
+      "pinyin": "Dengchuan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.0873,
+          26.0021
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省洱源县邓川镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dali",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "大理府的州城，在府城北面，隔七十里（《明史·地理志七》：「南距府七十里」）。坐标取今天的邓川镇（Wikidata Q14285200）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "lanzhou-lijiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兰州",
+      "trad": "蘭州",
+      "pinyin": "Lanzhou",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.4096,
+          26.4348
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省兰坪白族普米族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lijiang",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "丽江军民府的州城，在府城西南面，隔三百六十里（《明史·地理志七》：「東北距府三百六十里」）。坐标取今天的金顶街道（Wikidata Q14287106）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

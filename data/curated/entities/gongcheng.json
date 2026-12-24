@@ -1,0 +1,61 @@
+{
+  "id": "gongcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "恭城",
+      "trad": "恭城",
+      "pinyin": "Gongcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "恭城县",
+      "trad": "恭城縣",
+      "pinyin": "Gongcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8255,
+          24.8256
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区恭城瑶族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingle",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平乐府的县城，在府城东北面（《明史·地理志六》：「恭城，府東北」）。坐标取今天的恭城镇（Wikidata Q11073081）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

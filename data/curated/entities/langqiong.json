@@ -1,0 +1,61 @@
+{
+  "id": "langqiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浪穹",
+      "trad": "浪穹",
+      "pinyin": "Langqiong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "浪穹县",
+      "trad": "浪穹縣",
+      "pinyin": "Langqiong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9465,
+          26.1107
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省洱源县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dali",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大理府邓川州的县城，在州城西北面（《明史·地理志七》写作「浪穹州東」，方向对不上）。坐标取城里的洱源文庙（Wikidata Q130611010）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

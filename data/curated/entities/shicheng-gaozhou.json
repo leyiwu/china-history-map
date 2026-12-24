@@ -1,0 +1,61 @@
+{
+  "id": "shicheng-gaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石城",
+      "trad": "石城",
+      "pinyin": "Shicheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "石城县",
+      "trad": "石城縣",
+      "pinyin": "Shicheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.279,
+          21.6035
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省廉江市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gaozhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "高州府化州的县城，在州城西面（《明史·地理志六》：「石城州西」）。1376 年改属高州府。坐标取今天的石城镇（Wikidata Q14379392）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

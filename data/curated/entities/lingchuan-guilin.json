@@ -1,0 +1,61 @@
+{
+  "id": "lingchuan-guilin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵川",
+      "trad": "靈川",
+      "pinyin": "Lingchuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵川县",
+      "trad": "靈川縣",
+      "pinyin": "Lingchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.385,
+          25.4686
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区灵川县三街镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "桂林府的县城，在府城北面（《明史·地理志六》：「靈川，府北」）。坐标取今天的三街镇（Wikidata Q10866772）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

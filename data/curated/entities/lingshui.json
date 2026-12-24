@@ -1,0 +1,61 @@
+{
+  "id": "lingshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陵水",
+      "trad": "陵水",
+      "pinyin": "Lingshui",
+      "begin": 1436,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "陵水县",
+      "trad": "陵水縣",
+      "pinyin": "Lingshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1436,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1436,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.038,
+          18.5053
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省陵水黎族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1436,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府万州的县城，在州城西南面（《明史·地理志六》写作「陵水州南」）。正统年间县城迁到这里，《明史》没写哪一年，从 1436 年算起。坐标取今天的陵水黎族自治县城（Wikidata Q944615）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

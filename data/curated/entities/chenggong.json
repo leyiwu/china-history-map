@@ -1,0 +1,61 @@
+{
+  "id": "chenggong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "呈贡",
+      "trad": "呈貢",
+      "pinyin": "Chenggong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "呈贡县",
+      "trad": "呈貢縣",
+      "pinyin": "Chenggong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8076,
+          24.8939
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昆明市呈贡区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "云南府晋宁州的县城，在州城北面（《明史·地理志七》：「呈貢州北」）。坐标取今天的龙城街道（Wikidata Q11181013）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

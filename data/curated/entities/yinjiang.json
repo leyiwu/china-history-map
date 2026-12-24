@@ -1,0 +1,61 @@
+{
+  "id": "yinjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "印江",
+      "trad": "印江",
+      "pinyin": "Yinjiang",
+      "begin": 1494,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "印江县",
+      "trad": "印江縣",
+      "pinyin": "Yinjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1494,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1494,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3974,
+          28.0033
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省印江土家族苗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sinan",
+      "begin": 1494,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "思南府的县城，在府城东面（《明史·地理志七》：「印江府東」）。1494 年设县。坐标取今天的峨岭街道（Wikidata Q11051459）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sitong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "思同",
+      "trad": "思同",
+      "pinyin": "Sitong",
+      "begin": 1369,
+      "end": 1600,
+      "level": "州城"
+    },
+    {
+      "name": "思同州",
+      "trad": "思同州",
+      "pinyin": "Sitong Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1600
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1600,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7813,
+          22.8261
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区扶绥县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城东北面（《明史·地理志六》永康州条：「西南有思同州，舊屬府」）。1600 年裁撤。坐标取 CHGIS SYS_ID 44104（思同州，667–1599），原注「今广西扶绥县西北思同村」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili6"
+  ]
+}

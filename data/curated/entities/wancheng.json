@@ -1,0 +1,62 @@
+{
+  "id": "wancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "万承",
+      "trad": "萬承",
+      "pinyin": "Wancheng",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "万承州",
+      "trad": "萬承州",
+      "pinyin": "Wancheng Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.3125,
+          22.8969
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区大新县龙门乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城北面，隔一百五十里（《读史方舆纪要》卷一百十：「府東北百五十里」；《明史·地理志六》只写五十里，和地图对不上）。坐标取今天的龙门乡（Wikidata Q11181818）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "fyjy-110"
+  ]
+}

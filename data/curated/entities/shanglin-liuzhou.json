@@ -1,0 +1,61 @@
+{
+  "id": "shanglin-liuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上林",
+      "trad": "上林",
+      "pinyin": "Shanglin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上林县",
+      "trad": "上林縣",
+      "pinyin": "Shanglin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.5997,
+          23.4346
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区上林县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府宾州的县城，在州城西面偏北（《明史·地理志六》：「上林，州西少北」）。坐标取今天的上林县城（Wikidata Q1209053）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

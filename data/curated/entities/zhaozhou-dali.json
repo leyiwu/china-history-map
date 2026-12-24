@@ -1,0 +1,52 @@
+{
+  "id": "zhaozhou-dali",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赵州",
+      "trad": "趙州",
+      "pinyin": "Zhaozhou",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.311,
+          25.5877
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省大理市凤仪镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dali",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "大理府的州城，在府城东南面，隔三十里（《明史·地理志七》：「西北距府三十里」）。坐标取今天的凤仪镇（Wikidata Q10896060）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

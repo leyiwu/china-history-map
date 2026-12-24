@@ -1,0 +1,78 @@
+{
+  "id": "luoxiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "罗雄",
+      "trad": "羅雄",
+      "pinyin": "Luoxiong",
+      "begin": 1382,
+      "end": 1586,
+      "level": "州城"
+    },
+    {
+      "name": "罗平",
+      "trad": "羅平",
+      "pinyin": "Luoping",
+      "begin": 1587,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "罗雄州",
+      "trad": "羅雄州",
+      "pinyin": "Luoxiong Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "罗平州",
+      "trad": "羅平州",
+      "pinyin": "Luoping Zhou",
+      "alias": true,
+      "note": "1587 年改的州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.3054,
+          24.8855
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省罗平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qujing",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "曲靖府的州城，在府城东南面，隔二百七十里（《明史·地理志七》：「西北距府二百七十里」）。1582 年还叫罗雄州，1587 年才改名罗平州。坐标取今天的罗雄街道（Wikidata Q14184424）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

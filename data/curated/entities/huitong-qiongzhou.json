@@ -1,0 +1,61 @@
+{
+  "id": "huitong-qiongzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "会同",
+      "trad": "會同",
+      "pinyin": "Huitong",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "会同县",
+      "trad": "會同縣",
+      "pinyin": "Huitong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.5061,
+          19.2912
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省琼海市塔洋镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府的县城，在府城东南面（《明史·地理志六》：「會同府東南」）。坐标取今天的塔洋镇（Wikidata Q10930884）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

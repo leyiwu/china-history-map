@@ -1,0 +1,61 @@
+{
+  "id": "xinyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "信宜",
+      "trad": "信宜",
+      "pinyin": "Xinyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "信宜县",
+      "trad": "信宜縣",
+      "pinyin": "Xinyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8747,
+          22.2064
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省信宜市镇隆镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gaozhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "高州府的县城，在府城北面（《明史·地理志六》：「信宜府北」）。坐标取窦州古城（Wikidata Q142233700）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "libo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荔波",
+      "trad": "荔波",
+      "pinyin": "Libo",
+      "begin": 1384,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荔波县",
+      "trad": "荔波縣",
+      "pinyin": "Libo Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1384,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8267,
+          25.4984
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省荔波县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyuan-guangxi",
+      "begin": 1384,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庆远府河池州的县城，在州城西北面（《明史·地理志六》：「荔波，州西北」）。1384 年设县。县城的确切位置待考：维基百科「荔波县」说 1573 年县治在喇轸村，就是今天的时来旧县，照它取水利水族乡；CHGIS 标在今天的县城，在它东南面约 11 公里。坐标取今天的水利水族乡（Wikidata Q11129549）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "zhwiki-libo-xian",
+    "chgis-cnty"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "huaiji",
+  "kind": "site",
+  "names": [
+    {
+      "name": "怀集",
+      "trad": "懷集",
+      "pinyin": "Huaiji",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "怀集县",
+      "trad": "懷集縣",
+      "pinyin": "Huaiji Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1765,
+          23.9153
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省怀集县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府的县城，在府城东北面（《明史·地理志六》：「懷集，府東北」）。1377 年改属梧州府。坐标取今天的怀集县城（Wikidata Q1199561）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

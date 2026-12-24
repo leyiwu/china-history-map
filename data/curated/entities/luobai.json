@@ -1,0 +1,61 @@
+{
+  "id": "luobai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "罗白",
+      "trad": "羅白",
+      "pinyin": "Luobai",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "罗白县",
+      "trad": "羅白縣",
+      "pinyin": "Luobai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5216,
+          22.3287
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区崇左市江州区罗白乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou-guangxi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "江州的县城，在州城东面（《明史·地理志六》：「羅白州東北」）。1370 年设县，原来属思明府，后来改属江州。坐标取今天的罗白乡（Wikidata Q14574433）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

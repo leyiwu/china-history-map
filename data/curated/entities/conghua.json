@@ -1,0 +1,61 @@
+{
+  "id": "conghua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "从化",
+      "trad": "從化",
+      "pinyin": "Conghua",
+      "begin": 1496,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "从化县",
+      "trad": "從化縣",
+      "pinyin": "Conghua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1496,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1496,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5828,
+          23.5484
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省广州市从化区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1496,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城东北面（《明史·地理志六》：「從化府東北」）。1489 年设县，1496 年县城迁到这里。坐标取今天的从化区（Wikidata Q1023907）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

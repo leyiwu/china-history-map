@@ -1,0 +1,61 @@
+{
+  "id": "baoshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宝山",
+      "trad": "寶山",
+      "pinyin": "Baoshan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "宝山州",
+      "trad": "寶山州",
+      "pinyin": "Baoshan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.4302,
+          27.475
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省玉龙纳西族自治县宝山乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lijiang",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "丽江军民府的州城，在府城北面（《明史·地理志七》写作「西距府二百四十里」）。坐标取宝山石头城（Wikidata Q116695922）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

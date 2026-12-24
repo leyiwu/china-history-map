@@ -1,0 +1,70 @@
+{
+  "id": "wuxuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武宣",
+      "trad": "武宣",
+      "pinyin": "Wuxuan",
+      "begin": 1431,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武宣县",
+      "trad": "武宣縣",
+      "pinyin": "Wuxuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1431,
+      "end": 1644
+    },
+    {
+      "name": "武仙",
+      "trad": "武仙",
+      "pinyin": "Wuxian",
+      "alias": true,
+      "note": "原来的县名，1431 年改",
+      "begin": 1368,
+      "end": 1430
+    }
+  ],
+  "states": [
+    {
+      "begin": 1431,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6522,
+          23.589
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区武宣县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1431,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府象州的县城，在州城南面（《明史·地理志六》：「武宣，州南」）。原来叫武仙，1431 年改名，同年县城迁到这里。坐标取今天的武宣镇（Wikidata Q11124095）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "sanpo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "三泊",
+      "trad": "三泊",
+      "pinyin": "Sanpo",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "三泊县",
+      "trad": "三泊縣",
+      "pinyin": "Sanpo Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.4154,
+          24.8557
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省安宁市县街街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "云南府昆阳州的县城，在州城西北面（《明史·地理志七》：「三泊州西北」）。今天的县街就是因为元明时的三泊县城得名（维基百科「县街街道」）。坐标取今天的县街街道（Wikidata Q8044194）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-xianjie-jiedao"
+  ]
+}

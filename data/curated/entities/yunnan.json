@@ -1,0 +1,61 @@
+{
+  "id": "yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "云南",
+      "trad": "雲南",
+      "pinyin": "Yunnan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "云南县",
+      "trad": "雲南縣",
+      "pinyin": "Yunnan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5494,
+          25.4869
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省祥云县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dali",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大理府赵州的县城，在州城东面（《明史·地理志七》：「雲南州東」）。1382 年由州改县。坐标取今天的祥云县城（Wikidata Q1200773）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

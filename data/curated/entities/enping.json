@@ -1,0 +1,61 @@
+{
+  "id": "enping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "恩平",
+      "trad": "恩平",
+      "pinyin": "Enping",
+      "begin": 1478,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "恩平县",
+      "trad": "恩平縣",
+      "pinyin": "Enping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1478,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1478,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3131,
+          22.1879
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省恩平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhaoqing",
+      "begin": 1478,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "肇庆府的县城，在府城南面（《明史·地理志六》：「恩平府南」）。1478 年设县。坐标取今天的恩平市区（Wikidata Q1343673）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

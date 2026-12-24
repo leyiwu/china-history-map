@@ -1,0 +1,61 @@
+{
+  "id": "puning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "普宁",
+      "trad": "普寧",
+      "pinyin": "Puning",
+      "begin": 1582,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "普宁县",
+      "trad": "普寧縣",
+      "pinyin": "Puning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1582,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1582,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2182,
+          23.4375
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省普宁市洪阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1582,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城西南面（《明史·地理志六》：「普寧府西南」）。1563 年设县，1582 年正好从贵屿搬到这里。坐标取今天的洪阳镇（Wikidata Q11147352）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

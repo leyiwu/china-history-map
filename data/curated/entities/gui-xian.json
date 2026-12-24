@@ -1,0 +1,52 @@
+{
+  "id": "gui-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "贵县",
+      "trad": "貴縣",
+      "pinyin": "Gui Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6079,
+          23.0926
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区贵港市港北区贵城街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xunzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "浔州府的县城，在府城西面（《明史·地理志六》：「貴，府西」）。1369 年由州改县。坐标取今天的贵城街道（Wikidata Q14483478）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

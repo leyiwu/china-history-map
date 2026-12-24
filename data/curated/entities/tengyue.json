@@ -1,0 +1,61 @@
+{
+  "id": "tengyue",
+  "kind": "site",
+  "names": [
+    {
+      "name": "腾越",
+      "trad": "騰越",
+      "pinyin": "Tengyue",
+      "begin": 1524,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "腾越州",
+      "trad": "騰越州",
+      "pinyin": "Tengyue Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1524,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1524,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5081,
+          25.0275
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省腾冲市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongchang-yunnan",
+      "begin": 1524,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "永昌军民府的州城，在府城西南面，隔二百七十五里（《明史·地理志七》：「東北距府二百七十五里」）。1524 年设州。坐标取今天的腾越街道（Wikidata Q7699838）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

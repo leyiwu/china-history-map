@@ -1,0 +1,52 @@
+{
+  "id": "huazhou-gaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "化州",
+      "trad": "化州",
+      "pinyin": "Huazhou",
+      "begin": 1381,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6294,
+          21.654
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省化州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gaozhou",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "高州府的州城，在府城西南面（《明史·地理志六》写作「東南距府九十里」，方向对不上）。1376 年一度降为县，1381 年又升为州。坐标取今天的化州市区（Wikidata Q1374792）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

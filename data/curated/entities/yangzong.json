@@ -1,0 +1,61 @@
+{
+  "id": "yangzong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳宗",
+      "trad": "陽宗",
+      "pinyin": "Yangzong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳宗县",
+      "trad": "陽宗縣",
+      "pinyin": "Yangzong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.9768,
+          24.8209
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省澄江市阳宗镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengjiang",
+      "begin": 1570,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "澂江府的县城，在府城东北面（《明史·地理志七》：「陽宗府東北」）。坐标取今天的阳宗镇（Wikidata Q14189013）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

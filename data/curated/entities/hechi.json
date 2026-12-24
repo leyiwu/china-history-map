@@ -1,0 +1,61 @@
+{
+  "id": "hechi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河池",
+      "trad": "河池",
+      "pinyin": "Hechi",
+      "begin": 1525,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "河池州",
+      "trad": "河池州",
+      "pinyin": "Hechi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1525,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1525,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.843,
+          24.6971
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区河池市金城江区河池镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyuan-guangxi",
+      "begin": 1525,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "庆远府的州城，在府城西面，隔二百五十里（《明史·地理志六》：「東距府二百五十里」）。1504 年由县升为州，1525 年州城迁到这里。坐标取今天的河池镇（Wikidata Q14568889）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

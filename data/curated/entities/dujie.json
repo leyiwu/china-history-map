@@ -1,0 +1,61 @@
+{
+  "id": "dujie",
+  "kind": "site",
+  "names": [
+    {
+      "name": "都结",
+      "trad": "都結",
+      "pinyin": "Dujie",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "都结州",
+      "trad": "都結州",
+      "pinyin": "Dujie Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.4662,
+          23.1911
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区隆安县都结乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城东北面，隔三百三十里（《明史·地理志六》：「西南距府三百三十里」）。坐标取今天的都结乡（Wikidata Q14457055）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "changning-huizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长宁",
+      "trad": "長寧",
+      "pinyin": "Changning",
+      "begin": 1573,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长宁县",
+      "trad": "長寧縣",
+      "pinyin": "Changning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1573,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1573,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2041,
+          24.0606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省新丰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1573,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城北面（《明史·地理志六》写作「長寧府西」，方向对不上）。1569 年设县，1573 年县城迁到这里。坐标取今天的新丰县城（Wikidata Q1346606）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

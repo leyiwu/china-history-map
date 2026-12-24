@@ -1,0 +1,61 @@
+{
+  "id": "chengxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "程乡",
+      "trad": "程鄉",
+      "pinyin": "Chengxiang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "程乡县",
+      "trad": "程鄉縣",
+      "pinyin": "Chengxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1191,
+          24.2998
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省梅州市梅江区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城西北面（《明史·地理志六》：「程鄉府西北」）。1369 年改属潮州府。坐标取今天的梅州市区（Wikidata Q59184）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

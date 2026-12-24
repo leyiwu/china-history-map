@@ -1,0 +1,61 @@
+{
+  "id": "dong-an-luoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东安",
+      "trad": "東安",
+      "pinyin": "Dong'an",
+      "begin": 1577,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东安县",
+      "trad": "東安縣",
+      "pinyin": "Dong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1577,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1577,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.0298,
+          22.9247
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省云浮市云城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "luoding",
+      "begin": 1577,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "罗定州的县城，在州城东面（《明史·地理志六》：「東安州東」）。1577 年设县。坐标取今天的云城街道（Wikidata Q10881162）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

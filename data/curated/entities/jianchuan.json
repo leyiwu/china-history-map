@@ -1,0 +1,61 @@
+{
+  "id": "jianchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "剑川",
+      "trad": "劍川",
+      "pinyin": "Jianchuan",
+      "begin": 1384,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "剑川州",
+      "trad": "劍川州",
+      "pinyin": "Jianchuan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1384,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9104,
+          26.5384
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省剑川县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "heqing",
+      "begin": 1384,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "鹤庆军民府的州城，在府城西面，隔九十里（《明史·地理志七》：「東距府九十里」）。1384 年由县升为州。坐标取今天的金华镇（Wikidata Q14285375）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

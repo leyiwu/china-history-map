@@ -1,0 +1,61 @@
+{
+  "id": "jinning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "晋宁",
+      "trad": "晉寧",
+      "pinyin": "Jinning",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "晋宁州",
+      "trad": "晉寧州",
+      "pinyin": "Jinning Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7514,
+          24.7096
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昆明市晋宁区晋城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "云南府的州城，在府城南面，隔一百里（《明史·地理志七》：「北距府百里」）。坐标取今天的晋城街道（Wikidata Q11089332）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "songming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嵩明",
+      "trad": "嵩明",
+      "pinyin": "Songming",
+      "begin": 1482,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "嵩明州",
+      "trad": "嵩明州",
+      "pinyin": "Songming Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1482,
+      "end": 1644
+    },
+    {
+      "name": "嵩盟",
+      "trad": "嵩盟",
+      "pinyin": "Songmeng",
+      "alias": true,
+      "note": "1382 到 1482 年的写法",
+      "begin": 1382,
+      "end": 1481
+    }
+  ],
+  "states": [
+    {
+      "begin": 1482,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.0402,
+          25.3343
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省嵩明县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1482,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "云南府的州城，在府城东北面，隔一百二十里（《明史·地理志七》：「西南距府百二十里」）。1382 年改写「嵩盟」，1482 年改回。坐标取今天的嵩阳街道（Wikidata Q11054614）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "xiashixi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "下石西",
+      "trad": "下石西",
+      "pinyin": "Xiashixi",
+      "begin": 1573,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "下石西州",
+      "trad": "下石西州",
+      "pinyin": "Xiashixi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1573,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1573,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8944,
+          22.122
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区凭祥市夏石镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "siming",
+      "begin": 1573,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "思明府的州城，在府城西面，隔一百四十里（《读史方舆纪要》卷一百十一：「府西百四十里。西至上石西州十五里」；《明史·地理志六》写作「西距府百四十里」，方向相反）。万历年间从东南面的旧治迁到这里，《明史》没写哪一年，从 1573 年算起。坐标取今天的夏石镇（Wikidata Q10932141）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "fyjy-111"
+  ]
+}

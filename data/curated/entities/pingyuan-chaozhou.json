@@ -1,0 +1,61 @@
+{
+  "id": "pingyuan-chaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平远",
+      "trad": "平遠",
+      "pinyin": "Pingyuan",
+      "begin": 1562,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平远县",
+      "trad": "平遠縣",
+      "pinyin": "Pingyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1562,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1562,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8895,
+          24.811
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省平远县仁居镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1562,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城西北面（《明史·地理志六》：「平遠府西北」）。1562 年设县。坐标取今天的仁居镇（Wikidata Q10883794）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "guangtong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广通",
+      "trad": "廣通",
+      "pinyin": "Guangtong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "广通县",
+      "trad": "廣通縣",
+      "pinyin": "Guangtong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.7476,
+          25.1704
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省禄丰市广通镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuxiong",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "楚雄府的县城，在府城东面（《明史·地理志七》：「廣通府東」）。坐标取今天的广通镇（Wikidata Q11062568）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "guohua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "果化",
+      "trad": "果化",
+      "pinyin": "Guohua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "果化州",
+      "trad": "果化州",
+      "pinyin": "Guohua Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.418,
+          23.4166
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区平果市果化镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanning",
+      "begin": 1530,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南宁府的州城，在府城西北面，隔三百二十里（《明史·地理志六》：「東南距府三百二十里」）。1530 年改属南宁府。坐标取今天的果化镇（Wikidata Q11107307）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xin-an-guangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新安",
+      "trad": "新安",
+      "pinyin": "Xin'an",
+      "begin": 1573,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新安县",
+      "trad": "新安縣",
+      "pinyin": "Xin'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1573,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1573,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9138,
+          22.5393
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省深圳市南山区南头街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1573,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城东南面（《明史·地理志六》：「新安府東南」）。1573 年设县。坐标取今天的南头街道（Wikidata Q10907342）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

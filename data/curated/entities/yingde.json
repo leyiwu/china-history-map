@@ -1,0 +1,61 @@
+{
+  "id": "yingde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "英德",
+      "trad": "英德",
+      "pinyin": "Yingde",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "英德县",
+      "trad": "英德縣",
+      "pinyin": "Yingde Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4042,
+          24.1878
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省英德市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaozhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "韶州府的县城，在府城西南面（《明史·地理志六》：「英德府西南」）。1369 年由州改县。坐标取今天的英德市区（Wikidata Q1028091）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

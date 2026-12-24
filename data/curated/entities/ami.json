@@ -1,0 +1,61 @@
+{
+  "id": "ami",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阿迷",
+      "trad": "阿迷",
+      "pinyin": "Ami",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "阿迷州",
+      "trad": "阿迷州",
+      "pinyin": "Ami Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2454,
+          23.7081
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省开远市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lin-an",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "临安府的州城，在府城东面，隔一百二十里（《明史·地理志七》：「西距府百二十里」）。坐标取今天的灵泉街道（Wikidata Q14277456）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

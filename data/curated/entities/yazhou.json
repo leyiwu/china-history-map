@@ -1,0 +1,61 @@
+{
+  "id": "yazhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崖州",
+      "trad": "崖州",
+      "pinyin": "Yazhou",
+      "begin": 1370,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "吉阳军",
+      "trad": "吉陽軍",
+      "pinyin": "Jiyang Jun",
+      "alias": true,
+      "note": "旧称，元代的名字",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1647,
+          18.3759
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省三亚市崖州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "琼州府的州城，在府城南面，隔一千四百一十里（《明史·地理志六》：「北距府千四百一十里」）。元代是吉阳军，1368 年改为州。坐标取今天的崖城镇（Wikidata Q11054134）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yining",
+  "kind": "site",
+  "names": [
+    {
+      "name": "义宁",
+      "trad": "義寧",
+      "pinyin": "Yining",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "义宁县",
+      "trad": "義寧縣",
+      "pinyin": "Yining Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0648,
+          25.3774
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区桂林市临桂区五通镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "桂林府永宁州的县城，在州城东北面（《明史·地理志六》：「義寧，州東北」）。坐标取今天的五通镇（Wikidata Q10882218）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

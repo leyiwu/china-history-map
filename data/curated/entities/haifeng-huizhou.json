@@ -1,0 +1,61 @@
+{
+  "id": "haifeng-huizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海丰",
+      "trad": "海豐",
+      "pinyin": "Haifeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "海丰县",
+      "trad": "海豐縣",
+      "pinyin": "Haifeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.332,
+          22.9728
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省海丰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城东面（《明史·地理志六》：「海豐府東」）。坐标取今天的海丰县城（Wikidata Q1355997）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

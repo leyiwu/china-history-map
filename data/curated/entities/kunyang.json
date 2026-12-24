@@ -1,0 +1,61 @@
+{
+  "id": "kunyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昆阳",
+      "trad": "昆陽",
+      "pinyin": "Kunyang",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "昆阳州",
+      "trad": "昆陽州",
+      "pinyin": "Kunyang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.601,
+          24.667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昆明市晋宁区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "云南府的州城，在府城南面，隔一百五十里（《明史·地理志七》：「北距府百五十里」）。坐标取今天的昆阳街道（Wikidata Q6445164）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

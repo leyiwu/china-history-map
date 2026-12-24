@@ -1,0 +1,61 @@
+{
+  "id": "wanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "万州",
+      "trad": "萬州",
+      "pinyin": "Wanzhou",
+      "begin": 1370,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "万安军",
+      "trad": "萬安軍",
+      "pinyin": "Wan'an Jun",
+      "alias": true,
+      "note": "旧称，元代的名字",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3991,
+          18.7997
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省万宁市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "琼州府的州城，在府城东南面，隔四百七十里（《明史·地理志六》：「西北距府四百七十里」）。元代是万安军，1368 年改为州。坐标取今天的万城镇（Wikidata Q10864921）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lingao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临高",
+      "trad": "臨高",
+      "pinyin": "Lingao",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临高县",
+      "trad": "臨高縣",
+      "pinyin": "Lingao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6846,
+          19.9075
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省临高县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府的县城，在府城西面（《明史·地理志六》：「臨高府西」）。坐标取城里的临高学宫（Wikidata Q142271267）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

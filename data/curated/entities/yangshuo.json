@@ -1,0 +1,61 @@
+{
+  "id": "yangshuo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳朔",
+      "trad": "陽朔",
+      "pinyin": "Yangshuo",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳朔县",
+      "trad": "陽朔縣",
+      "pinyin": "Yangshuo Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4882,
+          24.7801
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区阳朔县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "桂林府的县城，在府城南面（《明史·地理志六》：「陽朔，府南」）。坐标取今天的阳朔镇（Wikidata Q14469865）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

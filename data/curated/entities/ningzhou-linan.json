@@ -1,0 +1,52 @@
+{
+  "id": "ningzhou-linan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁州",
+      "trad": "寧州",
+      "pinyin": "Ningzhou",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.9299,
+          24.1893
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省华宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lin-an",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "临安府的州城，在府城东北面，隔一百八十里（《明史·地理志七》：「西南距府百八十里」）。坐标取今天的宁州街道（Wikidata Q10945899）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

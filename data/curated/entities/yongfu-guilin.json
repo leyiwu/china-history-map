@@ -1,0 +1,61 @@
+{
+  "id": "yongfu-guilin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永福",
+      "trad": "永福",
+      "pinyin": "Yongfu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永福县",
+      "trad": "永福縣",
+      "pinyin": "Yongfu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.9847,
+          24.994
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区永福县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guilin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "桂林府永宁州的县城，在州城东南面（《明史·地理志六》：「永福，州東南」）。坐标取今天的永福镇（Wikidata Q11132615）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

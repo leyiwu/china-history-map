@@ -1,0 +1,70 @@
+{
+  "id": "shangshixi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上石西",
+      "trad": "上石西",
+      "pinyin": "Shangshixi",
+      "begin": 1404,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "上石西州",
+      "trad": "上石西州",
+      "pinyin": "Shangshixi Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1404,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1404,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8367,
+          22.0746
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区凭祥市上石镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "siming",
+      "begin": 1404,
+      "end": 1609,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1610,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "思明府的州城，1610 年才改属太平府，在太平府城西南面，隔三百三十里（《明史·地理志六》：「東北距府三百三十里」）。1398 年裁撤，1404 年复设。坐标取今天的上石镇（Wikidata Q10868189）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

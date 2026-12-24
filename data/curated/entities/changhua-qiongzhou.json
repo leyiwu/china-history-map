@@ -1,0 +1,61 @@
+{
+  "id": "changhua-qiongzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌化",
+      "trad": "昌化",
+      "pinyin": "Changhua",
+      "begin": 1441,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昌化县",
+      "trad": "昌化縣",
+      "pinyin": "Changhua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1441,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1441,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.677,
+          19.33
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省昌江黎族自治县昌化镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1441,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府儋州的县城，在州城西南面（《明史·地理志六》写作「昌化州南」）。1441 年县城迁到这里。坐标取今天的昌化镇（Wikidata Q11087556）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "longying",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙英",
+      "trad": "龍英",
+      "pinyin": "Longying",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "龙英州",
+      "trad": "龍英州",
+      "pinyin": "Longying Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0187,
+          22.9821
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区天等县龙茗镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太平府的州城，在府城北面，隔二百十里（《明史·地理志六》：「南距府二百十里」）。坐标取今天的龙茗镇（Wikidata Q11181754）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "hengzhou-nanning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "横州",
+      "trad": "橫州",
+      "pinyin": "Hengzhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2755,
+          22.6995
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区横州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanning",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南宁府的州城，在府城东南面，隔二百四十里（《明史·地理志六》：「西北距府二百四十里」）。1377 年一度降为县，1380 年又升为州。坐标取今天的横州镇（Wikidata Q11121438）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

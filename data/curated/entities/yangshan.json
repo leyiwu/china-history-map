@@ -1,0 +1,61 @@
+{
+  "id": "yangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳山",
+      "trad": "陽山",
+      "pinyin": "Yangshan",
+      "begin": 1381,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳山县",
+      "trad": "陽山縣",
+      "pinyin": "Yangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1381,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6321,
+          24.4755
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省阳山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府连州的县城，在州城东南面（《明史·地理志六》写作「陽山州東北」，方向对不上）。1381 年连州搬走后复设。坐标取今天的阳山县城（Wikidata Q286151）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

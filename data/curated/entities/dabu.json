@@ -1,0 +1,61 @@
+{
+  "id": "dabu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大埔",
+      "trad": "大埔",
+      "pinyin": "Dabu",
+      "begin": 1526,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大埔县",
+      "trad": "大埔縣",
+      "pinyin": "Dabu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1526,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1526,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6764,
+          24.5167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省大埔县茶阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1526,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城北面（《明史·地理志六》写作「大埔府東」，方向对不上）。1526 年设县。坐标取今天的茶阳镇（Wikidata Q14408594）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

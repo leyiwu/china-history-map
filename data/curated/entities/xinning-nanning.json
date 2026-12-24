@@ -1,0 +1,61 @@
+{
+  "id": "xinning-nanning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新宁",
+      "trad": "新寧",
+      "pinyin": "Xinning",
+      "begin": 1572,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "新宁州",
+      "trad": "新寧州",
+      "pinyin": "Xinning Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1572,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1572,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9014,
+          22.6361
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区扶绥县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanning",
+      "begin": 1572,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南宁府的州城，在府城西面，隔二百里（《明史·地理志六》：「東距府二百里」）。1572 年设州。坐标取今天的新宁镇（Wikidata Q2791716）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

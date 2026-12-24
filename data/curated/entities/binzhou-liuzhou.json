@@ -1,0 +1,52 @@
+{
+  "id": "binzhou-liuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宾州",
+      "trad": "賓州",
+      "pinyin": "Binzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.808,
+          23.225
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区宾阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "柳州府的州城，在府城南面，隔三百里（《明史·地理志六》：「北距府三百里」）。1369 年改属柳州府。坐标取今天的宾州镇（Wikidata Q10952198）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

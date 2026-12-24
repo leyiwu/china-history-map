@@ -1,0 +1,61 @@
+{
+  "id": "yimen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "易门",
+      "trad": "易門",
+      "pinyin": "Yimen",
+      "begin": 1575,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "易门县",
+      "trad": "易門縣",
+      "pinyin": "Yimen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1575,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1575,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.1674,
+          24.6727
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省易门县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1575,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "云南府昆阳州的县城，在州城西面（《明史·地理志七》：「易門州西」）。1575 年县城迁到这里。坐标取今天的龙泉街道（Wikidata Q11181414）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

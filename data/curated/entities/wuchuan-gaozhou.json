@@ -1,0 +1,61 @@
+{
+  "id": "wuchuan-gaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吴川",
+      "trad": "吳川",
+      "pinyin": "Wuchuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "吴川县",
+      "trad": "吳川縣",
+      "pinyin": "Wuchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6877,
+          21.3496
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省吴川市吴阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gaozhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "高州府化州的县城，在州城南面（《明史·地理志六》：「吳川州南」）。1376 年改属高州府。坐标取今天的吴阳镇（Wikidata Q10919764）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

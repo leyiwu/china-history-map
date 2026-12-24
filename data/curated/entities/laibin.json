@@ -1,0 +1,61 @@
+{
+  "id": "laibin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "来宾",
+      "trad": "來賓",
+      "pinyin": "Laibin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "来宾县",
+      "trad": "來賓縣",
+      "pinyin": "Laibin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2667,
+          23.7
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区来宾市兴宾区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府的县城，在府城南面（《明史·地理志六》：「來賓，府南」）。1377 年改属柳州府。坐标取 Wikidata Q35710497（来宾）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

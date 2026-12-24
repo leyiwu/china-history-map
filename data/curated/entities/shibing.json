@@ -1,0 +1,62 @@
+{
+  "id": "shibing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "施秉",
+      "trad": "施秉",
+      "pinyin": "Shibing",
+      "begin": 1444,
+      "end": 1621,
+      "level": "县"
+    },
+    {
+      "name": "施秉县",
+      "trad": "施秉縣",
+      "pinyin": "Shibing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1444,
+      "end": 1621
+    }
+  ],
+  "states": [
+    {
+      "begin": 1444,
+      "end": 1621,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3267,
+          26.8675
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省施秉县马号镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhenyuan-guizhou",
+      "begin": 1444,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "镇远府的县城，在府城西南面（《明史·地理志七》：「施秉府西南」）。1444 年设县；1621 年裁撤，1631 年又设。县城的确切位置待考：《读史方舆纪要》卷一百二十二说在「府西南六十里」，照它取马号镇；今天的施秉县城是后来搬去的。坐标取今天的马号镇（Wikidata Q14172331）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "fyjy-122"
+  ]
+}

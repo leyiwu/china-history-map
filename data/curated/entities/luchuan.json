@@ -1,0 +1,61 @@
+{
+  "id": "luchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陆川",
+      "trad": "陸川",
+      "pinyin": "Luchuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "陆川县",
+      "trad": "陸川縣",
+      "pinyin": "Luchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2567,
+          22.3041
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区陆川县温泉镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府郁林州的县城，在州城南面偏东（《明史·地理志六》：「陸川，州南少東」）。1377 年改属梧州府。坐标取今天的温泉镇（Wikidata Q14487854）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

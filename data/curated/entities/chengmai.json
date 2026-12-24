@@ -1,0 +1,61 @@
+{
+  "id": "chengmai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "澄迈",
+      "trad": "澄邁",
+      "pinyin": "Chengmai",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "澄迈县",
+      "trad": "澄邁縣",
+      "pinyin": "Chengmai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1207,
+          19.964
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "海南省澄迈县老城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-guangdong",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "琼州府的县城，在府城西面（《明史·地理志六》：「澄邁府西」）。坐标取今天的老城镇（Wikidata Q14588102）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

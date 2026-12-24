@@ -1,0 +1,52 @@
+{
+  "id": "rong-xian-wuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "容县",
+      "trad": "容縣",
+      "pinyin": "Rong Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.552,
+          22.8597
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区容县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府的县城，在府城西南面（《明史·地理志六》：「容，府西南」）。1377 年由州改县。坐标取今天的容州镇（Wikidata Q10951034）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

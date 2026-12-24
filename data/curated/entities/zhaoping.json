@@ -1,0 +1,61 @@
+{
+  "id": "zhaoping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昭平",
+      "trad": "昭平",
+      "pinyin": "Zhaoping",
+      "begin": 1576,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昭平县",
+      "trad": "昭平縣",
+      "pinyin": "Zhaoping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1576,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1576,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8023,
+          24.1736
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区昭平县昭平镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingle",
+      "begin": 1576,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平乐府的县城，在府城南面偏东（《明史·地理志六》：「昭平，府南少東」）。1576 年设县。坐标取今天的昭平镇（Wikidata Q11088959）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

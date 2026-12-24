@@ -1,0 +1,61 @@
+{
+  "id": "shizong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "师宗",
+      "trad": "師宗",
+      "pinyin": "Shizong",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "师宗州",
+      "trad": "師宗州",
+      "pinyin": "Shizong Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.0074,
+          24.8358
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省师宗县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-fu",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "广西府的州城，在府城东北面，隔八十里（《明史·地理志七》：「西南距府八十里」）。坐标取今天的丹凤街道（Wikidata Q10877267）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

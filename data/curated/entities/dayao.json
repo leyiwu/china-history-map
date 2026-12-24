@@ -1,0 +1,61 @@
+{
+  "id": "dayao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大姚",
+      "trad": "大姚",
+      "pinyin": "Dayao",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大姚县",
+      "trad": "大姚縣",
+      "pinyin": "Dayao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.3239,
+          25.7356
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省大姚县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yao-an",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "姚安军民府的县城，在府城北面（《明史·地理志七》：「大姚府北」）。坐标取今天的金碧镇（Wikidata Q14275769）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

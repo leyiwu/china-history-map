@@ -1,0 +1,61 @@
+{
+  "id": "luoyang-taiping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "罗阳",
+      "trad": "羅陽",
+      "pinyin": "Luoyang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "罗阳县",
+      "trad": "羅陽縣",
+      "pinyin": "Luoyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.871,
+          22.7988
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区扶绥县旧城"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太平府的县城，在府城东北面（《明史·地理志六》：「羅陽，府東北」）。坐标取今天的旧城（OpenStreetMap 节点 7728895868）。",
+  "sources": [
+    "osm",
+    "mingshi-dili6"
+  ]
+}

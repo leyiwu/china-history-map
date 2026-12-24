@@ -1,0 +1,52 @@
+{
+  "id": "zhongzhou-nanning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "忠州",
+      "trad": "忠州",
+      "pinyin": "Zhongzhou",
+      "begin": 1388,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.779,
+          22.3039
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区扶绥县旧城"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanning",
+      "begin": 1575,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南宁府的州城，在府城西南面，隔四百多里（《明史·地理志六》：「東北距府四百餘里」）。洪武初年裁撤，1388 年复设，1575 年改属南宁府。坐标取今天的旧城（OpenStreetMap 节点 7728087328）。",
+  "sources": [
+    "osm",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "mile",
+  "kind": "site",
+  "names": [
+    {
+      "name": "弥勒",
+      "trad": "彌勒",
+      "pinyin": "Mile",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "弥勒州",
+      "trad": "彌勒州",
+      "pinyin": "Mile Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.4397,
+          24.4231
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省弥勒市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-fu",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "广西府的州城，在府城西南面，隔九十里（《明史·地理志七》：「東北距府九十里」）。坐标取今天的弥阳街道（Wikidata Q11067843）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "donglan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东兰",
+      "trad": "東蘭",
+      "pinyin": "Donglan",
+      "begin": 1379,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "东兰州",
+      "trad": "東蘭州",
+      "pinyin": "Donglan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1379,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1379,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.3667,
+          24.5167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区东兰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyuan-guangxi",
+      "begin": 1379,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "庆远府的州城，在府城西面（《明史·地理志六》写作「東北距府四百二十里」）。1379 年设州。坐标取今天的东兰县城（Wikidata Q72517）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

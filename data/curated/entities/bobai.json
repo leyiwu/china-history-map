@@ -1,0 +1,61 @@
+{
+  "id": "bobai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "博白",
+      "trad": "博白",
+      "pinyin": "Bobai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "博白县",
+      "trad": "博白縣",
+      "pinyin": "Bobai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.9847,
+          22.2717
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区博白县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府郁林州的县城，在州城西南面（《明史·地理志六》：「博白，州西南」）。坐标取今天的博白镇（Wikidata Q10909537）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

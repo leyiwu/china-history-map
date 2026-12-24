@@ -1,0 +1,61 @@
+{
+  "id": "yongcong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永从",
+      "trad": "永從",
+      "pinyin": "Yongcong",
+      "begin": 1441,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永从县",
+      "trad": "永從縣",
+      "pinyin": "Yongcong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1441,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1441,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1327,
+          26.0451
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省黎平县永从镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liping",
+      "begin": 1441,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "黎平府的县城，在府城南面（《明史·地理志七》：「永從府南」）。1441 年设县。坐标取今天的永从镇（Wikidata Q11131083）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

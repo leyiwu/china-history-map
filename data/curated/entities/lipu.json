@@ -1,0 +1,61 @@
+{
+  "id": "lipu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荔浦",
+      "trad": "荔浦",
+      "pinyin": "Lipu",
+      "begin": 1456,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荔浦县",
+      "trad": "荔浦縣",
+      "pinyin": "Lipu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1456,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1456,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3902,
+          24.4935
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区荔浦市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingle",
+      "begin": 1491,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平乐府的县城，在府城西面偏南（《明史·地理志六》：「荔浦，府西少南」）。1456 年县城迁到这里，1491 年改属平乐府。坐标取今天的荔浦市区（Wikidata Q283300）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

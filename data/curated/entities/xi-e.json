@@ -1,0 +1,61 @@
+{
+  "id": "xi-e",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嶍峨",
+      "trad": "嶍峨",
+      "pinyin": "Xi'e",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "嶍峨县",
+      "trad": "嶍峨縣",
+      "pinyin": "Xi'e Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.4042,
+          24.173
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省峨山彝族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lin-an",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "临安府的县城，在府城西北面（《明史·地理志七》：「嶍峨府西北」）。坐标取今天的峨山彝族自治县城（Wikidata Q1200396）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

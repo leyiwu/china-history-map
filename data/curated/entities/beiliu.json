@@ -1,0 +1,61 @@
+{
+  "id": "beiliu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "北流",
+      "trad": "北流",
+      "pinyin": "Beiliu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "北流县",
+      "trad": "北流縣",
+      "pinyin": "Beiliu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3414,
+          22.7081
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区北流市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府郁林州的县城，在州城东北面（《明史·地理志六》写作「北流，州北」）。1377 年改属梧州府。坐标取今天的北流镇（Wikidata Q10903261）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

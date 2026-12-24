@@ -1,0 +1,61 @@
+{
+  "id": "luliang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陆凉",
+      "trad": "陸涼",
+      "pinyin": "Luliang",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "陆凉州",
+      "trad": "陸涼州",
+      "pinyin": "Luliang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6647,
+          25.0249
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省陆良县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qujing",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "曲靖府的州城，在府城南面，隔一百二十里（《明史·地理志七》：「北距府百二十里」）。坐标取今天的中枢街道（Wikidata Q10875703）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

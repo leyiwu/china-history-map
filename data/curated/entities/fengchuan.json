@@ -1,0 +1,61 @@
+{
+  "id": "fengchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "封川",
+      "trad": "封川",
+      "pinyin": "Fengchuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "封川县",
+      "trad": "封川縣",
+      "pinyin": "Fengchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.5054,
+          23.391
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省封开县封川村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhaoqing",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "肇庆府德庆州的县城，在州城西面（《明史·地理志六》：「封川州西」）。1369 年改属肇庆府。坐标取今天的封川村（OpenStreetMap 节点 2065813511）。",
+  "sources": [
+    "osm",
+    "mingshi-dili6"
+  ]
+}

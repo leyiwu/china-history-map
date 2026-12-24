@@ -1,0 +1,61 @@
+{
+  "id": "mengzi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒙自",
+      "trad": "蒙自",
+      "pinyin": "Mengzi",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "蒙自县",
+      "trad": "蒙自縣",
+      "pinyin": "Mengzi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.4,
+          23.3697
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省蒙自市文澜街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lin-an",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "临安府的县城，在府城东南面（《明史·地理志七》：「蒙自府東南」）。坐标取今天的文澜街道（Wikidata Q11080061）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

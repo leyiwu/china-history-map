@@ -1,0 +1,52 @@
+{
+  "id": "shunzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "顺州",
+      "trad": "順州",
+      "pinyin": "Shunzhou",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5609,
+          26.6227
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省永胜县顺州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "heqing",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "鹤庆军民府的州城，在府城东面，隔一百二十里（《明史·地理志七》：「西距府百二十里」）。坐标取今天的顺州镇（Wikidata Q14261050）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

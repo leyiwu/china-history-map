@@ -1,0 +1,61 @@
+{
+  "id": "chaoyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "潮阳",
+      "trad": "潮陽",
+      "pinyin": "Chaoyang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "潮阳县",
+      "trad": "潮陽縣",
+      "pinyin": "Chaoyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5978,
+          23.2619
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省汕头市潮阳区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城南面（《明史·地理志六》：「潮陽府南」）。坐标取今天的潮阳区（Wikidata Q1062618）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

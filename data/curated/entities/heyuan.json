@@ -1,0 +1,61 @@
+{
+  "id": "heyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河源",
+      "trad": "河源",
+      "pinyin": "Heyuan",
+      "begin": 1582,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "河源县",
+      "trad": "河源縣",
+      "pinyin": "Heyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1582,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1582,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6923,
+          23.7503
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省河源市源城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1582,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城东北面（《明史·地理志六》：「舊屬府，崇禎六年改屬州」）。1582 年县城正好从西南面的旧城迁到这里。坐标取今天的河源市区（Wikidata Q59205）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yizuo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "亦佐",
+      "trad": "亦佐",
+      "pinyin": "Yizuo",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "亦佐县",
+      "trad": "亦佐縣",
+      "pinyin": "Yizuo Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4581,
+          25.3337
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省富源县亦佐"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qujing",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "曲靖府的县城，在府城东面（《明史·地理志七》：「亦佐府東」）。1403 年改属曲靖府。坐标取今天的亦佐（OpenStreetMap 节点 4356023357）。",
+  "sources": [
+    "osm",
+    "mingshi-dili7"
+  ]
+}

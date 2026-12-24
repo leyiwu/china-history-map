@@ -1,0 +1,61 @@
+{
+  "id": "heping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "和平",
+      "trad": "和平",
+      "pinyin": "Heping",
+      "begin": 1518,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "和平县",
+      "trad": "和平縣",
+      "pinyin": "Heping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1518,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1518,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9355,
+          24.4461
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省和平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-guangdong",
+      "begin": 1518,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "惠州府的县城，在府城北面（《明史·地理志六》：「以龍川縣之和平司置，析河源縣地益之，屬府。崇禎六年改屬州」）。1518 年设县。坐标取今天的和平县城（Wikidata Q1346610）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

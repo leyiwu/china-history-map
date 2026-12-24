@@ -1,0 +1,61 @@
+{
+  "id": "guangning-zhaoqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广宁",
+      "trad": "廣寧",
+      "pinyin": "Guangning",
+      "begin": 1559,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "广宁县",
+      "trad": "廣寧縣",
+      "pinyin": "Guangning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1559,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1559,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4335,
+          23.6332
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省广宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhaoqing",
+      "begin": 1559,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "肇庆府的县城，在府城西北面（《明史·地理志六》：「廣寧府西北」）。1559 年设县。坐标取今天的广宁县城（Wikidata Q991381）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

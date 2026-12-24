@@ -1,0 +1,71 @@
+{
+  "id": "gongshun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "恭顺",
+      "trad": "恭順",
+      "pinyin": "Gongshun",
+      "begin": 1522,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "恭顺州",
+      "trad": "恭順州",
+      "pinyin": "Gongshun Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1522,
+      "end": 1644
+    },
+    {
+      "name": "他郎寨",
+      "trad": "他郎寨",
+      "pinyin": "Talang Zhai",
+      "alias": true,
+      "note": "原来是他郎寨长官司",
+      "begin": 1382,
+      "end": 1521
+    }
+  ],
+  "states": [
+    {
+      "begin": 1522,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.6928,
+          23.5031
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省墨江哈尼族自治县碧溪古镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuanjiang",
+      "begin": 1522,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "元江军民府的州城，在府城西面（《明史·地理志七》：「本他郎寨長官司，嘉靖中改州」）。《明史》没写嘉靖哪一年，从 1522 年算起。州城在今天的碧溪古镇（维基百科「墨江哈尼族自治县」）。坐标取今天的碧溪古镇（Wikidata Q14262265）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-mojiang-xian"
+  ]
+}

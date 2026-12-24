@@ -1,0 +1,52 @@
+{
+  "id": "fuzhou-guangnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "富州",
+      "trad": "富州",
+      "pinyin": "Fuzhou",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.62,
+          23.6272
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省富宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangnan",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "广南府的州城，在府城东面，隔二百里（《明史·地理志七》：「西距府二百里」）。坐标取今天的新华镇（Wikidata Q4716175）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

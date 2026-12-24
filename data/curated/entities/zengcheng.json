@@ -1,0 +1,61 @@
+{
+  "id": "zengcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "增城",
+      "trad": "增城",
+      "pinyin": "Zengcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "增城县",
+      "trad": "增城縣",
+      "pinyin": "Zengcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8247,
+          23.293
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省广州市增城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城东面（《明史·地理志六》：「增城府東」）。坐标取今天的增城区（Wikidata Q189529）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

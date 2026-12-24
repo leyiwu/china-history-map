@@ -1,0 +1,61 @@
+{
+  "id": "tianhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "天河",
+      "trad": "天河",
+      "pinyin": "Tianhe",
+      "begin": 1534,
+      "end": 1591,
+      "level": "县"
+    },
+    {
+      "name": "天河县",
+      "trad": "天河縣",
+      "pinyin": "Tianhe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1534,
+      "end": 1591
+    }
+  ],
+  "states": [
+    {
+      "begin": 1534,
+      "end": 1591,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.5652,
+          24.6993
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区河池市宜州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyuan-guangxi",
+      "begin": 1534,
+      "end": 1591,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庆远府的县城，在府城北面偏东（《明史·地理志六》：「天河，府北少東」）。1534 年县城迁到这里；当时叫福禄镇，1591 年又搬走。坐标取 CHGIS SYS_ID 43976（天河县，1534–1590），原注「今广西宜山县北六代村」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili6"
+  ]
+}

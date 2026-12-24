@@ -1,0 +1,70 @@
+{
+  "id": "yongkang-taiping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永康",
+      "trad": "永康",
+      "pinyin": "Yongkang",
+      "begin": 1369,
+      "end": 1600,
+      "level": "县"
+    },
+    {
+      "name": "永康县",
+      "trad": "永康縣",
+      "pinyin": "Yongkang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1600
+    },
+    {
+      "name": "永康州",
+      "trad": "永康州",
+      "pinyin": "Yongkang Zhou",
+      "alias": true,
+      "note": "1600 年才升为州",
+      "begin": 1600,
+      "end": 1600
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1600,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8158,
+          22.8557
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区扶绥县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-guangxi",
+      "begin": 1369,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太平府的县城，在府城东北面，隔二百里（《明史·地理志六》：「西南距府二百里」）。1600 年升为永康州，后来搬到了别处（「北有故城。萬曆中遷於今治」）。坐标取 CHGIS SYS_ID 44102（永康县，972–1599），原注「今广西扶绥县西北旧县村」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "qianjiang-liuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "迁江",
+      "trad": "遷江",
+      "pinyin": "Qianjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "迁江县",
+      "trad": "遷江縣",
+      "pinyin": "Qianjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9603,
+          23.6157
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区来宾市兴宾区迁江镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府宾州的县城，在州城北面（《明史·地理志六》：「遷江，州北」）。坐标取今天的迁江镇（Wikidata Q14572455）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

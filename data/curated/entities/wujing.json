@@ -1,0 +1,62 @@
+{
+  "id": "wujing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武靖",
+      "trad": "武靖",
+      "pinyin": "Wujing",
+      "begin": 1467,
+      "end": 1620,
+      "level": "州城"
+    },
+    {
+      "name": "武靖州",
+      "trad": "武靖州",
+      "pinyin": "Wujing Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1467,
+      "end": 1620
+    }
+  ],
+  "states": [
+    {
+      "begin": 1467,
+      "end": 1620,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1161,
+          23.5876
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区桂平市金田镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xunzhou",
+      "begin": 1467,
+      "end": 1620,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "浔州府的州城，在府城东北面，隔三十里（《明史·地理志六》桂平县条：「東北有武靖州」；《读史方舆纪要》卷一百八：「府東北三十里」）。1467 年设州，万历末年裁撤。坐标取今天的金田镇（Wikidata Q14486558）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "fyjy-108"
+  ]
+}

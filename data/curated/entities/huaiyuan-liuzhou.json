@@ -1,0 +1,61 @@
+{
+  "id": "huaiyuan-liuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "怀远",
+      "trad": "懷遠",
+      "pinyin": "Huaiyuan",
+      "begin": 1380,
+      "end": 1591,
+      "level": "县"
+    },
+    {
+      "name": "怀远县",
+      "trad": "懷遠縣",
+      "pinyin": "Huaiyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1591
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1591,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.4673,
+          25.663
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区三江侗族自治县老堡乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1380,
+      "end": 1591,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府的县城，在府城北面（《明史·地理志六》：「懷遠，府北」）。1377 年裁撤，1380 年复设；1591 年县城才搬到丹阳镇。坐标取今天的老堡乡（Wikidata Q14464471）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

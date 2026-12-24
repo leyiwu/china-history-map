@@ -1,0 +1,61 @@
+{
+  "id": "dingbian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定边",
+      "trad": "定邊",
+      "pinyin": "Dingbian",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "定边县",
+      "trad": "定邊縣",
+      "pinyin": "Dingbian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5175,
+          25.0445
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省南涧彝族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuxiong",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "楚雄府的县城，在府城西面（《明史·地理志七》：「定邊府西」）。坐标取今天的南涧彝族自治县城（Wikidata Q546236）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

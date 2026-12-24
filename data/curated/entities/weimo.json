@@ -1,0 +1,62 @@
+{
+  "id": "weimo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "维摩",
+      "trad": "維摩",
+      "pinyin": "Weimo",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "维摩州",
+      "trad": "維摩州",
+      "pinyin": "Weimo Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1879,
+          23.7313
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省砚山县维摩彝族乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-fu",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "广西府的州城，在府城东南面，隔二百二十里（《明史·地理志七》：「西北距府二百二十里」）。确切位置待考：《读史方舆纪要》卷一百十五说「東北至廣南府百七十里，西至臨安府蒙自縣百五十里」，和今天的维摩乡相合。坐标取今天的维摩彝族乡（Wikidata Q14280683）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "fyjy-115"
+  ]
+}

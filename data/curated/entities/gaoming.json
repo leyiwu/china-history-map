@@ -1,0 +1,61 @@
+{
+  "id": "gaoming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高明",
+      "trad": "高明",
+      "pinyin": "Gaoming",
+      "begin": 1475,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高明县",
+      "trad": "高明縣",
+      "pinyin": "Gaoming Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1475,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1475,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7055,
+          22.8581
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省佛山市高明区明城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhaoqing",
+      "begin": 1475,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "肇庆府的县城，在府城东南面（《明史·地理志六》：「高明府東南」）。1475 年设县。坐标取今天的明城镇（Wikidata Q11087752）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "wuyuan-sien",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武缘",
+      "trad": "武緣",
+      "pinyin": "Wuyuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武缘县",
+      "trad": "武緣縣",
+      "pinyin": "Wuyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2706,
+          23.1577
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区南宁市武鸣区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "si-en",
+      "begin": 1577,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "思恩军民府的县城，在府城南面（《明史·地理志六》：「武緣，府南」）。1577 年改属思恩军民府。坐标取今天的城厢镇（Wikidata Q1070022）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

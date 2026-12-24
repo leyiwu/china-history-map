@@ -1,0 +1,61 @@
+{
+  "id": "dushan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "独山",
+      "trad": "獨山",
+      "pinyin": "Dushan",
+      "begin": 1494,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "独山州",
+      "trad": "獨山州",
+      "pinyin": "Dushan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1494,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1494,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5384,
+          25.8281
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省独山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "duyun",
+      "begin": 1494,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "都匀府的州城，在府城南面，隔一百五十里（《明史·地理志七》：「北距府百五十里」）。1494 年由县升为州。坐标取今天的独山县城（Wikidata Q1200404）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

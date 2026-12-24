@@ -1,0 +1,61 @@
+{
+  "id": "lingshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵山",
+      "trad": "靈山",
+      "pinyin": "Lingshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵山县",
+      "trad": "靈山縣",
+      "pinyin": "Lingshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2833,
+          22.4333
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区灵山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lianzhou",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "廉州府钦州的县城，在州城东北面（《明史·地理志六》写作「靈山州北」）。1376 年改属廉州府。坐标取今天的灵山县城（Wikidata Q1355319）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

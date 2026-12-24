@@ -1,0 +1,61 @@
+{
+  "id": "xingye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴业",
+      "trad": "興業",
+      "pinyin": "Xingye",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴业县",
+      "trad": "興業縣",
+      "pinyin": "Xingye Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.875,
+          22.737
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区兴业县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府郁林州的县城，在州城西面偏北（《明史·地理志六》：「興業，州西少北」）。坐标取今天的兴业县城（Wikidata Q1342156）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

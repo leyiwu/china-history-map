@@ -1,0 +1,61 @@
+{
+  "id": "raoping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "饶平",
+      "trad": "饒平",
+      "pinyin": "Raoping",
+      "begin": 1476,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "饶平县",
+      "trad": "饒平縣",
+      "pinyin": "Raoping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1476,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1476,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8321,
+          23.9829
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省饶平县三饶镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaozhou",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潮州府的县城，在府城东北面（《明史·地理志六》：「饒平府東北」）。1476 年设县。坐标取今天的三饶镇（Wikidata Q10867129）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

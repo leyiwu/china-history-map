@@ -1,0 +1,61 @@
+{
+  "id": "wengyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "翁源",
+      "trad": "翁源",
+      "pinyin": "Wengyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "翁源县",
+      "trad": "翁源縣",
+      "pinyin": "Wengyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8255,
+          24.3765
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省翁源县翁城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "韶州府的县城，在府城东南面（《明史·地理志六》：「翁源府東南」）。洪武初年搬到这里。坐标取今天的翁城镇（Wikidata Q14332515）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

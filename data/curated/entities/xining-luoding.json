@@ -1,0 +1,61 @@
+{
+  "id": "xining-luoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西宁",
+      "trad": "西寧",
+      "pinyin": "Xining",
+      "begin": 1577,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "西宁县",
+      "trad": "西寧縣",
+      "pinyin": "Xining Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1577,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1577,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.5372,
+          23.141
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省郁南县建城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "luoding",
+      "begin": 1577,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "罗定州的县城，在州城北面（《明史·地理志六》写作「西寧州西」，方向对不上）。1577 年设县。坐标取今天的建城镇（Wikidata Q11065276）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

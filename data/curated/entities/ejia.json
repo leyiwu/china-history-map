@@ -1,0 +1,80 @@
+{
+  "id": "ejia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柷嘉",
+      "trad": "柷嘉",
+      "pinyin": null,
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "柷嘉县",
+      "trad": "柷嘉縣",
+      "pinyin": null,
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "𥔲嘉",
+      "trad": "𥔲嘉",
+      "pinyin": "Ejia",
+      "alias": true,
+      "note": "今天的写法，《读史方舆纪要》也这样写",
+      "begin": 1382,
+      "end": 1644
+    },
+    {
+      "name": "崿嘉",
+      "trad": "崿嘉",
+      "pinyin": "Ejia",
+      "alias": true,
+      "note": "CHGIS 作此名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.2468,
+          24.4555
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省双柏县𥔲嘉镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuxiong",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "楚雄府的县城，在府城南面（《明史·地理志七》：「柷嘉府南」）。坐标取今天的𥔲嘉镇（Wikidata Q14275004）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "fyjy-116"
+  ]
+}

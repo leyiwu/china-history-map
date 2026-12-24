@@ -1,0 +1,62 @@
+{
+  "id": "guihua-yunnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "归化",
+      "trad": "歸化",
+      "pinyin": "Guihua",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "归化县",
+      "trad": "歸化縣",
+      "pinyin": "Guihua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8001,
+          24.7887
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省昆明市呈贡区马金铺街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kunming",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "云南府晋宁州的县城，在州城东北面，隔二十里（《读史方舆纪要》卷一百十四：「州東北二十里」）。坐标取今天的马金铺街道（Wikidata Q14180290）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "fyjy-114"
+  ]
+}

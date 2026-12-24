@@ -1,0 +1,61 @@
+{
+  "id": "qingping-duyun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清平",
+      "trad": "清平",
+      "pinyin": "Qingping",
+      "begin": 1494,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清平县",
+      "trad": "清平縣",
+      "pinyin": "Qingping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1494,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1494,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7844,
+          26.6582
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省凯里市炉山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "duyun",
+      "begin": 1494,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "都匀府的县城，在府城北面（《明史·地理志七》：「清平府北」）。1494 年设县。坐标取今天的炉山镇（Wikidata Q14171782）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

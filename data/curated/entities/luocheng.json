@@ -1,0 +1,61 @@
+{
+  "id": "luocheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "罗城",
+      "trad": "羅城",
+      "pinyin": "Luocheng",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "罗城县",
+      "trad": "羅城縣",
+      "pinyin": "Luocheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9035,
+          24.788
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区罗城仫佬族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府的县城，在府城西北面（《明史·地理志六》：「羅城，府西北」）。1369 年设县。坐标取今天的罗城仫佬族自治县城（Wikidata Q1342198）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

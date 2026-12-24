@@ -1,0 +1,52 @@
+{
+  "id": "xiangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "象州",
+      "trad": "象州",
+      "pinyin": "Xiangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6813,
+          23.9586
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区象州县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "柳州府的州城，在府城东南面，隔一百十三里（《明史·地理志六》：「西北距府百十三里」）。1369 年改属柳州府。坐标取今天的象州镇（Wikidata Q14573180）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

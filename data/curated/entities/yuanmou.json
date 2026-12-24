@@ -1,0 +1,61 @@
+{
+  "id": "yuanmou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "元谋",
+      "trad": "元謀",
+      "pinyin": "Yuanmou",
+      "begin": 1382,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "元谋县",
+      "trad": "元謀縣",
+      "pinyin": "Yuanmou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.8969,
+          25.6241
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省元谋县老城乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuding",
+      "begin": 1569,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "武定府的县城，在府城西北面（《明史·地理志七》：「元謀府西北」）。坐标取今天的老城乡（Wikidata Q14276328）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7"
+  ]
+}

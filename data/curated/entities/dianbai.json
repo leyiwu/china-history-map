@@ -1,0 +1,61 @@
+{
+  "id": "dianbai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "电白",
+      "trad": "電白",
+      "pinyin": "Dianbai",
+      "begin": 1467,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "电白县",
+      "trad": "電白縣",
+      "pinyin": "Dianbai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1467,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1467,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2926,
+          21.5175
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省茂名市电白区电城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gaozhou",
+      "begin": 1467,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "高州府的县城，在府城东面（《明史·地理志六》：「電白府東」）。1467 年县城迁到这里。坐标取今天的电城镇（Wikidata Q7218051）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

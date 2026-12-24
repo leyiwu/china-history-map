@@ -1,0 +1,61 @@
+{
+  "id": "xincheng-qingyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "忻城",
+      "trad": "忻城",
+      "pinyin": "Xincheng",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "忻城县",
+      "trad": "忻城縣",
+      "pinyin": "Xincheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.6637,
+          24.0676
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区忻城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyuan-guangxi",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庆远府的县城，在府城南面偏东（《明史·地理志六》：「忻城，府南少東」）。坐标取今天的忻城县城关镇（Wikidata Q10929440）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nan-an-chuxiong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南安",
+      "trad": "南安",
+      "pinyin": "Nan'an",
+      "begin": 1382,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "南安州",
+      "trad": "南安州",
+      "pinyin": "Nan'an Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1382,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.588,
+          24.8716
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省楚雄市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuxiong",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "楚雄府的州城，在府城东南面，隔五十里（《明史·地理志七》：「西北距府五十里」）。坐标取 CHGIS SYS_ID 80401（南安州，1275–1911），原注「云南省楚雄市南五十里云龙镇」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili7"
+  ]
+}

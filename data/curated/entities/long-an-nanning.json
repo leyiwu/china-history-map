@@ -1,0 +1,61 @@
+{
+  "id": "long-an-nanning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "隆安",
+      "trad": "隆安",
+      "pinyin": "Long'an",
+      "begin": 1533,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "隆安县",
+      "trad": "隆安縣",
+      "pinyin": "Long'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1533,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1533,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6911,
+          23.1774
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区隆安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanning",
+      "begin": 1533,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南宁府的县城，在府城西北面（《明史·地理志六》：「隆安，府西北」）。1533 年设县。坐标取今天的城厢镇（Wikidata Q10929698）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

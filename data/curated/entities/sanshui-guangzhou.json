@@ -1,0 +1,61 @@
+{
+  "id": "sanshui-guangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "三水",
+      "trad": "三水",
+      "pinyin": "Sanshui",
+      "begin": 1526,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "三水县",
+      "trad": "三水縣",
+      "pinyin": "Sanshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1526,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1526,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8313,
+          23.1715
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省佛山市三水区河口"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "panyu",
+      "begin": 1526,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广州府的县城，在府城西面（《明史·地理志六》写作「三水府北」，方向对不上）。1526 年设县。坐标取今天的河口社区（OpenStreetMap 节点 2051402900）。",
+  "sources": [
+    "osm",
+    "mingshi-dili6"
+  ]
+}

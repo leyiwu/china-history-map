@@ -1,0 +1,52 @@
+{
+  "id": "rong-xian-liuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "融县",
+      "trad": "融縣",
+      "pinyin": "Rong Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2491,
+          25.073
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区融水苗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liuzhou",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "柳州府的县城，在府城西北面（《明史·地理志六》：「融府，西北」）。1377 年由州改县。坐标取今天的融水苗族自治县城（Wikidata Q1028273）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

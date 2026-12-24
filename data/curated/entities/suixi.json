@@ -1,0 +1,61 @@
+{
+  "id": "suixi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "遂溪",
+      "trad": "遂溪",
+      "pinyin": "Suixi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "遂溪县",
+      "trad": "遂溪縣",
+      "pinyin": "Suixi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2523,
+          21.3778
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省遂溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "leizhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "雷州府的县城，在府城北面（《明史·地理志六》：「遂溪府北」）。坐标取今天的遂溪县城（Wikidata Q1374540）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "shijiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石旧",
+      "trad": "石舊",
+      "pinyin": "Shijiu",
+      "begin": 1382,
+      "end": 1621,
+      "level": "县"
+    },
+    {
+      "name": "石旧县",
+      "trad": "石舊縣",
+      "pinyin": "Shijiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1382,
+      "end": 1621
+    }
+  ],
+  "states": [
+    {
+      "begin": 1382,
+      "end": 1621,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.4796,
+          25.5665
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省禄劝彝族苗族自治县旧县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuding",
+      "begin": 1569,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "武定府禄劝州的县城，在州城东面，隔五里（《明史·地理志七》禄劝州条：「東有石舊縣」；《读史方舆纪要》卷一百十六：「州東五里」）。1621 年裁撤；《读史方舆纪要》说「正德中廢」，比《明史》早一百年。坐标取今天的旧县（OpenStreetMap 节点 3956377628）。",
+  "sources": [
+    "osm",
+    "mingshi-dili7",
+    "fyjy-116"
+  ]
+}

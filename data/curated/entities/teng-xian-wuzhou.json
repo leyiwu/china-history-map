@@ -1,0 +1,52 @@
+{
+  "id": "teng-xian-wuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "藤县",
+      "trad": "藤縣",
+      "pinyin": "Teng Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.908,
+          23.379
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西壮族自治区藤县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "梧州府的县城，在府城西面（《明史·地理志六》：「藤，府西」）。1377 年由州改县。坐标取 Wikidata Q28826974（藤城）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}
