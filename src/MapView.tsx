@@ -103,7 +103,9 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   // 山、海、岛、湖（见 landscape.ts）
   ...LAND_GROUPS,
 };
-const groupIds = (g: string) => [...GROUPS[g].tiers.map((t) => `${g}-${t.key}`), `${g}-sel`];
+/** 一组里分档的各层；groupIds 再加上只画选中的那一层 */
+const tierIds = (g: string) => GROUPS[g].tiers.map((t) => `${g}-${t.key}`);
+const groupIds = (g: string) => [...tierIds(g), `${g}-sel`];
 const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
   ["all", GROUPS[g].base, t.filter, ["!=", ["get", "id"], selectedId ?? ""]] as never;
 const selFilter = (g: string, selectedId: string | null) => ["all", GROUPS[g].base, ["==", ["get", "id"], selectedId ?? ""]] as never;
@@ -119,6 +121,20 @@ const HIST_LAYERS = {
   histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
+/**
+ * 名字避开圆点的年代，圆点密，名字可以写在自己圆点周围的 64 处，哪里空写哪里，靠前的先试。偏移以字号为单位。
+ * 前八处就是别的年代用的那八处（下、上、左右、四角；行高从 1.2 改成 1，上下各补 0.1，字离圆点还是一样远），
+ * 然后左右、上下各挪一点；都放不下，离圆点远半个字再试一圈。
+ */
+const NAME_SPOTS = [0, 0.5].flatMap((far) => {
+  const v = 0.8 + far, h = 0.7 + far, dx = 0.495 + 0.7 * far, dy = 0.595 + 0.7 * far;
+  return [
+    ...["top", [0, v], "bottom", [0, -v], "right", [-h, 0], "left", [h, 0]],
+    ...["top-right", [-dx, dy], "top-left", [dx, dy], "bottom-right", [-dx, -dy], "bottom-left", [dx, -dy]],
+    ...[0.5, 1, 1.5].flatMap((d) => ["top", [-d, v], "top", [d, v], "bottom", [-d, -v], "bottom", [d, -v]]),
+    ...[0.3, 0.6, 0.9].flatMap((d) => ["right", [-h, d], "right", [-h, -d], "left", [h, d], "left", [h, -d]]),
+  ];
+});
 /** 名字避开圆点时，这几层找不到空位也照写，可以压住别处的圆点：都城、一级治所、二级政区 */
 const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds("jun-label")];
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
@@ -805,11 +821,15 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   show(groupIds("hist-site-dodge"), dodge);
   show(groupIds("land-dodge"), keepout);
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
+  // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）
+  const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
+  for (const id of tierIds("hist-site-label"))
+    for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
   // 图标占的位只挡河名；山名等圆点、河名都摆好了再写，写不下的，放大了再写
   const move = (ids: string[], before: string) => ids.forEach((id) => map.moveLayer(id, before));
   move(groupIds("land-dodge"), namesAvoidDots ? "hist-site-dodge-sel" : "jun-keepout-all");
-  move(GROUPS["land-label"].tiers.map((t) => `land-label-${t.key}`), namesAvoidDots ? "land-label-sel" : "hist-river-label");
+  move(tierIds("land-label"), namesAvoidDots ? "land-label-sel" : "hist-river-label");
 }
 
 function applySelection(map: MLMap, id: string | null) {
