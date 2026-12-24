@@ -62,6 +62,9 @@ export default function App() {
   const [hits, setHits] = useState<SearchHit[]>([]);
   /** hits 是搜哪几个字得来的 */
   const [asked, setAsked] = useState("");
+  /** 点了别处，列表收起来了；再点进搜索框、接着打字又出来 */
+  const [listShut, setListShut] = useState(false);
+  const searchBox = useRef<HTMLDivElement>(null);
   /** 输入法里正在拼的字也会进搜索框，如「太hua」 */
   const [spelling, setSpelling] = useState(false);
   const [elevation, setElevation] = useState<number | null>(null);
@@ -128,6 +131,23 @@ export default function App() {
     setHits(found);
     setAsked(query);
   }, [query, search, period, spelling]);
+  const listed = !listShut && !!asked && !!search;
+  useEffect(() => {
+    if (!listed) return;
+    const away = (e: PointerEvent) => {
+      if (searchBox.current?.contains(e.target as Node)) return;
+      setListShut(true);
+      if (e.pointerType !== "touch") return;
+      searchBox.current?.querySelector("input")?.blur(); // 键盘也收
+      // 列表差不多盖满了手机，点一下地图是要收起它，不是要打开那里
+      if (!map?.getContainer().contains(e.target as Node)) return;
+      const stop = (click: Event) => click.stopPropagation();
+      window.addEventListener("click", stop, true);
+      setTimeout(() => window.removeEventListener("click", stop, true), 500);
+    };
+    document.addEventListener("pointerdown", away);
+    return () => document.removeEventListener("pointerdown", away);
+  }, [listed, map]);
   // 目录等图画好了、各年代的数据也都到了再建，不和画图抢；读者先打了字，上面那一句当场就建
   const settled = PERIODS.every((p) => parts.has(p) || failed.includes(p));
   useEffect(() => {
@@ -344,12 +364,18 @@ export default function App() {
             <small>历史小说地理图谱</small>
           </span>
         </div>
-        <div className="search">
+        <div className="search" ref={searchBox}>
           <SearchIcon />
           <input
             value={query}
             placeholder="搜古地名或今地名：小沛、下邳、南京…"
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              // 收起列表时键盘跟着收，没拼完的字会在这时候落进来，那不算接着打字
+              if (document.activeElement === e.target) setListShut(false);
+            }}
+            onFocus={() => setListShut(false)}
+            onClick={() => setListShut(false)}
             onCompositionStart={() => setSpelling(true)}
             onCompositionEnd={() => setSpelling(false)}
             onBlur={() => setSpelling(false)}
@@ -359,7 +385,22 @@ export default function App() {
               if (e.key === "Escape") setQuery("");
             }}
           />
-          {hits.length > 0 && (
+          {query && (
+            <button
+              type="button"
+              className="clear"
+              aria-label="清空"
+              onMouseDown={(e) => e.preventDefault()} // 光标留在搜索框里，手机的键盘不会收了又弹
+              onClick={() => {
+                setQuery("");
+                setSpelling(false);
+                searchBox.current?.querySelector("input")?.focus();
+              }}
+            >
+              ×
+            </button>
+          )}
+          {listed && hits.length > 0 && (
             <ul className="hits">
               {hits.map((h, i) => {
                 const other = h.period !== period;
@@ -392,7 +433,7 @@ export default function App() {
               {rest && <li className="hits-rest">{rest}</li>}
             </ul>
           )}
-          {asked && hits.length === 0 && search && (
+          {listed && hits.length === 0 && (
             <div className="hits empty">
               {rest ? (
                 <>
