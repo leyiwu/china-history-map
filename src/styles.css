@@ -19,7 +19,12 @@
   --zhou-border: #8c5a2b;
   --han-line: #8a2a1c;
   --han-band: #a3372a;
-  --bar-h: 56px;
+  /* 手机的刘海、圆角、底下那条横杠占的边。网页铺满整块屏幕（index.html 的 viewport-fit=cover），要看要点的东西让开它们；电脑上都是 0 */
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+  --bar-h: calc(56px + var(--safe-t));
   --font-song: "Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
   font-family: var(--font-song);
   color: var(--ink);
@@ -41,7 +46,7 @@ input, button { font-family: inherit; }
 /* ---- 顶部菜单栏 ---- */
 .menubar {
   position: absolute; z-index: 5; top: 0; left: 0; right: 0; height: var(--bar-h);
-  display: flex; align-items: center; gap: 20px; padding: 0 16px;
+  display: flex; align-items: center; gap: 20px; padding: var(--safe-t) max(16px, var(--safe-r)) 0 max(16px, var(--safe-l));
   background: var(--bar); border-bottom: 1px solid var(--rule);
   box-shadow: 0 2px 0 0 var(--bar), 0 3px 0 0 var(--rule), 0 6px 14px rgba(40, 28, 12, 0.1);
 }
@@ -118,7 +123,7 @@ input, button { font-family: inherit; }
 
 /* ---- 左侧：图层面板（上）和图例（下），一起放在一栏里，不会互相盖住 ---- */
 .dock {
-  position: absolute; z-index: 2; top: calc(var(--bar-h) + 12px); left: 12px; bottom: 36px; width: 214px;
+  position: absolute; z-index: 2; top: calc(var(--bar-h) + 12px); left: max(12px, var(--safe-l)); bottom: calc(36px + var(--safe-b)); width: 214px;
   display: flex; flex-direction: column; gap: 10px; pointer-events: none;
 }
 .dock > * { pointer-events: auto; min-height: 0; overflow-y: auto; position: relative; }
@@ -170,7 +175,8 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 
 /* ---- 详情卡 ---- */
 .card {
-  position: absolute; z-index: 3; top: calc(var(--bar-h) + 12px); right: 12px; bottom: 40px; width: 380px; overflow: auto;
+  /* 左边总是在离右边 392 像素的地方：地图按这个让开它（MapView.tsx 的 CARD），右边让出刘海，卡片就窄一点 */
+  position: absolute; z-index: 3; top: calc(var(--bar-h) + 12px); right: max(12px, var(--safe-r)); bottom: calc(40px + var(--safe-b)); width: calc(392px - max(12px, var(--safe-r))); overflow: auto;
   padding: 14px 18px 18px; font-size: 14px; line-height: 1.8;
 }
 /* 手指刚点完地图的一小会儿不接手指，连点两下的第二下才落得到地图上（src/useDoubleTap.ts） */
@@ -227,6 +233,8 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .about .close { top: 6px; right: 10px; font-size: 24px; }
 
 /* ---- 地图控件 ---- */
+.maplibregl-ctrl-bottom-left { left: var(--safe-l); bottom: var(--safe-b); }
+.maplibregl-ctrl-bottom-right { right: var(--safe-r); bottom: var(--safe-b); }
 .maplibregl-ctrl-attrib { font-size: 10.5px; }
 /* 手机上先只露写着 OpenStreetMap 的那一条，别的字缩成没有，点 ⓘ 才展开（src/SourceBar.ts） */
 .maplibregl-ctrl-attrib.brief .maplibregl-ctrl-attrib-inner { font-size: 0; }
@@ -236,9 +244,9 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 /* 手机横着拿，地图很矮：长条贴着底，放在缩放按钮左边，不叠在按钮上面，免得横在地图正中 */
 @media (max-height: 480px) {
   .maplibregl-ctrl-bottom-right { display: flex; align-items: flex-end; }
-  .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 220px); }
+  .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 220px - var(--safe-l) - var(--safe-r)); }
 }
-@media (max-height: 480px) and (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 334px); } }
+@media (max-height: 480px) and (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 334px - var(--safe-l) - var(--safe-r)); } }
 .maplibregl-ctrl-group { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; box-shadow: none !important; }
 .maplibregl-ctrl-scale { font-family: inherit; background: rgba(243, 236, 220, 0.85); border-color: var(--rule); color: var(--rule); }
 
@@ -248,15 +256,20 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .search { width: 250px; }
   .era-main em { display: none; }
 }
-@media (max-width: 900px) {
+/* 手机横着拿，两边要让开刘海，顶栏也按窄的排 */
+@media (max-width: 900px), (max-height: 480px) and (pointer: coarse) {
   .brand-text { display: none; }
   .search { width: 220px; }
   .menu button { letter-spacing: 1px; padding: 6px 8px; }
   .menu button + button::before { margin: 0 8px 0 -8px; }
 }
 
+/* 横着拿时地图不宽：测距的框靠左放，不钻到右边的详情卡底下 */
+@media (max-height: 480px) and (pointer: coarse) { .measure-box { left: max(12px, var(--safe-l)); transform: none; } }
+
 /* ---- 手机、平板：能点的地方至少 44 像素（苹果的建议）。字和图标不变大，多出来的是周围的空处 ---- */
 @media (max-width: 720px), (pointer: coarse) {
+  html { background: var(--bar); } /* 整页被拖动、转屏时露出来的边，和顶栏同一个颜色 */
   .close, .card .close, .about .close { top: 0; right: 0; width: 44px; height: 44px; padding: 0; }
   .error .close { margin: -10px -12px -14px 0; }
   .menu button, .era-button, .btn, .panel button:not(.close) { min-height: 44px; }
@@ -272,11 +285,11 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 
 /* ---- 手机竖屏：菜单栏两行；图层、图例、详情卡从底部弹出 ---- */
 @media (max-width: 720px) {
-  :root { --bar-h: 88px; --strip: 81px; }
+  :root { --bar-h: calc(88px + var(--safe-t)); --strip: calc(81px + var(--safe-b)); }
   /* 比底部弹出来的都高：搜索结果和年代列表从顶栏垂下来，不能被卡片盖住 */
   .menubar {
     z-index: 9; display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "brand search search" "era era menu";
-    align-items: center; gap: 0 10px; padding: 5px 10px 0;
+    align-items: center; gap: 0 10px; padding: calc(5px + var(--safe-t)) 10px 0;
   }
   .brand { grid-area: brand; }
   .seal { width: 34px; height: 34px; font-size: 14px; }
@@ -292,14 +305,14 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .menu button + button::before { margin: 0 7px 0 -7px; }
   .dock { inset: auto 0 0 0; top: auto; width: auto; display: block; z-index: 8; }
   .dock > * { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-height: 55vh; }
-  .panel, .legend-box { padding: 10px 16px 16px; font-size: 14px; }
+  .panel, .legend-box { padding: 10px 16px calc(16px + var(--safe-b)); font-size: 14px; }
   /* 图层排两栏，不然占的地方太高，看不见地图 */
   .panel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
   .panel h3, .panel .range, .panel label:nth-of-type(odd):has(+ h3) { grid-column: 1 / -1; }
   /* 标题不动，正文在下面滚；往上拖拉高，往下拖收成只剩标题的一条（src/useSheet.ts） */
   .card { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 52vh; z-index: 7; display: flex; flex-direction: column; padding: 0; overflow: hidden; }
   .card-head { display: block; position: relative; flex: none; padding: 14px 44px 4px 18px; touch-action: none; } /* 拖它的时候，浏览器不去滚网页 */
-  .card-body { display: block; padding: 0 18px 18px; overflow-y: auto; overscroll-behavior: contain; }
+  .card-body { display: block; padding: 0 18px calc(18px + var(--safe-b)); overflow-y: auto; overscroll-behavior: contain; }
   .card h2 { font-size: 26px; line-height: 1.35; }
   .card.tall { max-height: calc(100% - var(--bar-h) - 8px); }
   .card.folded { height: var(--strip); }
@@ -310,5 +323,4 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .grab::before { content: ""; position: absolute; top: 8px; left: 28px; width: 40px; height: 4px; border-radius: 2px; background: var(--line); }
   .measure-box { left: 8px; right: 8px; width: auto; transform: none; top: calc(var(--bar-h) + 8px); }
   .about { padding: 14px 16px; }
-  .maplibregl-ctrl-bottom-right { bottom: 0; }
 }

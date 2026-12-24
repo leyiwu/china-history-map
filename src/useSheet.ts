@@ -40,7 +40,7 @@ export function useSheet(card: RefObject<HTMLElement | null>, size: CardSize, on
       };
       const half = as("half");
       read = body.scrollTop; // 拉高了，能滚的少，滚到的地方会变，所以先记下来
-      high = { strip: parseFloat(getComputedStyle(el).getPropertyValue("--strip")), half, tall: as("tall") };
+      high = { strip: as("strip"), half, tall: as("tall") };
     };
 
     /** 露出 v 像素是什么样：比一条还矮，就整张往下移 */

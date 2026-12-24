@@ -38,7 +38,8 @@ function writeUrl(sel: string | null, v: ViewState | null, year: number) {
 
 // 周边政权与民族默认关着（地图上字太多），在「图层」里打开
 const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histWall: true, histFrontier: false };
-const NARROW = window.innerWidth < 720;
+/** 手机，竖着拿、横着拿都算：图例先收着，选中一个地方就收起图层、图例，不挡着它 */
+const NARROW = window.innerWidth < 720 || matchMedia("(max-height: 480px) and (pointer: coarse)").matches;
 
 /** 放大镜图标 */
 const SearchIcon = () => (
@@ -84,6 +85,25 @@ export default function App() {
     note();
     seen.addEventListener("resize", note);
     return () => seen.removeEventListener("resize", note);
+  }, []);
+  // iPhone 从竖着转成横着，Safari 会把整页往上推一截，顶栏看不见，底下空着，再也不退回来（真手机上量到 110 像素）。
+  // 这一页本来就不滚动，推走了就放回去。转的动画没完时放不回去，所以转完再看几次；双指放大了整页的，不动它
+  useEffect(() => {
+    let timers: number[] = [];
+    const back = () => {
+      if ((window.scrollX || window.scrollY) && (window.visualViewport?.scale ?? 1) < 1.01) window.scrollTo(0, 0);
+    };
+    const turned = () => {
+      timers.forEach(clearTimeout);
+      timers = [300, 800, 1500].map((ms) => window.setTimeout(back, ms));
+    };
+    window.addEventListener("scroll", back);
+    window.addEventListener("resize", turned);
+    return () => {
+      timers.forEach(clearTimeout);
+      window.removeEventListener("scroll", back);
+      window.removeEventListener("resize", turned);
+    };
   }, []);
   const viewRef = useRef<ViewState>(initial.view);
 
@@ -340,10 +360,14 @@ export default function App() {
   const toggleMeasure = () => {
     setMeasuring((m) => !m);
     setCardSize("strip");
+    if (NARROW) {
+      setPanelOpen(false);
+      setLegendOpen(false);
+    }
     setMeasurePoints([]);
     setMeasureLabels([]);
   };
-  // 手机上底部只放一个面板：打开一个就收起另一个，详情卡也收成一条，不然面板压在它底下看不见。测距也收，好露出地图
+  // 手机上底部只放一个面板：打开一个就收起另一个，详情卡也收成一条，不然面板压在它底下看不见。测距都收，好露出地图
   const togglePanel = () => {
     setPanelOpen((o) => !o);
     setCardSize("strip");
