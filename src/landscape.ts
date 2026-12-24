@@ -89,30 +89,31 @@ export const wallRemains = [
 ] as unknown as LayerSpecification[];
 
 const riverText = { "text-color": ["case", isYellow, THEME.riverYellowLabel, THEME.riverLabel], "text-halo-color": PAPER };
-/** 河名顺着河写（位置由地图库挑，避开城名和圆点）。大河的名字先写在挑好的几处，放大到 BIG_RIVER_ALONG 级才换成这样 */
-const BIG_RIVER_ALONG = 6;
-const along = (id: string, minzoom: number, filter: unknown, spacing: number) => ({
-  id,
-  type: "symbol",
-  source: "hist",
-  minzoom,
-  filter: ["all", isSolid, filter],
-  layout: {
-    "symbol-placement": "line",
-    "text-field": ["get", "name"],
-    "text-font": FONT,
-    "text-size": 13,
-    "text-offset": [0, -1.2],
-    // 三个字的排紧一点，才找得到够长的直段
-    "text-letter-spacing": ["case", [">", ["length", ["get", "name"]], 2], 0.5, 0.7],
-    // 拐弯超过 45° 的地方不写，字才不会叠在一起
-    "text-max-angle": 45,
-    // 隔多少像素写一个：缩小时隔得密，多几个位置可选（小河弯多，能写的地方少，再密一些）；放大后隔开，免得一路重复
-    "symbol-spacing": ["step", ["zoom"], spacing, 7, 150, 8, 200],
+/** 河名放大到这一级起顺着河写，位置由地图库挑；再小写在 riverSpots.ts 备好的地方 */
+export const SPOTS_UNTIL = 7.9;
+export const riverNames = [
+  {
+    id: "river-solid-label",
+    type: "symbol",
+    source: "hist",
+    minzoom: SPOTS_UNTIL,
+    filter: isSolid,
+    layout: {
+      "symbol-placement": "line",
+      "text-field": ["get", "name"],
+      "text-font": FONT,
+      "text-size": 13,
+      "text-offset": [0, -1.2],
+      // 三个字的排紧一点，才找得到够长的直段
+      "text-letter-spacing": ["case", [">", ["length", ["get", "name"]], 2], 0.5, 0.7],
+      // 拐弯超过 45° 的地方不写，字才不会叠在一起
+      "text-max-angle": 45,
+      // 隔多少像素写一个
+      "symbol-spacing": 200,
+    },
+    paint: { ...riverText, "text-halo-width": 2 },
   },
-  paint: { ...riverText, "text-halo-width": 2 },
-});
-export const riverNames = [along("river-solid-label", SHOW_FROM_ZOOM.waterName, ["!", isBig], 70), along("river-solid-label-big", BIG_RIVER_ALONG, isBig, 110)] as unknown as LayerSpecification[];
+] as unknown as LayerSpecification[];
 
 /**
  * 大河写在挑好的几处的名字，角度跟着河走（数据里的 nameSpots）。打开全国图时每条河只写第一处，位置是空的，不用避让；
@@ -121,6 +122,8 @@ export const riverNames = [along("river-solid-label", SHOW_FROM_ZOOM.waterName, 
  * 看不见了的字仍会接到点击，所以把看得见到哪一级写在 metadata 里（见 MapView.tsx 的 hitsAt）
  */
 const ALL_SPOTS_FROM = 3.8;
+/** 放大到这一级，换成 riverSpots.ts 备好的地方：那时城密了，几处不够挑 */
+const BIG_SPOTS_UNTIL = 6;
 const spots = (id: string, from: number, until: number, filter: unknown, overlap: boolean) => ({
   id,
   type: "symbol",
@@ -142,14 +145,13 @@ const spots = (id: string, from: number, until: number, filter: unknown, overlap
   },
   paint: { ...riverText, "text-halo-width": 1.8, "text-opacity": ["step", ["zoom"], 1, until, 0] },
 });
-export const bigRiverNames = [spots("river-name-national", 0, ALL_SPOTS_FROM, ["has", "national"], true), spots("river-name", ALL_SPOTS_FROM, BIG_RIVER_ALONG, true, false)] as unknown as LayerSpecification[];
+export const bigRiverNames = [spots("river-name-national", 0, ALL_SPOTS_FROM, ["has", "national"], true), spots("river-name", ALL_SPOTS_FROM, BIG_SPOTS_UNTIL, true, false)] as unknown as LayerSpecification[];
 
 /**
- * 示意的河（196 年）的名字。缩小看时写在 riverSpots.ts 备好的地方，哪里空写哪里；放大到 SPOTS_UNTIL 级，照旧顺着线写。
+ * 河名缩小看时写在 riverSpots.ts 备好的地方，哪里空写哪里；放大到 SPOTS_UNTIL 级，才顺着线写。
  * 换手也靠不透明度。瓦片的级别比备好的最大一级还大时（倾斜着看，近处的瓦片早一级），用最大那一级的
  */
-export const SPOTS_UNTIL = 7.9;
-export const sketchRiverSpots = {
+export const smallRiverSpots = {
   id: "river-spot",
   type: "symbol",
   source: "hist",
@@ -299,4 +301,4 @@ export function peakIcon(major: boolean): ImageData {
 
 /** 不分档的几层（分档的见 LAND_GROUPS）：湖面和实线的河；河名 */
 export const WATERS = [...lakeSurface, ...solidRivers].map((l) => l.id);
-export const RIVER_NAMES = [...riverNames, ...bigRiverNames, sketchRiverSpots].map((l) => l.id);
+export const RIVER_NAMES = [...riverNames, ...bigRiverNames, smallRiverSpots].map((l) => l.id);

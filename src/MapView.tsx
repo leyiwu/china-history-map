@@ -9,7 +9,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
-import { LAND_GROUPS, RIVER_NAMES, SPOTS_UNTIL, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, landSpots, peakIcon, riverNames, sketchRiverSpots, solidRivers, wallRemains } from "./landscape";
+import { LAND_GROUPS, RIVER_NAMES, SPOTS_UNTIL, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, landSpots, peakIcon, riverNames, smallRiverSpots, solidRivers, wallRemains } from "./landscape";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -565,8 +565,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "land-name", landName(false), ["all"]);
   addGroup(map, seat, "land-name", landName(true), ["sel"]);
   // 河名写在线旁边，不压河边的城。名字从最上面的层开始摆，这几层在城名、郡名、湖名底下，所以让它们先摆。
-  // 河道、运河一直画，名字放大才写。示意的河，缩小看时写在备好的地方（sketchRiverSpots），再放大才顺着线写
-  map.addLayer(sketchRiverSpots);
+  // 河道、运河一直画，名字放大才写。缩小看时写在备好的地方（smallRiverSpots），再放大才顺着线写
+  map.addLayer(smallRiverSpots);
   const alongLine = (id: string, minzoom: number, filter: unknown, color: unknown) => ({
     id,
     type: "symbol",

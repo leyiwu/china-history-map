@@ -1,5 +1,5 @@
-// 示意的河（196 年，见 periods.ts 的 solidRivers）缩小看时，名字写在哪里。
-// 地图库顺着线写字，隔一段只试一处；中原的河边城多，常常碰不上空地方，河水、济水这样的大河反而没有名字。
+// 河缩小看时，名字写在哪里。
+// 地图库顺着线写字，隔一段只试一处；河边城多，常常碰不上空地方，河水、济水这样的大河反而没有名字。
 // 所以先把写得下的地方都算好：每 200 像素左右写一个名字，这一段里走向差不多的地方，河的两边都备着，
 // 从正中往两头试，哪里空写哪里（怎么画见 landscape.ts 的 riverSpotNames）。
 import type { Geometry } from "geojson";
@@ -20,13 +20,15 @@ const SAME = 12, STRAIGHT = 3;
 
 const turn = (a: number, b: number) => Math.min(Math.abs(a - b), 180 - Math.abs(a - b));
 
-export function riverSpots(g: Geometry, name: string): RiverSpot[] {
+/** icons：要让开的图标（湖、山）在哪里 */
+export function riverSpots(g: Geometry, name: string, icons: number[][] = []): RiverSpot[] {
   const lines = g.type === "LineString" ? [g.coordinates] : g.type === "MultiLineString" ? g.coordinates : [];
   const half = (name.length * SPOT_FONT * 1.3) / 2; // 名字的一半长，字和字之间空 0.3 个字
   return SPOT_LEVELS.flatMap((level) => {
     const world = 512 * 2 ** (level + 0.3); // 这一级管到下一级，按中间偏小的大小算
     const toXY = ([lng, lat]: number[]): XY => [(lng / 360) * world, (-Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI) / 360)) / (2 * Math.PI)) * world];
     const toLngLat = ([x, y]: XY): XY => [(x / world) * 360, (Math.atan(Math.exp((-y / world) * 2 * Math.PI)) * 360) / Math.PI - 90];
+    const marks = icons.map(toXY);
     return lines.flatMap((line) => {
       const pts = line.map(toXY);
       const far = [0]; // 每个拐点离起点多远
@@ -62,11 +64,21 @@ export function riverSpots(g: Geometry, name: string): RiverSpot[] {
         const rad = (angle * Math.PI) / 180;
         const [cx, cy] = along(center);
         const em = (v: number) => +v.toFixed(2);
+        /** 字的正中写在这里，碰不碰得到图标（图标不到 20 像素宽，字高 13 像素） */
+        const free = (x: number, y: number) =>
+          marks.every(([a, b]) => {
+            const [dx, dy] = [a - x, b - y];
+            return Math.abs(dx * Math.cos(rad) + dy * Math.sin(rad)) > half + 10 || Math.abs(dy * Math.cos(rad) - dx * Math.sin(rad)) > 16;
+          });
         const spots = alike({ angle })
           .sort(nearer)
           .flatMap(({ mid: [x, y] }) =>
-            [-OFF, OFF].flatMap((off): (string | XY)[] => ["center", [em((x - cx) / SPOT_FONT - off * Math.sin(rad)), em((y - cy) / SPOT_FONT + off * Math.cos(rad))]]),
+            [-OFF, OFF].flatMap((off): (string | XY)[] => {
+              const [ox, oy] = [-off * Math.sin(rad), off * Math.cos(rad)];
+              return free(x + ox * SPOT_FONT, y + oy * SPOT_FONT) ? ["center", [em((x - cx) / SPOT_FONT + ox), em((y - cy) / SPOT_FONT + oy)]] : [];
+            }),
           );
+        if (!spots.length) return [];
         return [{ at: toLngLat([cx, cy]), level, angle: Math.round(angle), spots }];
       });
     });
