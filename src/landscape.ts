@@ -2,6 +2,7 @@
 // 除了长城遗迹，都和河湖一起开关（图层面板的「河湖」那一项）。没有录山海的年代，这些层是空的。
 import type { LayerSpecification } from "maplibre-gl";
 import { SHOW_FROM_ZOOM } from "./config";
+import { SPOT_FONT, SPOT_LEVELS } from "./riverSpots";
 import { THEME } from "./theme";
 
 const PAPER = THEME.paper;
@@ -13,7 +14,7 @@ const isPoint = ["==", ["geometry-type"], "Point"];
 const zooms = (a: unknown, b: unknown, c: unknown) => ["interpolate", ["linear"], ["zoom"], 3, a, 6, b, 9, c];
 
 /** 只有字的要素（见 data.ts 的 snapshotFeatures）：选中时字变红，不套圈 */
-export const WORDS_ONLY = ["label", "range", "sea", "island", "lake-name", "river-name"];
+export const WORDS_ONLY = ["label", "range", "sea", "island", "lake-name", "river-name", "river-spot"];
 
 /** 山、岛、湖按主次分档（数据里的 prominence），从下往上加：主要的在上面，名字也先摆 */
 const byProminence = [4, 3, 2, 1].map((p) => ({ key: `p${p}`, from: () => SHOW_FROM_ZOOM.land[p - 1], filter: ["==", ["get", "prominence"], p] }));
@@ -143,6 +144,35 @@ const spots = (id: string, from: number, until: number, filter: unknown, overlap
 });
 export const bigRiverNames = [spots("river-name-national", 0, ALL_SPOTS_FROM, ["has", "national"], true), spots("river-name", ALL_SPOTS_FROM, BIG_RIVER_ALONG, true, false)] as unknown as LayerSpecification[];
 
+/**
+ * 示意的河（196 年）的名字。缩小看时写在 riverSpots.ts 备好的地方，哪里空写哪里；放大到 SPOTS_UNTIL 级，照旧顺着线写。
+ * 换手也靠不透明度。瓦片的级别比备好的最大一级还大时（倾斜着看，近处的瓦片早一级），用最大那一级的
+ */
+export const SPOTS_UNTIL = 7.9;
+export const sketchRiverSpots = {
+  id: "river-spot",
+  type: "symbol",
+  source: "hist",
+  minzoom: SHOW_FROM_ZOOM.waterName,
+  maxzoom: SPOTS_UNTIL + 0.5,
+  metadata: { until: SPOTS_UNTIL },
+  filter: ["all", ["==", kind, "river-spot"], ["==", ["get", "level"], ["min", ["zoom"], Math.max(...SPOT_LEVELS)]]],
+  layout: {
+    "text-field": ["get", "name"],
+    "text-font": FONT,
+    "text-size": SPOT_FONT,
+    "text-letter-spacing": 0.3,
+    "text-line-height": 1,
+    "text-padding": 0,
+    "text-rotate": ["get", "angle"],
+    "text-rotation-alignment": "map",
+    "text-pitch-alignment": "viewport",
+    // 鼠标、手指碰到河名时，地图库会再算一遍这一项，那时 spots 成了一串字，读不懂，会在控制台报警告；反正用不上，给个空的
+    "text-variable-anchor-offset": ["case", ["==", ["typeof", ["get", "spots"]], "string"], ["literal", ["center", [0, 0]]], ["get", "spots"]],
+  },
+  paint: { ...riverText, "text-halo-width": 2, "text-opacity": ["step", ["zoom"], 1, SPOTS_UNTIL, 0] },
+} as unknown as LayerSpecification;
+
 /** 山脉名、海名：大字，淡，像印在纸上（随地图转动、倾斜），垫在城的圆点和名字底下，不挤别的名字 */
 const isSea = ["==", kind, "sea"];
 export const landName = (selected: boolean) => ({
@@ -257,4 +287,4 @@ export function peakIcon(major: boolean): ImageData {
 
 /** 不分档的几层（分档的见 LAND_GROUPS）：湖面和实线的河；河名 */
 export const WATERS = [...lakeSurface, ...solidRivers].map((l) => l.id);
-export const RIVER_NAMES = [...riverNames, ...bigRiverNames].map((l) => l.id);
+export const RIVER_NAMES = [...riverNames, ...bigRiverNames, sketchRiverSpots].map((l) => l.id);

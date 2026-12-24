@@ -5,6 +5,7 @@ import type { Border, Dataset, Entity, GeoState, NameRecord } from "./types";
 import type { Period } from "./periods";
 import { existsAt, formatYear, gone, mainNames, notYet, periodsNearSpan, stateAt, within } from "./years";
 import { KIND_LABEL, MAJOR_MOUNTAINS, PRECISION_LABEL, TOWN_LEVELS } from "./config";
+import { riverSpots } from "./riverSpots";
 export { existsAt, formatYear, gone, notYet, stateAt };
 
 /**
@@ -149,7 +150,8 @@ const otherRank = (e: Entity, year: number) =>
  * 当前断面上的历史要素，供地图渲染。
  * 这一年没有的地方（以后才有的、已经没有了的）也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
  * 界线（kind 写成 border）：政权的外缘带上这个政权的颜色（color）。
- * 只有字、没有点的（州名 label、山脉名的一个字 range、大河的名字 river-name、画了湖面的湖名 lake-name）单独放点，id 仍是那条记录的。
+ * 只有字、没有点的（州名 label、山脉名的一个字 range、大河的名字 river-name、示意的河的名字 river-spot、画了湖面的湖名 lake-name）
+ * 单独放点，id 仍是那条记录的。
  */
 export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[] = []): FeatureCollection<Geometry> {
   const year = p.year;
@@ -207,6 +209,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
     });
     if (e.kind === "lake" && s.labelPoint) words("lake-name", s.labelPoint, { ...prominence });
     s.nameSpots?.forEach(([lng, lat, angle, side], i) => words("river-name", [lng, lat], { lineColor: e.lineColor ?? "", angle, side, ...(i === 0 && { national: true }) }));
+    if (e.kind === "river" && !p.solidRivers) for (const { at, ...more } of riverSpots(s.geometry, name)) words("river-spot", at, { lineColor: e.lineColor ?? "", ...more });
     // 州名、有颜色的政权名单独放一个点，避免多块多边形重复标注
     if ((tier === "zhou" || e.color) && s.labelPoint)
       features.push({

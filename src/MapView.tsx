@@ -9,7 +9,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
-import { LAND_GROUPS, RIVER_NAMES, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, peakIcon, riverNames, solidRivers, wallRemains } from "./landscape";
+import { LAND_GROUPS, RIVER_NAMES, SPOTS_UNTIL, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, peakIcon, riverNames, sketchRiverSpots, solidRivers, wallRemains } from "./landscape";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -116,7 +116,7 @@ const HIST_LAYERS = {
   // 州界、「汉」的外缘和底色都由各州而来，和州名一起开关
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
-  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "lake-dot", "lake-label", ...LAND],
+  histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "hist-canal-label", "lake-dot", "lake-label", ...LAND],
   histWall: ["wall-hit", "wall"],
   histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
@@ -140,7 +140,7 @@ const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds(
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
 // 能点的：圆点和旗帜；写在它们和河道旁边的名字；湖、山的符号；省名、州名、「汉」、山脉名、海名；河和范围
 const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot"];
-const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label", ...groupIds("land-label"), ...RIVER_NAMES];
+const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label", "hist-canal-label", ...groupIds("land-label"), ...RIVER_NAMES];
 const SYMBOLS = ["lake-dot", ...groupIds("land-icon")];
 const BIG_NAMES = ["zhou-label", "regime-label", ...groupIds("land-name")];
 const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", ...WATERS, ...groupIds("lake-extent"), "wall-hit", "jun-fill", "zhou-fill"];
@@ -535,14 +535,15 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   // 山脉名、海名垫在所有的点和名字底下；选中的字变红
   addGroup(map, seat, "land-name", landName(false), ["all"]);
   addGroup(map, seat, "land-name", landName(true), ["sel"]);
-  // 河名写在线旁边，不压河边的城。名字从最上面的层开始摆，这一层在城名、郡名、湖名底下，所以让它们先摆。
-  // 河道、运河一直画，名字放大才写
-  map.addLayer({
-    id: "hist-river-label",
+  // 河名写在线旁边，不压河边的城。名字从最上面的层开始摆，这几层在城名、郡名、湖名底下，所以让它们先摆。
+  // 河道、运河一直画，名字放大才写。示意的河，缩小看时写在备好的地方（sketchRiverSpots），再放大才顺着线写
+  map.addLayer(sketchRiverSpots);
+  const alongLine = (id: string, minzoom: number, filter: unknown, color: unknown) => ({
+    id,
     type: "symbol",
     source: "hist",
-    minzoom: Z.waterName,
-    filter: ["any", isSketch, ["==", ["get", "kind"], "canal"]] as never,
+    minzoom,
+    filter,
     layout: {
       "symbol-placement": "line",
       "text-field": ["get", "name"],
@@ -553,14 +554,12 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-letter-spacing": 0.7,
       "text-max-angle": 30,
       // 隔多少像素写一个：缩小时城挤，隔得密一些，多几个位置可选；放大后隔开，免得同一个名字一路重复
-      "symbol-spacing": ["step", ["zoom"], 110, 7, 150, 8, 200] as never,
+      "symbol-spacing": ["step", ["zoom"], 110, 7, 150, 8, 200],
     },
-    paint: {
-      "text-color": ["case", ["==", ["get", "kind"], "canal"], THEME.canalLabel, ["==", ["get", "lineColor"], "yellow"], RIVER_YELLOW_LABEL, THEME.riverLabel] as never,
-      "text-halo-color": PAPER,
-      "text-halo-width": 2,
-    },
+    paint: { "text-color": color, "text-halo-color": PAPER, "text-halo-width": 2 },
   });
+  map.addLayer(alongLine("hist-river-label", SPOTS_UNTIL, isSketch, ["case", ["==", ["get", "lineColor"], "yellow"], RIVER_YELLOW_LABEL, THEME.riverLabel]) as never);
+  map.addLayer(alongLine("hist-canal-label", Z.waterName, ["==", ["get", "kind"], "canal"], THEME.canalLabel) as never);
   for (const l of riverNames) map.addLayer(l);
   // 山和湖的图标垫在城的圆点、方框底下
   for (const major of [false, true]) {
@@ -831,7 +830,7 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   for (const id of [...tierIds("hist-site-label"), ...tierIds("jun-label")])
     for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
-  // 图标占的位只挡河名；山名等圆点、河名都摆好了再写，写不下的，放大了再写
+  // 图标占的位只挡河名；山名等圆点、顺着线写的河名都摆好了再写，写不下的，放大了再写。缩小看时的河名备的地方多，比山名还后摆
   const move = (ids: string[], before: string) => ids.forEach((id) => map.moveLayer(id, before));
   move(groupIds("land-dodge"), namesAvoidDots ? "hist-site-dodge-sel" : "jun-keepout-all");
   move(tierIds("land-label"), namesAvoidDots ? "land-label-sel" : "hist-river-label");
