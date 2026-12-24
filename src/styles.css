@@ -179,8 +179,6 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   position: absolute; z-index: 3; top: calc(var(--bar-h) + 12px); right: max(12px, var(--safe-r)); bottom: calc(40px + var(--safe-b)); width: calc(392px - max(12px, var(--safe-r))); overflow: auto;
   padding: 14px 18px 18px; font-size: 14px; line-height: 1.8;
 }
-/* 手指刚点完地图的一小会儿不接手指，连点两下的第二下才落得到地图上（src/useDoubleTap.ts） */
-.tapped > .card { pointer-events: none; }
 /* 标题、正文分成两块，手机上才用得着（见下面手机那一段）；电脑上当它们不存在，整张卡片一起滚 */
 .card-head, .card-body { display: contents; }
 .grab { display: none; }

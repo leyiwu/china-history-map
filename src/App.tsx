@@ -226,18 +226,16 @@ export default function App() {
   );
   const close = useCallback(() => select(null), [select]);
 
-  /** 退回刚才点地图之前的样子：那一下原来是连点两下（放大）的第一下 */
-  const undoTap = useRef(() => {});
-  useDoubleTap(map, undoTap);
+  /** 手指刚点了、还在等有没有第二下的地方（见 useDoubleTap.ts）：红圈先圈过去，等到了才打开。没有在等，是 undefined */
+  const [pressed, setPressed] = useState<string | null>();
+  const tap = useDoubleTap(map);
   const tapMap = (id: string | null, at: [number, number]) => {
-    undoTap.current = () => {
-      setSelectedId(selectedId);
-      setCardSize(cardSize);
-      setPanelOpen(panelOpen);
-      setLegendOpen(legendOpen);
-      writeUrl(selectedId, viewRef.current, year);
-    };
-    select(id, at);
+    const done = () => setPressed(undefined);
+    setPressed(id);
+    tap.current(() => {
+      done();
+      select(id, at);
+    }, done);
   };
 
   /**
@@ -346,14 +344,14 @@ export default function App() {
     [selectedId, year],
   );
 
-  const onMeasureClick = (p: [number, number], label?: string) => {
-    undoTap.current = () => {
-      setMeasurePoints(measurePoints);
-      setMeasureLabels(measureLabels);
-    };
-    setMeasurePoints((pts) => (pts.length >= 2 ? [p] : [...pts, p]));
-    setMeasureLabels((ls) => (ls.length >= 2 ? [label] : [...ls, label]));
-  };
+  const onMeasureClick = (p: [number, number], label?: string) =>
+    tap.current(
+      () => {
+        setMeasurePoints((pts) => (pts.length >= 2 ? [p] : [...pts, p]));
+        setMeasureLabels((ls) => (ls.length >= 2 ? [label] : [...ls, label]));
+      },
+      () => {},
+    );
 
   const km = measurePoints.length === 2 ? distance(measurePoints[0], measurePoints[1], { units: "kilometers" }) : null;
   const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
@@ -489,7 +487,7 @@ export default function App() {
         seatFrom={{ top: period.admin.topSeatFrom, second: period.admin.secondSeatFrom }}
         namesAvoidDots={!!period.namesAvoidDots}
         attribution={[`历史数据部分引自 CHGIS：${CHGIS_CITATION} ${period.chgisMethod}`, period.texts]}
-        selectedId={selectedId}
+        selectedId={pressed === undefined ? selectedId : pressed}
         visibility={visibility}
         exaggeration={exaggeration}
         measuring={measuring}

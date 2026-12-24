@@ -1,74 +1,89 @@
-import { useEffect, type RefObject } from "react";
-import { MercatorCoordinate, type LngLat, type Map as MLMap, type MapMouseEvent, type MapTouchEvent, type PaddingOptions, type Point } from "maplibre-gl";
+import { useEffect, useRef } from "react";
+import type { Map as MLMap, MapTouchEvent, Point } from "maplibre-gl";
 
-/** 第二下离第一下多久（毫秒）、多远（像素）以内，算连点两下。MapLibre 的界线是两次松手隔 500 毫秒、相距 30 像素，和它差不多 */
-const SOON = 450;
+/** 手指点了一下，等这么久（毫秒）看有没有第二下。真手机上量到的连点两下，中间隔 53 到 146 毫秒 */
+const WAIT = 250;
+/** 按下比这久（毫秒）、动得比这远（像素），就不是点，是按住或者拖。照 MapLibre */
+const LONG = 500;
 const NEAR = 30;
 
+/** 点了一下，还在等有没有第二下：等到了就做（go），来了第二下就不做，收拾一下（drop） */
+type Held = { go: () => void; drop: () => void; timer: number };
+
 /**
- * 手指在地图上连点两下是放大，MapLibre 自己会。可是第一下就打开了一个地方（不等第二下，点着才跟手）：
- * 详情卡从底部盖上来，第二下落在卡片上就放不大；没落在卡片上的放大了，也留下一张卡片。
- * 所以刚点完的一小会儿，卡片不接手指（styles.css 的 .tapped），第二下照样落在地图上；
- * 第二下一按下，就退回点第一下之前的样子（undo），松手时朝着点的那个地方放大一级。
- * 放到哪里要自己算：地图可能正为了让开卡片往上挪，MapLibre 会朝着这时候手指底下的地方放大，那就偏了。
- * 第二下按住了拖的，也退回去，怎么动由 MapLibre 管。
+ * 手指在地图上点一下是打开一个地方，连点两下是放大（MapLibre 自己会）。所以点了一下先等一小会儿，没有第二下才打开。
+ * 返回的函数：把点一下要做的事交给它。鼠标点的不等，当场就做。
+ *
+ * iPhone 把连点两下另外认成双击，第二下松手前后的几毫秒里补一串鼠标的事件（按下、松开、点击、双击），松手时拦也拦不住，真手机上记到的：
+ * 点击又会打开一个地方，按下又会把放大打断。所以从第二下按下起，到松手以后的一小会儿，地图不理这些。
  */
-export function useDoubleTap(map: MLMap | null, undo: RefObject<() => void>) {
+export function useDoubleTap(map: MLMap | null) {
+  const tap = useRef((go: () => void, _drop: () => void) => go());
   useEffect(() => {
     if (!map) return;
-    const app = map.getContainer().closest(".app")!;
-    /** 手指刚离开地图的时刻。接下来的点击就是它点的；鼠标点的没有这个 */
-    let lifted: number | null = null;
-    /** 第一下：什么时候、点在屏幕上哪里、是什么地方，和那时候的地图（middle 是它的中心在屏幕上的位置） */
-    let first: { time: number; at: Point; place: LngLat; center: LngLat; middle: Point; zoom: number; padding: PaddingOptions } | null = null;
-    /** 第二下按下的时刻 */
-    let again: number | null = null;
-    let timer = 0;
+    const box = map.getCanvasContainer();
+    let down: { time: number; at: Point } | null = null;
+    /** 手指刚点完的一下：什么时候松的手、点在哪里 */
+    let first: { time: number; at: Point } | null = null;
+    let held: Held | null = null;
+    /** 正按着的是第二下 */
+    let again = false;
+    /** 到这个时刻为止，不理鼠标的事件 */
+    let deaf = 0;
 
-    const click = ({ point: at, lngLat: place }: MapMouseEvent) => {
-      if (lifted === null) return;
-      const center = map.getCenter();
-      first = { time: lifted, at, place, center, middle: map.project(center), zoom: map.getZoom(), padding: map.getPadding() };
-      lifted = null;
-      app.classList.add("tapped");
-      clearTimeout(timer);
-      timer = window.setTimeout(() => app.classList.remove("tapped"), SOON);
+    const settle = (how: "go" | "drop") => {
+      if (!held) return;
+      const h = held;
+      held = null;
+      clearTimeout(h.timer);
+      h[how]();
+    };
+    tap.current = (go, drop) => {
+      if (!first) return go(); // 鼠标点的
+      held = { go, drop, timer: window.setTimeout(() => settle("go"), Math.max(0, WAIT - (performance.now() - first.time))) };
     };
     const start = ({ point, points, originalEvent: e }: MapTouchEvent) => {
-      again = null;
-      if (!first || points.length > 1 || e.timeStamp - first.time > SOON || point.dist(first.at) > NEAR) {
-        first = null;
-        return;
+      again = points.length === 1 && !!first && e.timeStamp - first.time < WAIT && point.dist(first.at) < NEAR;
+      down = points.length === 1 ? { time: e.timeStamp, at: point } : null;
+      first = null;
+      // 刚放大过，紧接着又点的一下（连点三下）也不理，不然又打开一个地方
+      if (again) deaf = Infinity;
+      else if (deaf === Infinity) deaf = 0;
+      if (again) settle("drop");
+      else if (held) clearTimeout(held.timer); // 又点了别处，还是去拖地图，松手才知道
+    };
+    const end = ({ point, points, originalEvent: e }: MapTouchEvent) => {
+      if (again) deaf = performance.now() + 500;
+      else if (!e.touches.length) {
+        if (down && points.length === 1 && e.timeStamp - down.time < LONG && point.dist(down.at) < NEAR) first = { time: e.timeStamp, at: point };
+        settle(first ? "drop" : "go"); // 紧接着又点了别处，就只开后点的
       }
-      again = e.timeStamp;
-      // 正在让开卡片的停下来，也不用再让出地方；图停在哪里就是哪里，不跳
-      if (map.isMoving()) map.jumpTo({ center: map.unproject(first.middle), padding: first.padding });
-      undo.current();
+      again = false;
+      down = null;
     };
-    const end = ({ point, originalEvent: e }: MapTouchEvent) => {
-      lifted = e.timeStamp;
-      if (!first || again === null) return;
-      e.preventDefault(); // 第二下不再当成点了一下
-      const { at, place, center, zoom } = first;
-      const tapped = lifted - again < 500 && point.dist(at) < NEAR; // 不然就是按住了拖的
-      first = again = null;
-      if (!tapped) return;
-      // 放大一级，地图的中心离点的那个地方就近一半，那个地方才还在手指底下
-      const to = Math.min(zoom + 1, map.getMaxZoom());
-      const k = 2 ** (zoom - to);
-      const [a, b] = [place, center].map((p) => MercatorCoordinate.fromLngLat(p));
-      const aim = new MercatorCoordinate(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k).toLngLat();
-      queueMicrotask(() => map.easeTo({ center: aim, zoom: to, duration: 300 })); // 等 MapLibre 处理完这一下，再换成我们算的
+    const cancel = () => {
+      again = false;
+      down = first = null;
+      deaf = 0;
+      settle("go");
     };
-    map.on("click", click);
+    const ignore = (e: Event) => {
+      if (performance.now() < deaf) e.stopPropagation();
+    };
+
+    const mouse = ["mousedown", "mouseup", "click", "dblclick"];
+    for (const type of mouse) box.addEventListener(type, ignore, true);
     map.on("touchstart", start);
     map.on("touchend", end);
+    map.on("touchcancel", cancel);
     return () => {
-      clearTimeout(timer);
-      app.classList.remove("tapped");
-      map.off("click", click);
+      settle("drop");
+      tap.current = (go) => go();
+      for (const type of mouse) box.removeEventListener(type, ignore, true);
       map.off("touchstart", start);
       map.off("touchend", end);
+      map.off("touchcancel", cancel);
     };
-  }, [map, undo]);
+  }, [map]);
+  return tap;
 }
