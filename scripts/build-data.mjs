@@ -16,7 +16,7 @@ const OUT = join(ROOT, "src/generated");
 const KINDS = new Set(["site", "admin", "region", "regime", "pass", "river", "lake", "road", "canal", "wall", "battle", "mountain", "sea", "island"]);
 const PRECISIONS = new Set(["exact", "approx", "area", "disputed"]);
 const LINE_COLORS = new Set(["yellow"]);
-const REGIME_COLORS = new Set(["red"]);
+const REGIME_COLORS = new Set(["red", "yellow", "blue", "green", "purple"]); // 和 src/types.ts 的 RegimeColor 一致
 const BORDER_LEVELS = new Set(["zhou", "regime"]);
 // 治所 / 隶属 / 被某政权控制 / 做过某政权的都城
 const RELATION_TYPES = new Set(["seat_of", "part_of", "controlled_by", "capital_of"]);

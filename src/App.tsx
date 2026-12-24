@@ -1,4 +1,4 @@
-import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import type { Map as MLMap } from "maplibre-gl";
 import distance from "@turf/distance";
 import { MapView, coverBelow, flyToGeometry, uncover, type LayerVisibility, type ViewState } from "./MapView";
@@ -73,7 +73,7 @@ export default function App() {
   const [visibility, setVisibility] = useState(DEFAULT_VIS);
   const [exaggeration, setExaggeration] = useState(1.5);
   const [theme, setTheme] = useState(themeId);
-  const { ground } = THEMES[theme];
+  const { ground, regime } = THEMES[theme];
   const [measuring, setMeasuring] = useState(false);
   const [measurePoints, setMeasurePoints] = useState<[number, number][]>([]);
   const [measureLabels, setMeasureLabels] = useState<(string | undefined)[]>([]);
@@ -576,7 +576,7 @@ export default function App() {
             <li><span className="sw sw-border-zhou" />{period.labels.topBorder}</li>
           )}
           {visibility.histZhou && (view?.entities ?? []).filter((e) => e.color && stateAt(e, year)).map((e) => (
-            <li key={e.id}><span className={`sw sw-border-${e.color}`} />{nameAt(e, year).name}的外缘（推算的约略界线）</li>
+            <li key={e.id}><span className="sw sw-regime" style={{ "--edge": regime[e.color!].line, "--band": regime[e.color!].band } as CSSProperties} />{nameAt(e, year).name}的外缘（推算的约略界线）</li>
           ))}
           {/* 河道、湖泽只在这一年有的时候才列 */}
           {visibility.histRivers && (

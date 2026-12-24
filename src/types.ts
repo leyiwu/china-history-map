@@ -65,6 +65,9 @@ export type Relation = {
   sourceIds: string[];
 };
 
+/** 政权在地图上的颜色：数据里只写是哪一种，具体的色调由风格决定（theme.ts 的 regime） */
+export type RegimeColor = "red" | "yellow" | "blue" | "green" | "purple";
+
 export type Entity = {
   id: string;
   kind: Kind;
@@ -81,7 +84,7 @@ export type Entity = {
    * 政权在地图上的颜色（如东汉以火德自居、色尚赤，用红）：画它的外缘界线；风格也可以用它铺底色。
    * 具体的色调由风格决定（src/theme.ts）。理由和出处写在 notes 里。
    */
-  color?: "red";
+  color?: RegimeColor;
   /**
    * 次要的地名：缩小时只画点、不写名字，放大后才写；和旁边的地名重叠时让位（如北原让五丈原、博望让宛）。
    * 只影响地图上的名字，搜索和详情不受影响。

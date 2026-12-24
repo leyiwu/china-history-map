@@ -1,6 +1,8 @@
 // 地图和界面的配色、字体，三套：墨线舆图、青绿山水、现代地图集。加一套，就在 THEMES 里加一个同样结构的对象。
 // 三套的图层、字号、线的虚实都一样，只有颜色、线宽和字体不同：换风格时地图不用重建（见 MapView.tsx 的 restyle），写得出来的名字也不变。
 
+import type { RegimeColor } from "./types";
+
 /** 缩放 3、6、9 级时的值 */
 type Zooms = [number, number, number];
 
@@ -91,8 +93,8 @@ export type MapTheme = {
   zhouBorder: { color: string; width: [number, number]; opacity: number; dash: number[] };
   /** 一级政区分色：六种淡色，挨着的不同色（data.ts 的 tints）；缩放 3、6、9 级时的不透明度，全是 0 就看不见 */
   zhouFill: { colors: string[]; opacity: Zooms };
-  /** 政权的颜色（数据里的 color 决定用哪一种，如汉的火德红） */
-  regime: Record<"red", Regime>;
+  /** 政权的颜色（数据里的 color 决定用哪一种，如汉的火德红）。五种都要分得清，几个政权并列时用 */
+  regime: Record<RegimeColor, Regime>;
   /** 测距的线和点 */
   measure: string;
   selected: string;
@@ -180,6 +182,10 @@ const INK: MapTheme = {
   zhouFill: { colors: ["#000", "#000", "#000", "#000", "#000", "#000"], opacity: [0, 0, 0] },
   regime: {
     red: edge("#8a2a1c", "#a3372a", "#c0503a", "#a8382a"),
+    yellow: edge("#8a6410", "#b5851a", "#c99a2e", "#8a6410", 0.28),
+    blue: edge("#2b4a72", "#3d6a9c", "#5a7fa8", "#2b4a72", 0.22),
+    green: edge("#3f5a26", "#5c7d3a", "#7d9a58", "#3f5a26", 0.26),
+    purple: edge("#5b3567", "#7d4f8c", "#93689f", "#5b3567", 0.22),
   },
   measure: "#1d4ed8",
   selected: "#c0392b",
@@ -273,6 +279,10 @@ const QINGLU: MapTheme = {
   zhouBorder: { ...INK.zhouBorder, color: "#7a4315" },
   regime: {
     red: edge("#8f1f14", "#b5382a", "#c0503a", "#8f1f14", 0.26),
+    yellow: edge("#8a5a00", "#d49a10", "#d9a83a", "#8a5a00", 0.36),
+    blue: edge("#17437a", "#2f6fb0", "#5a8fc4", "#17437a", 0.3),
+    green: edge("#124f38", "#1f7a55", "#4f9a78", "#124f38", 0.32),
+    purple: edge("#5a2468", "#8a4a9c", "#a673b4", "#5a2468", 0.3),
   },
   measure: "#1d4ed8",
   selected: "#d0301c",
@@ -359,6 +369,10 @@ const ATLAS: MapTheme = {
   zhouFill: { colors: ["#f0b429", "#6bb37a", "#ef8a7a", "#9b8ad6", "#54b3c4", "#d98cc0"], opacity: [0.24, 0.17, 0.09] },
   regime: {
     red: edge("#b3261e", "#d6453a", "#e57368", "#b3261e", 0.22),
+    yellow: edge("#94660a", "#e0a81c", "#efc04a", "#94660a", 0.34),
+    blue: edge("#1f56a8", "#3b82d6", "#6ea6e6", "#1f56a8", 0.24),
+    green: edge("#1f6b3f", "#3a9d62", "#6cbd8a", "#1f6b3f", 0.26),
+    purple: edge("#6b2a94", "#9a57c4", "#b98ad8", "#6b2a94", 0.24),
   },
   selected: "#e0481c",
   ui: {
@@ -455,8 +469,6 @@ export function applyThemeToCss(root: HTMLElement) {
     "--canal": t.canal,
     "--wall": t.wall.color,
     "--zhou-border": t.zhouBorder.color,
-    "--han-line": t.regime.red.line,
-    "--han-band": t.regime.red.band,
     // 图例的色带：低处变化密，按海拔的平方根排开
     "--ramp": t.relief.filter(([h]) => h >= 0).map(([h, c]) => `${c} ${Math.round(100 * Math.sqrt(h / t.relief[t.relief.length - 1][0]))}%`).join(", "),
   };
