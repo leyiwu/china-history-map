@@ -1,7 +1,7 @@
 // 河缩小看时，名字写在哪里。
 // 地图库顺着线写字，隔一段只试一处；河边城多，常常碰不上空地方，河水、济水这样的大河反而没有名字。
 // 所以先把写得下的地方都算好：每 200 像素左右写一个名字，这一段里走向差不多的地方，河的两边都备着，
-// 从正中往两头试，哪里空写哪里（怎么画见 landscape.ts 的 riverSpotNames）。
+// 从正中往两头试，哪里空写哪里（怎么画见 landscape.ts 的 smallRiverSpots）。
 import type { Geometry } from "geojson";
 
 type XY = [number, number];
