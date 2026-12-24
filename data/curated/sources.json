@@ -3289,9 +3289,9 @@
   },
   {
     "id": "zhwiki-tianchangzhen",
-    "title": "维基百科「天长镇 (井陉县)」",
-    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%95%BF%E9%95%87_%28%E4%BA%95%E9%99%89%E5%8E%BF%29",
-    "citation": "维基百科中文版「天长镇 (井陉县)」条目（2026-12 查阅）。二手资料。"
+    "title": "维基百科「天长镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%95%BF%E9%95%87",
+    "citation": "维基百科中文版「天长镇」条目（2026-12 查阅）。二手资料。"
   },
   {
     "id": "fyjy-35",
@@ -3343,27 +3343,27 @@
   },
   {
     "id": "fyjy-108",
-    "title": "《读史方舆纪要》卷一百零八（梧州府、浔州府）",
-    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E9%9B%B6%E5%85%AB",
-    "citation": "顾祖禹《读史方舆纪要》卷一百零八。清初成书。维基文库本。"
+    "title": "《读史方舆纪要》卷一百八（梧州府、浔州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB",
+    "citation": "顾祖禹《读史方舆纪要》卷一百八。清初成书。维基文库本。"
   },
   {
     "id": "fyjy-110",
-    "title": "《读史方舆纪要》卷一百一十（南宁府、太平府）",
-    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81",
-    "citation": "顾祖禹《读史方舆纪要》卷一百一十。清初成书。维基文库本。"
+    "title": "《读史方舆纪要》卷一百十（南宁府、太平府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81",
+    "citation": "顾祖禹《读史方舆纪要》卷一百十。清初成书。维基文库本。"
   },
   {
     "id": "fyjy-114",
-    "title": "《读史方舆纪要》卷一百一十四（云南府、曲靖府）",
-    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E5%9B%9B",
-    "citation": "顾祖禹《读史方舆纪要》卷一百一十四。清初成书。维基文库本。"
+    "title": "《读史方舆纪要》卷一百十四（云南府、曲靖府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81%E5%9B%9B",
+    "citation": "顾祖禹《读史方舆纪要》卷一百十四。清初成书。维基文库本。"
   },
   {
     "id": "fyjy-116",
-    "title": "《读史方舆纪要》卷一百一十六（楚雄府、姚安府、武定府）",
-    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%80%E5%8D%81%E5%85%AD",
-    "citation": "顾祖禹《读史方舆纪要》卷一百一十六。清初成书。维基文库本。"
+    "title": "《读史方舆纪要》卷一百十六（楚雄府、姚安府、武定府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81%E5%85%AD",
+    "citation": "顾祖禹《读史方舆纪要》卷一百十六。清初成书。维基文库本。"
   },
   {
     "id": "zhwiki-libo-xian",
@@ -3382,5 +3382,17 @@
     "title": "维基百科「县街街道」",
     "url": "https://zh.wikipedia.org/wiki/%E5%8E%BF%E8%A1%97%E8%A1%97%E9%81%93",
     "citation": "维基百科中文版「县街街道」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "fyjy-78",
+    "title": "《读史方舆纪要》卷七十八（荆州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%83%E5%8D%81%E5%85%AB",
+    "citation": "顾祖禹《读史方舆纪要》卷七十八。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-117",
+    "title": "《读史方舆纪要》卷一百十七（大理府、鹤庆军民府、丽江军民府等）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81%E4%B8%83",
+    "citation": "顾祖禹《读史方舆纪要》卷一百十七。清初成书。维基文库本。"
   }
 ]

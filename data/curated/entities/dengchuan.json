@@ -7,7 +7,7 @@
       "trad": "鄧川",
       "pinyin": "Dengchuan",
       "begin": 1382,
-      "end": 1644,
+      "end": 1640,
       "level": "州城"
     },
     {
@@ -17,45 +17,47 @@
       "alias": true,
       "note": "州名",
       "begin": 1382,
-      "end": 1644
+      "end": 1640
     }
   ],
   "states": [
     {
       "begin": 1382,
-      "end": 1644,
+      "end": 1640,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.0873,
-          26.0021
+          100.0407,
+          25.9924
         ]
       },
       "precision": "approx",
       "sourceIds": [
-        "wikidata",
+        "osm",
+        "fyjy-117",
         "mingshi-dili7"
       ]
     }
   ],
   "modern": {
-    "name": "云南省洱源县邓川镇"
+    "name": "云南省洱源县邓川镇旧州村"
   },
   "relations": [
     {
       "type": "part_of",
       "target": "dali",
       "begin": 1382,
-      "end": 1644,
+      "end": 1640,
       "sourceIds": [
         "mingshi-dili7"
       ]
     }
   ],
   "prominence": 3,
-  "notes": "大理府的州城，在府城北面，隔七十里（《明史·地理志七》：「南距府七十里」）。坐标取今天的邓川镇（Wikidata Q14285200）。",
+  "notes": "大理府的州城，在府城北面，隔七十里（《明史·地理志七》：「南距府七十里」）。1640 年州城才搬到德源城旁边（《读史方舆纪要》卷一百十七：「崇禎十三年遷治鄧川驛」），这里是 1582 年还在用的老州城。坐标取今天的旧州村（OpenStreetMap 节点 7051589215）。",
   "sources": [
-    "wikidata",
+    "osm",
+    "fyjy-117",
     "mingshi-dili7"
   ]
 }

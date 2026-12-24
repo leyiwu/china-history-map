@@ -27,13 +27,14 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          110.3327,
-          31.046
+          110.4045,
+          31.03
         ]
       },
       "precision": "approx",
       "sourceIds": [
-        "wikidata",
+        "chgis-cnty",
+        "fyjy-78",
         "mingshi-dili5"
       ]
     }
@@ -53,9 +54,10 @@
     }
   ],
   "prominence": 4,
-  "notes": "荆州府归州的县城，在州城西面（《明史·地理志五》：「巴東州西」）。坐标取今天的信陵镇（Wikidata Q10888071）。",
+  "notes": "荆州府归州的县城，在州城西面（《明史·地理志五》：「巴東州西」）。今天的县城在它西面约 7 公里。《读史方舆纪要》卷七十八引《通志》说「縣西十五里有舊縣城」，就是今天的旧县坪，和这里大致相合。坐标取 CHGIS SYS_ID 45840（巴东县，980–1911），原注「今湖北巴东县」。",
   "sources": [
-    "wikidata",
+    "chgis-cnty",
+    "fyjy-78",
     "mingshi-dili5"
   ]
 }
