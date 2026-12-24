@@ -6,7 +6,7 @@ import { DetailCard } from "./DetailCard";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
-import { buildSearch, existsAt, formatYear, nameAt, periodData, placeAt, prominenceAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
+import { existsAt, formatYear, lazySearch, nameAt, periodData, placeAt, prominenceAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
@@ -113,9 +113,20 @@ export default function App() {
     return points.some((f) => f.properties?.tier === "jun" && !cities.has(at(f)));
   }, [features]);
   // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代。别的年代到了，它们的结果接在后面
-  const search = useMemo(() => (data ? buildSearch(data, PERIODS, [...parts.keys()]) : null), [data, parts]);
+  const search = useMemo(() => (data ? lazySearch(data, PERIODS, [...parts.keys()]) : null), [data, parts]);
 
-  useEffect(() => setHits(search && query ? search(query, period) : []), [query, search, period]);
+  useEffect(() => setHits(search && query ? search.find(query, period) : []), [query, search, period]);
+  // 目录等图画好了、各年代的数据也都到了再建，不和画图抢；读者先打了字，上面那一句当场就建
+  const settled = PERIODS.every((p) => parts.has(p) || failed.includes(p));
+  useEffect(() => {
+    if (!search || !map || !settled) return;
+    if (map.loaded()) {
+      const t = setTimeout(search.build);
+      return () => clearTimeout(t);
+    }
+    map.once("idle", search.build);
+    return () => void map.off("idle", search.build);
+  }, [search, map, settled]);
 
   /**
    * 选中以后带读者去看的地方。放在 state 里，等详情卡和新年代的数据都画好了再去：

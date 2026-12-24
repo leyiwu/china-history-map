@@ -1,7 +1,7 @@
 import type { RefObject } from "react";
 import type { Entity, Kind, Source } from "./types";
 import { KIND_LABEL, PRECISION_LABEL, REPO_URL } from "./config";
-import { formatRange, formatYear, gone, nameAt, notYet, periodOfSpan, placeAt } from "./data";
+import { formatRange, formatYear, gone, nameAt, notYet, periodOfSpan, placeAt, unitAt } from "./data";
 import { PERIODS, periodLabel, placeUrl, type Period } from "./periods";
 import { rich } from "./rich";
 import { useSheet } from "./useSheet";
@@ -179,7 +179,7 @@ export function DetailCard({ ref, entity: e, period, byId, sources, elevation, f
                   {/* 做过都城的写成「汉的都城」，其他写成「隶属：某州」 */}
                   {r.type !== "capital_of" && `${REL_LABEL[r.type]}：`}
                   <button className="link" onClick={() => onSelect(t.id)}>
-                    {nameAt(t, year).name}
+                    {r.type === "part_of" ? unitAt(t, year) : nameAt(t, year).name}
                   </button>
                   {r.type === "capital_of" && "的都城"}
                   <span className="muted">（{formatRange(r.begin, r.end)}）</span>

@@ -395,18 +395,21 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       // 治所县名（如辽东郡记录上的「襄平」）：显示成「襄平（辽东郡治所）」，年代取这个治所的年代
       const seat = rec?.seat ? rec : undefined;
       const isAlias = rec?.alias || !!seat || !!doc.via;
-      const rank = (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (p === current ? 0 : 100);
+      // 一样好的几个，成批补录的属州、县排在别的后面（搜「太平」，先出两个太平府，再出几个太平县）
+      const rank = (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (lesserTown(e, year) ? 0.25 : 0) + (p === current ? 0 : 100);
       // 这个地方已经有一样好或更好的名字了
       const at = slot.get(key);
       if (at !== undefined && hits[at].rank <= rank) continue;
       const s = placeAt(e, year);
       const n = nameAt(e, year);
       const precision = s ? s.precision : "";
+      // 归哪个府、直隶州（上级是一座城的年代）：同名的县靠它分开
+      const over = e.relations?.find((r) => r.type === "part_of" && within(r, year) && byId.get(r.target)?.kind === "site");
       const hit = {
         rank,
         entityId: e.id,
         label: doc.via ? `${n.name}（${nameAt(inPeriod(doc.via, p), year).name}治所）` : seat ? `${doc.name}（${n.name}治所）` : n.name === doc.name ? n.name : `${n.name}（${doc.name}）`,
-        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, formatRange((seat ?? n).begin, (seat ?? n).end), timeHint(e, year), precision && PRECISION_LABEL[precision].short]
+        sub: [doc.note && `「${doc.name}」：${doc.note}`, doc.via ? "治所 · 城址" : KIND_LABEL[e.kind], n.level, over && `属${unitAt(byId.get(over.target)!, year)}`, formatRange((seat ?? n).begin, (seat ?? n).end), timeHint(e, year), precision && PRECISION_LABEL[precision].short]
           .filter(Boolean)
           .join(" · "),
         period: p,
@@ -448,4 +451,14 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       .slice(0, 30)
       .map(({ h: { rank: _rank, ...hit } }) => hit);
   };
+}
+
+/**
+ * 建搜索的目录要一会儿（几千个名字，慢的手机要零点几秒），先不建，好让图先画出来：
+ * 图画好以后再建（build，见 App.tsx）；还没建好读者就打了字，当场建。
+ */
+export function lazySearch(...args: Parameters<typeof buildSearch>) {
+  let made: ReturnType<typeof buildSearch> | undefined;
+  const build = () => (made ??= buildSearch(...args));
+  return { build, find: (query: string, current: Period) => build()(query, current) };
 }
