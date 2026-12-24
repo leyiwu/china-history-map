@@ -79,6 +79,12 @@ const rankFrom = (s: SeatFrom) => [0, s.top, s.second, Z.town, Z.place];
 const isMinor = ["boolean", ["get", "minor"], false];
 const isCapital = ["==", ["get", "rank"], 0];
 const isJunPoint = ["all", ["==", ["get", "tier"], "jun"], ["==", ["geometry-type"], "Point"]];
+/** 缩得很小（按瓦片的级别，整数），刚打开网页时就是 */
+const isFar = ["<", ["zoom"], 4];
+/** 这一档画到几级为止。电脑上画面是斜的，4 级出头时远处还用着 3 级的瓦片；再往上用不着了，留着的话，一下子跳到 5 级时会和近处的名字抢地方 */
+const FAR_UNTIL = 4.5;
+const isTown = ["in", ["get", "kind"], ["literal", ["site", "pass"]]];
+const isFarCapital = ["all", isTown, isCapital, isFar];
 /** 画方框的城：二级政区的治所，辖区没有另立记录（1582 年的府城、直隶州城，见 data.ts） */
 const isSquare = ["boolean", ["get", "square"], false];
 /** 每个等级一层，从下往上加：等级低的在下面 */
@@ -90,16 +96,18 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   "hist-pass": { base: ["==", ["get", "kind"], "pass"], tiers: byRank },
   // 次要的地名（数据里的 minorLabel）：点和同一档的地名一起出现，名字单独一层，再放大才写，挤的时候最后摆
   "hist-site-label": {
-    base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]],
+    base: ["all", isTown, ["!", isFarCapital]],
     tiers: [{ key: "minor", from: () => Z.minorName, filter: isMinor }, ...byRank.map((t) => ({ ...t, filter: ["all", t.filter, ["!", isMinor]] }))],
   },
+  // 都城的名字，缩得很小时单独一组：196 年摆在州名前面（见 applyVisibility）
+  "capital-label": { base: isFarCapital, tiers: [{ key: "all", from: () => 0, filter: true }] },
   "jun-point": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
   "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
   // 替圆点、方框占位的看不见的图标，和它们同一级出现（用处见 addHistoricalLayers 里的河名）
-  "hist-site-keepout": { base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]], tiers: byRank },
+  "hist-site-keepout": { base: isTown, tiers: byRank },
   "jun-keepout": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
   // 同样的占位，小一号，摆在城名前面：城名避开别处的圆点、方框（只有一些年代打开，见 periods.ts 的 namesAvoidDots）
-  "hist-site-dodge": { base: ["in", ["get", "kind"], ["literal", ["site", "pass"]]], tiers: byRank },
+  "hist-site-dodge": { base: isTown, tiers: byRank },
   // 山、海、岛、湖（见 landscape.ts）
   ...LAND_GROUPS,
 };
@@ -118,7 +126,7 @@ const HIST_LAYERS = {
   histJun: ["jun-fill", "jun-line", ...groupIds("jun-point"), ...groupIds("jun-label")],
   histRivers: ["lake-halo", "hist-river", "hist-river-yellow-edge", "hist-river-yellow", "hist-canal-hit", "hist-canal", "hist-river-label", "hist-canal-label", "lake-dot", "lake-label", ...LAND],
   histWall: ["wall-hit", "wall"],
-  histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label")],
+  histSites: [...groupIds("hist-site-approx"), ...groupIds("hist-site-exact"), ...groupIds("hist-seat"), ...groupIds("hist-pass"), ...groupIds("hist-site-label"), ...groupIds("capital-label")],
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 /**
@@ -136,11 +144,16 @@ const NAME_SPOTS = [0, 0.5].flatMap((far) => {
   ];
 });
 /** 名字避开圆点时，这几层找不到空位也照写，可以压住别处的圆点：都城、一级治所、二级政区 */
-const MAY_COVER_DOTS = ["hist-site-label-r0", "hist-site-label-r1", ...groupIds("jun-label")];
+const MAY_COVER_DOTS = ["hist-site-label-r0", "capital-label-all", "hist-site-label-r1", ...groupIds("jun-label")];
+/** 缩得很小时，州名碰上了都城的名字、圆点，往哪里挪：先试原处，再往八个方向，最远 1.8 个字。偏移以字号为单位 */
+const ZHOU_SPOTS = [0.3, 0.6, 0.9, 1.2, 1.5, 1.8].reduce<unknown[]>((all, r) => {
+  const s = 0.7 * r;
+  return [...all, ...[[0, r], [r, 0], [-r, 0], [0, -r], [s, s], [-s, s], [s, -s], [-s, -s]].flatMap((at) => ["center", at])];
+}, ["center", [0, 0]]);
 const SITE_LAYERS = [...groupIds("hist-seat"), ...groupIds("hist-site-exact"), ...groupIds("hist-site-approx"), ...groupIds("hist-pass")];
 // 能点的：圆点和旗帜；写在它们和河道旁边的名字；湖、山的符号；省名、州名、「汉」、山脉名、海名；河和范围
 const MARKS = [...SITE_LAYERS, ...groupIds("jun-point"), "frontier-dot"];
-const NAMES = [...groupIds("hist-site-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label", "hist-canal-label", ...groupIds("land-label"), ...RIVER_NAMES];
+const NAMES = [...groupIds("hist-site-label"), ...groupIds("capital-label"), ...groupIds("jun-label"), "frontier-label", "lake-label", "hist-river-label", "hist-canal-label", ...groupIds("land-label"), ...RIVER_NAMES];
 const SYMBOLS = ["lake-dot", ...groupIds("land-icon")];
 const BIG_NAMES = ["zhou-label", "regime-label", ...groupIds("land-name")];
 const AREAS = ["hist-canal-hit", "hist-river", "hist-river-yellow", ...WATERS, ...groupIds("lake-extent"), "wall-hit", "jun-fill", "zhou-fill"];
@@ -706,6 +719,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "jun-label", junLabel(0.6), ["all"]);
   addGroup(map, seat, "jun-label", junLabel(1.5), ["sel"]);
   addGroup(map, seat, "hist-site-label", siteLabel, ["r1", "r0"]);
+  addGroup(map, seat, "capital-label", { ...siteLabel, maxzoom: FAR_UNTIL }, ["all"]);
   // 圆点、方框先占位，底下各层的名字就写不到它们上面；选中的那个名字在最上面，不受影响。
   // 占到离中心 4.5 像素：自己的名字最近也有约 5 像素，碰不到自己的占位
   const dodge = { ...keepout, layout: { ...keepout.layout, "icon-padding": 4 } };
@@ -717,7 +731,9 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "range-dodge", { ...dodge, minzoom: 4, maxzoom: 6, layout: { ...dodge.layout, "icon-padding": letters } });
   // 选中的圆点什么名字都不能压，包括 MAY_COVER_DOTS 的几层
   addGroup(map, seat, "hist-site-dodge", { ...dodge, layout: { ...dodge.layout, "icon-allow-overlap": false } }, ["sel"]);
-  addGroup(map, seat, "hist-site-label", { ...siteLabel, layout: { ...siteLabel.layout, "text-radial-offset": byNameSize((size) => RING.name / size) } }, ["sel"]);
+  const ringed = { ...siteLabel, layout: { ...siteLabel.layout, "text-radial-offset": byNameSize((size) => RING.name / size) } };
+  addGroup(map, seat, "hist-site-label", ringed, ["sel"]);
+  addGroup(map, seat, "capital-label", { ...ringed, maxzoom: FAR_UNTIL }, ["sel"]);
   map.addLayer({
     id: "zhou-label",
     type: "symbol",
@@ -733,6 +749,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     },
     paint: { "text-color": THEME.zhouLabel, "text-opacity": THEME.zhouLabelOpacity, "text-halo-color": PAPER, "text-halo-width": 2.5 },
   });
+  // 缩得很小时，都城的圆点也先占位，州名就不会压在上面（只有一些年代打开，见 applyVisibility）
+  map.addLayer({ ...dodge, id: "capital-dodge", filter: isFarCapital, maxzoom: FAR_UNTIL } as never);
   // 旗帜画在州名上面，免得被州名盖住（如扬州名下的山越）
   map.addLayer({
     id: "frontier-dot",
@@ -827,13 +845,20 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
   // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）
   const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
-  for (const id of [...tierIds("hist-site-label"), ...tierIds("jun-label")])
+  for (const id of ["hist-site-label", "capital-label", "jun-label"].flatMap(tierIds))
     for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
   // 图标占的位只挡河名；山名等圆点、顺着线写的河名都摆好了再写，写不下的，放大了再写。缩小看时的河名备的地方多，比山名还后摆
   const move = (ids: string[], before: string) => ids.forEach((id) => map.moveLayer(id, before));
   move(groupIds("land-dodge"), namesAvoidDots ? "hist-site-dodge-sel" : "jun-keepout-all");
   move(tierIds("land-label"), namesAvoidDots ? "land-label-sel" : "hist-river-label");
+  // 刚打开网页时，196 年的都城挤在又大又密的州名底下，名字没处写：都城的名字先摆，州名碰上了就挪开一点。4 级起照旧。
+  // 1582 年的都城本来就写得出来，不挪
+  const zhouYields = !namesAvoidDots;
+  move(["capital-label-all"], zhouYields ? "capital-dodge" : "hist-site-dodge-r4");
+  move(["capital-label-sel"], zhouYields ? "capital-dodge" : "zhou-label");
+  show(["capital-dodge"], zhouYields && v.histSites);
+  map.setLayoutProperty("zhou-label", "text-variable-anchor-offset", (zhouYields ? ["step", ["zoom"], ["literal", ZHOU_SPOTS], 4, ["literal", ["center", [0, 0]]]] : undefined) as never);
 }
 
 function applySelection(map: MLMap, id: string | null) {
