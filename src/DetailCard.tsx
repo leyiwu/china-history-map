@@ -4,7 +4,7 @@ import { KIND_LABEL, PRECISION_LABEL, REPO_URL } from "./config";
 import { formatRange, formatYear, gone, nameAt, notYet, periodOfSpan, placeAt, unitAt } from "./data";
 import { PERIODS, periodLabel, placeUrl, type Period } from "./periods";
 import { rich } from "./rich";
-import { useSheet } from "./useSheet";
+import { CARD_CLASS, useSheet, type CardSize } from "./useSheet";
 
 type Props = {
   /** 整张卡片，好量它盖住地图多少 */
@@ -15,9 +15,9 @@ type Props = {
   byId: Map<string, Entity>;
   sources: Map<string, Source>;
   elevation: number | null;
-  /** 手机上往下拖，收成只剩名字的一条（见 useSheet.ts） */
-  folded: boolean;
-  onFold: (folded: boolean) => void;
+  /** 手机上卡片的高低，用手指拖（见 useSheet.ts） */
+  size: CardSize;
+  onSize: (size: CardSize) => void;
   onSelect: (id: string) => void;
   onClose: () => void;
 };
@@ -41,8 +41,8 @@ const issueUrl = (e: Entity, name: string, p: Period) => {
   return `${REPO_URL}/issues/new?${q}`;
 };
 
-export function DetailCard({ ref, entity: e, period, byId, sources, elevation, folded, onFold, onSelect, onClose }: Props) {
-  useSheet(ref, folded, onFold, onClose);
+export function DetailCard({ ref, entity: e, period, byId, sources, elevation, size, onSize, onSelect, onClose }: Props) {
+  useSheet(ref, size, onSize, onClose);
   const year = period.year;
   const s = placeAt(e, year);
   const n = nameAt(e, year);
@@ -81,9 +81,9 @@ export function DetailCard({ ref, entity: e, period, byId, sources, elevation, f
   const coord = s?.geometry.type === "Point" && e.kind !== "sea" && e.kind !== "island" ? (s.geometry.coordinates as number[]) : null;
 
   return (
-    <aside className={folded ? "card folded" : "card"} ref={ref}>
+    <aside className={CARD_CLASS[size]} ref={ref}>
       <div className="card-head">
-        <button className="grab" aria-label={folded ? "展开详情" : "收起详情"} aria-expanded={!folded} />
+        <button className="grab" aria-label={size === "strip" ? "展开详情" : "收起详情"} aria-expanded={size !== "strip"} />
         <button className="close" onClick={onClose} aria-label="关闭">
           ×
         </button>

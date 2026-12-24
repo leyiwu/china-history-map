@@ -3,6 +3,7 @@ import type { Map as MLMap } from "maplibre-gl";
 import distance from "@turf/distance";
 import { MapView, coverBelow, flyToGeometry, uncover, type LayerVisibility, type ViewState } from "./MapView";
 import { DetailCard } from "./DetailCard";
+import type { CardSize } from "./useSheet";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
@@ -135,8 +136,8 @@ export default function App() {
    */
   const [goal, setGoal] = useState<{ id: string; at?: [number, number]; keepZoom?: boolean } | null>(null);
   const card = useRef<HTMLElement>(null);
-  /** 手机上详情卡收成一条了（见 useSheet.ts）。选中一个地方就展开 */
-  const [folded, setFolded] = useState(false);
+  /** 手机上详情卡的高低（见 useSheet.ts）。选中一个地方就回到半屏，好同时看见地图 */
+  const [cardSize, setCardSize] = useState<CardSize>("half");
   useEffect(() => {
     const e = goal ? byId.get(goal.id) : null;
     const g = e ? placeAt(e, year)?.geometry : null;
@@ -148,7 +149,11 @@ export default function App() {
   // 手机转个方向，详情卡会从底部换到右边（或者反过来）：选中的地方重新放到看得见的那一块的正中；没有选中的，不用再让出地方
   useEffect(() => {
     const phone = matchMedia("(max-width: 720px)");
-    const turn = () => (selectedId ? setGoal({ id: selectedId, keepZoom: true }) : map?.setPadding({ top: 0, bottom: 0, left: 0, right: 0 }));
+    const turn = () => {
+      setCardSize((s) => (s === "tall" ? "half" : s)); // 拉高的卡片差不多盖满地图，没有地方可放
+      if (selectedId) setGoal({ id: selectedId, keepZoom: true });
+      else map?.setPadding({ top: 0, bottom: 0, left: 0, right: 0 });
+    };
     phone.addEventListener("change", turn);
     return () => phone.removeEventListener("change", turn);
   }, [selectedId, map]);
@@ -157,7 +162,7 @@ export default function App() {
   const select = useCallback(
     (id: string | null, at?: [number, number]) => {
       setSelectedId(id);
-      setFolded(false);
+      setCardSize("half");
       writeUrl(id, viewRef.current, year);
       if (id) setGoal({ id, at });
       if (id && NARROW) {
@@ -194,7 +199,7 @@ export default function App() {
       writeUrl(keep, viewRef.current, p.year);
       if (sel) {
         setGoal({ id: sel });
-        setFolded(false);
+        setCardSize("half");
         if (NARROW) {
           setPanelOpen(false);
           setLegendOpen(false);
@@ -284,19 +289,19 @@ export default function App() {
   const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
   const toggleMeasure = () => {
     setMeasuring((m) => !m);
-    setFolded(true);
+    setCardSize("strip");
     setMeasurePoints([]);
     setMeasureLabels([]);
   };
   // 手机上底部只放一个面板：打开一个就收起另一个，详情卡也收成一条，不然面板压在它底下看不见。测距也收，好露出地图
   const togglePanel = () => {
     setPanelOpen((o) => !o);
-    setFolded(true);
+    setCardSize("strip");
     if (NARROW) setLegendOpen(false);
   };
   const toggleLegend = () => {
     setLegendOpen((o) => !o);
-    setFolded(true);
+    setCardSize("strip");
     if (NARROW) setPanelOpen(false);
   };
 
@@ -488,8 +493,8 @@ export default function App() {
           byId={byId}
           sources={sources}
           elevation={elevation}
-          folded={folded}
-          onFold={setFolded}
+          size={cardSize}
+          onSize={setCardSize}
           onSelect={(id) => select(id)}
           onClose={close}
         />

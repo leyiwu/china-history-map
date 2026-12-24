@@ -267,8 +267,9 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 /* ---- 手机竖屏：菜单栏两行；图层、图例、详情卡从底部弹出 ---- */
 @media (max-width: 720px) {
   :root { --bar-h: 88px; --strip: 81px; }
+  /* 比底部弹出来的都高：搜索结果和年代列表从顶栏垂下来，不能被卡片盖住 */
   .menubar {
-    display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "brand search search" "era era menu";
+    z-index: 9; display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "brand search search" "era era menu";
     align-items: center; gap: 0 10px; padding: 5px 10px 0;
   }
   .brand { grid-area: brand; }
@@ -289,11 +290,12 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   /* 图层排两栏，不然占的地方太高，看不见地图 */
   .panel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
   .panel h3, .panel .range, .panel label:nth-of-type(odd):has(+ h3) { grid-column: 1 / -1; }
-  /* 标题不动，正文在下面滚；往下拖收成只剩标题的一条（src/useSheet.ts） */
+  /* 标题不动，正文在下面滚；往上拖拉高，往下拖收成只剩标题的一条（src/useSheet.ts） */
   .card { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 52vh; z-index: 7; display: flex; flex-direction: column; padding: 0; overflow: hidden; }
   .card-head { display: block; position: relative; flex: none; padding: 14px 44px 4px 18px; touch-action: none; } /* 拖它的时候，浏览器不去滚网页 */
   .card-body { display: block; padding: 0 18px 18px; overflow-y: auto; overscroll-behavior: contain; }
   .card h2 { font-size: 26px; line-height: 1.35; }
+  .card.tall { max-height: calc(100% - var(--bar-h) - 8px); }
   .card.folded { height: var(--strip); }
   .card.folded .card-body { display: none; }
   .card.folded h2 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
