@@ -282,8 +282,8 @@ function modernMatch(text: string, q: string): number {
   return found;
 }
 
-/** 去掉空格，比较拼音用 */
-const flat = (t: string) => t.replace(/\s+/g, "");
+/** 去掉空格和隔音的撇号，比较拼音用（打 linan 要对上 Lin'an） */
+const flat = (t: string) => t.replace(/[\s'’]+/g, "");
 
 /** 搜索结果里的年代提示：这一年还没有的、已经没有的 */
 const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(year)} 年时还没有` : gone(e, year) ? `${formatYear(year)} 年时已经没有` : "");
@@ -426,7 +426,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
         hits.push(hit);
       } else hits[at] = hit;
     }
-    // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。
+    // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。属州、县照旧排在别的后面（搜「西安市」，先出西安，再出高陵）。
     if (isCjk && q.length >= 2) {
       for (const e0 of entities) {
         const m = e0.modern?.name;
@@ -442,7 +442,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
         const n = nameAt(e, p.year);
         const s = placeAt(e, p.year);
         hits.push({
-          rank: 4 + Math.min(...scores) + (p === current ? 0 : 100),
+          rank: 4 + Math.min(...scores) + (lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
           entityId: e.id,
           label: n.name,
           sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, timeHint(e, p.year), s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
