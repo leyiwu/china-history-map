@@ -3,6 +3,7 @@ import { CHGIS_CITATION, PRECISION_LABEL, REPO_URL } from "./config";
 import { formatYear } from "./data";
 import { PERIODS, periodLabel, type Period } from "./periods";
 import { rich } from "./rich";
+import { THEMES } from "./theme";
 
 /**
  * 「关于」页：是什么、精度怎么看、范围怎么算、数据来源、怎么纠错。
@@ -66,6 +67,19 @@ export function About({ period: p, onClose }: { period: Period; onClose: () => v
             ))}
           </Fragment>
         ))}
+
+        <h3>三套风格</h3>
+        <p>
+          点「图层」，最上面可以换风格。三套画的内容一样，只有颜色和字体不同。选了哪一套，这台设备会记住；分享的链接里不带风格，打开的人看到的是他自己选的那一套。
+        </p>
+        <ul>
+          {Object.values(THEMES).map((t) => (
+            <li key={t.name}>
+              <strong>{t.name}</strong>：{t.intro}
+              {t.ground?.text}
+            </li>
+          ))}
+        </ul>
 
         <h3>数据从哪来</h3>
         <ul>

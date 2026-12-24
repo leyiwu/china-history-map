@@ -27,7 +27,9 @@ export type MapTheme = {
   name: string;
   /** 按钮上的两三个字 */
   short: string;
-  /** 图例里说明底色的一句；ramp：底色按海拔上的，图例画一条色带 */
+  /** 「关于」里介绍这一套的一句 */
+  intro: string;
+  /** 图例和「关于」里说明底色的一句；ramp：底色按海拔上的，图例画一条色带 */
   ground?: { text: string; ramp?: boolean };
   /** 地图上的汉字用本机字体画（MapLibre 的 localIdeographFontFamily） */
   labelFont: string;
@@ -123,6 +125,7 @@ const edge = (line: string, band: string, fill: string, label: string, bandOpaci
 const INK: MapTheme = {
   name: "墨线舆图",
   short: "墨线",
+  intro: "宣纸、淡墨的山、朱色的治所，照传统舆图的样子。",
   labelFont: SONG,
   siteFont: ["Noto Sans Regular"],
   boldFont: ["Noto Sans Bold"],
@@ -228,6 +231,7 @@ const QINGLU: MapTheme = {
   ...INK,
   name: "青绿山水",
   short: "青绿",
+  intro: "绢色的平地、石绿的山、石青的高原，用青绿山水画的颜色。",
   ground: { text: "底色照今天的地势高低上，不是当时的草木。", ramp: true },
   base: { background: "#ecdfc0", water: "#a3c3bf", waterLine: "#5f8f96", road: "#d6c6a2", roadMajor: "#c9b383", building: "#dfd0b0", boundary: "#8a7a62", text: "#2f271d", textHalo: "#f1e7cf" },
   hillshade: { shadow: "#27504a", highlight: "#fff6dc", accent: "#2f5a50", exaggeration: 0.42, method: "standard" },
@@ -321,6 +325,7 @@ const ATLAS: MapTheme = {
   ...INK,
   name: "现代地图集",
   short: "地图集",
+  intro: "浅色的底，各个政区铺一层淡色，像今天的历史地图集。",
   ground: { text: "各个政区的底色只为分得清，颜色没有别的意思。" },
   labelFont: SANS,
   base: { background: "#f7f5ef", water: "#cfe3ee", waterLine: "#9ec0d0", road: "#e3ded3", roadMajor: "#d6cfc0", building: "#e6e2da", boundary: "#a7a39b", text: "#3d4047", textHalo: "#ffffff" },
