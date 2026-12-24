@@ -1,0 +1,61 @@
+{
+  "id": "wuji",
+  "kind": "site",
+  "names": [
+    {
+      "name": "无极",
+      "trad": "無極",
+      "pinyin": "Wuji",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "无极县",
+      "trad": "無極縣",
+      "pinyin": "Wuji Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9763,
+          38.179
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省无极县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府的县城，在府城东面偏北（《明史·地理志一》：「無極府東少北」）。洪武初年裁撤，1371 年复设。坐标取今天的无极镇（Wikidata Q8039120）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

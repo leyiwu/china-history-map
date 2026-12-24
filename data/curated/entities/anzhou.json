@@ -1,0 +1,52 @@
+{
+  "id": "anzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安州",
+      "trad": "安州",
+      "pinyin": "Anzhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8124,
+          38.8663
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省安新县安州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "保定府的州城，在府城东面，隔七十里（《明史·地理志一》：「西距府七十里」）。1374 年降为县，1380 年又升为州。坐标取今天的安州镇（Wikidata Q4778455）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

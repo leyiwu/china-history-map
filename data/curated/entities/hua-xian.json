@@ -1,0 +1,52 @@
+{
+  "id": "hua-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "滑县",
+      "trad": "滑縣",
+      "pinyin": "Hua Xian",
+      "begin": 1374,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.551,
+          35.5637
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省滑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在府城西南面（《明史·地理志一》：「滑府西南」）。1374 年由州改县。坐标取今天的滑县城关街道（Wikidata Q10929493）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

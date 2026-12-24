@@ -1,0 +1,61 @@
+{
+  "id": "tangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "唐山",
+      "trad": "唐山",
+      "pinyin": "Tangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "唐山县",
+      "trad": "唐山縣",
+      "pinyin": "Tangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6987,
+          37.3398
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省隆尧县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城东北面（《明史·地理志一》：「唐山府東北」）。坐标取 CHGIS SYS_ID 44909（唐山县，1275–1911），原注「今河北隆尧县驻地西尧山乡」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1"
+  ]
+}

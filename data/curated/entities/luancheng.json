@@ -1,0 +1,61 @@
+{
+  "id": "luancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "栾城",
+      "trad": "欒城",
+      "pinyin": "Luancheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "栾城县",
+      "trad": "欒城縣",
+      "pinyin": "Luancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6523,
+          37.8846
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省石家庄市栾城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府的县城，在府城南面（《明史·地理志一》：「欒城府南」）。坐标取今天的栾城镇（Wikidata Q3622137）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

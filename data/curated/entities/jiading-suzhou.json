@@ -1,0 +1,61 @@
+{
+  "id": "jiading-suzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嘉定",
+      "trad": "嘉定",
+      "pinyin": "Jiading",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "嘉定县",
+      "trad": "嘉定縣",
+      "pinyin": "Jiading Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2446,
+          31.3858
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市嘉定区嘉定镇街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wu-xian",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "苏州府的县城，在府城东面（《明史·地理志一》：「嘉定府東」）。1369 年由州改县。坐标取今天的嘉定镇街道（Wikidata Q6191420）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

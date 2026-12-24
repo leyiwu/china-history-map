@@ -1,0 +1,61 @@
+{
+  "id": "baixiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柏乡",
+      "trad": "柏鄉",
+      "pinyin": "Baixiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "柏乡县",
+      "trad": "柏鄉縣",
+      "pinyin": "Baixiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6854,
+          37.4912
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省柏乡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府赵州的县城，在州城南面（《明史·地理志一》：「柏鄉州南」）。坐标取今天的柏乡镇（Wikidata Q11108029）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "shahe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沙河",
+      "trad": "沙河",
+      "pinyin": "Shahe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "沙河县",
+      "trad": "沙河縣",
+      "pinyin": "Shahe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5055,
+          36.9363
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省沙河市沙河城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城南面（《明史·地理志一》：「沙河府南」）。1491 年因为沙埋迁走，1505 年迁回原处。坐标取今天的沙河城镇（Wikidata Q11140232）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

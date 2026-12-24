@@ -1,0 +1,61 @@
+{
+  "id": "renqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "任丘",
+      "trad": "任丘",
+      "pinyin": "Renqiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "任丘县",
+      "trad": "任丘縣",
+      "pinyin": "Renqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1008,
+          38.7094
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省任丘市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府的县城，在府城北面偏西（《明史·地理志一》：「任丘府北少西」）。1374 年改属河间府。坐标取今天的任丘市区（Wikidata Q425804）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

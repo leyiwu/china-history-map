@@ -1,0 +1,61 @@
+{
+  "id": "ganyu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赣榆",
+      "trad": "贛榆",
+      "pinyin": "Ganyu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "赣榆县",
+      "trad": "贛榆縣",
+      "pinyin": "Ganyu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.0903,
+          34.8877
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省连云港市赣榆区赣马镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府海州的县城，在州城北面（《明史·地理志一》：「贛榆州北」）。坐标取今天的赣马镇（Wikidata Q13863769）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gucheng-hejian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "故城",
+      "trad": "故城",
+      "pinyin": "Gucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "故城县",
+      "trad": "故城縣",
+      "pinyin": "Gucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1227,
+          37.3828
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省故城县故城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府景州的县城，在州城南面偏西（《明史·地理志一》：「故城州南少西」）。坐标取今天的故城镇（Wikidata Q11079033）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

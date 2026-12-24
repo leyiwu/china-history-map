@@ -1,0 +1,52 @@
+{
+  "id": "yi-xian-huizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黟县",
+      "trad": "黟縣",
+      "pinyin": "Yi Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9369,
+          29.9255
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省黟县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徽州府的县城，在府城西面（《明史·地理志一》：「黟府西」）。坐标取今天的黟县城（Wikidata Q786612）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

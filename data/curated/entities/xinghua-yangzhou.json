@@ -1,0 +1,61 @@
+{
+  "id": "xinghua-yangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴化",
+      "trad": "興化",
+      "pinyin": "Xinghua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴化县",
+      "trad": "興化縣",
+      "pinyin": "Xinghua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.8404,
+          32.9387
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省兴化市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "扬州府高邮州的县城，在州城东面（《明史·地理志一》：「興化州東」）。坐标取今天的兴化市区（Wikidata Q1028116）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

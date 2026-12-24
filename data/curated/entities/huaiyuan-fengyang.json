@@ -1,0 +1,61 @@
+{
+  "id": "huaiyuan-fengyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "怀远",
+      "trad": "懷遠",
+      "pinyin": "Huaiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "怀远县",
+      "trad": "懷遠縣",
+      "pinyin": "Huaiyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1825,
+          32.9622
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省怀远县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府的县城，在府城西北面（《明史·地理志一》：「懷遠府西北」）。坐标取今天的怀远县城（Wikidata Q1267379）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

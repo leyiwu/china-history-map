@@ -1,0 +1,61 @@
+{
+  "id": "qingfeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清丰",
+      "trad": "清豐",
+      "pinyin": "Qingfeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清丰县",
+      "trad": "清豐縣",
+      "pinyin": "Qingfeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1018,
+          35.9041
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省清丰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在府城南面（《明史·地理志一》写作「清豐府東南」）。1374 年改属大名府。坐标取今天的清丰县城（Wikidata Q432146）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "zanhuang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赞皇",
+      "trad": "贊皇",
+      "pinyin": "Zanhuang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "赞皇县",
+      "trad": "贊皇縣",
+      "pinyin": "Zanhuang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3775,
+          37.659
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省赞皇县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府赵州的县城，在州城西南面（《明史·地理志一》：「贊皇州西南」）。坐标取今天的赞皇镇（Wikidata Q8066209）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

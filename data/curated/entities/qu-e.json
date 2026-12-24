@@ -17,6 +17,23 @@
       "begin": 234,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "丹阳",
+      "trad": "丹陽",
+      "pinyin": "Danyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "丹阳县",
+      "trad": "丹陽縣",
+      "pinyin": "Danyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -49,6 +66,23 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.575,
+          31.9948
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
@@ -63,9 +97,18 @@
       "sourceIds": [
         "hhs-jgz4"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "zhenjiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
     }
   ],
-  "notes": "吴郡属县。扬州的治所原在寿春，寿春被袁术占了，扬州刺史刘繇「乃渡江治曲阿」（《三国志·孙策传》）。嘉禾三年（234 年）孙权「詔復曲阿爲雲陽」（《吴主传》）。 坐标依据：CHGIS SYS_ID 40573（曲阿县，28–233）、40574（云阳县，234–280）。",
+  "notes": "吴郡属县。扬州的治所原在寿春，寿春被袁术占了，扬州刺史刘繇「乃渡江治曲阿」（《三国志·孙策传》）。嘉禾三年（234 年）孙权「詔復曲阿爲雲陽」（《吴主传》）。 坐标依据：CHGIS SYS_ID 40573（曲阿县，28–233）、40574（云阳县，234–280）。 明代：丹阳，镇江府的县城，在府城东南面（《明史·地理志一》：「丹陽府東南」）。坐标取今天的丹阳市区（Wikidata Q925293）。",
   "novelNotes": [
     {
       "book": "三国演义",
@@ -77,6 +120,8 @@
     "hhs-jgz4",
     "sgz-46",
     "sgz-47",
-    "sgyy-15"
+    "sgyy-15",
+    "wikidata",
+    "mingshi-dili1"
   ]
 }

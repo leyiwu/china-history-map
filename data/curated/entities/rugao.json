@@ -1,0 +1,61 @@
+{
+  "id": "rugao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "如皋",
+      "trad": "如皋",
+      "pinyin": "Rugao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "如皋县",
+      "trad": "如皋縣",
+      "pinyin": "Rugao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5571,
+          32.3777
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省如皋市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "扬州府泰州的县城，在州城东南面（《明史·地理志一》：「如皋州東南」）。坐标取今天的如城街道（Wikidata Q10942936）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

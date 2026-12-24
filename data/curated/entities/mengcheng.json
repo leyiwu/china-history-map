@@ -1,0 +1,61 @@
+{
+  "id": "mengcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒙城",
+      "trad": "蒙城",
+      "pinyin": "Mengcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "蒙城县",
+      "trad": "蒙城縣",
+      "pinyin": "Mengcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5569,
+          33.2654
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省蒙城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府寿州的县城，在州城北面（《明史·地理志一》：「蒙城州北」）。坐标取今天的蒙城县城关街道（Wikidata Q5091344）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

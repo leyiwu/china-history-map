@@ -1,0 +1,61 @@
+{
+  "id": "dingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定州",
+      "trad": "定州",
+      "pinyin": "Dingzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "中山府",
+      "trad": "中山府",
+      "pinyin": "Zhongshan Fu",
+      "alias": true,
+      "note": "旧称，元代的府名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9845,
+          38.5158
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省定州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "真定府的州城，在府城东北面，隔一百三十里（《明史·地理志一》：「西南距府百三十里」）。元代叫中山府，1369 年改名。坐标取今天的定州市区（Wikidata Q645183）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

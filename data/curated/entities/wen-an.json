@@ -1,0 +1,61 @@
+{
+  "id": "wen-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "文安",
+      "trad": "文安",
+      "pinyin": "Wen'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "文安县",
+      "trad": "文安縣",
+      "pinyin": "Wen'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4526,
+          38.8693
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省文安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府霸州的县城，在州城南面偏东（《明史·地理志一》：「文安州南少東」）。坐标取今天的文安镇（Wikidata Q11079706）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jianping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建平",
+      "trad": "建平",
+      "pinyin": "Jianping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "建平县",
+      "trad": "建平縣",
+      "pinyin": "Jianping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1805,
+          31.1312
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省郎溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangde",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广德州的县城，在州城西北面（《明史·地理志一》：「建平州西北」）。坐标取今天的建平镇（Wikidata Q11065341）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

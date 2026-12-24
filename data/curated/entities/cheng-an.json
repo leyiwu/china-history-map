@@ -1,0 +1,61 @@
+{
+  "id": "cheng-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "成安",
+      "trad": "成安",
+      "pinyin": "Cheng'an",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "成安县",
+      "trad": "成安縣",
+      "pinyin": "Cheng'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6913,
+          36.4379
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省成安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangping",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广平府的县城，在府城南面（《明史·地理志一》：「成安府南」）。洪武初年裁撤，1371 年复设。坐标取今天的成安镇（Wikidata Q11074532）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

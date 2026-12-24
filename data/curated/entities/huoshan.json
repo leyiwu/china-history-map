@@ -1,0 +1,61 @@
+{
+  "id": "huoshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "霍山",
+      "trad": "霍山",
+      "pinyin": "Huoshan",
+      "begin": 1489,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "霍山县",
+      "trad": "霍山縣",
+      "pinyin": "Huoshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1489,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1489,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3268,
+          31.4011
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省霍山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hefei",
+      "begin": 1489,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庐州府六安州的县城，在州城西南面（《明史·地理志一》：「霍山州西南」）。1489 年设县。坐标取今天的霍山县城（Wikidata Q1197982）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

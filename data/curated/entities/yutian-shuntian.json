@@ -1,0 +1,61 @@
+{
+  "id": "yutian-shuntian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "玉田",
+      "trad": "玉田",
+      "pinyin": "Yutian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "玉田县",
+      "trad": "玉田縣",
+      "pinyin": "Yutian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.7476,
+          39.8852
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省玉田县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府蓟州的县城，在州城东南面（《明史·地理志一》：「玉田州東南」）。坐标取今天的玉田县城（Wikidata Q640016）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

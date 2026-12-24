@@ -1,0 +1,61 @@
+{
+  "id": "yingshang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "颍上",
+      "trad": "潁上",
+      "pinyin": "Yingshang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "颍上县",
+      "trad": "潁上縣",
+      "pinyin": "Yingshang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2562,
+          32.6358
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省颍上县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府颍州的县城，在州城东南面（《明史·地理志一》：「潁上州東南」）。坐标取今天的颍上县城（Wikidata Q1295830）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

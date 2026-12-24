@@ -1,0 +1,70 @@
+{
+  "id": "yizhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仪真",
+      "trad": "儀真",
+      "pinyin": "Yizhen",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仪真县",
+      "trad": "儀真縣",
+      "pinyin": "Yizhen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "真州",
+      "trad": "真州",
+      "pinyin": "Zhenzhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1619,
+          32.2739
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省仪征市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "扬州府的县城，在府城西面（《明史·地理志一》：「儀真府西」）。元代是真州，1369 年改为县。坐标取今天的仪征市区（Wikidata Q1375588）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

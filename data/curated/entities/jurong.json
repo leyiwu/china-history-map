@@ -1,0 +1,61 @@
+{
+  "id": "jurong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "句容",
+      "trad": "句容",
+      "pinyin": "Jurong",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "句容县",
+      "trad": "句容縣",
+      "pinyin": "Jurong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1595,
+          31.9579
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省句容市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianye",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "应天府的县城，在府城东面（《明史·地理志一》：「句容府東」）。坐标取今天的句容市区（Wikidata Q1334109）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xianghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "香河",
+      "trad": "香河",
+      "pinyin": "Xianghe",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "香河县",
+      "trad": "香河縣",
+      "pinyin": "Xianghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0031,
+          39.7563
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省香河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府的县城，在府城东南面（《明史·地理志一》：「香河府東南」）。1377 年裁撤，1380 年复设。坐标取今天的香河县城（Wikidata Q1196474）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

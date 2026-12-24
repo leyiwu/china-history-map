@@ -1,0 +1,61 @@
+{
+  "id": "jixi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绩溪",
+      "trad": "績溪",
+      "pinyin": "Jixi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "绩溪县",
+      "trad": "績溪縣",
+      "pinyin": "Jixi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5912,
+          30.0697
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省绩溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徽州府的县城，在府城东北面（《明史·地理志一》：「績溪府東北」）。坐标取今天的绩溪县城（Wikidata Q1198207）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

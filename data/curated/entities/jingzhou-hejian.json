@@ -1,0 +1,52 @@
+{
+  "id": "jingzhou-hejian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "景州",
+      "trad": "景州",
+      "pinyin": "Jingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2672,
+          37.6911
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省景县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "河间府的州城，在府城东南面，隔一百八十五里（《明史·地理志一》：「西北距府百八十五里」）。坐标取今天的景州镇（Wikidata Q11090033）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

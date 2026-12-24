@@ -1,0 +1,61 @@
+{
+  "id": "jintan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金坛",
+      "trad": "金壇",
+      "pinyin": "Jintan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "金坛县",
+      "trad": "金壇縣",
+      "pinyin": "Jintan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5727,
+          31.7426
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省常州市金坛区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhenjiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "镇江府的县城，在府城东南面（《明史·地理志一》：「金壇府東南」）。坐标取今天的金坛区（Wikidata Q724520）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "rongcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "容城",
+      "trad": "容城",
+      "pinyin": "Rongcheng",
+      "begin": 1451,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "容城县",
+      "trad": "容城縣",
+      "pinyin": "Rongcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1451,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1451,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8657,
+          39.05
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省容城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1451,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府的县城，在府城东北面（《明史·地理志一》：「容城府東北」）。1374 年裁撤，1380 年复设，1451 年县城迁到这里。坐标取今天的容城镇（Wikidata Q10951015）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

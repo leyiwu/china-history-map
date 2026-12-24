@@ -1,0 +1,61 @@
+{
+  "id": "dongguang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东光",
+      "trad": "東光",
+      "pinyin": "Dongguang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东光县",
+      "trad": "東光縣",
+      "pinyin": "Dongguang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.544,
+          37.8865
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省东光县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府景州的县城，在州城东北面（《明史·地理志一》：「東光州東北」）。1374 年裁撤，1380 年复设。坐标取今天的东光镇（Wikidata Q10869468）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

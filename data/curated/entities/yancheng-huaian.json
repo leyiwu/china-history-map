@@ -1,0 +1,61 @@
+{
+  "id": "yancheng-huaian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "盐城",
+      "trad": "鹽城",
+      "pinyin": "Yancheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "盐城县",
+      "trad": "鹽城縣",
+      "pinyin": "Yancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.127,
+          33.3846
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省盐城市亭湖区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府的县城，在府城东南面（《明史·地理志一》：「鹽城府東南」）。坐标取今天的先锋街道（Wikidata Q10889998）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

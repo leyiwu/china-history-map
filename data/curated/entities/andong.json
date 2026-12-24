@@ -1,0 +1,61 @@
+{
+  "id": "andong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安东",
+      "trad": "安東",
+      "pinyin": "Andong",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安东县",
+      "trad": "安東縣",
+      "pinyin": "Andong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2713,
+          33.7754
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省涟水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府的县城，在府城东北面（《明史·地理志一》：「安東府東北」）。1369 年由州改县。坐标取今天的涟水县城（Wikidata Q937314）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

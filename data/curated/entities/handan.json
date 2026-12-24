@@ -1,0 +1,61 @@
+{
+  "id": "handan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "邯郸",
+      "trad": "邯鄲",
+      "pinyin": "Handan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "邯郸县",
+      "trad": "邯鄲縣",
+      "pinyin": "Handan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4834,
+          36.5831
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省邯郸市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广平府的县城，在府城西南面（《明史·地理志一》：「邯鄲府西南」）。坐标取 Wikidata Q28798577（邯郸）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

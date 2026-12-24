@@ -1,0 +1,61 @@
+{
+  "id": "neihuang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "内黄",
+      "trad": "內黃",
+      "pinyin": "Neihuang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "内黄县",
+      "trad": "內黃縣",
+      "pinyin": "Neihuang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9044,
+          35.9479
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省内黄县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在府城西南面（《明史·地理志一》：「內黃府西南」）。1374 年改属大名府。坐标取今天的内黄县城关镇（Wikidata Q10929373）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

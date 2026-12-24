@@ -1,0 +1,61 @@
+{
+  "id": "zaoqiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "枣强",
+      "trad": "棗強",
+      "pinyin": "Zaoqiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "枣强县",
+      "trad": "棗強縣",
+      "pinyin": "Zaoqiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8165,
+          37.4881
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省枣强县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府冀州的县城，在州城东南面（《明史·地理志一》写作「棗強州東少北」）。坐标取 CHGIS SYS_ID 200015（枣强县，1077–1725），原注「今河北枣强县驻地枣强镇东前后旧县村一带」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yongning-yanqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "begin": 1414,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永宁县",
+      "trad": "永寧縣",
+      "pinyin": "Yongning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1414,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1414,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1575,
+          40.5253
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市延庆区永宁镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanqing",
+      "begin": 1414,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延庆州的县城，和永宁卫同在一座城里（《明史·地理志一》：「永樂十二年三月置縣於衛城」）。1414 年设县。坐标取今天的永宁镇（Wikidata Q11131527）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

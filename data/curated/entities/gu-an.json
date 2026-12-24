@@ -1,0 +1,61 @@
+{
+  "id": "gu-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "固安",
+      "trad": "固安",
+      "pinyin": "Gu'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "固安县",
+      "trad": "固安縣",
+      "pinyin": "Gu'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.298,
+          39.4406
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省固安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府的县城，在府城西南面（《明史·地理志一》：「固安府西南」）。1368 年由州改县。坐标取今天的固安镇（Wikidata Q5613105）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

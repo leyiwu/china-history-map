@@ -1,0 +1,61 @@
+{
+  "id": "dongming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东明",
+      "trad": "東明",
+      "pinyin": "Dongming",
+      "begin": 1490,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东明县",
+      "trad": "東明縣",
+      "pinyin": "Dongming Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1490,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1490,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0927,
+          35.2887
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省东明县城关街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1490,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在开州南面（《明史·地理志一》写作「東明州北」，方向对不上）。1377 年裁撤，1490 年在今天的县城这里复设，「屬府。萬曆中，仍屬州」。坐标取今天的东明县城关街道（Wikidata Q10929334）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "jizhou-zhending",
+  "kind": "site",
+  "names": [
+    {
+      "name": "冀州",
+      "trad": "冀州",
+      "pinyin": "Jizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5659,
+          37.5784
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省衡水市冀州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "真定府的州城，在府城东南面，隔二百八十里（《明史·地理志一》：「西北距府二百八十里」）。坐标取冀州古城遗址（Wikidata Q10894690）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

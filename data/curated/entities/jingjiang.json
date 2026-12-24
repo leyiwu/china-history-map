@@ -1,0 +1,61 @@
+{
+  "id": "jingjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "靖江",
+      "trad": "靖江",
+      "pinyin": "Jingjiang",
+      "begin": 1471,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "靖江县",
+      "trad": "靖江縣",
+      "pinyin": "Jingjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1471,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1471,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2547,
+          32.0058
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省靖江市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changzhou",
+      "begin": 1471,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "常州府的县城，在府城东北面（《明史·地理志一》：「靖江府東北」）。1471 年设县。坐标取今天的靖江市区（Wikidata Q428587）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

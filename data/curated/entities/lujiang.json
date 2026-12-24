@@ -1,0 +1,61 @@
+{
+  "id": "lujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "庐江",
+      "trad": "廬江",
+      "pinyin": "Lujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "庐江县",
+      "trad": "廬江縣",
+      "pinyin": "Lujiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2806,
+          31.2336
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省庐江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hefei",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庐州府的县城，在府城南面（《明史·地理志一》：「廬江府南」）。坐标取今天的庐城镇（Wikidata Q11062781）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

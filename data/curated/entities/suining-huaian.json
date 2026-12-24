@@ -1,0 +1,61 @@
+{
+  "id": "suining-huaian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "睢宁",
+      "trad": "睢寧",
+      "pinyin": "Suining",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "睢宁县",
+      "trad": "睢寧縣",
+      "pinyin": "Suining Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9412,
+          33.9009
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省睢宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府邳州的县城，在州城南面（《明史·地理志一》：「睢寧州南」）。坐标取今天的睢宁县城（Wikidata Q1197694）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

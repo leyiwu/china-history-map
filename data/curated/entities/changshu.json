@@ -1,0 +1,61 @@
+{
+  "id": "changshu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "常熟",
+      "trad": "常熟",
+      "pinyin": "Changshu",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "常熟县",
+      "trad": "常熟縣",
+      "pinyin": "Changshu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7365,
+          31.6531
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省常熟市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wu-xian",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "苏州府的县城，在府城北面（《明史·地理志一》：「常熟府北」）。1369 年由州改县。坐标取今天的虞山街道（Wikidata Q13815871）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

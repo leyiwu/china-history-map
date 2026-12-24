@@ -1,0 +1,61 @@
+{
+  "id": "dangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "砀山",
+      "trad": "碭山",
+      "pinyin": "Dangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "砀山县",
+      "trad": "碭山縣",
+      "pinyin": "Dangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3444,
+          34.4273
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省砀山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pengcheng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徐州的县城，在州城西面（《明史·地理志一》：「碭山州西」）。坐标取今天的砀山县城（Wikidata Q1159656）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

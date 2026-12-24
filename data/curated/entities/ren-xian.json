@@ -1,0 +1,52 @@
+{
+  "id": "ren-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "任县",
+      "trad": "任縣",
+      "pinyin": "Ren Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6785,
+          37.1239
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省邢台市任泽区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城东北面（《明史·地理志一》：「任府東北」）。坐标取今天的任城镇（Wikidata Q10884655）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

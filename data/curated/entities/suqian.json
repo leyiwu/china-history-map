@@ -1,0 +1,61 @@
+{
+  "id": "suqian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宿迁",
+      "trad": "宿遷",
+      "pinyin": "Suqian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宿迁县",
+      "trad": "宿遷縣",
+      "pinyin": "Suqian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2922,
+          33.9521
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省宿迁市宿城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府邳州的县城，在州城东南面（《明史·地理志一》：「宿遷州東南」）。坐标取城里的宿迁孔庙大成殿（Wikidata Q15933776）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

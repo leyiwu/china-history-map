@@ -1,0 +1,61 @@
+{
+  "id": "dong-an-shuntian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东安",
+      "trad": "東安",
+      "pinyin": "Dong'an",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东安县",
+      "trad": "東安縣",
+      "pinyin": "Dong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.738,
+          39.388
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省廊坊市安次区光荣村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府的县城，在府城东南面（《明史·地理志一》：「東安府東南」）。1368 年由州改县，1370 年县城迁到这里。坐标取今天的光荣村（OpenStreetMap 节点 7852000016）。",
+  "sources": [
+    "osm",
+    "mingshi-dili1"
+  ]
+}

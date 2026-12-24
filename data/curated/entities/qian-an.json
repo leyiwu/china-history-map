@@ -1,0 +1,61 @@
+{
+  "id": "qian-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "迁安",
+      "trad": "遷安",
+      "pinyin": "Qian'an",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "迁安县",
+      "trad": "遷安縣",
+      "pinyin": "Qian'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.6862,
+          40.0018
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省迁安市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongping",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "永平府的县城，在府城西北面（《明史·地理志一》：「遷安府西北」）。坐标取今天的永顺街道（Wikidata Q13739717）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "fangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "房山",
+      "trad": "房山",
+      "pinyin": "Fangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "房山县",
+      "trad": "房山縣",
+      "pinyin": "Fangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.971,
+          39.7021
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市房山区城关街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府涿州的县城，在州城北面偏西（《明史·地理志一》：「房山州北，少西」）。坐标取今天的房山区城关街道（Wikidata Q10929338）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

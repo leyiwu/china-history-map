@@ -1,0 +1,52 @@
+{
+  "id": "feng-xian-xuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "丰县",
+      "trad": "豐縣",
+      "pinyin": "Feng Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5833,
+          34.7
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省丰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pengcheng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徐州的县城，在州城西北面（《明史·地理志一》：「豐州西北」）。坐标取 Wikidata Q124331400（丰）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

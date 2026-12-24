@@ -1,0 +1,61 @@
+{
+  "id": "xingji",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴济",
+      "trad": "興濟",
+      "pinyin": "Xingji",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴济县",
+      "trad": "興濟縣",
+      "pinyin": "Xingji Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8918,
+          38.4682
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省沧县兴济镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府的县城，运河从城西经过（《明史·地理志一》：「衛河在城西」）。洪武初年裁撤，1380 年复设。坐标取今天的兴济镇（Wikidata Q10894291）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

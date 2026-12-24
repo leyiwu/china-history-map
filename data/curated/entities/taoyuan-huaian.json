@@ -1,0 +1,70 @@
+{
+  "id": "taoyuan-huaian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桃源",
+      "trad": "桃源",
+      "pinyin": "Taoyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "桃源县",
+      "trad": "桃源縣",
+      "pinyin": "Taoyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "桃园",
+      "trad": "桃園",
+      "pinyin": "Taoyuan",
+      "alias": true,
+      "note": "元代的写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.6744,
+          33.6818
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省泗阳县城厢街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府的县城，在府城西北面（《明史·地理志一》：「桃源府西北」）。元代叫桃园，洪武初年改名。坐标取今天的城厢街道（Wikidata Q100887353）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

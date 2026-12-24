@@ -1,0 +1,61 @@
+{
+  "id": "tongcheng-anqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桐城",
+      "trad": "桐城",
+      "pinyin": "Tongcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "桐城县",
+      "trad": "桐城縣",
+      "pinyin": "Tongcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9507,
+          31.054
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省桐城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "anqing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "安庆府的县城，在府城北面（《明史·地理志一》写作「桐城府東北」）。坐标取今天的桐城市区（Wikidata Q1197854）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

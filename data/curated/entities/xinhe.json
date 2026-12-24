@@ -1,0 +1,61 @@
+{
+  "id": "xinhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新河",
+      "trad": "新河",
+      "pinyin": "Xinhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新河县",
+      "trad": "新河縣",
+      "pinyin": "Xinhe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2439,
+          37.525
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省新河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府冀州的县城，在州城西面偏南（《明史·地理志一》：「新河州西少南」）。坐标取今天的新河镇（Wikidata Q11083149）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "haimen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海门",
+      "trad": "海門",
+      "pinyin": "Haimen",
+      "begin": 1545,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "海门县",
+      "trad": "海門縣",
+      "pinyin": "Haimen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1545,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1545,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0743,
+          32.0787
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省南通市通州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "扬州府通州的县城，在州城东面（《明史·地理志一》：「海門州東」）。1545 年县城迁到这里；老县城塌进江里，搬过两次。坐标取今天的金沙街道（Wikidata Q49279051）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

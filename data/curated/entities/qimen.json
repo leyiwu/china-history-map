@@ -1,0 +1,61 @@
+{
+  "id": "qimen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "祁门",
+      "trad": "祁門",
+      "pinyin": "Qimen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "祁门县",
+      "trad": "祁門縣",
+      "pinyin": "Qimen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.7125,
+          29.8535
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省祁门县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徽州府的县城，在府城西面（《明史·地理志一》：「祁門府西」）。坐标取今天的祁门县城（Wikidata Q1335126）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

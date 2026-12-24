@@ -1,0 +1,61 @@
+{
+  "id": "ningjin-hejian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁津",
+      "trad": "寧津",
+      "pinyin": "Ningjin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁津县",
+      "trad": "寧津縣",
+      "pinyin": "Ningjin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7996,
+          37.6418
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省宁津县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府的县城，在府城东南面（《明史·地理志一》：「寧津府東南」）。坐标取今天的宁津县城（Wikidata Q1197955）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

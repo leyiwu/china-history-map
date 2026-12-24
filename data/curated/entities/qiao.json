@@ -9,6 +9,14 @@
       "begin": 25,
       "end": 220,
       "level": "县"
+    },
+    {
+      "name": "亳州",
+      "trad": "亳州",
+      "pinyin": "Bozhou",
+      "begin": 1496,
+      "end": 1644,
+      "level": "州城"
     }
   ],
   "states": [
@@ -27,14 +35,44 @@
         "chgis-cnty",
         "hhs-jgz2"
       ]
+    },
+    {
+      "begin": 1496,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7742,
+          33.8626
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "安徽亳州市治"
   },
-  "notes": "《郡国志》沛国谯县：「刺史治」（豫州刺史治所）。曹操的家乡。 坐标取 CHGIS SYS_ID 43340（谯县，23–384）。",
+  "notes": "《郡国志》沛国谯县：「刺史治」（豫州刺史治所）。曹操的家乡。 坐标取 CHGIS SYS_ID 43340（谯县，23–384）。 明代：亳州，凤阳府的州城，在府城西北面，隔四百五十里（《明史·地理志一》：「東南距府四百五十里」）。明初降为县，1496 年又升为州。坐标取今天的亳州市区（Wikidata Q360769）。",
   "sources": [
     "chgis-cnty",
-    "hhs-jgz2"
+    "hhs-jgz2",
+    "wikidata",
+    "mingshi-dili1"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1496,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
   ]
 }

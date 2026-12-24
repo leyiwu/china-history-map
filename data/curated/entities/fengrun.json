@@ -1,0 +1,61 @@
+{
+  "id": "fengrun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "丰润",
+      "trad": "豐潤",
+      "pinyin": "Fengrun",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "丰润县",
+      "trad": "豐潤縣",
+      "pinyin": "Fengrun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1556,
+          39.8314
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省唐山市丰润区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府蓟州的县城，在州城东南面（《明史·地理志一》：「豐潤州東南」）。坐标取 Wikidata Q113491179（丰润县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

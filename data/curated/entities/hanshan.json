@@ -1,0 +1,61 @@
+{
+  "id": "hanshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "含山",
+      "trad": "含山",
+      "pinyin": "Hanshan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "含山县",
+      "trad": "含山縣",
+      "pinyin": "Hanshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1,
+          31.7167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省含山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liyang",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "和州的县城，在州城西面（《明史·地理志一》：「含山州西」）。洪武初年裁撤，1380 年复设。坐标取今天的含山县城（Wikidata Q1198180）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

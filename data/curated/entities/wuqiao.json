@@ -1,0 +1,61 @@
+{
+  "id": "wuqiao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吴桥",
+      "trad": "吳橋",
+      "pinyin": "Wuqiao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "吴桥县",
+      "trad": "吳橋縣",
+      "pinyin": "Wuqiao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5042,
+          37.6082
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省吴桥县铁城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府景州的县城，在州城东面偏南（《明史·地理志一》：「吳橋州東，少南」）。坐标取今天的铁城镇（Wikidata Q13942981）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

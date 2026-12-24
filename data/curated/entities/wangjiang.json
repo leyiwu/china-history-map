@@ -1,0 +1,61 @@
+{
+  "id": "wangjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "望江",
+      "trad": "望江",
+      "pinyin": "Wangjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "望江县",
+      "trad": "望江縣",
+      "pinyin": "Wangjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6846,
+          30.1269
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省望江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "anqing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "安庆府的县城，在府城西南面（《明史·地理志一》：「望江府西南」）。坐标取今天的望江县城（Wikidata Q774185）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

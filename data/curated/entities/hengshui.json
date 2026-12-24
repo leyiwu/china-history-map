@@ -1,0 +1,61 @@
+{
+  "id": "hengshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "衡水",
+      "trad": "衡水",
+      "pinyin": "Hengshui",
+      "begin": 1415,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "衡水县",
+      "trad": "衡水縣",
+      "pinyin": "Hengshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1415,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1415,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7,
+          37.73
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省衡水市桃城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1415,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府深州的县城，在州城南面偏东（《明史·地理志一》：「衡水州南少東」）。1415 年县城迁到这里。坐标取 Wikidata Q28798604（衡水）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

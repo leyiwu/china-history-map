@@ -1,0 +1,61 @@
+{
+  "id": "baoying",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宝应",
+      "trad": "寶應",
+      "pinyin": "Baoying",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宝应县",
+      "trad": "寶應縣",
+      "pinyin": "Baoying Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3239,
+          33.243
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省宝应县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "扬州府高邮州的县城，在州城北面（《明史·地理志一》：「寶應州北」）。坐标取今天的宝应县城（Wikidata Q807085）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

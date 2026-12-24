@@ -1,0 +1,52 @@
+{
+  "id": "qing-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "青县",
+      "trad": "青縣",
+      "pinyin": "Qing Xian",
+      "begin": 1375,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.822,
+          38.5742
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省青县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1375,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府的县城，在府城东北面（《明史·地理志一》：「青府東北」）。1375 年由州改县。坐标取今天的清州镇（Wikidata Q13922840）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

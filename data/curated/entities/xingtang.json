@@ -1,0 +1,61 @@
+{
+  "id": "xingtang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "行唐",
+      "trad": "行唐",
+      "pinyin": "Xingtang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "行唐县",
+      "trad": "行唐縣",
+      "pinyin": "Xingtang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5469,
+          38.4378
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省行唐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府的县城，在府城北面（《明史·地理志一》：「行唐府北」）。1369 年改属真定府。坐标取今天的行唐县城（Wikidata Q1363553）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yingshan-luzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "英山",
+      "trad": "英山",
+      "pinyin": "Yingshan",
+      "begin": 1368,
+      "end": 1639,
+      "level": "县"
+    },
+    {
+      "name": "英山县",
+      "trad": "英山縣",
+      "pinyin": "Yingshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1639
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1639,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.672,
+          30.7374
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省英山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hefei",
+      "begin": 1368,
+      "end": 1639,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庐州府六安州的县城，在州城西南面（《明史·地理志一》：「英山州西南」）。1639 年县城才搬到西北面的章山。坐标取今天的英山县城（Wikidata Q1199117）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

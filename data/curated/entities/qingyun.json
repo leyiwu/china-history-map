@@ -1,0 +1,61 @@
+{
+  "id": "qingyun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "庆云",
+      "trad": "慶雲",
+      "pinyin": "Qingyun",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "庆云县",
+      "trad": "慶雲縣",
+      "pinyin": "Qingyun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.3963,
+          37.8498
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省盐山县庆云镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府沧州的县城，在州城东南面（《明史·地理志一》：「慶雲州東南」）。1373 年设县。坐标取今天的庆云镇（Wikidata Q11062703）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

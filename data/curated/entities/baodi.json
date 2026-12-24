@@ -1,0 +1,61 @@
+{
+  "id": "baodi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宝坻",
+      "trad": "寶坻",
+      "pinyin": "Baodi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宝坻县",
+      "trad": "寶坻縣",
+      "pinyin": "Baodi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.3039,
+          39.7164
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "天津市宝坻区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府通州的县城，在州城东南面（《明史·地理志一》：「寶坻州東南」）。坐标取今天的宝坻区（Wikidata Q708537）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

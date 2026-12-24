@@ -1,0 +1,52 @@
+{
+  "id": "tongzhou-yangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "通州",
+      "trad": "通州",
+      "pinyin": "Tongzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8642,
+          32.0208
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省南通市崇川区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "扬州府的州城，在府城东面，隔四百里（《明史·地理志一》：「西距府四百里」）。坐标取城里的南通文庙（Wikidata Q10909102）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

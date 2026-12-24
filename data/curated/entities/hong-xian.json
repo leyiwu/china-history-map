@@ -1,0 +1,52 @@
+{
+  "id": "hong-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "虹县",
+      "trad": "虹縣",
+      "pinyin": "Hong Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.88,
+          33.4792
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省泗县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府的县城，在府城东北面（《明史·地理志一》：「虹府東北」）。1374 年改属凤阳府。坐标取今天的泗县城（Wikidata Q2031322）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

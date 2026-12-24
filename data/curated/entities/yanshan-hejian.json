@@ -1,0 +1,61 @@
+{
+  "id": "yanshan-hejian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "盐山",
+      "trad": "鹽山",
+      "pinyin": "Yanshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "盐山县",
+      "trad": "鹽山縣",
+      "pinyin": "Yanshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2105,
+          38.0601
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省盐山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hejian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河间府沧州的县城，在州城东南面（《明史·地理志一》：「鹽山州東南」）。坐标取今天的盐山镇（Wikidata Q13928068）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "neiqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "内丘",
+      "trad": "內丘",
+      "pinyin": "Neiqiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "内丘县",
+      "trad": "內丘縣",
+      "pinyin": "Neiqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5153,
+          37.2917
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省内丘县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城北面（《明史·地理志一》：「內丘府北」）。坐标取今天的内丘镇（Wikidata Q10894707）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

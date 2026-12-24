@@ -1,0 +1,61 @@
+{
+  "id": "laishui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "涞水",
+      "trad": "淶水",
+      "pinyin": "Laishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "涞水县",
+      "trad": "淶水縣",
+      "pinyin": "Laishui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7093,
+          39.3877
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省涞水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府易州的县城，在州城东北面（《明史·地理志一》：「淶水州東北」）。坐标取今天的涞水镇（Wikidata Q11151854）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

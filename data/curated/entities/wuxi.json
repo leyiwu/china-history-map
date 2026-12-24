@@ -1,0 +1,61 @@
+{
+  "id": "wuxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "无锡",
+      "trad": "無錫",
+      "pinyin": "Wuxi",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "无锡县",
+      "trad": "無錫縣",
+      "pinyin": "Wuxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.293,
+          31.5755
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省无锡市梁溪区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "常州府的县城，在府城东面（《明史·地理志一》：「無錫府東」）。1369 年由州改县。坐标取城里的无锡县城隍庙旧址（Wikidata Q19852708）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kaizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开州",
+      "trad": "開州",
+      "pinyin": "Kaizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.007,
+          35.7139
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省濮阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "大名府的州城，在府城南面，隔一百六十里（《明史·地理志一》：「北距府百六十里」）。坐标取今天的濮阳县城关镇（Wikidata Q10929498）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "taihu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太湖",
+      "trad": "太湖",
+      "pinyin": "Taihu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太湖县",
+      "trad": "太湖縣",
+      "pinyin": "Taihu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.289,
+          30.4522
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省太湖县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "anqing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "安庆府的县城，在府城西面（《明史·地理志一》写作「太湖府西北」）。坐标取今天的晋熙镇（Wikidata Q31852669）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

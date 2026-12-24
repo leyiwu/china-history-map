@@ -1,0 +1,61 @@
+{
+  "id": "huairou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "怀柔",
+      "trad": "懷柔",
+      "pinyin": "Huairou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "怀柔县",
+      "trad": "懷柔縣",
+      "pinyin": "Huairou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6269,
+          40.315
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市怀柔区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府昌平州的县城，在州城东北面（《明史·地理志一》：「懷柔州東北」）。1368 年设县。坐标取今天的龙山街道（Wikidata Q11181122）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

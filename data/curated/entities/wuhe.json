@@ -1,0 +1,61 @@
+{
+  "id": "wuhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "五河",
+      "trad": "五河",
+      "pinyin": "Wuhe",
+      "begin": 1546,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "五河县",
+      "trad": "五河縣",
+      "pinyin": "Wuhe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1546,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1546,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8835,
+          33.1471
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省五河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1546,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府的县城，在府城东北面（《明史·地理志一》：「五河府東北」）。1371 年改属凤阳府，1546 年县城迁到这里。坐标取今天的五河县城关镇（Wikidata Q10929362）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jiande",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建德",
+      "trad": "建德",
+      "pinyin": "Jiande",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "建德县",
+      "trad": "建德縣",
+      "pinyin": "Jiande Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0346,
+          30.1242
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省东至县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chizhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "池州府的县城，在府城西南面（《明史·地理志一》：「建德府西南」）。坐标取 CHGIS SYS_ID 41363（建德县，921–1911），原注「今安徽东至县（尧渡镇）东北秋浦」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1"
+  ]
+}

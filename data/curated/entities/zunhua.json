@@ -1,0 +1,61 @@
+{
+  "id": "zunhua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "遵化",
+      "trad": "遵化",
+      "pinyin": "Zunhua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "遵化县",
+      "trad": "遵化縣",
+      "pinyin": "Zunhua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9505,
+          40.1797
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省遵化市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府蓟州的县城，在州城东面（《明史·地理志一》：「遵化州東」）。坐标取今天的遵化镇（Wikidata Q13735861）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

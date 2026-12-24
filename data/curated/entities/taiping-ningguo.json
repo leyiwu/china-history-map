@@ -1,0 +1,62 @@
+{
+  "id": "taiping-ningguo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太平",
+      "trad": "太平",
+      "pinyin": "Taiping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太平县",
+      "trad": "太平縣",
+      "pinyin": "Taiping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.2014,
+          30.3054
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省黄山市黄山区仙源镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ningguo",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "宁国府的县城，在府城西南面（《明史·地理志一》：「太平府西南」）。《读史方舆纪要》卷二十八说仙源水在县城西南，和今天的仙源镇相合。坐标取今天的仙源镇（Wikidata Q10884327）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "fyjy-28"
+  ]
+}

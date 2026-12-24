@@ -1,0 +1,61 @@
+{
+  "id": "guangzong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广宗",
+      "trad": "廣宗",
+      "pinyin": "Guangzong",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "广宗县",
+      "trad": "廣宗縣",
+      "pinyin": "Guangzong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1476,
+          37.0689
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省广宗县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城东面偏北（《明史·地理志一》：「廣宗府東少北」）。1377 年裁撤，1380 年复设。坐标取今天的广宗镇（Wikidata Q11061959）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

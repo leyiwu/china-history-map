@@ -1,0 +1,61 @@
+{
+  "id": "anping-zhending",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安平",
+      "trad": "安平",
+      "pinyin": "Anping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安平县",
+      "trad": "安平縣",
+      "pinyin": "Anping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.512,
+          38.2384
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省安平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府晋州的县城，在州城东北面（《明史·地理志一》：「安平州東北」）。坐标取今天的安平镇（Wikidata Q10946688）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

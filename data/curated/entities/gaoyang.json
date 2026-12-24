@@ -1,0 +1,61 @@
+{
+  "id": "gaoyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高阳",
+      "trad": "高陽",
+      "pinyin": "Gaoyang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高阳县",
+      "trad": "高陽縣",
+      "pinyin": "Gaoyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7728,
+          38.6902
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省高阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府安州的县城，在州城南面（《明史·地理志一》：「高陽州南」）。1370 年县城迁到这里，1375 年裁撤，1380 年复设。坐标取今天的高阳县城（Wikidata Q1196631）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

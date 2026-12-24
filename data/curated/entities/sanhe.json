@@ -1,0 +1,61 @@
+{
+  "id": "sanhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "三河",
+      "trad": "三河",
+      "pinyin": "Sanhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "三河县",
+      "trad": "三河縣",
+      "pinyin": "Sanhe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0701,
+          39.9808
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省三河市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府通州的县城，在州城东面（《明史·地理志一》：「三河州東」）。坐标取今天的三河市区（Wikidata Q132381）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "zhuozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "涿州",
+      "trad": "涿州",
+      "pinyin": "Zhuozhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9917,
+          39.4886
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省涿州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "顺天府的州城，在府城西南面，隔一百四十里（《明史·地理志一》：「東北距府百四十里」）。坐标取 Wikidata Q10388432（涿州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

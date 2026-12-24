@@ -1,0 +1,61 @@
+{
+  "id": "yongqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永清",
+      "trad": "永清",
+      "pinyin": "Yongqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永清县",
+      "trad": "永清縣",
+      "pinyin": "Yongqing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4928,
+          39.3211
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省永清县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府的县城，在府城南面（《明史·地理志一》：「永清府南」）。坐标取今天的永清县城（Wikidata Q111987338）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

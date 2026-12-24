@@ -1,0 +1,61 @@
+{
+  "id": "gaoyi-zhending",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高邑",
+      "trad": "高邑",
+      "pinyin": "Gaoyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高邑县",
+      "trad": "高邑縣",
+      "pinyin": "Gaoyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6088,
+          37.6069
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省高邑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府赵州的县城，在州城西南面（《明史·地理志一》：「高邑州西南」）。坐标取今天的高邑镇（Wikidata Q5521719）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

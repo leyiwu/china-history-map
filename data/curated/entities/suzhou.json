@@ -1,0 +1,52 @@
+{
+  "id": "suzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宿州",
+      "trad": "宿州",
+      "pinyin": "Suzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9789,
+          33.6361
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省宿州市埇桥区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "凤阳府的州城，在府城西北面，隔二百三十三里（《明史·地理志一》：「東南距府二百三十三里」）。1371 年改属凤阳府。坐标取今天的宿州市区（Wikidata Q28795183）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

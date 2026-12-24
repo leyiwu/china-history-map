@@ -1,0 +1,62 @@
+{
+  "id": "shidai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石埭",
+      "trad": "石埭",
+      "pinyin": "Shidai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "石埭县",
+      "trad": "石埭縣",
+      "pinyin": "Shidai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.95,
+          30.3764
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省黄山市黄山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chizhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "池州府的县城，在府城东南面（《明史·地理志一》：「石埭府東南」）。老县城广阳今天在太平湖水库底下（维基百科「石台县」）。坐标取 Wikidata Q28825347（广阳）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "zhwiki-shitai-xian"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "quyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曲阳",
+      "trad": "曲陽",
+      "pinyin": "Quyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "曲阳县",
+      "trad": "曲陽縣",
+      "pinyin": "Quyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6974,
+          38.619
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省曲阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府定州的县城，在州城西北面（《明史·地理志一》：「曲陽州西北」）。1369 年改属真定府。坐标取今天的曲阳县城（Wikidata Q998306）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

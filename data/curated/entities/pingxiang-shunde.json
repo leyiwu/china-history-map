@@ -1,0 +1,61 @@
+{
+  "id": "pingxiang-shunde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平乡",
+      "trad": "平鄉",
+      "pinyin": "Pingxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平乡县",
+      "trad": "平鄉縣",
+      "pinyin": "Pingxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9131,
+          36.9819
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省平乡县平乡镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城东面偏南（《明史·地理志一》：「平鄉府東少南」）。坐标取今天的平乡镇（Wikidata Q11060645）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

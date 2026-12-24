@@ -1,0 +1,61 @@
+{
+  "id": "feixiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "肥乡",
+      "trad": "肥鄉",
+      "pinyin": "Feixiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "肥乡县",
+      "trad": "肥鄉縣",
+      "pinyin": "Feixiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8064,
+          36.552
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省邯郸市肥乡区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广平府的县城，在府城东南面（《明史·地理志一》：「肥鄉府東南」）。坐标取今天的肥乡镇（Wikidata Q13770309）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

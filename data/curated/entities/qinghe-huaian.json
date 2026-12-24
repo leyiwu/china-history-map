@@ -1,0 +1,61 @@
+{
+  "id": "qinghe-huaian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清河",
+      "trad": "清河",
+      "pinyin": "Qinghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清河县",
+      "trad": "清河縣",
+      "pinyin": "Qinghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8939,
+          33.5804
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省淮安市淮阴区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "淮安府的县城，在府城西面（《明史·地理志一》：「清河府西」）。明末（崇祯末）县城才搬到东南面的甘罗城。坐标取 CHGIS SYS_ID 42769（清河县，1328–1642），原注「江苏淮阴县西南旧县」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili1"
+  ]
+}

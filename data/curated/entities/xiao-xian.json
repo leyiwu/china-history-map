@@ -1,0 +1,52 @@
+{
+  "id": "xiao-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "萧县",
+      "trad": "蕭縣",
+      "pinyin": "Xiao Xian",
+      "begin": 1577,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1577,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9409,
+          34.186
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省萧县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pengcheng",
+      "begin": 1577,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徐州的县城，在州城西南面（《明史·地理志一》：「蕭州西南」）。1577 年县城迁到这里。坐标取今天的萧县城（Wikidata Q1340916）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

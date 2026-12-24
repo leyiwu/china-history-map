@@ -1,0 +1,61 @@
+{
+  "id": "xiuning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "休宁",
+      "trad": "休寧",
+      "pinyin": "Xiuning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "休宁县",
+      "trad": "休寧縣",
+      "pinyin": "Xiuning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1828,
+          29.7895
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省休宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huizhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "徽州府的县城，在府城西面（《明史·地理志一》：「休寧府西」）。坐标取今天的休宁县城（Wikidata Q1197877）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

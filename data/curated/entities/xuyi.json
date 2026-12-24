@@ -1,0 +1,61 @@
+{
+  "id": "xuyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "盱眙",
+      "trad": "盱眙",
+      "pinyin": "Xuyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "盱眙县",
+      "trad": "盱眙縣",
+      "pinyin": "Xuyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5133,
+          32.9984
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省盱眙县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府泗州的县城，在州城南面（《明史·地理志一》：「盱眙州南」）。坐标取今天的盱眙县城（Wikidata Q773125）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

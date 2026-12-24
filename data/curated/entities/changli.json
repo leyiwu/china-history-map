@@ -1,0 +1,61 @@
+{
+  "id": "changli",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌黎",
+      "trad": "昌黎",
+      "pinyin": "Changli",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昌黎县",
+      "trad": "昌黎縣",
+      "pinyin": "Changli Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1602,
+          39.7065
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省昌黎县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongping",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "永平府的县城，在府城东南面（《明史·地理志一》：「昌黎府東南」）。坐标取今天的昌黎县城（Wikidata Q1062076）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

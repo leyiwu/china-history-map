@@ -1,0 +1,61 @@
+{
+  "id": "lincheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临城",
+      "trad": "臨城",
+      "pinyin": "Lincheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临城县",
+      "trad": "臨城縣",
+      "pinyin": "Lincheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4945,
+          37.441
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省临城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府赵州的县城，在州城西南面（《明史·地理志一》：「臨城州西南」）。坐标取今天的临城镇（Wikidata Q10877043）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

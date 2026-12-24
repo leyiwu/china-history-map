@@ -1,0 +1,61 @@
+{
+  "id": "jize",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鸡泽",
+      "trad": "雞澤",
+      "pinyin": "Jize",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "鸡泽县",
+      "trad": "雞澤縣",
+      "pinyin": "Jize Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8686,
+          36.9221
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省鸡泽县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广平府的县城，在府城东北面（《明史·地理志一》：「雞澤府東北」）。坐标取今天的鸡泽镇（Wikidata Q11174245）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

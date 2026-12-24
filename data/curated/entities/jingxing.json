@@ -1,0 +1,62 @@
+{
+  "id": "jingxing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "井陉",
+      "trad": "井陘",
+      "pinyin": "Jingxing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "井陉县",
+      "trad": "井陘縣",
+      "pinyin": "Jingxing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0183,
+          37.9987
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省井陉县天长镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府的县城，在府城西南面（《明史·地理志一》：「井陘府西南」）。1369 年改属真定府。县城 1958 年才搬到今天的微水镇（维基百科「天长镇」）。坐标取今天的天长镇（Wikidata Q7800165）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "zhwiki-tianchangzhen"
+  ]
+}

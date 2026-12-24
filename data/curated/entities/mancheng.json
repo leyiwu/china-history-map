@@ -1,0 +1,61 @@
+{
+  "id": "mancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "满城",
+      "trad": "滿城",
+      "pinyin": "Mancheng",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "满城县",
+      "trad": "滿城縣",
+      "pinyin": "Mancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3158,
+          38.9483
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省保定市满城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府的县城，在府城西面偏北（《明史·地理志一》：「滿城府西少北」）。1377 年裁撤，1380 年复设。坐标取今天的满城区（Wikidata Q245760）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

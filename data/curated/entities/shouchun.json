@@ -9,6 +9,14 @@
       "begin": 25,
       "end": 220,
       "level": "县"
+    },
+    {
+      "name": "寿州",
+      "trad": "壽州",
+      "pinyin": "Shouzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
     }
   ],
   "states": [
@@ -27,14 +35,44 @@
         "chgis-cnty",
         "hhs-jgz4"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7794,
+          32.5782
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "安徽寿县治"
   },
-  "notes": "九江郡属县。《郡国志》寿春条注引《汉官》：「刺史治」，与历阳条说法不同。 坐标取 CHGIS SYS_ID 43153（寿春县，-223–372）。",
+  "notes": "九江郡属县。《郡国志》寿春条注引《汉官》：「刺史治」，与历阳条说法不同。 坐标取 CHGIS SYS_ID 43153（寿春县，-223–372）。 明代：寿州，凤阳府的州城，在府城西面，隔一百八十里（《明史·地理志一》：「東距府一百八十里」）。坐标取今天的寿县城（Wikidata Q1349884）。",
   "sources": [
     "chgis-cnty",
-    "hhs-jgz4"
+    "hhs-jgz4",
+    "wikidata",
+    "mingshi-dili1"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
   ]
 }

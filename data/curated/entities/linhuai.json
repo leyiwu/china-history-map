@@ -1,0 +1,70 @@
+{
+  "id": "linhuai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临淮",
+      "trad": "臨淮",
+      "pinyin": "Linhuai",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临淮县",
+      "trad": "臨淮縣",
+      "pinyin": "Linhuai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    },
+    {
+      "name": "钟离",
+      "trad": "鍾離",
+      "pinyin": "Zhongli",
+      "alias": true,
+      "note": "旧称，元代的县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.616,
+          32.904
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省凤阳县临淮关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府的县城，在府城东北面（《明史·地理志一》：「臨淮府東北」）。元代叫钟离，1370 年改名。坐标取今天的临淮关镇（Wikidata Q10877183）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

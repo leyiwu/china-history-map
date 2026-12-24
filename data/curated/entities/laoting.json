@@ -1,0 +1,61 @@
+{
+  "id": "laoting",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐亭",
+      "trad": "樂亭",
+      "pinyin": "Laoting",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乐亭县",
+      "trad": "樂亭縣",
+      "pinyin": "Laoting Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.9068,
+          39.4245
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省乐亭县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongping",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "永平府滦州的县城，在州城东南面（《明史·地理志一》：「樂亭州東南」）。坐标取今天的乐亭县城（Wikidata Q1196580）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nanle",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南乐",
+      "trad": "南樂",
+      "pinyin": "Nanle",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南乐县",
+      "trad": "南樂縣",
+      "pinyin": "Nanle Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2001,
+          36.0774
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省南乐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在府城南面（《明史·地理志一》写作「南樂府東」，方向对不上）。坐标取今天的南乐县城关镇（Wikidata Q10929381）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

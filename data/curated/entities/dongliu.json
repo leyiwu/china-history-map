@@ -1,0 +1,61 @@
+{
+  "id": "dongliu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东流",
+      "trad": "東流",
+      "pinyin": "Dongliu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东流县",
+      "trad": "東流縣",
+      "pinyin": "Dongliu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.911,
+          30.2107
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省东至县东流镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chizhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "池州府的县城，在府城西面（《明史·地理志一》：「東流府西」）。坐标取今天的东流镇（Wikidata Q10870653）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

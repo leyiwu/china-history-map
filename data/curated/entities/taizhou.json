@@ -1,0 +1,52 @@
+{
+  "id": "taizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泰州",
+      "trad": "泰州",
+      "pinyin": "Taizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9178,
+          32.4928
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省泰州市海陵区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "扬州府的州城，在府城东面，隔一百二十里（《明史·地理志一》：「西距府百二十里」）。坐标取城里的泰州城隍庙（Wikidata Q11145060）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

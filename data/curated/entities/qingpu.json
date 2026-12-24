@@ -1,0 +1,61 @@
+{
+  "id": "qingpu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "青浦",
+      "trad": "青浦",
+      "pinyin": "Qingpu",
+      "begin": 1573,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "青浦县",
+      "trad": "青浦縣",
+      "pinyin": "Qingpu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1573,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1573,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1214,
+          31.1501
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市青浦区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "songjiang",
+      "begin": 1573,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "松江府的县城，在府城西北面（《明史·地理志一》：「青浦府西北」）。1542 年第一次设县，后来裁撤，1573 年在这里重设。坐标取今天的夏阳街道（Wikidata Q10932208）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "daicheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大城",
+      "trad": "大城",
+      "pinyin": "Daicheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大城县",
+      "trad": "大城縣",
+      "pinyin": "Daicheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6347,
+          38.6934
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省大城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府霸州的县城，在州城东南面（《明史·地理志一》：「大城州東南」）。坐标取今天的平舒镇（Wikidata Q11061264）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

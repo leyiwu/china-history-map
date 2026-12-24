@@ -1,0 +1,61 @@
+{
+  "id": "julu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "巨鹿",
+      "trad": "鉅鹿",
+      "pinyin": "Julu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "巨鹿县",
+      "trad": "鉅鹿縣",
+      "pinyin": "Julu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0309,
+          37.22
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省巨鹿县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺德府的县城，在府城东北面（《明史·地理志一》：「鉅鹿府東北」）。坐标取今天的巨鹿镇（Wikidata Q11058038）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

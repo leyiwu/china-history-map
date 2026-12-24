@@ -1,0 +1,61 @@
+{
+  "id": "yuanshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "元氏",
+      "trad": "元氏",
+      "pinyin": "Yuanshi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "元氏县",
+      "trad": "元氏縣",
+      "pinyin": "Yuanshi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5217,
+          37.7572
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省元氏县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府的县城，在府城西南面（《明史·地理志一》：「元氏府西南」）。坐标取今天的元氏县城（Wikidata Q1333559）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

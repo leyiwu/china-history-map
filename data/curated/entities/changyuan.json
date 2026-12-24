@@ -1,0 +1,61 @@
+{
+  "id": "changyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长垣",
+      "trad": "長垣",
+      "pinyin": "Changyuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长垣县",
+      "trad": "長垣縣",
+      "pinyin": "Changyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6896,
+          35.2041
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省长垣市蒲东街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府开州的县城，在州城南面（《明史·地理志一》：「長垣州南」）。1369 年县城迁到这里。坐标取今天的蒲东街道（Wikidata Q13775280）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

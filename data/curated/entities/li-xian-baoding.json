@@ -1,0 +1,52 @@
+{
+  "id": "li-xian-baoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蠡县",
+      "trad": "蠡縣",
+      "pinyin": "Li Xian",
+      "begin": 1375,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5778,
+          38.4922
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省蠡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1375,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府的县城，在府城南面偏东（《明史·地理志一》：「蠡府南少東」）。1369 年改属保定府，1375 年由州改县。坐标取今天的蠡县城（Wikidata Q1331611）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

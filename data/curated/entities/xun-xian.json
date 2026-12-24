@@ -1,0 +1,52 @@
+{
+  "id": "xun-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浚县",
+      "trad": "浚縣",
+      "pinyin": "Xun Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.544,
+          35.6716
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省浚县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在府城西南面（《明史·地理志一》：「浚府西南」）。1369 年由州改县；1550 年城又往山上挪了一点。坐标取今天的浚县城（Wikidata Q1198741）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

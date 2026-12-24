@@ -1,0 +1,61 @@
+{
+  "id": "wuqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武清",
+      "trad": "武清",
+      "pinyin": "Wuqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武清县",
+      "trad": "武清縣",
+      "pinyin": "Wuqing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.868,
+          39.5273
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "天津市武清区城关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府通州的县城，在州城南面（《明史·地理志一》：「武清州南」）。坐标取今天的武清区城关镇（Wikidata Q10929402）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

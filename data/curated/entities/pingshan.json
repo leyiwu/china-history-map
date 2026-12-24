@@ -1,0 +1,61 @@
+{
+  "id": "pingshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平山",
+      "trad": "平山",
+      "pinyin": "Pingshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平山县",
+      "trad": "平山縣",
+      "pinyin": "Pingshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1969,
+          38.2506
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省平山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府的县城，在府城西面偏北（《明史·地理志一》：「平山府西少北」）。坐标取今天的平山镇（Wikidata Q7195813）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xin-an-baoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新安",
+      "trad": "新安",
+      "pinyin": "Xin'an",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新安县",
+      "trad": "新安縣",
+      "pinyin": "Xin'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9289,
+          38.9322
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省安新县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府安州的县城，在州城东面偏北（《明史·地理志一》：「新安州東少北」）。1374 年裁撤，1380 年复设。坐标取今天的安新县城（Wikidata Q613683）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

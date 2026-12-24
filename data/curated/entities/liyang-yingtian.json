@@ -1,0 +1,61 @@
+{
+  "id": "liyang-yingtian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "溧阳",
+      "trad": "溧陽",
+      "pinyin": "Liyang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "溧阳县",
+      "trad": "溧陽縣",
+      "pinyin": "Liyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4786,
+          31.4174
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省溧阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianye",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "应天府的县城，在府城东南面（《明史·地理志一》：「溧陽府東南」）。1369 年由州改县。坐标取今天的溧阳市区（Wikidata Q1365505）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

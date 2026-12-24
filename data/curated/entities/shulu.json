@@ -1,0 +1,61 @@
+{
+  "id": "shulu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "束鹿",
+      "trad": "束鹿",
+      "pinyin": "Shulu",
+      "begin": 1368,
+      "end": 1622,
+      "level": "县"
+    },
+    {
+      "name": "束鹿县",
+      "trad": "束鹿縣",
+      "pinyin": "Shulu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1622
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1622,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3826,
+          38.0016
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省辛集市旧城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1368,
+      "end": 1622,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府祁州的县城，在州城东南面（《明史·地理志一》：「束鹿州東南」）。1622 年县城才搬走（「今治，天啓二年所徙」），这里是 1582 年还在用的老城。坐标取今天的旧城镇（Wikidata Q6203376）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

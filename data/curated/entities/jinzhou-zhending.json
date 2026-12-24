@@ -1,0 +1,52 @@
+{
+  "id": "jinzhou-zhending",
+  "kind": "site",
+  "names": [
+    {
+      "name": "晋州",
+      "trad": "晉州",
+      "pinyin": "Jinzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0434,
+          38.0273
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省晋州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "真定府的州城，在府城东面，隔九十里（《明史·地理志一》：「西距府九十里」）。坐标取今天的晋州镇（Wikidata Q6202912）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

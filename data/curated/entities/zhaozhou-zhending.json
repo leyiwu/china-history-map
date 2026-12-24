@@ -1,0 +1,52 @@
+{
+  "id": "zhaozhou-zhending",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赵州",
+      "trad": "趙州",
+      "pinyin": "Zhaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7775,
+          37.7527
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省赵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "真定府的州城，在府城南面，隔一百二十里（《明史·地理志一》：「北距府百二十里」）。坐标取今天的赵州镇（Wikidata Q8070614）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

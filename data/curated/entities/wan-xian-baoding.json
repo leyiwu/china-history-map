@@ -1,0 +1,52 @@
+{
+  "id": "wan-xian-baoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "完县",
+      "trad": "完縣",
+      "pinyin": "Wan Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1283,
+          38.8355
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省顺平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府的县城，在府城西面（《明史·地理志一》：「完府西」）。1369 年由州改县。坐标取今天的蒲阳镇（Wikidata Q13859056）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

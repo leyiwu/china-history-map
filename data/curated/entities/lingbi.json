@@ -1,0 +1,61 @@
+{
+  "id": "lingbi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵璧",
+      "trad": "靈璧",
+      "pinyin": "Lingbi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵璧县",
+      "trad": "靈璧縣",
+      "pinyin": "Lingbi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5468,
+          33.5423
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省灵璧县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府宿州的县城，在州城东面（《明史·地理志一》：「靈璧州東」）。坐标取今天的灵璧县城（Wikidata Q1198802）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

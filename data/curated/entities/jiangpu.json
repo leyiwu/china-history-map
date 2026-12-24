@@ -1,0 +1,61 @@
+{
+  "id": "jiangpu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江浦",
+      "trad": "江浦",
+      "pinyin": "Jiangpu",
+      "begin": 1392,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "江浦县",
+      "trad": "江浦縣",
+      "pinyin": "Jiangpu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1392,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.624,
+          32.0615
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省南京市浦口区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianye",
+      "begin": 1392,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "应天府的县城，在府城西面（《明史·地理志一》：「江浦府西」）。1376 年设县，1392 年县城迁到这里。坐标取 Wikidata Q11134694（江浦县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

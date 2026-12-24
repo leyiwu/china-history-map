@@ -1,0 +1,61 @@
+{
+  "id": "luhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "六合",
+      "trad": "六合",
+      "pinyin": "Luhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "六合县",
+      "trad": "六合縣",
+      "pinyin": "Luhe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8375,
+          32.3473
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省南京市六合区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianye",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "应天府的县城，在府城北面（《明史·地理志一》写作「六合府西北」）。1389 年改属应天府。坐标取今天的六合区（Wikidata Q1197761）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

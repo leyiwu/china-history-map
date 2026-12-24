@@ -1,0 +1,61 @@
+{
+  "id": "nangong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南宫",
+      "trad": "南宮",
+      "pinyin": "Nangong",
+      "begin": 1480,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南宫县",
+      "trad": "南宮縣",
+      "pinyin": "Nangong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1480,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1480,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3803,
+          37.3606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省南宫市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhending",
+      "begin": 1480,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "真定府冀州的县城，在州城南面偏西（《明史·地理志一》：「南宮州南少西」）。1480 年县城迁到这里。坐标取今天的南宫市区（Wikidata Q1014384）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

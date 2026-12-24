@@ -1,0 +1,52 @@
+{
+  "id": "yingzhou-fengyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "颍州",
+      "trad": "潁州",
+      "pinyin": "Yingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8044,
+          32.8986
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省阜阳市颍州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "凤阳府的州城，在府城西面，隔四百四十里（《明史·地理志一》：「東距府四百四十里」）。1371 年改属凤阳府。坐标取 Wikidata Q10566197（颍州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

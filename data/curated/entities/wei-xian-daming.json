@@ -1,0 +1,52 @@
+{
+  "id": "wei-xian-daming",
+  "kind": "site",
+  "names": [
+    {
+      "name": "魏县",
+      "trad": "魏縣",
+      "pinyin": "Wei Xian",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9297,
+          36.3604
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省魏县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "daming",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大名府的县城，在府城西面偏北（《明史·地理志一》：「魏府西少北」）。1370 年县城迁到这里。坐标取今天的魏城镇（Wikidata Q13776833）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

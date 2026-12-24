@@ -1,0 +1,61 @@
+{
+  "id": "lishui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "溧水",
+      "trad": "溧水",
+      "pinyin": "Lishui",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "溧水县",
+      "trad": "溧水縣",
+      "pinyin": "Lishui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.0231,
+          31.6529
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省南京市溧水区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianye",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "应天府的县城，在府城东南面（《明史·地理志一》写作「溧水府東」）。1369 年由州改县。坐标取今天的溧水区（Wikidata Q1197700）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

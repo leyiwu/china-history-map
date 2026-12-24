@@ -1,0 +1,52 @@
+{
+  "id": "qizhou-baoding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "祁州",
+      "trad": "祁州",
+      "pinyin": "Qizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3139,
+          38.4119
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省安国市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "保定府的州城，在府城南面，隔一百二十里（《明史·地理志一》：「北距府百二十里」）。坐标取今天的药都街道（Wikidata Q13874074）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

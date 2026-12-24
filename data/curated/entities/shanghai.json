@@ -1,0 +1,61 @@
+{
+  "id": "shanghai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上海",
+      "trad": "上海",
+      "pinyin": "Shanghai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上海县",
+      "trad": "上海縣",
+      "pinyin": "Shanghai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4867,
+          31.224
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "上海市黄浦区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "songjiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "松江府的县城，在府城东北面（《明史·地理志一》：「上海府東北」）。坐标取今天的上海市区（Wikidata Q10867816）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

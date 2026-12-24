@@ -1,0 +1,52 @@
+{
+  "id": "sizhou-fengyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泗州",
+      "trad": "泗州",
+      "pinyin": "Sizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4779,
+          33.0316
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省盱眙县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "凤阳府的州城，在府城东面，隔二百十里（《明史·地理志一》：「西距府二百十里」）。坐标取泗州城遗址（Wikidata Q15931289）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

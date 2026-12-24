@@ -1,0 +1,61 @@
+{
+  "id": "jiangyin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江阴",
+      "trad": "江陰",
+      "pinyin": "Jiangyin",
+      "begin": 1367,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "江阴县",
+      "trad": "江陰縣",
+      "pinyin": "Jiangyin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2653,
+          31.9087
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省江阴市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changzhou",
+      "begin": 1367,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "常州府的县城，在府城东北面（《明史·地理志一》写作「江陰府西北」，方向对不上）。1367 年由州改县。坐标取今天的江阴市区（Wikidata Q1015823）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

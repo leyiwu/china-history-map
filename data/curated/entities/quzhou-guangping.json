@@ -1,0 +1,61 @@
+{
+  "id": "quzhou-guangping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曲周",
+      "trad": "曲周",
+      "pinyin": "Quzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "曲周县",
+      "trad": "曲周縣",
+      "pinyin": "Quzhou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.946,
+          36.7888
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省曲周县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广平府的县城，在府城东北面（《明史·地理志一》：「曲周府東北」）。坐标取今天的曲周镇（Wikidata Q11090600）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

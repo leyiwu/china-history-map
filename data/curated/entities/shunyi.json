@@ -1,0 +1,70 @@
+{
+  "id": "shunyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "顺义",
+      "trad": "順義",
+      "pinyin": "Shunyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "顺义县",
+      "trad": "順義縣",
+      "pinyin": "Shunyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "顺州",
+      "trad": "順州",
+      "pinyin": "Shunzhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6561,
+          40.129
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市顺义区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府昌平州的县城，在州城东面偏南（《明史·地理志一》：「順義州東少南」）。元代叫顺州，1368 年改名。坐标取今天的光明街道（Wikidata Q10890395）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

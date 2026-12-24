@@ -1,0 +1,61 @@
+{
+  "id": "yixing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宜兴",
+      "trad": "宜興",
+      "pinyin": "Yixing",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宜兴县",
+      "trad": "宜興縣",
+      "pinyin": "Yixing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.8239,
+          31.3697
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省宜兴市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "常州府的县城，在府城南面（《明史·地理志一》：「宜興府南」）。1369 年由州改县。坐标取今天的宜兴市区（Wikidata Q1015788）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

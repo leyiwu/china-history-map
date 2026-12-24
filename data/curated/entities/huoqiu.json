@@ -1,0 +1,61 @@
+{
+  "id": "huoqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "霍丘",
+      "trad": "霍丘",
+      "pinyin": "Huoqiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "霍丘县",
+      "trad": "霍丘縣",
+      "pinyin": "Huoqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.268,
+          32.3339
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省霍邱县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府寿州的县城，在州城西南面（《明史·地理志一》：「霍丘州西南」）。坐标取今天的霍邱县城关镇（Wikidata Q10929548）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

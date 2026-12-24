@@ -1,0 +1,61 @@
+{
+  "id": "nanling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南陵",
+      "trad": "南陵",
+      "pinyin": "Nanling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南陵县",
+      "trad": "南陵縣",
+      "pinyin": "Nanling Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3248,
+          30.9162
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省南陵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ningguo",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "宁国府的县城，在府城西面（《明史·地理志一》：「南陵府西」）。坐标取今天的南陵县城（Wikidata Q1197961）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

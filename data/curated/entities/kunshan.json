@@ -1,0 +1,61 @@
+{
+  "id": "kunshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昆山",
+      "trad": "崑山",
+      "pinyin": "Kunshan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昆山县",
+      "trad": "崑山縣",
+      "pinyin": "Kunshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9525,
+          31.3858
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省昆山市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wu-xian",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "苏州府的县城，在府城东面（《明史·地理志一》：「崑山府東」）。1369 年由州改县。坐标取今天的玉山镇（Wikidata Q13819521）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

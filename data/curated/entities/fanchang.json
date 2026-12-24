@@ -1,0 +1,61 @@
+{
+  "id": "fanchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "繁昌",
+      "trad": "繁昌",
+      "pinyin": "Fanchang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "繁昌县",
+      "trad": "繁昌縣",
+      "pinyin": "Fanchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1963,
+          31.0828
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省芜湖市繁昌区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiping-nanzhi",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太平府的县城，在府城西南面（《明史·地理志一》：「繁昌府西南」）。坐标取今天的繁昌区（Wikidata Q1197783）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

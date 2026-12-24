@@ -1,0 +1,61 @@
+{
+  "id": "dingxing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定兴",
+      "trad": "定興",
+      "pinyin": "Dingxing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "定兴县",
+      "trad": "定興縣",
+      "pinyin": "Dingxing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7849,
+          39.2657
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省定兴县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府的县城，在府城北面偏东（《明史·地理志一》：「定興府北少東」）。1373 年改属保定府。坐标取今天的定兴镇（Wikidata Q10948514）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

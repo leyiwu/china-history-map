@@ -1,0 +1,61 @@
+{
+  "id": "boye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "博野",
+      "trad": "博野",
+      "pinyin": "Boye",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "博野县",
+      "trad": "博野縣",
+      "pinyin": "Boye Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4518,
+          38.4561
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省博野县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoding",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保定府的县城，在府城南面（《明史·地理志一》：「博野府南」）。1373 年改属保定府。坐标取今天的博野镇（Wikidata Q10909573）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

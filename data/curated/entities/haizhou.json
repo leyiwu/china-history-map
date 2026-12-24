@@ -1,0 +1,61 @@
+{
+  "id": "haizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海州",
+      "trad": "海州",
+      "pinyin": "Haizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "海宁州",
+      "trad": "海寧州",
+      "pinyin": "Haining Zhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1331,
+          34.5725
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省连云港市海州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huai-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "淮安府的州城，在府城北面，隔二百七十里（《明史·地理志一》：「南距府二百七十里」）。元代叫海宁州，洪武初年改名。坐标取 Wikidata Q10387506（海州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

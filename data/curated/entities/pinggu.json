@@ -1,0 +1,61 @@
+{
+  "id": "pinggu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平谷",
+      "trad": "平谷",
+      "pinyin": "Pinggu",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平谷县",
+      "trad": "平谷縣",
+      "pinyin": "Pinggu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0939,
+          40.1383
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市平谷区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府蓟州的县城，在州城西北面（《明史·地理志一》：「平谷州西北」）。1377 年裁撤，1380 年复设。坐标取今天的平谷镇（Wikidata Q13665082）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

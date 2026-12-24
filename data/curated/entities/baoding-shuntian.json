@@ -1,0 +1,61 @@
+{
+  "id": "baoding-shuntian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保定",
+      "trad": "保定",
+      "pinyin": "Baoding",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "保定县",
+      "trad": "保定縣",
+      "pinyin": "Baoding Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3574,
+          39.0032
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省文安县新镇镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺天府霸州的县城，在州城南面偏西（《明史·地理志一》：「保定州南少西」）。1374 年裁撤，1380 年复设。坐标取今天的新镇镇（Wikidata Q11084462）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

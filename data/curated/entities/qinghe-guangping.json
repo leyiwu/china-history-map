@@ -1,0 +1,61 @@
+{
+  "id": "qinghe-guangping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清河",
+      "trad": "清河",
+      "pinyin": "Qinghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清河县",
+      "trad": "清河縣",
+      "pinyin": "Qinghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6295,
+          37.0798
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省清河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangping",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广平府的县城，在府城东北面（《明史·地理志一》：「清河府東北」）。1373 年改属广平府。坐标取贝州故城遗址（Wikidata Q17039067）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

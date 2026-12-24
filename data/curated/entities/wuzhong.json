@@ -9,6 +9,14 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "蓟州",
+      "trad": "薊州",
+      "pinyin": "Jizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
     }
   ],
   "states": [
@@ -27,6 +35,23 @@
         "wikidata",
         "zhwiki-wuzhong"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.4014,
+          40.0442
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
@@ -41,14 +66,24 @@
       "sourceIds": [
         "hhs-jgz5"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "ji-xian",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
     }
   ],
-  "notes": "右北平郡属县，田畴的家乡（「右北平無終人也」，《三国志·田畴传》）。建安十二年（207 年）曹操北征乌桓，「夏五月，至無終」；七月大水，沿海的路不通，田畴做向导，改走卢龙塞（《武帝纪》）。 坐标依据：Wikidata Q13686303（渔阳镇）。",
+  "notes": "右北平郡属县，田畴的家乡（「右北平無終人也」，《三国志·田畴传》）。建安十二年（207 年）曹操北征乌桓，「夏五月，至無終」；七月大水，沿海的路不通，田畴做向导，改走卢龙塞（《武帝纪》）。 坐标依据：Wikidata Q13686303（渔阳镇）。 明代：蓟州，顺天府的州城，在府城东面，隔二百里（《明史·地理志一》：「西距府二百里」）。坐标取 Wikidata Q10513706（蓟州）。",
   "sources": [
     "wikidata",
     "zhwiki-wuzhong",
     "hhs-jgz5",
     "sgz-1",
-    "sgz-11"
+    "sgz-11",
+    "mingshi-dili1"
   ]
 }

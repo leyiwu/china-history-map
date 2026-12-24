@@ -1,0 +1,61 @@
+{
+  "id": "tianchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "天长",
+      "trad": "天長",
+      "pinyin": "Tianchang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "天长县",
+      "trad": "天長縣",
+      "pinyin": "Tianchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.0041,
+          32.6853
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省天长市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengyang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤阳府泗州的县城，在州城东南面（《明史·地理志一》：「天長州東南」）。坐标取今天的天长市区（Wikidata Q1022909）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1"
+  ]
+}

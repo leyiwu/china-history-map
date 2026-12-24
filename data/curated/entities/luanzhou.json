@@ -1,0 +1,52 @@
+{
+  "id": "luanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "滦州",
+      "trad": "灤州",
+      "pinyin": "Luanzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.749,
+          39.7499
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省滦州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongping",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "永平府的州城，在府城西南面，隔四十里（《明史·地理志一》：「東北距府四十里」）。坐标取今天的古城街道（OpenStreetMap 节点 6598888259）。",
+  "sources": [
+    "osm",
+    "mingshi-dili1"
+  ]
+}
