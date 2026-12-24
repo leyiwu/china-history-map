@@ -2,7 +2,7 @@
 
 输入：
   - data/curated/entities/*.json：两京十三司（没有上级的行政辖区）和它们的治所；四个都司、行都司（part_of → 一级政区）和它们的治所；
-    隶属它们的城（府、直隶州、卫、土司的治所，辽东的卫城）
+    隶属它们的城（府、直隶州、卫、土司的治所，辽东的卫城）。属州和县的记录不用，它们的「隶属」写的是府城，点用下面那一份
   - data/local/ming-seeds-1582.geojson：《明史·地理志》的府州县和卫所、土司 1582 年的治所点（scripts/build_ming_seeds.py 生成，只留本机）。
     大多取自 CHGIS V6 1582 年的点；CHGIS 缺的，用清代同一座城或同名治所的点补，靠近省界的二十来处再用今天县城的位置（Wikidata）补
   - data/raw/natural-earth/ne_10m_land.zip：海岸线（公有领域，见该目录 README）
@@ -151,6 +151,9 @@ seats_of = {s: i for i in admins for s in rel_at(admins[i], "seat_of")}
 for i, e in entities.items():
     p = point_at(e)
     if e["kind"] not in ("site", "pass") or not exists(e) or p is None:
+        continue
+    # 成批补录的属州、县 6、7 级才出现（src/config.ts 的 lesserTown），一级政区的名字是给缩小时看的，不用让它们
+    if any(within(x) and x.get("prominence", e.get("prominence")) in (3, 4) for x in e["states"]):
         continue
     if any(r["type"] == "capital_of" and r["begin"] <= YEAR for r in e.get("relations", [])):
         capitals.append(p)
