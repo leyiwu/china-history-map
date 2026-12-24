@@ -3,6 +3,8 @@ import type { Map as MLMap, MapTouchEvent, Point } from "maplibre-gl";
 
 /** 手指点了一下，等这么久（毫秒）看有没有第二下。真手机上量到的连点两下，中间隔 53 到 146 毫秒 */
 const WAIT = 250;
+/** 其中最后这一段（毫秒）单独数。慢一点的手机，画那个红圈就要忙一阵，第二下按了也得排队；忙完再数这一段，它才来得及 */
+const LAST = 100;
 /** 按下比这久（毫秒）、动得比这远（像素），就不是点，是按住或者拖。照 MapLibre */
 const LONG = 500;
 const NEAR = 30;
@@ -40,7 +42,12 @@ export function useDoubleTap(map: MLMap | null) {
     };
     tap.current = (go, drop) => {
       if (!first) return go(); // 鼠标点的
-      held = { go, drop, timer: window.setTimeout(() => settle("go"), Math.max(0, WAIT - (performance.now() - first.time))) };
+      const h: Held = { go, drop, timer: 0 };
+      h.timer = window.setTimeout(
+        () => (h.timer = window.setTimeout(() => settle("go"), LAST)),
+        first.time + WAIT - LAST - performance.now(),
+      );
+      held = h;
     };
     const start = ({ point, points, originalEvent: e }: MapTouchEvent) => {
       again = points.length === 1 && !!first && e.timeStamp - first.time < WAIT && point.dist(first.at) < NEAR;
