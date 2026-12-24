@@ -908,8 +908,10 @@ export function coverBelow(map: MLMap, card: HTMLElement | null): number {
   return c && c.width > m.width - 1 ? m.bottom - c.top : 0;
 }
 
+/** 电脑上的详情卡在右边，占这么宽（像素） */
+const CARD = 380;
 /** 四边让出详情卡占的地方：地图把剩下那一块的正中当作自己的中心，之后倾斜、转动也绕着它 */
-const clearOfCard = (cover: number) => ({ top: 0, bottom: cover, left: 0, right: cover ? 0 : 380 });
+const clearOfCard = (cover: number) => ({ top: 0, bottom: cover, left: 0, right: cover ? 0 : CARD });
 
 /**
  * 去一个地方，放在看得见的那一块地图的正中。cover 见 coverBelow；keepZoom：点的放大级别不变；
@@ -927,20 +929,25 @@ export function flyToGeometry(map: MLMap, g: Geometry, cover: number, keepZoom =
     else if (Array.isArray(c)) c.forEach(walk);
   };
   walk((g as { coordinates: unknown }).coordinates);
-  // 手机上只露出一条，四周少留一点；几个候选点的，要放得下红圈和写在下面的名字。absolutePadding：不把上一次让出的地方再加一遍（加起来放不下，地图库就不动了）
+  // 手机上只露出一条，四周少留一点；几个候选点的，要放得下红圈和写在下面的名字
   const edge = Math.min(g.type === "MultiPoint" ? BELOW : 24, (map.getContainer().clientHeight - cover) / 6);
+  // 上一次给详情卡让出的地方，地图库会再加一遍，地方就显得太小（手机上放不下，干脆不动了）。手机上整个换掉（absolutePadding）；
+  // 电脑上先减掉，不换：换了，地图的中心就不在画面正中，发出去的链接会偏
+  const had = map.getPadding();
   map.fitBounds(b, {
     ...(cover
       ? { padding: { top: edge, bottom: cover + edge, left: edge, right: edge }, absolutePadding: true }
-      : { padding: { top: 90, bottom: 60, left: 250, right: 420 } }),
+      : { padding: { top: 90 - (had.top ?? 0), bottom: 60 - (had.bottom ?? 0), left: 250 - (had.left ?? 0), right: CARD + 40 - (had.right ?? 0) }, absolutePadding: false }),
     maxZoom: zoom ?? 9.5,
     pitch: map.getPitch(),
   });
 }
 
-/** 在地图上点选的不飞过去。手机上弹出来的详情卡会盖住它，才把它挪到还看得见的那一条的正中；看得见的不动 */
+/** 在地图上点选的不飞过去。弹出来的详情卡（手机上在底部，电脑上在右边）会盖住它，才把它挪到还看得见的那一块的正中；看得见的不动 */
 export function uncover(map: MLMap, at: LngLatLike, cover: number) {
-  if (cover && map.project(at).y > map.getContainer().clientHeight - cover - BELOW) map.easeTo({ center: at, padding: clearOfCard(cover) });
+  const { x, y } = map.project(at), { clientWidth: w, clientHeight: h } = map.getContainer();
+  // 卡片离画面右边 12 像素，红圈半径 17 像素，圈要露全
+  if (cover ? y > h - cover - BELOW : x > w - CARD - 30) map.easeTo({ center: at, padding: clearOfCard(cover) });
 }
 
 /** 画湖泽图标：淡蓝底、三道水波、两丛芦苇（2 倍像素） */
