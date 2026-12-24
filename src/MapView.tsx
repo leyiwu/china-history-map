@@ -9,7 +9,7 @@ import type { FeatureCollection, Geometry } from "geojson";
 import { buildStyle, modernGroupOf } from "./mapStyle";
 import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
-import { LAND_GROUPS, RIVER_NAMES, SPOTS_UNTIL, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, peakIcon, riverNames, sketchRiverSpots, solidRivers, wallRemains } from "./landscape";
+import { LAND_GROUPS, RIVER_NAMES, SPOTS_UNTIL, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, landSpots, peakIcon, riverNames, sketchRiverSpots, solidRivers, wallRemains } from "./landscape";
 import { THEME } from "./theme";
 
 export type LayerVisibility = {
@@ -861,6 +861,7 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
   for (const id of [...["hist-site-label", "capital-label"].flatMap(tierIds), "jun-label-all"])
     for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
+  for (const id of tierIds("land-label")) map.setLayoutProperty(id, "text-variable-anchor-offset", landSpots(0, namesAvoidDots) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
   // 图标占的位只挡河名；山名等圆点、顺着线写的河名都摆好了再写，写不下的，放大了再写。缩小看时的河名备的地方多，比山名还后摆
   const move = (ids: string[], before: string) => ids.forEach((id) => map.moveLayer(id, before));

@@ -210,12 +210,24 @@ export const landIcon = {
 };
 
 /** 山、岛、湖的名字：写在图标的下、左、右、上，哪边有空写哪边（图标比较宽，左右离远一点）；岛没有图标，写在正中。选中的套着红圈，名字写在圈外面，离正中 ring 像素 */
-const around = (below: number, beside: number) => ["literal", ["top", [0, below], "right", [-beside, 0], "left", [beside, 0], "bottom", [0, -below - 0.15]]];
+const around = (below: number, beside: number, more = false) => {
+  const above = -below - 0.15;
+  const spots: unknown[] = ["top", [0, below], "right", [-beside, 0], "left", [beside, 0], "bottom", [0, above]];
+  // 这四处都写不下的，挪开一点再试
+  if (more)
+    spots.push(
+      ...[0.5, 1].flatMap((d) => ["top", [-d, below], "top", [d, below], "bottom", [-d, above], "bottom", [d, above]]),
+      ...[0.4, 0.8].flatMap((d) => ["right", [-beside, d], "right", [-beside, -d], "left", [beside, d], "left", [beside, -d]]),
+    );
+  return ["literal", spots];
+};
 const isIsland = ["==", kind, "island"];
 const LAND_SIZE = [11, 13, 15]; // 山名、湖名的字号
 const isLake = isKind("lake", "lake-name");
-const besideIcon = (ring: number) => (size: number) =>
-  ["case", isIsland, ["literal", ["center", [0, 0]]], ["==", kind, "lake-name"], around(0.7, 0.7), ring ? around(ring / size, ring / size) : around(0.7, 1)];
+const besideIcon = (ring: number, more: boolean) => (size: number) =>
+  ["case", isIsland, ["literal", ["center", [0, 0]]], ["==", kind, "lake-name"], around(0.7, 0.7, more), ring ? around(ring / size, ring / size) : around(0.7, 1, more)];
+/** more：多备几处（城名多、占掉好些地方的年代打开，见 MapView.tsx 的 applyVisibility） */
+export const landSpots = (ring = 0, more = false) => zooms(...(LAND_SIZE.map(besideIcon(ring, more)) as [unknown, unknown, unknown]));
 export const landLabel = (ring = 0) => ({
   type: "symbol",
   source: "hist",
@@ -226,7 +238,7 @@ export const landLabel = (ring = 0) => ({
     "text-font": FONT,
     "text-size": zooms(["case", isIsland, 12, LAND_SIZE[0]], ["case", isIsland, 15, LAND_SIZE[1]], LAND_SIZE[2]),
     "text-letter-spacing": ["case", isIsland, 0.15, isLake, 0.05, 0],
-    "text-variable-anchor-offset": zooms(...(LAND_SIZE.map(besideIcon(ring)) as [unknown, unknown, unknown])),
+    "text-variable-anchor-offset": landSpots(ring),
   },
   paint: {
     "text-color": [
