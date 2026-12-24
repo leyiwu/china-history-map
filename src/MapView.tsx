@@ -122,7 +122,7 @@ const HIST_LAYERS = {
   histFrontier: ["frontier-dot", "frontier-label"],
 };
 /**
- * 名字避开圆点的年代，圆点密，名字可以写在自己圆点周围的 64 处，哪里空写哪里，靠前的先试。偏移以字号为单位。
+ * 名字避开圆点的年代，圆点密，城名和二级政区的名字可以写在自己圆点周围的 64 处，哪里空写哪里，靠前的先试。偏移以字号为单位。
  * 前八处就是别的年代用的那八处（下、上、左右、四角；行高从 1.2 改成 1，上下各补 0.1，字离圆点还是一样远），
  * 然后左右、上下各挪一点；都放不下，离圆点远半个字再试一圈。
  */
@@ -823,7 +823,7 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
   // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）
   const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
-  for (const id of tierIds("hist-site-label"))
+  for (const id of [...tierIds("hist-site-label"), ...tierIds("jun-label")])
     for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
   // 图标占的位只挡河名；山名等圆点、河名都摆好了再写，写不下的，放大了再写
