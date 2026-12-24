@@ -1,0 +1,61 @@
+{
+  "id": "taikang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太康",
+      "trad": "太康",
+      "pinyin": "Taikang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太康县",
+      "trad": "太康縣",
+      "pinyin": "Taikang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8544,
+          34.0645
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省太康县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城东南面（《明史·地理志三》：「太康府東南」）。坐标取今天的太康县城（Wikidata Q662019）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "qingyuan-taiyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清源",
+      "trad": "清源",
+      "pinyin": "Qingyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清源县",
+      "trad": "清源縣",
+      "pinyin": "Qingyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.35,
+          37.603
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省清徐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城西南面（《明史·地理志二》：「清源府西南」）。坐标取今天的清源镇（Wikidata Q14013717）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

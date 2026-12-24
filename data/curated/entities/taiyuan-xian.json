@@ -1,0 +1,70 @@
+{
+  "id": "taiyuan-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太原",
+      "trad": "太原",
+      "pinyin": "Taiyuan",
+      "begin": 1375,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太原县",
+      "trad": "太原縣",
+      "pinyin": "Taiyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1375,
+      "end": 1644
+    },
+    {
+      "name": "平晋",
+      "trad": "平晉",
+      "pinyin": "Pingjin",
+      "alias": true,
+      "note": "旧称，元代的县名",
+      "begin": 1375,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4755,
+          37.7281
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省太原市晋源区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1375,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城西南面（《明史·地理志二》：「太原府西南」）。元代叫平晋，1371 年县城迁到这里，1375 年改名。坐标取今天的晋源街道（Wikidata Q11089378）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

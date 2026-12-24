@@ -1,0 +1,52 @@
+{
+  "id": "xing-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴县",
+      "trad": "興縣",
+      "pinyin": "Xing Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1305,
+          38.4599
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省兴县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府岢岚州的县城，在州城西南面（《明史·地理志二》：「興州西南」）。1369 年由州改县。坐标取今天的兴县城（Wikidata Q1197426）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

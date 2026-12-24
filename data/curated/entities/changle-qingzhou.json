@@ -1,0 +1,61 @@
+{
+  "id": "changle-qingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌乐",
+      "trad": "昌樂",
+      "pinyin": "Changle",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昌乐县",
+      "trad": "昌樂縣",
+      "pinyin": "Changle Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8413,
+          36.7005
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省昌乐县宝城街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城东面（《明史·地理志二》：「昌樂府東」）。洪武年间从西北面的老城搬到这里。坐标取今天的宝城街道（Wikidata Q10949328）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

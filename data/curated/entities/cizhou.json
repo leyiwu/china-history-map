@@ -1,0 +1,52 @@
+{
+  "id": "cizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "磁州",
+      "trad": "磁州",
+      "pinyin": "Cizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3739,
+          36.3549
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省磁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangde",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "彰德府的州城，在府城北面，隔七十里（《明史·地理志三》：「南距府七十里」）。1369 年改属彰德府。坐标取今天的磁州镇（Wikidata Q13769087）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

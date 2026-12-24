@@ -1,0 +1,61 @@
+{
+  "id": "xiayi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "夏邑",
+      "trad": "夏邑",
+      "pinyin": "Xiayi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "夏邑县",
+      "trad": "夏邑縣",
+      "pinyin": "Xiayi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1263,
+          34.2343
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省夏邑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "归德府的县城，在府城东面（《明史·地理志三》：「夏邑府東」）。1545 年改属归德府。坐标取今天的夏邑县城关镇（Wikidata Q10929397）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

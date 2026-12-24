@@ -1,0 +1,61 @@
+{
+  "id": "gaoping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高平",
+      "trad": "高平",
+      "pinyin": "Gaoping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高平县",
+      "trad": "高平縣",
+      "pinyin": "Gaoping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9259,
+          35.7911
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省高平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zezhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泽州的县城，在州城北面偏东（《明史·地理志二》：「高平州北少東」）。坐标取今天的高平市区（Wikidata Q1363661）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

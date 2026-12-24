@@ -1,0 +1,61 @@
+{
+  "id": "xingyang-kaifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荥阳",
+      "trad": "滎陽",
+      "pinyin": "Xingyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荥阳县",
+      "trad": "滎陽縣",
+      "pinyin": "Xingyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3703,
+          34.7884
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省荥阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府郑州的县城，在州城西面（《明史·地理志三》：「滎陽州西」）。坐标取今天的索河街道（Wikidata Q13680050）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

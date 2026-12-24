@@ -1,0 +1,62 @@
+{
+  "id": "feicheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "肥城",
+      "trad": "肥城",
+      "pinyin": "Feicheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "肥城县",
+      "trad": "肥城縣",
+      "pinyin": "Feicheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7755,
+          36.2292
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省肥城市老城街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城西南面（《明史·地理志二》：「肥城府西南」）。1369 年改属济南府。县城 1980 年才搬到今天的肥城市区（维基百科「肥城市」）。坐标取今天的老城街道（Wikidata Q14785193）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "zhwiki-feicheng"
+  ]
+}

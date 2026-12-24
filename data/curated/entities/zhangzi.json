@@ -1,0 +1,61 @@
+{
+  "id": "zhangzi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长子",
+      "trad": "長子",
+      "pinyin": "Zhangzi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长子县",
+      "trad": "長子縣",
+      "pinyin": "Zhangzi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8792,
+          36.1189
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省长子县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lu-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潞安府的县城，在府城西面偏南（《明史·地理志二》：「長子府西少南」）。坐标取今天的长子县城（Wikidata Q197400）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

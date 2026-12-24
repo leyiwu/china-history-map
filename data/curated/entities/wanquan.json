@@ -1,0 +1,61 @@
+{
+  "id": "wanquan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "万泉",
+      "trad": "萬泉",
+      "pinyin": "Wanquan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "万泉县",
+      "trad": "萬泉縣",
+      "pinyin": "Wanquan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8001,
+          35.3623
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省万荣县万泉乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府蒲州的县城，在州城东北面（《明史·地理志二》：「萬泉州東北」）。坐标取今天的万泉乡（Wikidata Q10865105）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

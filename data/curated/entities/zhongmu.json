@@ -1,0 +1,61 @@
+{
+  "id": "zhongmu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中牟",
+      "trad": "中牟",
+      "pinyin": "Zhongmu",
+      "begin": 1457,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "中牟县",
+      "trad": "中牟縣",
+      "pinyin": "Zhongmu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1457,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1457,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0108,
+          34.7264
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省中牟县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1457,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城西面（《明史·地理志三》：「中牟府西」）。天顺年间县城迁到这里，《明史》没写哪一年，从 1457 年算起。坐标取今天的中牟县城（Wikidata Q113491852）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

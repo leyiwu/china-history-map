@@ -1,0 +1,61 @@
+{
+  "id": "mengyin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒙阴",
+      "trad": "蒙陰",
+      "pinyin": "Mengyin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "蒙阴县",
+      "trad": "蒙陰縣",
+      "pinyin": "Mengyin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9552,
+          35.7103
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省蒙阴县蒙阴街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城西南面（《明史·地理志二》：「蒙陰府西南」）。坐标取今天的蒙阴街道（Wikidata Q14800499）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

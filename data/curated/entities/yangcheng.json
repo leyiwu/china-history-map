@@ -1,0 +1,61 @@
+{
+  "id": "yangcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳城",
+      "trad": "陽城",
+      "pinyin": "Yangcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳城县",
+      "trad": "陽城縣",
+      "pinyin": "Yangcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4166,
+          35.4843
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省阳城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zezhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泽州的县城，在州城西面（《明史·地理志二》：「陽城州西」）。坐标取今天的阳城县城（Wikidata Q751011）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

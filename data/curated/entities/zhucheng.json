@@ -1,0 +1,61 @@
+{
+  "id": "zhucheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "诸城",
+      "trad": "諸城",
+      "pinyin": "Zhucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "诸城县",
+      "trad": "諸城縣",
+      "pinyin": "Zhucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4167,
+          36.0
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省诸城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城东南面（《明史·地理志二》：「諸城府東南」）。1369 年改属青州府。坐标取 Wikidata Q10530260（诸城县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

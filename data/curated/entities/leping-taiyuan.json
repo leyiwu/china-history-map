@@ -1,0 +1,61 @@
+{
+  "id": "leping-taiyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐平",
+      "trad": "樂平",
+      "pinyin": "Leping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乐平县",
+      "trad": "樂平縣",
+      "pinyin": "Leping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6995,
+          37.613
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省昔阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府平定州的县城，在州城东南面（《明史·地理志二》：「樂平州東南」）。坐标取今天的乐平镇（Wikidata Q10878397）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

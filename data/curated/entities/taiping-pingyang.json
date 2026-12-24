@@ -1,0 +1,61 @@
+{
+  "id": "taiping-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太平",
+      "trad": "太平",
+      "pinyin": "Taiping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太平县",
+      "trad": "太平縣",
+      "pinyin": "Taiping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2722,
+          35.8194
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省襄汾县汾城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城西南面（《明史·地理志二》：「太平府西南」）。坐标取城里的汾城鼓楼（Wikidata Q130601934）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

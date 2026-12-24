@@ -1,0 +1,61 @@
+{
+  "id": "yancheng-kaifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郾城",
+      "trad": "郾城",
+      "pinyin": "Yancheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "郾城县",
+      "trad": "郾城縣",
+      "pinyin": "Yancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0007,
+          33.5886
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省漯河市郾城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府许州的县城，在州城东南面（《明史·地理志三》：「郾城州東南」）。坐标取今天的郾城区（Wikidata Q1198720）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xiangling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "襄陵",
+      "trad": "襄陵",
+      "pinyin": "Xiangling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "襄陵县",
+      "trad": "襄陵縣",
+      "pinyin": "Xiangling Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.3963,
+          36.0195
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省襄汾县襄陵镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城西南面（《明史·地理志二》：「襄陵府西南」）。坐标取今天的襄陵镇（Wikidata Q14130180）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "laiwu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "莱芜",
+      "trad": "萊蕪",
+      "pinyin": "Laiwu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "莱芜县",
+      "trad": "萊蕪縣",
+      "pinyin": "Laiwu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.6667,
+          36.1833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济南市莱芜区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府泰安州的县城，在州城东面（《明史·地理志二》：「萊蕪州東」）。1369 年改属济南府。坐标取 Wikidata Q17161943（莱芜县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

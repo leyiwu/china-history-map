@@ -1,0 +1,61 @@
+{
+  "id": "yonghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永和",
+      "trad": "永和",
+      "pinyin": "Yonghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永和县",
+      "trad": "永和縣",
+      "pinyin": "Yonghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6266,
+          36.7596
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省永和县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府隰州的县城，在州城西面（《明史·地理志二》：「永和州西」）。坐标取今天的永和县城（Wikidata Q372630）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

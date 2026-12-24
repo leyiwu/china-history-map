@@ -1,0 +1,52 @@
+{
+  "id": "fan-xian-dongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "范县",
+      "trad": "範縣",
+      "pinyin": "Fan Xian",
+      "begin": 1392,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6327,
+          35.9271
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省莘县古城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1392,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府濮州的县城，在州城东北面（《明史·地理志二》：「範州東北」）。1392 年县城迁到这里。坐标取今天的古城镇（Wikidata Q10913213）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

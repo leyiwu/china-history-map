@@ -1,0 +1,70 @@
+{
+  "id": "guangchang-datong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广昌",
+      "trad": "廣昌",
+      "pinyin": "Guangchang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "广昌县",
+      "trad": "廣昌縣",
+      "pinyin": "Guangchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "飞狐",
+      "trad": "飛狐",
+      "pinyin": "Feihu",
+      "alias": true,
+      "note": "旧称，元代的县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6853,
+          39.3515
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省涞源县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大同府蔚州的县城，在州城东南面（《明史·地理志二》：「廣昌州東南」）。元代叫飞狐，洪武初年改名。坐标取今天的涞源镇（Wikidata Q13836431）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

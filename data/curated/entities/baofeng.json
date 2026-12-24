@@ -1,0 +1,61 @@
+{
+  "id": "baofeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宝丰",
+      "trad": "寶豐",
+      "pinyin": "Baofeng",
+      "begin": 1475,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宝丰县",
+      "trad": "寶豐縣",
+      "pinyin": "Baofeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1475,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1475,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0627,
+          33.8683
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省宝丰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ruzhou",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝州的县城，在州城东南面（《明史·地理志三》：「寶丰州東南」）。1475 年设县。坐标取今天的宝丰县城（Wikidata Q807063）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

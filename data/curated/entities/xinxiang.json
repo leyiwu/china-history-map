@@ -1,0 +1,61 @@
+{
+  "id": "xinxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新乡",
+      "trad": "新鄉",
+      "pinyin": "Xinxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新乡县",
+      "trad": "新鄉縣",
+      "pinyin": "Xinxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8707,
+          35.303
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省新乡市红旗区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "weihui",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "卫辉府的县城，在府城西南面（《明史·地理志三》：「新鄉府西南」）。坐标取今天的东街街道（Wikidata Q10870944）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

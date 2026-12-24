@@ -1,0 +1,52 @@
+{
+  "id": "cao-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曹县",
+      "trad": "曹縣",
+      "pinyin": "Cao Xian",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5365,
+          34.8265
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省曹县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府曹州的县城，在州城东南面（《明史·地理志二》：「曹州東南」）。1369 年县城迁到这里，1371 年由州改县，1385 年改属兖州府。坐标取今天的曹县城（Wikidata Q182023）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

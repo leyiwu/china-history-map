@@ -1,0 +1,61 @@
+{
+  "id": "luyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鹿邑",
+      "trad": "鹿邑",
+      "pinyin": "Luyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "鹿邑县",
+      "trad": "鹿邑縣",
+      "pinyin": "Luyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4809,
+          33.8604
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省鹿邑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "归德府的县城，在府城南面（《明史·地理志三》：「鹿邑府南」）。1545 年改属归德府。坐标取今天的鹿邑县城（Wikidata Q1198911）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

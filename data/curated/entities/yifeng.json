@@ -1,0 +1,61 @@
+{
+  "id": "yifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仪封",
+      "trad": "儀封",
+      "pinyin": "Yifeng",
+      "begin": 1389,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仪封县",
+      "trad": "儀封縣",
+      "pinyin": "Yifeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9424,
+          34.8154
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省兰考县仪封镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城东面偏北（《明史·地理志三》：「儀封府東少北」）。1389 年县城迁到这里。坐标取今天的仪封镇（Wikidata Q10884511）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lijin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "利津",
+      "trad": "利津",
+      "pinyin": "Lijin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "利津县",
+      "trad": "利津縣",
+      "pinyin": "Lijin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.251,
+          37.4997
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省利津县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府滨州的县城，在州城东面（《明史·地理志二》：「利津州東」）。坐标取今天的利津街道（Wikidata Q10898378）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

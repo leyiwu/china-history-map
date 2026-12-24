@@ -1,0 +1,61 @@
+{
+  "id": "linyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临邑",
+      "trad": "臨邑",
+      "pinyin": "Linyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临邑县",
+      "trad": "臨邑縣",
+      "pinyin": "Linyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8744,
+          37.1861
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省临邑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城北面（《明史·地理志二》：「臨邑府北」）。坐标取今天的临邑镇（Wikidata Q10877229）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

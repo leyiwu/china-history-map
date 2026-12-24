@@ -1,0 +1,52 @@
+{
+  "id": "yuzhou-datong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蔚州",
+      "trad": "蔚州",
+      "pinyin": "Yuzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5777,
+          39.8426
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省蔚县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "大同府的州城，在府城东南面，隔三百五十里（《明史·地理志二》：「西北距府三百五十里」）。1371 年改属大同府。坐标取今天的蔚州镇（Wikidata Q13891812）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

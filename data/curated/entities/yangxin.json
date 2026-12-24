@@ -1,0 +1,61 @@
+{
+  "id": "yangxin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳信",
+      "trad": "陽信",
+      "pinyin": "Yangxin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳信县",
+      "trad": "陽信縣",
+      "pinyin": "Yangxin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5784,
+          37.6414
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省阳信县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府武定州的县城，在州城北面（《明史·地理志二》：「陽信州北」）。坐标取今天的阳信县城（Wikidata Q1348851）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

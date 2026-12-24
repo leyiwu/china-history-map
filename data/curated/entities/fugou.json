@@ -1,0 +1,61 @@
+{
+  "id": "fugou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "扶沟",
+      "trad": "扶溝",
+      "pinyin": "Fugou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "扶沟县",
+      "trad": "扶溝縣",
+      "pinyin": "Fugou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3861,
+          34.0534
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省扶沟县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城南面偏东（《明史·地理志三》：「扶溝府南少東」）。坐标取今天的扶沟县城（Wikidata Q1199052）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

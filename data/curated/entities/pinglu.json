@@ -1,0 +1,61 @@
+{
+  "id": "pinglu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平陆",
+      "trad": "平陸",
+      "pinyin": "Pinglu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平陆县",
+      "trad": "平陸縣",
+      "pinyin": "Pinglu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1133,
+          34.8022
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省平陆县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府解州的县城，在州城东南面（《明史·地理志二》：「平陸州東南」）。坐标取 CHGIS SYS_ID 95282（平陆县，742–1911），原注「今山西平陆县平陆老城」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2"
+  ]
+}

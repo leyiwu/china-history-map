@@ -1,0 +1,52 @@
+{
+  "id": "suizhou-guide",
+  "kind": "site",
+  "names": [
+    {
+      "name": "睢州",
+      "trad": "睢州",
+      "pinyin": "Suizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0611,
+          34.4286
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省睢县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "归德府的州城，在府城西面，隔一百七十里（《明史·地理志三》：「東距府百七十里」）。1377 年一度降为县，1380 年又升为州，1545 年改属归德府。坐标取 Wikidata Q10438158（睢州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

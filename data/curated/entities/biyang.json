@@ -1,0 +1,61 @@
+{
+  "id": "biyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泌阳",
+      "trad": "泌陽",
+      "pinyin": "Biyang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "泌阳县",
+      "trad": "泌陽縣",
+      "pinyin": "Biyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3191,
+          32.727
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省泌阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南阳府的县城，在府城东面（《明史·地理志三》：「泌陽府東」）。1369 年裁撤，1380 年复设。坐标取今天的泌阳县城（Wikidata Q879235）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

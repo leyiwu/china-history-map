@@ -1,0 +1,52 @@
+{
+  "id": "ling-xian-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陵县",
+      "trad": "陵縣",
+      "pinyin": "Ling Xian",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5667,
+          37.3333
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省德州市陵城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城西北面（《明史·地理志二》：「陵府西北」）。这里原来是德州城，1374 年州搬到今天的德州，1380 年设县。坐标取今天的陵城区（Wikidata Q1198429）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

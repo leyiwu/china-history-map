@@ -1,0 +1,61 @@
+{
+  "id": "jishan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "稷山",
+      "trad": "稷山",
+      "pinyin": "Jishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "稷山县",
+      "trad": "稷山縣",
+      "pinyin": "Jishan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.9783,
+          35.6027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省稷山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府绛州的县城，在州城西面（《明史·地理志二》：「稷山州西」）。坐标取今天的稷山县城（Wikidata Q473451）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

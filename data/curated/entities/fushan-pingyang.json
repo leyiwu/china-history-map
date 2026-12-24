@@ -1,0 +1,61 @@
+{
+  "id": "fushan-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浮山",
+      "trad": "浮山",
+      "pinyin": "Fushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "浮山县",
+      "trad": "浮山縣",
+      "pinyin": "Fushan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8445,
+          35.9705
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省浮山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城东面偏南（《明史·地理志二》：「浮山府東少南」）。坐标取今天的浮山县城（Wikidata Q777617）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

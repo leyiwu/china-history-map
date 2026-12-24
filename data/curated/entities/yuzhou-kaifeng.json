@@ -1,0 +1,61 @@
+{
+  "id": "yuzhou-kaifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "禹州",
+      "trad": "禹州",
+      "pinyin": "Yuzhou",
+      "begin": 1575,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "钧州",
+      "trad": "鈞州",
+      "pinyin": "Junzhou",
+      "alias": true,
+      "note": "原来的州名，1575 年改",
+      "begin": 1368,
+      "end": 1574
+    }
+  ],
+  "states": [
+    {
+      "begin": 1575,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4733,
+          34.1511
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省禹州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1575,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "开封府的州城，在府城西南面，隔三百二十里（《明史·地理志三》：「東北距府三百二十里」）。原来叫钧州，1575 年改名。坐标取今天的禹州市区（Wikidata Q1344848）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

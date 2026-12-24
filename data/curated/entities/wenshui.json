@@ -1,0 +1,61 @@
+{
+  "id": "wenshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "文水",
+      "trad": "文水",
+      "pinyin": "Wenshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "文水县",
+      "trad": "文水縣",
+      "pinyin": "Wenshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.0311,
+          37.4338
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省文水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城西南面（《明史·地理志二》：「文水府西南」）。坐标取今天的文水县城（Wikidata Q1197430）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

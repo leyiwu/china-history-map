@@ -1,0 +1,52 @@
+{
+  "id": "xuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "许州",
+      "trad": "許州",
+      "pinyin": "Xuzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8203,
+          34.0244
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省许昌市魏都区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "开封府的州城，在府城西南面，隔二百二十里（《明史·地理志三》：「東北距府二百二十里」）。坐标取 Wikidata Q111804279（许州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "guo-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崞县",
+      "trad": "崞縣",
+      "pinyin": "Guo Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7561,
+          38.8873
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省原平市崞阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府代州的县城，在州城西南面（《明史·地理志二》：「崞州西南」）。1369 年由州改县。坐标取今天的崞阳镇（Wikidata Q11054275）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

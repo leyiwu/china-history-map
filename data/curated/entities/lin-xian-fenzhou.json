@@ -1,0 +1,61 @@
+{
+  "id": "lin-xian-fenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临县",
+      "trad": "臨縣",
+      "pinyin": "Lin Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.9874,
+          37.9505
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省临县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1369,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1595,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，1595 年才改属汾州府，在汾州城西北面（《明史·地理志二》：「臨府西北」）。1369 年由州改县。坐标取今天的临县城（Wikidata Q570324）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

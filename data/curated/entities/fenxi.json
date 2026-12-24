@@ -1,0 +1,61 @@
+{
+  "id": "fenxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汾西",
+      "trad": "汾西",
+      "pinyin": "Fenxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "汾西县",
+      "trad": "汾西縣",
+      "pinyin": "Fenxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.5619,
+          36.652
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省汾西县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城北面偏西（《明史·地理志二》：「汾西府北，少西」）。坐标取今天的汾西县城（Wikidata Q1197348）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

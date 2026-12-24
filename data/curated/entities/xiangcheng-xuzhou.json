@@ -1,0 +1,61 @@
+{
+  "id": "xiangcheng-xuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "襄城",
+      "trad": "襄城",
+      "pinyin": "Xiangcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "襄城县",
+      "trad": "襄城縣",
+      "pinyin": "Xiangcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4764,
+          33.8521
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省襄城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府许州的县城，在州城西南面（《明史·地理志三》：「襄城州西南」）。坐标取今天的襄城县城关镇（Wikidata Q10929529）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

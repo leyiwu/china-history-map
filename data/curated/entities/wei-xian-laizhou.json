@@ -1,0 +1,52 @@
+{
+  "id": "wei-xian-laizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "潍县",
+      "trad": "濰縣",
+      "pinyin": "Wei Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.106,
+          36.714
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省潍坊市潍城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "laizhou",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "莱州府平度州的县城，在州城西面（《明史·地理志二》：「濰州西」）。1376 年改属莱州府，1377 年由州改县。坐标取今天的潍城区（Wikidata Q669533）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

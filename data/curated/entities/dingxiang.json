@@ -1,0 +1,61 @@
+{
+  "id": "dingxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定襄",
+      "trad": "定襄",
+      "pinyin": "Dingxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "定襄县",
+      "trad": "定襄縣",
+      "pinyin": "Dingxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9583,
+          38.4803
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省定襄县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府忻州的县城，在州城东面偏北（《明史·地理志二》：「定襄州東少北」）。坐标取今天的定襄县城（Wikidata Q1197367）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

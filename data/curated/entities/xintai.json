@@ -1,0 +1,61 @@
+{
+  "id": "xintai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新泰",
+      "trad": "新泰",
+      "pinyin": "Xintai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新泰县",
+      "trad": "新泰縣",
+      "pinyin": "Xintai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.78,
+          35.91
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省新泰市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府泰安州的县城，在州城东南面（《明史·地理志二》：「新泰州東南」）。坐标取今天的新泰市区（Wikidata Q1344683）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

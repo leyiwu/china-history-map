@@ -1,0 +1,61 @@
+{
+  "id": "xincai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新蔡",
+      "trad": "新蔡",
+      "pinyin": "Xincai",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新蔡县",
+      "trad": "新蔡縣",
+      "pinyin": "Xincai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9706,
+          32.7528
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省新蔡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝宁府的县城，在府城东面偏南（《明史·地理志三》：「新蔡府東少南」）。1368 年裁撤，1371 年复设。坐标取今天的新蔡县城（Wikidata Q1199071）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

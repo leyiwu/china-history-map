@@ -1,0 +1,61 @@
+{
+  "id": "gaotang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高唐",
+      "trad": "高唐",
+      "pinyin": "Gaotang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "高唐州",
+      "trad": "高唐州",
+      "pinyin": "Gaotang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2467,
+          36.8553
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省高唐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "东昌府的州城，在府城东北面，隔一百二十里（《明史·地理志二》：「西南距府百二十里」）。坐标取今天的鱼邱湖街道（Wikidata Q14817694）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

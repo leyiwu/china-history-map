@@ -1,0 +1,61 @@
+{
+  "id": "mayi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "马邑",
+      "trad": "馬邑",
+      "pinyin": "Mayi",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "马邑县",
+      "trad": "馬邑縣",
+      "pinyin": "Mayi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6099,
+          39.3536
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省朔州市朔城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大同府朔州的县城，在州城东面偏北（《明史·地理志二》：「馬邑州東，少北」）。坐标取 CHGIS SYS_ID 95541（马邑县，1234–1795），原注「今山西朔州市朔州市城区泊村西南约1.5千米」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2"
+  ]
+}

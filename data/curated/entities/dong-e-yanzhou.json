@@ -1,0 +1,61 @@
+{
+  "id": "dong-e-yanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东阿",
+      "trad": "東阿",
+      "pinyin": "Dong'e",
+      "begin": 1375,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东阿县",
+      "trad": "東阿縣",
+      "pinyin": "Dong'e Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1375,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2798,
+          36.1728
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省平阴县东阿镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府东平州的县城，在州城西北面（《明史·地理志二》：「東阿州西北」）。1375 年县城迁到这里，1385 年改属兖州府。坐标取今天的东阿镇（Wikidata Q10871093）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

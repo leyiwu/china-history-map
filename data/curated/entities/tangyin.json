@@ -1,0 +1,61 @@
+{
+  "id": "tangyin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汤阴",
+      "trad": "湯陰",
+      "pinyin": "Tangyin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "汤阴县",
+      "trad": "湯陰縣",
+      "pinyin": "Tangyin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3617,
+          35.9147
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省汤阴县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "彰德府的县城，在府城南面（《明史·地理志三》：「湯陰府南」）。元末裁撤，1368 年复设。坐标取今天的汤阴县城关镇（Wikidata Q10929478）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

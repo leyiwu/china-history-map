@@ -1,0 +1,61 @@
+{
+  "id": "deping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "德平",
+      "trad": "德平",
+      "pinyin": "Deping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "德平县",
+      "trad": "德平縣",
+      "pinyin": "Deping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9561,
+          37.4651
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省临邑县德平镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府德州的县城，在州城东面（《明史·地理志二》：「德平州東」）。坐标取今天的德平镇（Wikidata Q11071665）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

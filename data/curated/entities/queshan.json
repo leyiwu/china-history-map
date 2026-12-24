@@ -1,0 +1,61 @@
+{
+  "id": "queshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "确山",
+      "trad": "確山",
+      "pinyin": "Queshan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "确山县",
+      "trad": "確山縣",
+      "pinyin": "Queshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0235,
+          32.8044
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省确山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝宁府的县城，在府城西南面（《明史·地理志三》：「確山府西南」）。1377 年裁撤，1380 年复设。坐标取今天的确山县城（Wikidata Q137578）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

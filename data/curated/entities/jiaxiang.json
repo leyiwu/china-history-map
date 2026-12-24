@@ -1,0 +1,61 @@
+{
+  "id": "jiaxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嘉祥",
+      "trad": "嘉祥",
+      "pinyin": "Jiaxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "嘉祥县",
+      "trad": "嘉祥縣",
+      "pinyin": "Jiaxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3424,
+          35.3959
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省嘉祥县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府济宁州的县城，在州城西面（《明史·地理志二》写作「嘉祥州東」，方向对不上）。1385 年改属兖州府。坐标取今天的嘉祥街道（Wikidata Q10924066）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

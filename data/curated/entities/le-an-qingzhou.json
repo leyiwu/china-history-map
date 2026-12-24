@@ -1,0 +1,61 @@
+{
+  "id": "le-an-qingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐安",
+      "trad": "樂安",
+      "pinyin": "Le'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乐安县",
+      "trad": "樂安縣",
+      "pinyin": "Le'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4074,
+          37.0522
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省广饶县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城北面（《明史·地理志二》：「樂安府北」）。坐标取今天的广饶街道（Wikidata Q11062596）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "shangshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "商水",
+      "trad": "商水",
+      "pinyin": "Shangshui",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "商水县",
+      "trad": "商水縣",
+      "pinyin": "Shangshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6073,
+          33.5445
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省商水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府陈州的县城，在州城西南面（《明史·地理志三》：「商水州西南」）。洪武初年裁撤，1371 年复设。坐标取今天的商水县城（Wikidata Q1198746）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

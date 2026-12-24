@@ -1,0 +1,61 @@
+{
+  "id": "xichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淅川",
+      "trad": "淅川",
+      "pinyin": "Xichuan",
+      "begin": 1470,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "淅川县",
+      "trad": "淅川縣",
+      "pinyin": "Xichuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1470,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1470,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.3828,
+          33.0071
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省淅川县老城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1470,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南阳府邓州的县城，在州城西面（《明史·地理志三》：「淅川州西」）。1470 年设县。坐标取今天的老城镇（Wikidata Q13890782）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

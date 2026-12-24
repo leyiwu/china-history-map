@@ -1,0 +1,61 @@
+{
+  "id": "qufu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曲阜",
+      "trad": "曲阜",
+      "pinyin": "Qufu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "曲阜县",
+      "trad": "曲阜縣",
+      "pinyin": "Qufu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9833,
+          35.6
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省曲阜市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府的县城，在府城东面（《明史·地理志二》：「曲阜府東」）。坐标取今天的曲阜市区（Wikidata Q210287）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

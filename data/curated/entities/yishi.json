@@ -1,0 +1,61 @@
+{
+  "id": "yishi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "猗氏",
+      "trad": "猗氏",
+      "pinyin": "Yishi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "猗氏县",
+      "trad": "猗氏縣",
+      "pinyin": "Yishi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.764,
+          35.1379
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省临猗县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府蒲州的县城，在州城东北面（《明史·地理志二》：「猗氏州東北」）。坐标取今天的猗氏镇（Wikidata Q14096482）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

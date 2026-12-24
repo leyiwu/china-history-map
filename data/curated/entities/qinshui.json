@@ -1,0 +1,61 @@
+{
+  "id": "qinshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沁水",
+      "trad": "沁水",
+      "pinyin": "Qinshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "沁水县",
+      "trad": "沁水縣",
+      "pinyin": "Qinshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1813,
+          35.6892
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省沁水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zezhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泽州的县城，在州城西北面（《明史·地理志二》：「沁水州西北」）。坐标取今天的沁水县城（Wikidata Q517930）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

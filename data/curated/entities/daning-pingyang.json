@@ -1,0 +1,61 @@
+{
+  "id": "daning-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大宁",
+      "trad": "大寧",
+      "pinyin": "Daning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大宁县",
+      "trad": "大寧縣",
+      "pinyin": "Daning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.7463,
+          36.464
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省大宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府隰州的县城，在州城西南面（《明史·地理志二》：「大寧州西南」）。坐标取今天的大宁县城（Wikidata Q139097）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

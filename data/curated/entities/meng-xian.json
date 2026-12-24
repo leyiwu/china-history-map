@@ -1,0 +1,52 @@
+{
+  "id": "meng-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟县",
+      "trad": "孟縣",
+      "pinyin": "Meng Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7852,
+          34.9136
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省孟州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huaiqing",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "怀庆府的县城，在府城南面偏西（《明史·地理志三》：「孟府南少西」）。1377 年由州改县。坐标取今天的孟州市区（Wikidata Q1198787）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

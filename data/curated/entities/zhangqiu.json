@@ -1,0 +1,61 @@
+{
+  "id": "zhangqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "章丘",
+      "trad": "章丘",
+      "pinyin": "Zhangqiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "章丘县",
+      "trad": "章丘縣",
+      "pinyin": "Zhangqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.4918,
+          36.814
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济南市章丘区绣惠镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城东面（《明史·地理志二》：「章丘府東」）。坐标取今天的绣惠镇（Wikidata Q14613196）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

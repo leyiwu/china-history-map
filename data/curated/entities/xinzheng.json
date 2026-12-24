@@ -1,0 +1,61 @@
+{
+  "id": "xinzheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新郑",
+      "trad": "新鄭",
+      "pinyin": "Xinzheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新郑县",
+      "trad": "新鄭縣",
+      "pinyin": "Xinzheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.7249,
+          34.3962
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省新郑市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城西南面（《明史·地理志三》：「新鄭府西南」）。坐标取今天的新郑市区（Wikidata Q1024662）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

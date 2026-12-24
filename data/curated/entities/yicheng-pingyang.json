@@ -1,0 +1,61 @@
+{
+  "id": "yicheng-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "翼城",
+      "trad": "翼城",
+      "pinyin": "Yicheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "翼城县",
+      "trad": "翼城縣",
+      "pinyin": "Yicheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7061,
+          35.7376
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省翼城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城东南面（《明史·地理志二》：「翼城府東南」）。坐标取今天的翼城县城（Wikidata Q684912）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

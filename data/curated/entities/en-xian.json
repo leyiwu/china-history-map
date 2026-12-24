@@ -1,0 +1,52 @@
+{
+  "id": "en-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "恩县",
+      "trad": "恩縣",
+      "pinyin": "En Xian",
+      "begin": 1374,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2711,
+          37.1546
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省平原县恩城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1374,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府高唐州的县城，在州城北面（《明史·地理志二》：「恩州北」）。1369 年由州改县，1374 年县城迁到这里。坐标取今天的恩城镇（Wikidata Q11072996）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

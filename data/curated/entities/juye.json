@@ -1,0 +1,61 @@
+{
+  "id": "juye",
+  "kind": "site",
+  "names": [
+    {
+      "name": "巨野",
+      "trad": "鉅野",
+      "pinyin": "Juye",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "巨野县",
+      "trad": "鉅野縣",
+      "pinyin": "Juye Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0906,
+          35.3942
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省巨野县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府济宁州的县城，在州城西面（《明史·地理志二》写作「鉅野州西北」）。1385 年改属兖州府。坐标取城里的巨野文庙（Wikidata Q11057940）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

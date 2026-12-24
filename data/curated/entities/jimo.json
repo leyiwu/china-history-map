@@ -1,0 +1,61 @@
+{
+  "id": "jimo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "即墨",
+      "trad": "即墨",
+      "pinyin": "Jimo",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "即墨县",
+      "trad": "即墨縣",
+      "pinyin": "Jimo Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4667,
+          36.3833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省青岛市即墨区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "laizhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "莱州府胶州的县城，在州城东面（《明史·地理志二》：「即墨州東」）。1376 年改属莱州府。坐标取今天的即墨区（Wikidata Q713349）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

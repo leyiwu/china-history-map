@@ -1,0 +1,79 @@
+{
+  "id": "lingshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵石",
+      "trad": "靈石",
+      "pinyin": "Lingshi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵石县",
+      "trad": "靈石縣",
+      "pinyin": "Lingshi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7706,
+          36.8474
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省灵石县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1595,
+      "end": 1614,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1615,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城北面（《明史·地理志二》：「靈石府北」）。1595 年改属汾州府，1615 年又回到平阳府。坐标取今天的灵石县城（Wikidata Q1197064）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

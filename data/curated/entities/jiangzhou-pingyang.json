@@ -1,0 +1,52 @@
+{
+  "id": "jiangzhou-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绛州",
+      "trad": "絳州",
+      "pinyin": "Jiangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2147,
+          35.6144
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省新绛县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "平阳府的州城，在府城西南面，隔一百五十里（《明史·地理志二》：「東北距府百五十里」）。坐标取城里的绛州钟楼（Wikidata Q130601937）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

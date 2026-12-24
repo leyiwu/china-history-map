@@ -1,0 +1,61 @@
+{
+  "id": "boping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "博平",
+      "trad": "博平",
+      "pinyin": "Boping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "博平县",
+      "trad": "博平縣",
+      "pinyin": "Boping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1122,
+          36.59
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省聊城市茌平区博平镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府的县城，在府城东北面（《明史·地理志二》：「博平府東北」）。坐标取今天的博平镇（Wikidata Q10909436）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

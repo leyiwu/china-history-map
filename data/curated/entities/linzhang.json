@@ -1,0 +1,61 @@
+{
+  "id": "linzhang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临漳",
+      "trad": "臨漳",
+      "pinyin": "Linzhang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临漳县",
+      "trad": "臨漳縣",
+      "pinyin": "Linzhang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6087,
+          36.3432
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省临漳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangde",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "彰德府的县城，在府城东北面（《明史·地理志三》：「臨漳府東北」）。元末裁撤，1368 年复设。坐标取今天的临漳镇（Wikidata Q10877214）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

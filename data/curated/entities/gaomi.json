@@ -1,0 +1,61 @@
+{
+  "id": "gaomi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高密",
+      "trad": "高密",
+      "pinyin": "Gaomi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高密县",
+      "trad": "高密縣",
+      "pinyin": "Gaomi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.75,
+          36.3833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省高密市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "laizhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "莱州府胶州的县城，在州城西北面（《明史·地理志二》：「高密州西北」）。1376 年改属莱州府。坐标取今天的高密市区（Wikidata Q651101）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

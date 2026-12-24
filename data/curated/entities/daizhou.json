@@ -1,0 +1,52 @@
+{
+  "id": "daizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "代州",
+      "trad": "代州",
+      "pinyin": "Daizhou",
+      "begin": 1375,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9571,
+          39.0648
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省代县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1375,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太原府的州城，在府城东北面，隔三百五十里（《明史·地理志二》：「西南距府三百五十里」）。1369 年一度降为县，1375 年又升为州。坐标取今天的代县城（Wikidata Q1157514）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yiyang-ruzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "伊阳",
+      "trad": "伊陽",
+      "pinyin": "Yiyang",
+      "begin": 1476,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "伊阳县",
+      "trad": "伊陽縣",
+      "pinyin": "Yiyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1476,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1476,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4658,
+          34.1542
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省汝阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ruzhou",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝州的县城，在州城西面偏南（《明史·地理志三》：「伊陽州西少南」）。1476 年设县。坐标取今天的汝阳县城关镇（Wikidata Q10929477）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jiyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "济阳",
+      "trad": "濟陽",
+      "pinyin": "Jiyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "济阳县",
+      "trad": "濟陽縣",
+      "pinyin": "Jiyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2132,
+          36.9771
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济南市济阳区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城北面（《明史·地理志二》：「濟陽府北」）。坐标取今天的济阳街道（Wikidata Q11148296）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

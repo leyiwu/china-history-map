@@ -1,0 +1,61 @@
+{
+  "id": "rizhao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "日照",
+      "trad": "日照",
+      "pinyin": "Rizhao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "日照县",
+      "trad": "日照縣",
+      "pinyin": "Rizhao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5322,
+          35.3958
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省日照市东港区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府莒州的县城，在州城东面（《明史·地理志二》写作「日照州東北」）。坐标取今天的日照市区（Wikidata Q373101）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

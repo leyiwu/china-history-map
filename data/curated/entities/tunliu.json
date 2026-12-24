@@ -1,0 +1,61 @@
+{
+  "id": "tunliu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "屯留",
+      "trad": "屯留",
+      "pinyin": "Tunliu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "屯留县",
+      "trad": "屯留縣",
+      "pinyin": "Tunliu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8847,
+          36.3159
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省长治市屯留区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lu-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潞安府的县城，在府城西北面（《明史·地理志二》：「屯留府西北」）。坐标取今天的屯留区（Wikidata Q1197030）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

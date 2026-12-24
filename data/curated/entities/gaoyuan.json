@@ -1,0 +1,61 @@
+{
+  "id": "gaoyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高苑",
+      "trad": "高苑",
+      "pinyin": "Gaoyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "高苑县",
+      "trad": "高苑縣",
+      "pinyin": "Gaoyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9558,
+          37.0971
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省高青县高城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城西北面（《明史·地理志二》：「高苑府西北」）。坐标取今天的高城镇（Wikidata Q2857710）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

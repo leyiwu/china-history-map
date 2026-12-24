@@ -1,0 +1,61 @@
+{
+  "id": "pingyao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平遥",
+      "trad": "平遙",
+      "pinyin": "Pingyao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平遥县",
+      "trad": "平遙縣",
+      "pinyin": "Pingyao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1767,
+          37.1989
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省平遥县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汾州的县城，在州城东面（《明史·地理志二》：「平遙府東」）。汾州 1595 年才升为府。坐标取平遥古城（Wikidata Q500061）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

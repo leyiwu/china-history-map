@@ -1,0 +1,61 @@
+{
+  "id": "guantao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "馆陶",
+      "trad": "館陶",
+      "pinyin": "Guantao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "馆陶县",
+      "trad": "館陶縣",
+      "pinyin": "Guantao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4096,
+          36.6546
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省冠县北馆陶镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府临清州的县城，在州城西南面（《明史·地理志二》：「館陶州西南」）。坐标取今天的北馆陶镇（Wikidata Q10904115）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "fanshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "繁峙",
+      "trad": "繁峙",
+      "pinyin": "Fanshi",
+      "begin": 1467,
+      "end": 1586,
+      "level": "县"
+    },
+    {
+      "name": "繁峙县",
+      "trad": "繁峙縣",
+      "pinyin": "Fanshi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1467,
+      "end": 1586
+    }
+  ],
+  "states": [
+    {
+      "begin": 1467,
+      "end": 1586,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2937,
+          39.1932
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省繁峙县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1467,
+      "end": 1586,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府代州的县城，在州城东面（《明史·地理志二》：「繁峙州東」）。1369 年由州改县，1467 年县城迁到这里；1586 年县城才搬到河北岸。坐标取 CHGIS SYS_ID 95112（繁峙县，1467–1586），原注「今山西繁峙县东义村」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2"
+  ]
+}

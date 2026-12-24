@@ -1,0 +1,61 @@
+{
+  "id": "pingyin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平阴",
+      "trad": "平陰",
+      "pinyin": "Pingyin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平阴县",
+      "trad": "平陰縣",
+      "pinyin": "Pingyin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4333,
+          36.2833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省平阴县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府东平州的县城，在州城东北面（《明史·地理志二》：「平陰州東北」）。1385 年改属兖州府。坐标取今天的平阴县城（Wikidata Q1337083）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

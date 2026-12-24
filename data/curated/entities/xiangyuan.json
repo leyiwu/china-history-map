@@ -1,0 +1,61 @@
+{
+  "id": "xiangyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "襄垣",
+      "trad": "襄垣",
+      "pinyin": "Xiangyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "襄垣县",
+      "trad": "襄垣縣",
+      "pinyin": "Xiangyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0345,
+          36.5288
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省襄垣县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lu-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潞安府的县城，在府城北面偏西（《明史·地理志二》：「襄垣府北，少西」）。坐标取今天的襄垣县城（Wikidata Q996211）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

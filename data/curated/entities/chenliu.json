@@ -9,6 +9,23 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "陈留",
+      "trad": "陳留",
+      "pinyin": "Chenliu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "陈留县",
+      "trad": "陳留縣",
+      "pinyin": "Chenliu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,6 +43,23 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5291,
+          34.671
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
@@ -34,9 +68,21 @@
       "河南开封县东南陈留镇"
     ]
   },
-  "notes": "陈留郡首县。 坐标依据：CHGIS SYS_ID 44324（陈留县，-221–265）。",
+  "notes": "陈留郡首县。 坐标依据：CHGIS SYS_ID 44324（陈留县，-221–265）。 明代：陈留，开封府的县城，在府城东面偏南（《明史·地理志三》：「陳留府東少南」）。坐标取今天的陈留镇（Wikidata Q2962659）。",
   "sources": [
     "chgis-cnty",
-    "wikidata"
+    "wikidata",
+    "mingshi-dili3"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
   ]
 }

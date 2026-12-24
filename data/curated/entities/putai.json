@@ -1,0 +1,61 @@
+{
+  "id": "putai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒲台",
+      "trad": "蒲臺",
+      "pinyin": "Putai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "蒲台县",
+      "trad": "蒲臺縣",
+      "pinyin": "Putai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0281,
+          37.3592
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省滨州市滨城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府滨州的县城，在州城南面（《明史·地理志二》：「蒲台州南」）。1369 年改属济南府。坐标取 Wikidata Q49007544（蒲城）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

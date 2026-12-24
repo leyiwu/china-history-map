@@ -1,0 +1,61 @@
+{
+  "id": "wenshang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汶上",
+      "trad": "汶上",
+      "pinyin": "Wenshang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "汶上县",
+      "trad": "汶上縣",
+      "pinyin": "Wenshang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4874,
+          35.7316
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省汶上县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府东平州的县城，在州城东南面（《明史·地理志二》：「汶上州東南」）。1385 年改属兖州府。坐标取今天的汶上街道（Wikidata Q11137323）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

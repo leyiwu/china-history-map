@@ -1,0 +1,61 @@
+{
+  "id": "yucheng-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "禹城",
+      "trad": "禹城",
+      "pinyin": "Yucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "禹城县",
+      "trad": "禹城縣",
+      "pinyin": "Yucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6403,
+          36.9329
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省禹城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城西北面（《明史·地理志二》：「禹城府西北」）。1387 年改属济南府。坐标取今天的禹城市区（Wikidata Q1198528）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

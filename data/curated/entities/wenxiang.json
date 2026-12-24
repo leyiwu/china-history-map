@@ -1,0 +1,61 @@
+{
+  "id": "wenxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阌乡",
+      "trad": "閿鄉",
+      "pinyin": "Wenxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阌乡县",
+      "trad": "閿鄉縣",
+      "pinyin": "Wenxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.7321,
+          34.5914
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省灵宝市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府陕州的县城，在州城西南面（《明史·地理志三》：「閿鄉州西南」）。坐标取 CHGIS SYS_ID 83076（阌乡县，1368–1911），原注「今河南灵宝西阌乡」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili3"
+  ]
+}

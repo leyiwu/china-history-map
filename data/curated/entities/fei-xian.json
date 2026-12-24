@@ -1,0 +1,52 @@
+{
+  "id": "fei-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "费县",
+      "trad": "費縣",
+      "pinyin": "Fei Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9613,
+          35.2639
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省费县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府沂州的县城，在州城西北面（《明史·地理志二》：「費州西北」）。1385 年改属兖州府。坐标取今天的费城街道（Wikidata Q14797961）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

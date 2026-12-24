@@ -1,0 +1,61 @@
+{
+  "id": "yanggu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳谷",
+      "trad": "陽穀",
+      "pinyin": "Yanggu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳谷县",
+      "trad": "陽穀縣",
+      "pinyin": "Yanggu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7753,
+          36.1106
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省阳谷县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府东平州的县城，在州城西北面（《明史·地理志二》：「陽谷州西北」）。1385 年改属兖州府。坐标取 Wikidata Q28795548（阳谷）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

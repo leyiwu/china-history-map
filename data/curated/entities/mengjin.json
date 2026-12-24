@@ -1,0 +1,61 @@
+{
+  "id": "mengjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟津",
+      "trad": "孟津",
+      "pinyin": "Mengjin",
+      "begin": 1535,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "孟津县",
+      "trad": "孟津縣",
+      "pinyin": "Mengjin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1535,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1535,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6387,
+          34.8124
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省洛阳市孟津区会盟镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1535,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府的县城，在府城东北面（《明史·地理志三》：「孟津府東北」）。1535 年县城迁到这里。坐标取今天的会盟镇（Wikidata Q10885487）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

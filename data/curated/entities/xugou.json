@@ -1,0 +1,61 @@
+{
+  "id": "xugou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "徐沟",
+      "trad": "徐溝",
+      "pinyin": "Xugou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "徐沟县",
+      "trad": "徐溝縣",
+      "pinyin": "Xugou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5002,
+          37.5635
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省清徐县徐沟镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城南面（《明史·地理志二》：「徐溝府南」）。坐标取今天的徐沟镇（Wikidata Q11070790）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

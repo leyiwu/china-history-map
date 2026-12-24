@@ -1,0 +1,62 @@
+{
+  "id": "yongcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永城",
+      "trad": "永城",
+      "pinyin": "Yongcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永城县",
+      "trad": "永城縣",
+      "pinyin": "Yongcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3686,
+          33.9344
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省永城市崇法寺街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "归德府的县城，在府城东南面（《明史·地理志三》：「永城府東南」）。1545 年改属归德府。1996 年城区才往东迁了八公里（维基百科「永城市」）。坐标取今天的崇法寺街道（Wikidata Q10929470）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "zhwiki-yongcheng"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "qidong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "齐东",
+      "trad": "齊東",
+      "pinyin": "Qidong",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "齐东县",
+      "trad": "齊東縣",
+      "pinyin": "Qidong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.6229,
+          36.9913
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省邹平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城东面（《明史·地理志二》：「齊東府東」）。坐标取 CHGIS SYS_ID 45171（齐东县，1252–1912），原注「今山东邹平县西北台子北黄河大堤内」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tongbai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桐柏",
+      "trad": "桐柏",
+      "pinyin": "Tongbai",
+      "begin": 1476,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "桐柏县",
+      "trad": "桐柏縣",
+      "pinyin": "Tongbai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1476,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1476,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4027,
+          32.3725
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省桐柏县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南阳府的县城，在府城东南面（《明史·地理志三》：「桐柏府東南」）。1476 年设县。坐标取今天的桐柏县城（Wikidata Q966411）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

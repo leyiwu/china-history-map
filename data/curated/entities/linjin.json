@@ -1,0 +1,61 @@
+{
+  "id": "linjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临晋",
+      "trad": "臨晉",
+      "pinyin": "Linjin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临晋县",
+      "trad": "臨晉縣",
+      "pinyin": "Linjin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.5494,
+          35.0957
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省临猗县临晋镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府蒲州的县城，在州城东北面（《明史·地理志二》：「臨晉州東北」）。坐标取今天的临晋镇（Wikidata Q10877075）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

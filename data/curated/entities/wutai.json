@@ -1,0 +1,61 @@
+{
+  "id": "wutai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "五台",
+      "trad": "五臺",
+      "pinyin": "Wutai",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "五台县",
+      "trad": "五臺縣",
+      "pinyin": "Wutai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2516,
+          38.7219
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省五台县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府代州的县城，在州城东南面（《明史·地理志二》：「五臺州東南」）。1369 年由州改县。坐标取今天的五台县城（Wikidata Q1197006）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

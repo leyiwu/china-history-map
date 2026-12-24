@@ -1,0 +1,61 @@
+{
+  "id": "suiping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "遂平",
+      "trad": "遂平",
+      "pinyin": "Suiping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "遂平县",
+      "trad": "遂平縣",
+      "pinyin": "Suiping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9989,
+          33.1481
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省遂平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝宁府的县城，在府城西面偏北（《明史·地理志三》：「遂平府西少北」）。坐标取今天的遂平县城（Wikidata Q1199069）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

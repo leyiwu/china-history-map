@@ -1,0 +1,61 @@
+{
+  "id": "heyin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河阴",
+      "trad": "河陰",
+      "pinyin": "Heyin",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "河阴县",
+      "trad": "河陰縣",
+      "pinyin": "Heyin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4434,
+          34.8934
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省荥阳市广武镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府郑州的县城，在州城西北面（《明史·地理志三》：「河陰州西北」）。1370 年县城迁到这里。坐标取今天的广武镇（Wikidata Q11062287）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

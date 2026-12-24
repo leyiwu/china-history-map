@@ -1,0 +1,61 @@
+{
+  "id": "yutai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鱼台",
+      "trad": "魚臺",
+      "pinyin": "Yutai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "鱼台县",
+      "trad": "魚臺縣",
+      "pinyin": "Yutai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5374,
+          35.0049
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省鱼台县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府的县城，在府城西南面（《明史·地理志二》：「魚臺府西南」）。1385 年改属兖州府。坐标取 CHGIS SYS_ID 85151（鱼台县，1266–1755），原注「今山东鱼台县谷亭镇西王庙乡旧城村」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2"
+  ]
+}

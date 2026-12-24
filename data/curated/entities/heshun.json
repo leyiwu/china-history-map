@@ -1,0 +1,61 @@
+{
+  "id": "heshun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "和顺",
+      "trad": "和順",
+      "pinyin": "Heshun",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "和顺县",
+      "trad": "和順縣",
+      "pinyin": "Heshun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5683,
+          37.3272
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省和顺县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "辽州的县城，在州城北面（《明史·地理志二》：「和順州北」）。坐标取今天的和顺县城（Wikidata Q1197119）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

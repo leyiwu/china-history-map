@@ -1,0 +1,61 @@
+{
+  "id": "zhaocheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赵城",
+      "trad": "趙城",
+      "pinyin": "Zhaocheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "赵城县",
+      "trad": "趙城縣",
+      "pinyin": "Zhaocheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6716,
+          36.3857
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省洪洞县赵城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府的县城，在府城北面（《明史·地理志二》：「趙城府北」）。1370 年改属平阳府。坐标取今天的赵城镇（Wikidata Q14180314）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "song-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嵩县",
+      "trad": "嵩縣",
+      "pinyin": "Song Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.0904,
+          34.1483
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省嵩县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府的县城，在府城西南面（《明史·地理志三》：「嵩府西南」）。1369 年由州改县，同年改属河南府。坐标取今天的嵩县城关镇（Wikidata Q10929423）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

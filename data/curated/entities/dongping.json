@@ -1,0 +1,62 @@
+{
+  "id": "dongping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东平",
+      "trad": "東平",
+      "pinyin": "Dongping",
+      "begin": 1374,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "东平州",
+      "trad": "東平州",
+      "pinyin": "Dongping Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1374,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1374,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3018,
+          35.9134
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省东平县州城街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "兖州府的州城，在府城西北面，隔一百五十里（《明史·地理志二》：「東南距府百五十里」）。原来是东平府，1374 年改为州，1385 年改属兖州府。县城 1982 年才从这里搬走（维基百科「东平县」）。坐标取今天的州城街道（Wikidata Q28844584）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "zhwiki-dongping-xian"
+  ]
+}

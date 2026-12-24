@@ -1,0 +1,61 @@
+{
+  "id": "sishui-kaifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汜水",
+      "trad": "汜水",
+      "pinyin": "Sishui",
+      "begin": 1378,
+      "end": 1643,
+      "level": "县"
+    },
+    {
+      "name": "汜水县",
+      "trad": "汜水縣",
+      "pinyin": "Sishui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1378,
+      "end": 1643
+    }
+  ],
+  "states": [
+    {
+      "begin": 1378,
+      "end": 1643,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2121,
+          34.8452
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省荥阳市汜水镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1378,
+      "end": 1643,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府郑州的县城，在州城西面（《明史·地理志三》：「汜水州西」）。1378 年县城迁到这里，1643 年又往西北迁过一次。坐标取今天的汜水镇（Wikidata Q11133559）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

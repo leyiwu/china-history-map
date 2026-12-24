@@ -1,0 +1,61 @@
+{
+  "id": "kelan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "岢岚",
+      "trad": "岢嵐",
+      "pinyin": "Kelan",
+      "begin": 1375,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "岢岚州",
+      "trad": "岢嵐州",
+      "pinyin": "Kelan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1375,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.566,
+          38.7037
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省岢岚县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1375,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太原府的州城，在府城西北面，隔二百八十里（《明史·地理志二》：「東南距府二百八十里」）。1374 年设县，1375 年升为州。坐标取今天的岢岚县城（Wikidata Q522796）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

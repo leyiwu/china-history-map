@@ -1,0 +1,61 @@
+{
+  "id": "tai-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泰安",
+      "trad": "泰安",
+      "pinyin": "Tai'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "泰安州",
+      "trad": "泰安州",
+      "pinyin": "Tai'an Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.12,
+          36.1853
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省泰安市泰山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "济南府的州城，在府城南面，隔一百八十里（《明史·地理志二》：「北距府百八十里」）。坐标取今天的泰安市区（Wikidata Q49368699）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

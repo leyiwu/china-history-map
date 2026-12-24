@@ -1,0 +1,61 @@
+{
+  "id": "xiuwu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "修武",
+      "trad": "修武",
+      "pinyin": "Xiuwu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "修武县",
+      "trad": "修武縣",
+      "pinyin": "Xiuwu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4381,
+          35.218
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省修武县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huaiqing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "怀庆府的县城，在府城东面偏北（《明史·地理志三》：「修武府東少北」）。坐标取今天的修武县城关镇（Wikidata Q10929366）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

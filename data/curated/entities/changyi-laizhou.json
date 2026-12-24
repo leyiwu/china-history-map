@@ -1,0 +1,61 @@
+{
+  "id": "changyi-laizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌邑",
+      "trad": "昌邑",
+      "pinyin": "Changyi",
+      "begin": 1389,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昌邑县",
+      "trad": "昌邑縣",
+      "pinyin": "Changyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3801,
+          36.8431
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省昌邑市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "laizhou",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "莱州府平度州的县城，在州城西北面（《明史·地理志二》：「昌邑州西北」）。1377 年裁撤，1389 年复设。坐标取今天的都昌街道（Wikidata Q14774349）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

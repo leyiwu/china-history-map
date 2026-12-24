@@ -1,0 +1,70 @@
+{
+  "id": "pingdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平度",
+      "trad": "平度",
+      "pinyin": "Pingdu",
+      "begin": 1389,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "平度州",
+      "trad": "平度州",
+      "pinyin": "Pingdu Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1389,
+      "end": 1644
+    },
+    {
+      "name": "胶水",
+      "trad": "膠水",
+      "pinyin": "Jiaoshui",
+      "alias": true,
+      "note": "旧称，元代的县名",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9556,
+          36.7833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省平度市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "laizhou",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "莱州府的州城，在府城南面，隔一百里（《明史·地理志二》：「北距府百里」）。元代是胶水县，1389 年改为州。坐标取今天的平度市区（Wikidata Q2060398）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

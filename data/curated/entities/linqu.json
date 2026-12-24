@@ -1,0 +1,61 @@
+{
+  "id": "linqu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临朐",
+      "trad": "臨朐",
+      "pinyin": "Linqu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临朐县",
+      "trad": "臨朐縣",
+      "pinyin": "Linqu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5311,
+          36.5188
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省临朐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城南面（《明史·地理志二》写作「臨朐府東」，方向对不上）。坐标取今天的临朐县城关街道（Wikidata Q10929335）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

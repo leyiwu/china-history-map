@@ -1,0 +1,61 @@
+{
+  "id": "fushan-dengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "福山",
+      "trad": "福山",
+      "pinyin": "Fushan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "福山县",
+      "trad": "福山縣",
+      "pinyin": "Fushan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.263,
+          37.4972
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省烟台市福山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dengzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "登州府的县城，在府城东南面（《明史·地理志二》：「福山府東南」）。坐标取今天的福山区（Wikidata Q1197949）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

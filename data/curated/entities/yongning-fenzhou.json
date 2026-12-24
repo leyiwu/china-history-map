@@ -1,0 +1,79 @@
+{
+  "id": "yongning-fenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永宁",
+      "trad": "永寧",
+      "pinyin": "Yongning",
+      "begin": 1567,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "永宁州",
+      "trad": "永寧州",
+      "pinyin": "Yongning Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1567,
+      "end": 1644
+    },
+    {
+      "name": "石州",
+      "trad": "石州",
+      "pinyin": "Shizhou",
+      "alias": true,
+      "note": "原来的州名，1567 年改",
+      "begin": 1368,
+      "end": 1566
+    }
+  ],
+  "states": [
+    {
+      "begin": 1567,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1284,
+          37.517
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省吕梁市离石区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1567,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1595,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太原府的州城，1595 年才改属汾州府，在汾州城西北面，隔一百六十里（《明史·地理志二》：「東南距府百六十里」）。原来叫石州，1567 年改名。坐标取今天的莲花池街道（Wikidata Q14185575）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

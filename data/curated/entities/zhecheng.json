@@ -1,0 +1,61 @@
+{
+  "id": "zhecheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柘城",
+      "trad": "柘城",
+      "pinyin": "Zhecheng",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "柘城县",
+      "trad": "柘城縣",
+      "pinyin": "Zhecheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2916,
+          34.0857
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省柘城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "归德府睢州的县城，在州城东南面（《明史·地理志三》：「柘城州東南」）。1377 年裁撤，1380 年复设，1545 年改属归德府。坐标取柘城故城（Wikidata Q55696527）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

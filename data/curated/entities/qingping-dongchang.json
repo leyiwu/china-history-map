@@ -1,0 +1,61 @@
+{
+  "id": "qingping-dongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清平",
+      "trad": "清平",
+      "pinyin": "Qingping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "清平县",
+      "trad": "清平縣",
+      "pinyin": "Qingping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0752,
+          36.7554
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省高唐县清平镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府的县城，在府城北面（《明史·地理志二》：「清平府北」）。坐标取今天的清平镇（Wikidata Q14817761）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

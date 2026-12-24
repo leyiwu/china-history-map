@@ -1,0 +1,52 @@
+{
+  "id": "huozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "霍州",
+      "trad": "霍州",
+      "pinyin": "Huozhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7176,
+          36.5726
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省霍州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "平阳府的州城，在府城北面，隔一百四十五里（《明史·地理志二》：「南距府百四十五里」）。坐标取今天的霍州市区（Wikidata Q1207117）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

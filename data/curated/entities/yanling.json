@@ -1,0 +1,61 @@
+{
+  "id": "yanling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鄢陵",
+      "trad": "鄢陵",
+      "pinyin": "Yanling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "鄢陵县",
+      "trad": "鄢陵縣",
+      "pinyin": "Yanling Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1833,
+          34.1
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省鄢陵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城南面偏西（《明史·地理志三》：「鄢陵府南少西」）。坐标取 Wikidata Q124394793（鄢陵）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "tang-xian-nanyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "唐县",
+      "trad": "唐縣",
+      "pinyin": "Tang Xian",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8323,
+          32.6962
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省唐河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南阳府的县城，在府城东南面（《明史·地理志三》：「唐府東南」）。1370 年设县。坐标取今天的文峰街道（Wikidata Q11079779）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "binzhou-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "滨州",
+      "trad": "濱州",
+      "pinyin": "Binzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9834,
+          37.4677
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省滨州市滨城区滨北街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "济南府的州城，在府城东北面，隔三百五十里（《明史·地理志二》：「西南距府三百五十里」）。坐标取今天的滨北街道（Wikidata Q14819668）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

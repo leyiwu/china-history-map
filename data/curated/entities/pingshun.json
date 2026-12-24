@@ -1,0 +1,61 @@
+{
+  "id": "pingshun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平顺",
+      "trad": "平順",
+      "pinyin": "Pingshun",
+      "begin": 1529,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平顺县",
+      "trad": "平順縣",
+      "pinyin": "Pingshun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1529,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1529,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4314,
+          36.1992
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省平顺县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lu-an",
+      "begin": 1529,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潞安府的县城，在府城东北面（《明史·地理志二》：「嘉靖八年二月以潞城縣青羊裏置」）。1529 年设县。坐标取今天的平顺县城（Wikidata Q1197363）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

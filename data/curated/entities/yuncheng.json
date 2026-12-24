@@ -1,0 +1,61 @@
+{
+  "id": "yuncheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郓城",
+      "trad": "鄆城",
+      "pinyin": "Yuncheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "郓城县",
+      "trad": "鄆城縣",
+      "pinyin": "Yuncheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.95,
+          35.6
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省郓城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府济宁州的县城，在州城西北面（《明史·地理志二》：「鄆城州西北」）。坐标取今天的郓城县城（Wikidata Q111033130）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

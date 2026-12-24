@@ -1,0 +1,61 @@
+{
+  "id": "wu-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武安",
+      "trad": "武安",
+      "pinyin": "Wu'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武安县",
+      "trad": "武安縣",
+      "pinyin": "Wu'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1955,
+          36.6911
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省武安市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangde",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "彰德府磁州的县城，在州城西北面（《明史·地理志三》：「武安州西北」）。1369 年改属彰德府。坐标取今天的武安镇（Wikidata Q11124074）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

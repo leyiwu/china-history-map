@@ -1,0 +1,52 @@
+{
+  "id": "qi-xian-weihui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淇县",
+      "trad": "淇縣",
+      "pinyin": "Qi Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1942,
+          35.6022
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省淇县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "weihui",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "卫辉府的县城，在府城北面（《明史·地理志三》：「淇府北」）。1368 年由州改县。坐标取今天的朝歌街道（Wikidata Q11092554）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

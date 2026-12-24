@@ -1,0 +1,61 @@
+{
+  "id": "nanzhao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南召",
+      "trad": "南召",
+      "pinyin": "Nanzhao",
+      "begin": 1476,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南召县",
+      "trad": "南召縣",
+      "pinyin": "Nanzhao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1476,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1476,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7153,
+          33.45
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省南召县云阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南阳府的县城，在府城北面（《明史·地理志三》：「南召府北」）。1476 年设县。坐标取今天的云阳镇（Wikidata Q10881339）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

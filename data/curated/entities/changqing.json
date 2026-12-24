@@ -1,0 +1,61 @@
+{
+  "id": "changqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长清",
+      "trad": "長清",
+      "pinyin": "Changqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长清县",
+      "trad": "長清縣",
+      "pinyin": "Changqing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7589,
+          36.5538
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省济南市长清区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城西南面（《明史·地理志二》：「長清府西南」）。坐标取今天的文昌街道（Wikidata Q11079906）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

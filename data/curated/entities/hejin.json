@@ -1,0 +1,61 @@
+{
+  "id": "hejin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河津",
+      "trad": "河津",
+      "pinyin": "Hejin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "河津县",
+      "trad": "河津縣",
+      "pinyin": "Hejin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.706,
+          35.5914
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省河津市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府蒲州的县城，在州城东北面（《明史·地理志二》：「河津州東北」）。坐标取今天的河津市区（Wikidata Q769598）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

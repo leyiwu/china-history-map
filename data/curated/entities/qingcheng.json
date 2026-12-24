@@ -1,0 +1,61 @@
+{
+  "id": "qingcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "青城",
+      "trad": "青城",
+      "pinyin": "Qingcheng",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "青城县",
+      "trad": "青城縣",
+      "pinyin": "Qingcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.6885,
+          37.181
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省高青县青城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城东北面（《明史·地理志二》：「青城府東北」）。1369 年裁撤，1380 年复设。坐标取今天的青城镇（Wikidata Q14737411）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

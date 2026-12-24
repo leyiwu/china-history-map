@@ -1,0 +1,61 @@
+{
+  "id": "yangwu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳武",
+      "trad": "陽武",
+      "pinyin": "Yangwu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "阳武县",
+      "trad": "陽武縣",
+      "pinyin": "Yangwu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9667,
+          35.05
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省原阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城西北面（《明史·地理志三》：「陽武府西北」）。坐标取 Wikidata Q124032526（阳武）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

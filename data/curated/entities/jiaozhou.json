@@ -1,0 +1,52 @@
+{
+  "id": "jiaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "胶州",
+      "trad": "膠州",
+      "pinyin": "Jiaozhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0066,
+          36.285
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省胶州市阜安街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "laizhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "莱州府的州城，在府城南面，隔二百二十里（《明史·地理志二》：「北距府二百二十里」）。1376 年改属莱州府。坐标取城里的胶州城隍庙（Wikidata Q60993552）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

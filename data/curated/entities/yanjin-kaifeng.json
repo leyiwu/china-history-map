@@ -1,0 +1,61 @@
+{
+  "id": "yanjin-kaifeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "延津",
+      "trad": "延津",
+      "pinyin": "Yanjin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "延津县",
+      "trad": "延津縣",
+      "pinyin": "Yanjin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1966,
+          35.1471
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省延津县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城西北面（《明史·地理志三》：「延津府西北」）。坐标取今天的延津县城（Wikidata Q1198603）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

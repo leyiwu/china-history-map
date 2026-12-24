@@ -1,0 +1,52 @@
+{
+  "id": "zhengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郑州",
+      "trad": "鄭州",
+      "pinyin": "Zhengzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6606,
+          34.7492
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省郑州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "开封府的州城，在府城西南面，隔一百四十里（《明史·地理志三》：「東北距府百四十里」）。坐标取 Wikidata Q111590279（郑州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

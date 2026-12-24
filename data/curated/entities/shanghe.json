@@ -1,0 +1,61 @@
+{
+  "id": "shanghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "商河",
+      "trad": "商河",
+      "pinyin": "Shanghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "商河县",
+      "trad": "商河縣",
+      "pinyin": "Shanghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.156,
+          37.313
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省商河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府武定州的县城，在州城西南面（《明史·地理志二》：「商河州西南」）。坐标取今天的商河县城（Wikidata Q1337409）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

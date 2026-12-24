@@ -9,6 +9,23 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "新野",
+      "trad": "新野",
+      "pinyin": "Xinye",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新野县",
+      "trad": "新野縣",
+      "pinyin": "Xinye Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,14 +43,44 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.361,
+          32.5237
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南新野"
   },
-  "notes": "南阳郡属县。刘备投刘表，刘表「使屯新野」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 82749（新野县，-207–452）。",
+  "notes": "南阳郡属县。刘备投刘表，刘表「使屯新野」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 82749（新野县，-207–452）。 明代：新野，南阳府邓州的县城，在州城东南面（《明史·地理志三》：「新野州東南」）。坐标取今天的新野县城（Wikidata Q520582）。",
   "sources": [
     "chgis-cnty",
-    "sgz-32"
+    "sgz-32",
+    "wikidata",
+    "mingshi-dili3"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "id": "lucheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "潞城",
+      "trad": "潞城",
+      "pinyin": "Lucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "潞城县",
+      "trad": "潞城縣",
+      "pinyin": "Lucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2209,
+          36.3324
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省长治市潞城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lu-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潞安府的县城，在府城东北面（《明史·地理志二》：「潞城府東北」）。坐标取今天的潞城区（Wikidata Q166383）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

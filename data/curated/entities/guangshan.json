@@ -1,0 +1,61 @@
+{
+  "id": "guangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "光山",
+      "trad": "光山",
+      "pinyin": "Guangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "光山县",
+      "trad": "光山縣",
+      "pinyin": "Guangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9012,
+          32.0125
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省光山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝宁府光州的县城，在州城西南面（《明史·地理志三》：「光山州西南」）。1380 年改属汝宁府。坐标取今天的光山县城（Wikidata Q1198930）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

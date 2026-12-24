@@ -1,0 +1,61 @@
+{
+  "id": "laoling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐陵",
+      "trad": "樂陵",
+      "pinyin": "Laoling",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乐陵县",
+      "trad": "樂陵縣",
+      "pinyin": "Laoling Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2167,
+          37.7333
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省乐陵市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府武定州的县城，在州城西北面（《明史·地理志二》：「樂陵州西北」）。1369 年县城迁到这里。坐标取今天的乐陵市区（Wikidata Q1026399）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

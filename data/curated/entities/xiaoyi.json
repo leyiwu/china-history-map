@@ -1,0 +1,61 @@
+{
+  "id": "xiaoyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孝义",
+      "trad": "孝義",
+      "pinyin": "Xiaoyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "孝义县",
+      "trad": "孝義縣",
+      "pinyin": "Xiaoyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7719,
+          37.145
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省孝义市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汾州的县城，在州城南面偏东（《明史·地理志二》：「教義府南少東」）。汾州 1595 年才升为府。坐标取 Wikidata Q113511013（孝义县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

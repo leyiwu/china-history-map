@@ -1,0 +1,61 @@
+{
+  "id": "zichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淄川",
+      "trad": "淄川",
+      "pinyin": "Zichuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "淄川县",
+      "trad": "淄川縣",
+      "pinyin": "Zichuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9669,
+          36.6436
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省淄博市淄川区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城东面（《明史·地理志二》：「淄川府東」）。1369 年改属济南府。坐标取今天的淄川区（Wikidata Q198408）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

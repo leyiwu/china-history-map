@@ -1,0 +1,52 @@
+{
+  "id": "hui-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "辉县",
+      "trad": "輝縣",
+      "pinyin": "Hui Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.7941,
+          35.4605
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省辉县市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "weihui",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "卫辉府的县城，在府城西北面（《明史·地理志三》：「輝府西北」）。1368 年由州改县。坐标取今天的辉县城关街道（Wikidata Q10929348）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

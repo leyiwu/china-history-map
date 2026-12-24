@@ -1,0 +1,61 @@
+{
+  "id": "yuanqu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "垣曲",
+      "trad": "垣曲",
+      "pinyin": "Yuanqu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "垣曲县",
+      "trad": "垣曲縣",
+      "pinyin": "Yuanqu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8781,
+          35.1196
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省垣曲县古城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府绛州的县城，在州城东南面（《明史·地理志二》：「垣曲州東南」）。坐标取今天的古城镇（Wikidata Q10913197）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

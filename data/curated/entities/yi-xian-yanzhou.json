@@ -1,0 +1,52 @@
+{
+  "id": "yi-xian-yanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "峄县",
+      "trad": "嶧縣",
+      "pinyin": "Yi Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5806,
+          34.7675
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省枣庄市峄城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府的县城，在府城东南面（《明史·地理志二》：「嶧府東南」）。1369 年由州改县，1385 年改属兖州府。坐标取今天的峄城区（Wikidata Q1198065）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

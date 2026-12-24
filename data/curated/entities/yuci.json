@@ -1,0 +1,61 @@
+{
+  "id": "yuci",
+  "kind": "site",
+  "names": [
+    {
+      "name": "榆次",
+      "trad": "榆次",
+      "pinyin": "Yuci",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "榆次县",
+      "trad": "榆次縣",
+      "pinyin": "Yuci Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7395,
+          37.6777
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省晋中市榆次区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城东南面（《明史·地理志二》：「榆次府東南」）。坐标取榆次老城（Wikidata Q106658731）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yanshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "偃师",
+      "trad": "偃師",
+      "pinyin": "Yanshi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "偃师县",
+      "trad": "偃師縣",
+      "pinyin": "Yanshi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.805,
+          34.7206
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省洛阳市偃师区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府的县城，在府城东面偏北（《明史·地理志三》：「偃師府東少北」）。坐标取 CHGIS SYS_ID 82849（偃师县，1075–1911），原注「今河南偃师（槐庙镇）东老城」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili3"
+  ]
+}

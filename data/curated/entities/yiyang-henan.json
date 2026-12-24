@@ -1,0 +1,61 @@
+{
+  "id": "yiyang-henan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宜阳",
+      "trad": "宜陽",
+      "pinyin": "Yiyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宜阳县",
+      "trad": "宜陽縣",
+      "pinyin": "Yiyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1779,
+          34.5172
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省宜阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府的县城，在府城西南面（《明史·地理志三》：「宜陽府西南」）。坐标取今天的宜阳县城（Wikidata Q1198654）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

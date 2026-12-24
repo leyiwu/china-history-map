@@ -1,0 +1,61 @@
+{
+  "id": "lingchuan-zezhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陵川",
+      "trad": "陵川",
+      "pinyin": "Lingchuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "陵川县",
+      "trad": "陵川縣",
+      "pinyin": "Lingchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.275,
+          35.7745
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省陵川县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zezhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泽州的县城，在州城东北面（《明史·地理志二》：「陵川州東北」）。坐标取今天的陵川县城（Wikidata Q1197140）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hequ",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河曲",
+      "trad": "河曲",
+      "pinyin": "Hequ",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "河曲县",
+      "trad": "河曲縣",
+      "pinyin": "Hequ Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2167,
+          39.1679
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省河曲县旧县镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城西北面（《明史·地理志二》：「河曲府西北」）。1380 年设县。坐标取今天的旧县镇（Wikidata Q11086923）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dengfeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "登封",
+      "trad": "登封",
+      "pinyin": "Dengfeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "登封县",
+      "trad": "登封縣",
+      "pinyin": "Dengfeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.028,
+          34.4603
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省登封市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府的县城，在府城东南面（《明史·地理志三》：「登封府東南」）。坐标取今天的登封市区（Wikidata Q877609）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

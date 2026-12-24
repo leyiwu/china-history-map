@@ -1,0 +1,70 @@
+{
+  "id": "ningxiang-fenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁乡",
+      "trad": "寧鄉",
+      "pinyin": "Ningxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁乡县",
+      "trad": "寧鄉縣",
+      "pinyin": "Ningxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1884,
+          37.3424
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省中阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1595,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府永宁州的县城，1595 年才和州一起改属汾州府，在州城南面（《明史·地理志二》：「寧鄉州南」）。坐标取今天的宁乡镇（Wikidata Q10945818）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

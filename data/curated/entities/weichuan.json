@@ -1,0 +1,61 @@
+{
+  "id": "weichuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洧川",
+      "trad": "洧川",
+      "pinyin": "Weichuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "洧川县",
+      "trad": "洧川縣",
+      "pinyin": "Weichuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9823,
+          34.2908
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省尉氏县洧川镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城西南面（《明史·地理志三》：「洧川府西南」）。1369 年县城迁到这里。坐标取今天的洧川镇（Wikidata Q11146520）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

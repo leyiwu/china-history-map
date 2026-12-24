@@ -1,0 +1,61 @@
+{
+  "id": "huairen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "怀仁",
+      "trad": "懷仁",
+      "pinyin": "Huairen",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "怀仁县",
+      "trad": "懷仁縣",
+      "pinyin": "Huairen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0946,
+          39.8143
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省怀仁市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大同府的县城，在府城西南面（《明史·地理志二》：「懷仁府西南」）。坐标取今天的怀仁市区（Wikidata Q638136）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

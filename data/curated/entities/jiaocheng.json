@@ -1,0 +1,61 @@
+{
+  "id": "jiaocheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "交城",
+      "trad": "交城",
+      "pinyin": "Jiaocheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "交城县",
+      "trad": "交城縣",
+      "pinyin": "Jiaocheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1528,
+          37.55
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省交城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城西南面（《明史·地理志二》：「交城府西南」）。坐标取今天的交城县城（Wikidata Q1332111）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

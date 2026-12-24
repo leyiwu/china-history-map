@@ -1,0 +1,61 @@
+{
+  "id": "weishi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "尉氏",
+      "trad": "尉氏",
+      "pinyin": "Weishi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "尉氏县",
+      "trad": "尉氏縣",
+      "pinyin": "Weishi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1869,
+          34.4137
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省尉氏县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城南面偏西（《明史·地理志三》：「尉氏府南少西」）。坐标取今天的尉氏县城（Wikidata Q155531）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

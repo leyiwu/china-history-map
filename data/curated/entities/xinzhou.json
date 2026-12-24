@@ -1,0 +1,52 @@
+{
+  "id": "xinzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "忻州",
+      "trad": "忻州",
+      "pinyin": "Xinzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7233,
+          38.4178
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省忻州市忻府区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太原府的州城，在府城北面，隔一百六十里（《明史·地理志二》：「南距府百六十里」）。坐标取今天的忻州市区（Wikidata Q73119）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

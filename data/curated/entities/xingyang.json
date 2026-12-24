@@ -9,6 +9,23 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "荥泽",
+      "trad": "滎澤",
+      "pinyin": "Xingze",
+      "begin": 1479,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荥泽县",
+      "trad": "滎澤縣",
+      "pinyin": "Xingze Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1479,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,13 +43,43 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1479,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.5307,
+          34.8748
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南郑州市西北古荥镇"
   },
-  "notes": "河南尹属县，洛阳以东的门户。 坐标依据：CHGIS SYS_ID 44385（荥阳县，-221–492）。",
+  "notes": "河南尹属县，洛阳以东的门户。 坐标依据：CHGIS SYS_ID 44385（荥阳县，-221–492）。 明代：荥泽，开封府郑州的县城，在州城北面偏西（《明史·地理志三》：「滎澤州北少西」）。1479 年县城迁到这里。坐标取荥阳故城（Wikidata Q106318960）。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "wikidata",
+    "mingshi-dili3"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1479,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
   ]
 }

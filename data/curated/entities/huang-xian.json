@@ -1,0 +1,52 @@
+{
+  "id": "huang-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黄县",
+      "trad": "黃縣",
+      "pinyin": "Huang Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5121,
+          37.649
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省龙口市东莱街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dengzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "登州府的县城，在府城西南面（《明史·地理志二》：「黃府西南」）。坐标取今天的东莱街道（Wikidata Q10870918）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

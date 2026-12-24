@@ -1,0 +1,61 @@
+{
+  "id": "yishui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沂水",
+      "trad": "沂水",
+      "pinyin": "Yishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "沂水县",
+      "trad": "沂水縣",
+      "pinyin": "Yishui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.627,
+          35.79
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省沂水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府莒州的县城，在州城西北面（《明史·地理志二》：「沂水州西北」）。坐标取今天的沂水县城（Wikidata Q1198349）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

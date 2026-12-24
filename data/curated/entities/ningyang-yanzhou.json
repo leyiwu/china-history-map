@@ -1,0 +1,61 @@
+{
+  "id": "ningyang-yanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁阳",
+      "trad": "寧陽",
+      "pinyin": "Ningyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁阳县",
+      "trad": "寧陽縣",
+      "pinyin": "Ningyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8,
+          35.7631
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省宁阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府的县城，在府城北面（《明史·地理志二》：「寧陽府北」）。坐标取今天的宁阳县城（Wikidata Q1198182）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

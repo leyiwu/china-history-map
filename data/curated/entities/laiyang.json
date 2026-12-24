@@ -1,0 +1,61 @@
+{
+  "id": "laiyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "莱阳",
+      "trad": "萊陽",
+      "pinyin": "Laiyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "莱阳县",
+      "trad": "萊陽縣",
+      "pinyin": "Laiyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7138,
+          36.9727
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省莱阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dengzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "登州府的县城，在府城南面（《明史·地理志二》：「萊陽府南」）。1376 年改属登州府。坐标取今天的城厢街道（Wikidata Q10929685）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

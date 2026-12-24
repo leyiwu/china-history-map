@@ -1,0 +1,61 @@
+{
+  "id": "lingbao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵宝",
+      "trad": "靈寶",
+      "pinyin": "Lingbao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵宝县",
+      "trad": "靈寶縣",
+      "pinyin": "Lingbao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.9415,
+          34.6846
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省灵宝市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "河南府陕州的县城，在州城西面偏南（《明史·地理志三》：「靈寶州西少南」）。坐标取 CHGIS SYS_ID 83052（灵宝县，1271–1911），原注「今河南灵宝东北老城」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili3"
+  ]
+}

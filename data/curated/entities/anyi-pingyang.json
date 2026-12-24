@@ -1,0 +1,61 @@
+{
+  "id": "anyi-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安邑",
+      "trad": "安邑",
+      "pinyin": "Anyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安邑县",
+      "trad": "安邑縣",
+      "pinyin": "Anyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.0394,
+          35.0617
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省运城市盐湖区安邑街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府解州的县城，在州城东北面（《明史·地理志二》：「安邑州東北」）。坐标取今天的安邑街道（Wikidata Q10947252）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lanyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兰阳",
+      "trad": "蘭陽",
+      "pinyin": "Lanyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兰阳县",
+      "trad": "蘭陽縣",
+      "pinyin": "Lanyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8152,
+          34.8337
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省兰考县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城东面偏北（《明史·地理志三》：「蘭陽府東少北」）。坐标取今天的兰阳街道（Wikidata Q10929368）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

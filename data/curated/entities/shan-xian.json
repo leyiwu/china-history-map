@@ -1,0 +1,52 @@
+{
+  "id": "shan-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "单县",
+      "trad": "單縣",
+      "pinyin": "Shan Xian",
+      "begin": 1519,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1519,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0793,
+          34.7902
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省单县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1519,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府的县城，在府城西南面（《明史·地理志二》：「單府西南」）。1369 年由州改县，1385 年改属兖州府，1519 年县城迁到这里。坐标取今天的单县城（Wikidata Q1198232）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

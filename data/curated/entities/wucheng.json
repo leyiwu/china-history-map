@@ -1,0 +1,61 @@
+{
+  "id": "wucheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武城",
+      "trad": "武城",
+      "pinyin": "Wucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武城县",
+      "trad": "武城縣",
+      "pinyin": "Wucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8879,
+          37.1459
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省武城县老城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府高唐州的县城，在州城西北面（《明史·地理志二》：「武城州西北」）。坐标取今天的老城镇（Wikidata Q14808166）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "caozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "曹州",
+      "trad": "曹州",
+      "pinyin": "Caozhou",
+      "begin": 1445,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1445,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4515,
+          35.2607
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省菏泽市牡丹区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1445,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "兖州府的州城，在府城西南面，隔三百里（《明史·地理志二》：「東北距府三百里」）。1445 年设州。坐标取今天的北城街道（Wikidata Q10902664）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

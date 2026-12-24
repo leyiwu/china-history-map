@@ -1,0 +1,61 @@
+{
+  "id": "changshan-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长山",
+      "trad": "長山",
+      "pinyin": "Changshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长山县",
+      "trad": "長山縣",
+      "pinyin": "Changshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8621,
+          36.8839
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省邹平市长山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城东北面（《明史·地理志二》：「長山府東北」）。1369 年改属济南府。坐标取今天的长山镇（Wikidata Q14836571）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

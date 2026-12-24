@@ -1,0 +1,61 @@
+{
+  "id": "baode",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保德",
+      "trad": "保德",
+      "pinyin": "Baode",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "保德州",
+      "trad": "保德州",
+      "pinyin": "Baode Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.0791,
+          39.0197
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省保德县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太原府的州城，在府城西北面，隔五百里（《明史·地理志二》：「東南距府五百里」）。1374 年一度降为县，1376 年又升为州。坐标取今天的保德县城（Wikidata Q807061）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

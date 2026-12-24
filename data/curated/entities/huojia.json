@@ -1,0 +1,61 @@
+{
+  "id": "huojia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "获嘉",
+      "trad": "獲嘉",
+      "pinyin": "Huojia",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "获嘉县",
+      "trad": "獲嘉縣",
+      "pinyin": "Huojia Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6528,
+          35.2606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省获嘉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "weihui",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "卫辉府的县城，在府城西面偏南（《明史·地理志三》：「獲嘉府西少南」）。1377 年裁撤，1380 年复设。坐标取今天的获嘉县城（Wikidata Q1198968）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

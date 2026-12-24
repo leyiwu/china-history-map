@@ -1,0 +1,61 @@
+{
+  "id": "wendeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "文登",
+      "trad": "文登",
+      "pinyin": "Wendeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "文登县",
+      "trad": "文登縣",
+      "pinyin": "Wendeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.05,
+          37.2
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省威海市文登区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dengzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "登州府宁海州的县城，在州城东南面（《明史·地理志二》：「文登州東南」）。1376 年改属登州府。坐标取今天的文登区（Wikidata Q1207049）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jiexiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "介休",
+      "trad": "介休",
+      "pinyin": "Jiexiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "介休县",
+      "trad": "介休縣",
+      "pinyin": "Jiexiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.9103,
+          37.0282
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省介休市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汾州的县城，在州城东南面（《明史·地理志二》：「介休府東南」）。汾州 1595 年才升为府。坐标取今天的介休市区（Wikidata Q1362530）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

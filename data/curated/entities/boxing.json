@@ -1,0 +1,61 @@
+{
+  "id": "boxing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "博兴",
+      "trad": "博興",
+      "pinyin": "Boxing",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "博兴县",
+      "trad": "博興縣",
+      "pinyin": "Boxing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1224,
+          37.1532
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省博兴县博昌街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城西北面（《明史·地理志二》：「博興府西北」）。1369 年由州改县。坐标取今天的博昌街道（Wikidata Q10909487）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

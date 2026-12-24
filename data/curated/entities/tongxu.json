@@ -1,0 +1,61 @@
+{
+  "id": "tongxu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "通许",
+      "trad": "通許",
+      "pinyin": "Tongxu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "通许县",
+      "trad": "通許縣",
+      "pinyin": "Tongxu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4614,
+          34.4766
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省通许县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府的县城，在府城东南面（《明史·地理志三》：「通許府東南」）。坐标取今天的通许县城（Wikidata Q1198540）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

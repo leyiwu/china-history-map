@@ -1,0 +1,52 @@
+{
+  "id": "mi-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "密县",
+      "trad": "密縣",
+      "pinyin": "Mi Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3644,
+          34.514
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省新密市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府禹州的县城，在州城西北面（《明史·地理志三》：「密州西北」）。坐标取今天的新密市城关镇（Wikidata Q10929451）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

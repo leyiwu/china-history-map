@@ -1,0 +1,61 @@
+{
+  "id": "zhanhua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沾化",
+      "trad": "霑化",
+      "pinyin": "Zhanhua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "沾化县",
+      "trad": "霑化縣",
+      "pinyin": "Zhanhua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.7926,
+          37.695
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省滨州市沾化区古城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府滨州的县城，在州城西北面（《明史·地理志二》：「沾化州西北」）。坐标取今天的古城镇（Wikidata Q10913208）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

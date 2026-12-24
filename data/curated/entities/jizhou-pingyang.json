@@ -1,0 +1,52 @@
+{
+  "id": "jizhou-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吉州",
+      "trad": "吉州",
+      "pinyin": "Jizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6752,
+          36.0971
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省吉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "平阳府的州城，在府城西面，隔二百七十里（《明史·地理志二》：「東距府二百七十里」）。坐标取今天的吉县城（Wikidata Q768485）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

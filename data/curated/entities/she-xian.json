@@ -1,0 +1,52 @@
+{
+  "id": "she-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "涉县",
+      "trad": "涉縣",
+      "pinyin": "She Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6657,
+          36.5598
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省涉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangde",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "彰德府磁州的县城，在州城西面偏北（《明史·地理志三》：「涉州西少北」）。1369 年改属彰德府。坐标取今天的涉城镇（Wikidata Q11151747）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

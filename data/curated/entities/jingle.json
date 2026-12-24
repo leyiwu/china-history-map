@@ -1,0 +1,70 @@
+{
+  "id": "jingle",
+  "kind": "site",
+  "names": [
+    {
+      "name": "静乐",
+      "trad": "靜樂",
+      "pinyin": "Jingle",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "静乐县",
+      "trad": "靜樂縣",
+      "pinyin": "Jingle Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "管州",
+      "trad": "管州",
+      "pinyin": "Guanzhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.9328,
+          38.3565
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省静乐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城西北面（《明史·地理志二》：「靜樂府西北」）。元代是管州，1369 年改为县。坐标取今天的静乐县城（Wikidata Q174034）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

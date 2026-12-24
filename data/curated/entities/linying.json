@@ -1,0 +1,61 @@
+{
+  "id": "linying",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临颍",
+      "trad": "臨潁",
+      "pinyin": "Linying",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临颍县",
+      "trad": "臨潁縣",
+      "pinyin": "Linying Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9473,
+          33.8172
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省临颍县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府许州的县城，在州城东南面（《明史·地理志三》：「臨潁州東南」）。坐标取今天的临颍县城关街道（Wikidata Q10929358）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

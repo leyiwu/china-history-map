@@ -1,0 +1,52 @@
+{
+  "id": "yizhou-yanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沂州",
+      "trad": "沂州",
+      "pinyin": "Yizhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3425,
+          35.0606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省临沂市兰山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "兖州府的州城，在府城东面，隔五百六十里（《明史·地理志二》：「西距府五百六十里」）。1385 年改属兖州府。坐标取 Wikidata Q111021396（沂州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "qinyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沁源",
+      "trad": "沁源",
+      "pinyin": "Qinyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "沁源县",
+      "trad": "沁源縣",
+      "pinyin": "Qinyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3339,
+          36.4966
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省沁源县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qinzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "沁州的县城，在州城西面偏南（《明史·地理志二》：「沁源州西少南」）。坐标取今天的沁源县城（Wikidata Q1197215）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

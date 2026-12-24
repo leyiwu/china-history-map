@@ -1,0 +1,61 @@
+{
+  "id": "tangyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "堂邑",
+      "trad": "堂邑",
+      "pinyin": "Tangyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "堂邑县",
+      "trad": "堂邑縣",
+      "pinyin": "Tangyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7763,
+          36.4886
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省聊城市东昌府区堂邑镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府的县城，在府城西面（《明史·地理志二》：「堂邑府西」）。坐标取今天的堂邑镇（Wikidata Q10930528）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

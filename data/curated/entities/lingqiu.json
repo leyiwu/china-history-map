@@ -1,0 +1,61 @@
+{
+  "id": "lingqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵丘",
+      "trad": "靈丘",
+      "pinyin": "Lingqiu",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵丘县",
+      "trad": "靈丘縣",
+      "pinyin": "Lingqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2292,
+          39.4382
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省灵丘县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大同府蔚州的县城，在州城西南面（《明史·地理志二》：「靈丘州西南」）。坐标取今天的灵丘县城（Wikidata Q778318）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

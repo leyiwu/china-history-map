@@ -1,0 +1,61 @@
+{
+  "id": "zouping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "邹平",
+      "trad": "鄒平",
+      "pinyin": "Zouping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "邹平县",
+      "trad": "鄒平縣",
+      "pinyin": "Zouping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.7248,
+          36.8856
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省邹平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城东北面（《明史·地理志二》：「鄒平府東北」）。坐标取今天的黛溪街道（Wikidata Q11179900）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

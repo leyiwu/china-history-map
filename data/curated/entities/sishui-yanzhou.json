@@ -1,0 +1,61 @@
+{
+  "id": "sishui-yanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泗水",
+      "trad": "泗水",
+      "pinyin": "Sishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "泗水县",
+      "trad": "泗水縣",
+      "pinyin": "Sishui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2767,
+          35.6569
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省泗水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "兖州府的县城，在府城东面（《明史·地理志二》：「泗水府東」）。坐标取 Wikidata Q31851265（泗水）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

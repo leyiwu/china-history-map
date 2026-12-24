@@ -1,0 +1,52 @@
+{
+  "id": "guangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "光州",
+      "trad": "光州",
+      "pinyin": "Guangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0344,
+          32.1418
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省潢川县老城街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "汝宁府的州城，在府城东南面，隔三百里（《明史·地理志三》：「西北距府三百里」）。1380 年改属汝宁府。坐标取今天的老城街道（Wikidata Q13957850）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

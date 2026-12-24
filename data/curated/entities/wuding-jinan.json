@@ -1,0 +1,70 @@
+{
+  "id": "wuding-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武定",
+      "trad": "武定",
+      "pinyin": "Wuding",
+      "begin": 1426,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "武定州",
+      "trad": "武定州",
+      "pinyin": "Wuding Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1426,
+      "end": 1644
+    },
+    {
+      "name": "乐安州",
+      "trad": "樂安州",
+      "pinyin": "Le'an Zhou",
+      "alias": true,
+      "note": "原来的州名，1426 年改",
+      "begin": 1373,
+      "end": 1425
+    }
+  ],
+  "states": [
+    {
+      "begin": 1426,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.4978,
+          37.479
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省惠民县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1426,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "济南府的州城，在府城东北面，隔二百四十里（《明史·地理志二》：「西南距府二百四十里」）。原来叫乐安州，洪武初年裁撤，1373 年复设，1426 年改名。坐标取今天的惠民县城（Wikidata Q1348844）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

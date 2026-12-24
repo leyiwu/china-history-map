@@ -1,0 +1,61 @@
+{
+  "id": "zhenyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "真阳",
+      "trad": "真陽",
+      "pinyin": "Zhenyang",
+      "begin": 1505,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "真阳县",
+      "trad": "真陽縣",
+      "pinyin": "Zhenyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1505,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1505,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3629,
+          32.6049
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省正阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1505,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汝宁府的县城，在府城南面（《明史·地理志三》写作「真陽府東」，方向对不上）。1371 年裁撤，1505 年复设。坐标取今天的真阳街道（Wikidata Q14001698）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

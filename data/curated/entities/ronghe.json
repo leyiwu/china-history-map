@@ -1,0 +1,61 @@
+{
+  "id": "ronghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荣河",
+      "trad": "榮河",
+      "pinyin": "Ronghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荣河县",
+      "trad": "榮河縣",
+      "pinyin": "Ronghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4636,
+          35.3069
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省万荣县宝井村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府蒲州的县城，在州城北面偏东（《明史·地理志二》：「滎河州北少東」）。坐标取今天的宝井（OpenStreetMap 节点 4524801743）。",
+  "sources": [
+    "osm",
+    "mingshi-dili2"
+  ]
+}

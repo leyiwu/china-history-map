@@ -1,0 +1,61 @@
+{
+  "id": "ningling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁陵",
+      "trad": "寧陵",
+      "pinyin": "Ningling",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁陵县",
+      "trad": "寧陵縣",
+      "pinyin": "Ningling Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3284,
+          34.4468
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省宁陵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "归德府的县城，在府城西面（《明史·地理志三》：「寧陵府西」）。1545 年改属归德府。坐标取今天的宁陵县城关回族镇（Wikidata Q10929325）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -17,6 +17,23 @@
       "begin": -212,
       "end": 555,
       "level": "县"
+    },
+    {
+      "name": "郯城",
+      "trad": "郯城",
+      "pinyin": "Tancheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "郯城县",
+      "trad": "郯城縣",
+      "pinyin": "Tancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -34,6 +51,23 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3491,
+          34.6247
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
@@ -50,11 +84,22 @@
       "sourceIds": [
         "hhs-jgz3"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "yanzhou-fu",
+      "begin": 1385,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
     }
   ],
-  "notes": "东海郡首县，徐州刺史治所（《郡国志》：「本國，刺史治」）。CHGIS 把这条记录命名为「郯城县」（CHGIS SYS_ID 85649），汉代通称「郯」或「郯县」，这里按《郡国志》称「郯」。",
+  "notes": "东海郡首县，徐州刺史治所（《郡国志》：「本國，刺史治」）。CHGIS 把这条记录命名为「郯城县」（CHGIS SYS_ID 85649），汉代通称「郯」或「郯县」，这里按《郡国志》称「郯」。 明代：郯城，兖州府沂州的县城，在州城东南面（《明史·地理志二》：「郯城州東南」）。洪武初年设县，1385 年改属兖州府。坐标取今天的郯城街道（Wikidata Q14795164）。",
   "sources": [
     "hhs-jgz3",
-    "chgis-cnty"
+    "chgis-cnty",
+    "wikidata",
+    "mingshi-dili2"
   ]
 }

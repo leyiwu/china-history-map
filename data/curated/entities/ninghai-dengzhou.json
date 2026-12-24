@@ -1,0 +1,61 @@
+{
+  "id": "ninghai-dengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁海",
+      "trad": "寧海",
+      "pinyin": "Ninghai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "宁海州",
+      "trad": "寧海州",
+      "pinyin": "Ninghai Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.6113,
+          37.3883
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省烟台市牟平区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dengzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "登州府的州城，在府城东面，隔二百二十里（《明史·地理志二》：「西距府二百二十里」）。1376 年改属登州府。坐标取今天的宁海街道（Wikidata Q10946056）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

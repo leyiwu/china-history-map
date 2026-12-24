@@ -1,0 +1,52 @@
+{
+  "id": "jiezhou-pingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "解州",
+      "trad": "解州",
+      "pinyin": "Jiezhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8517,
+          34.9124
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省运城市盐湖区解州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "平阳府的州城，在府城西南面，隔三百四十里（《明史·地理志二》：「東北距府三百四十里」）。坐标取今天的解州镇（Wikidata Q1698817）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

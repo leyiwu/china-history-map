@@ -1,0 +1,70 @@
+{
+  "id": "shilou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石楼",
+      "trad": "石樓",
+      "pinyin": "Shilou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "石楼县",
+      "trad": "石樓縣",
+      "pinyin": "Shilou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8315,
+          36.9978
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省石楼县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyang",
+      "begin": 1368,
+      "end": 1611,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "fenzhou",
+      "begin": 1612,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平阳府隰州的县城，1612 年才改属汾州府，在汾州城西面偏南（《明史·地理志二》：「石樓府西少南」）。坐标取今天的石楼县城（Wikidata Q1197439）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

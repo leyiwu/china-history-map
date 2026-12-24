@@ -1,0 +1,52 @@
+{
+  "id": "puzhou-dongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "濮州",
+      "trad": "濮州",
+      "pinyin": "Puzhou",
+      "begin": 1452,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1452,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3906,
+          35.7294
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省范县濮城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1452,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "东昌府的州城，在府城西南面，隔二百里（《明史·地理志二》：「東北距府二百里」）。1452 年州城迁到这里。坐标取濮州故城城墙（Wikidata Q142367390）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

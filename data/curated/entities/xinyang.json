@@ -1,0 +1,61 @@
+{
+  "id": "xinyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "信阳",
+      "trad": "信陽",
+      "pinyin": "Xinyang",
+      "begin": 1475,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "信阳州",
+      "trad": "信陽州",
+      "pinyin": "Xinyang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1475,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1475,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0672,
+          32.1264
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省信阳市浉河区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runing",
+      "begin": 1475,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "汝宁府的州城，在府城西南面，隔二百七十里（《明史·地理志三》：「東北距府二百七十里」）。1377 年一度降为县，1475 年又升为州。坐标取今天的信阳市区（Wikidata Q404873）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

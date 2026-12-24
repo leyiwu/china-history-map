@@ -1,0 +1,61 @@
+{
+  "id": "kaocheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "考城",
+      "trad": "考城",
+      "pinyin": "Kaocheng",
+      "begin": 1448,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "考城县",
+      "trad": "考城縣",
+      "pinyin": "Kaocheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1448,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1448,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2833,
+          34.7916
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省民权县北关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guide",
+      "begin": 1545,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "归德府睢州的县城，在州城北面（《明史·地理志三》：「考城州北」）。1377 年裁撤，1380 年复设，1448 年县城迁到这里，1545 年改属归德府。坐标取今天的北关镇（Wikidata Q10902520）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

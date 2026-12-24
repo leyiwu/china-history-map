@@ -1,0 +1,61 @@
+{
+  "id": "haifeng-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海丰",
+      "trad": "海豐",
+      "pinyin": "Haifeng",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "海丰县",
+      "trad": "海豐縣",
+      "pinyin": "Haifeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.6116,
+          37.7439
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省无棣县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府武定州的县城，在州城东北面（《明史·地理志二》：「海豐州東北」）。1373 年设县。坐标取今天的无棣县城（Wikidata Q1198189）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

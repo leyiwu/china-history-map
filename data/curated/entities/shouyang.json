@@ -1,0 +1,61 @@
+{
+  "id": "shouyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "寿阳",
+      "trad": "壽陽",
+      "pinyin": "Shouyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "寿阳县",
+      "trad": "壽陽縣",
+      "pinyin": "Shouyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.169,
+          37.888
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省寿阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府的县城，在府城东面（《明史·地理志二》：「壽陽府東」）。坐标取今天的朝阳镇（Wikidata Q11092675）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

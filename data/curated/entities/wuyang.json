@@ -1,0 +1,61 @@
+{
+  "id": "wuyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "舞阳",
+      "trad": "舞陽",
+      "pinyin": "Wuyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "舞阳县",
+      "trad": "舞陽縣",
+      "pinyin": "Wuyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6014,
+          33.4381
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省舞阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南阳府裕州的县城，在州城东北面（《明史·地理志三》：「舞陽州東北」）。坐标取 Wikidata Q114741938（舞阳）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

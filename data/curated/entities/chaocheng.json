@@ -1,0 +1,61 @@
+{
+  "id": "chaocheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "朝城",
+      "trad": "朝城",
+      "pinyin": "Chaocheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "朝城县",
+      "trad": "朝城縣",
+      "pinyin": "Chaocheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.579,
+          36.0567
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省莘县朝城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府濮州的县城，在州城北面（《明史·地理志二》：「朝城州北」）。坐标取今天的朝城镇（Wikidata Q11092516）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hunyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浑源",
+      "trad": "渾源",
+      "pinyin": "Hunyuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "浑源州",
+      "trad": "渾源州",
+      "pinyin": "Hunyuan Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6919,
+          39.6952
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省浑源县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "大同府的州城，在府城东南面，隔一百三十里（《明史·地理志二》：「西北距府百三十里」）。坐标取今天的浑源县城（Wikidata Q279301）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

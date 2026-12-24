@@ -1,0 +1,52 @@
+{
+  "id": "lan-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "岚县",
+      "trad": "嵐縣",
+      "pinyin": "Lan Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6971,
+          38.385
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省岚县岚城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太原府岢岚州的县城，在州城南面偏东（《明史·地理志二》：「嵐州南少東」）。洪武初年由州改县。坐标取今天的岚城镇（Wikidata Q11048650）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

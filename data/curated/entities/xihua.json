@@ -1,0 +1,61 @@
+{
+  "id": "xihua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西华",
+      "trad": "西華",
+      "pinyin": "Xihua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "西华县",
+      "trad": "西華縣",
+      "pinyin": "Xihua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5251,
+          33.7892
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省西华县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府陈州的县城，在州城西面偏北（《明史·地理志三》：「西華州西少北」）。坐标取今天的西华县城（Wikidata Q1198783）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

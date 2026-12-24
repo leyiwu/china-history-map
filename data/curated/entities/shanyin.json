@@ -1,0 +1,61 @@
+{
+  "id": "shanyin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "山阴",
+      "trad": "山陰",
+      "pinyin": "Shanyin",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "山阴县",
+      "trad": "山陰縣",
+      "pinyin": "Shanyin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9299,
+          39.4397
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省山阴县古城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大同府应州的县城，在州城西南面（《明史·地理志二》：「山陰州西南」）。坐标取今天的古城镇（Wikidata Q10913199）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

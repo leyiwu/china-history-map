@@ -1,0 +1,61 @@
+{
+  "id": "shenqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沈丘",
+      "trad": "沈丘",
+      "pinyin": "Shenqiu",
+      "begin": 1497,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "沈丘县",
+      "trad": "沈丘縣",
+      "pinyin": "Shenqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1497,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1497,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1438,
+          33.1759
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省沈丘县老城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kaifeng",
+      "begin": 1497,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "开封府陈州的县城，在州城东南面（《明史·地理志三》：「沈丘州東南」）。1497 年设县。坐标取今天的老城镇（Wikidata Q13972504）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

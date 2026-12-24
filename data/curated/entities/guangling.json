@@ -1,0 +1,61 @@
+{
+  "id": "guangling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广灵",
+      "trad": "廣靈",
+      "pinyin": "Guangling",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "广灵县",
+      "trad": "廣靈縣",
+      "pinyin": "Guangling Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2749,
+          39.7632
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省广灵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "datong",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "大同府蔚州的县城，在州城西面偏北（《明史·地理志二》：「廣靈州西，少北」）。1371 年改属大同府。坐标取今天的广灵县城（Wikidata Q1196995）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

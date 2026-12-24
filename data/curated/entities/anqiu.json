@@ -1,0 +1,61 @@
+{
+  "id": "anqiu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安丘",
+      "trad": "安丘",
+      "pinyin": "Anqiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安丘县",
+      "trad": "安丘縣",
+      "pinyin": "Anqiu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1957,
+          36.4258
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省安丘市兴安街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "青州府的县城，在府城东南面（《明史·地理志二》：「安丘府東南」）。1369 年改属青州府。坐标取今天的兴安街道（Wikidata Q10894202）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "pingyuan-jinan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平原",
+      "trad": "平原",
+      "pinyin": "Pingyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平原县",
+      "trad": "平原縣",
+      "pinyin": "Pingyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4333,
+          37.1667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省平原县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府德州的县城，在州城东南面（《明史·地理志二》：「平原州東南」）。坐标取今天的平原县城（Wikidata Q113491677）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

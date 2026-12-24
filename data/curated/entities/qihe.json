@@ -1,0 +1,61 @@
+{
+  "id": "qihe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "齐河",
+      "trad": "齊河",
+      "pinyin": "Qihe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "齐河县",
+      "trad": "齊河縣",
+      "pinyin": "Qihe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7794,
+          36.7001
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省齐河县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "济南府的县城，在府城西面（《明史·地理志二》：「齊河府西」）。坐标取 CHGIS SYS_ID 45170（齐河县，1130–1912），原注「今山东齐河县南齐河城」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili2"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xiajin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "夏津",
+      "trad": "夏津",
+      "pinyin": "Xiajin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "夏津县",
+      "trad": "夏津縣",
+      "pinyin": "Xiajin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0,
+          36.9481
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省夏津县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "东昌府高唐州的县城，在州城西面（《明史·地理志二》：「夏津州西」）。坐标取今天的夏津县城（Wikidata Q1197959）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2"
+  ]
+}

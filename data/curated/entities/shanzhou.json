@@ -1,0 +1,52 @@
+{
+  "id": "shanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陕州",
+      "trad": "陝州",
+      "pinyin": "Shanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1486,
+          34.7917
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省三门峡市湖滨区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "河南府的州城，在府城西面，隔三百里（《明史·地理志三》：「東距府三百里」）。坐标取城里的宝轮寺塔（Wikidata Q10949508）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

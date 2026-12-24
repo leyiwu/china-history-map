@@ -1,0 +1,52 @@
+{
+  "id": "wen-xian-huaiqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "温县",
+      "trad": "溫縣",
+      "pinyin": "Wen Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.0742,
+          34.9408
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省温县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huaiqing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "怀庆府的县城，在府城东南面（《明史·地理志三》：「溫府東南」）。坐标取今天的温县城（Wikidata Q1198768）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}
