@@ -378,7 +378,10 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后。
       // 完全一致：中文名、繁体，或者拼音（不分大小写、不管空格，如搜 changbanpo 对上「长坂坡」）
       const exact = doc.name === q || doc.trad === query.trim() || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(q.toLowerCase()));
-      const rec = doc.via ? undefined : e.names.find((x) => x.name === doc.name);
+      // 同一个名字在一条记录里可以写两次（沛县：东汉是别名，明代是正名；江陵反过来）。到这一年已经做过正名的，认这一年用的那一次；
+      // 以后才做正名的（196 年的沛县、华山），认先写的那一次
+      const same = doc.via ? [] : e.names.filter((x) => x.name === doc.name);
+      const rec = (same.some((x) => !x.alias && x.begin <= year) && same.find((x) => within(x, year))) || same[0];
       // 治所县名（如辽东郡记录上的「襄平」）：显示成「襄平（辽东郡治所）」，年代取这个治所的年代
       const seat = rec?.seat ? rec : undefined;
       const isAlias = rec?.alias || !!seat || !!doc.via;
