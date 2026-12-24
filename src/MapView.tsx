@@ -6,11 +6,11 @@ import "maplibre-gl/dist/maplibre-gl.css";
 // 用 ?url 让 Vite 把 worker 当作静态资源输出，再告诉 MapLibre 去哪里加载。
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { FeatureCollection, Geometry } from "geojson";
-import { buildStyle, modernGroupOf } from "./mapStyle";
+import { WAVES, buildStyle, modernGroupOf } from "./mapStyle";
 import { SourceBar } from "./SourceBar";
 import { SHOW_FROM_ZOOM } from "./config";
 import { LAND_GROUPS, RIVER_NAMES, SPOTS_UNTIL, WATERS, WORDS_ONLY, bigRiverNames, lakeExtent, lakeSurface, landIcon, landLabel, landName, landSpots, peakIcon, riverNames, smallRiverSpots, solidRivers, wallRemains } from "./landscape";
-import { THEME } from "./theme";
+import { THEME, THEMES, type ThemeId } from "./theme";
 
 export type LayerVisibility = {
   modernBase: boolean;
@@ -37,6 +37,8 @@ type Props = {
   /** 地图署名里的历史数据部分（引用文字、推算方法、史料）：随年代变 */
   attribution: string[];
   selectedId: string | null;
+  /** 风格：换了就把地图上的颜色、字体、图标换掉（restyle） */
+  theme: ThemeId;
   visibility: LayerVisibility;
   exaggeration: number;
   measuring: boolean;
@@ -51,20 +53,7 @@ type Props = {
 maplibregl.setWorkerUrl(workerUrl);
 maplibregl.prewarm(); // 地图库的后台脚本现在就开始下，不等到建地图（App 里要等自己的数据到了才建）
 
-// 颜色和字体来自风格（src/theme.ts）
-const INK = THEME.ink;
-const PAPER = THEME.paper;
-const PASS = THEME.pass;
-const DISPUTED = THEME.disputed;
 const Z = SHOW_FROM_ZOOM;
-// 周边政权与民族：近黑的深紫色旗帜和名字，和水系的蓝、汉郡县的朱红分开
-const FRONTIER = THEME.frontier;
-const FRONTIER_FLAG = THEME.frontierFlag;
-const LAKE = THEME.lake;
-// 传统舆图把河水（黄河）画成黄色；哪条河用黄色由数据里的 lineColor 决定
-const RIVER_YELLOW = THEME.riverYellow;
-const RIVER_YELLOW_EDGE = THEME.riverYellowEdge;
-const RIVER_YELLOW_LABEL = THEME.riverYellowLabel;
 
 /**
  * 城邑、关隘、郡国按等级逐级出现：都城一直画，州治、郡国、县城和关隘、其余地名依次放大才画
@@ -197,86 +186,84 @@ export function MapView(props: Props) {
 
   // 初始化地图（只执行一次）
   useEffect(() => {
-    let cancelled = false;
-    buildStyle().then((style) => {
-      if (cancelled || !container.current) return;
-      const v = propsRef.current.initialView;
-      presetModern(style, propsRef.current.visibility);
-      const map = new maplibregl.Map({
-        container: container.current,
-        style,
-        center: v.center,
-        zoom: v.zoom,
-        pitch: v.pitch,
-        bearing: v.bearing,
-        maxPitch: 80,
-        attributionControl: false,
-        hash: false,
-        localIdeographFontFamily: THEME.labelFont,
-      });
-      // 海面花纹：底图样式里引用了它，样式一读完就加好，赶在瓦片来要之前。
-      // 等地图库报缺图（styleimagemissing）再加就晚了：先来要的几块拿不到，以后也不会重画，那几块海就一直空着。
-      // 只加一次：显卡重启以后 style.load 会再来，那时图片和图层地图库自己会补上，再加会报错
-      map.once("style.load", () => {
-        if (THEME.seaPattern) map.addImage(THEME.seaPattern.id, wavesIcon(THEME.base.water, THEME.seaPattern.stroke), { pixelRatio: 2 });
-      });
-      mapRef.current = map;
-      map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
-      map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
-      attribRef.current = new SourceBar(propsRef.current.attribution);
-      map.addControl(attribRef.current, "bottom-right");
-      if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map; // 仅开发调试用
-      // 历史图层的数据是自己的，样式一读完就画，不等底图和地形的瓦片下载
-      map.once("style.load", () => {
-        addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
-        readyRef.current = true;
-        applyVisibility(map, propsRef.current.visibility, propsRef.current.namesAvoidDots);
-        applySelection(map, propsRef.current.selectedId);
-        updateMeasure(map, propsRef.current.measurePoints);
-        propsRef.current.onMapReady(map);
-      });
-      // 地形起伏不急，等看得见的都下载完再加
-      map.once("load", () => {
-        map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
-      });
-      map.on("click", (e) => {
-        const p = propsRef.current;
-        if (p.measuring) {
-          // 点在城址附近（14 像素内）时吸附到城址坐标
-          const r = 14;
-          const near = hitsAt(
-            map,
-            [
-              [e.point.x - r, e.point.y - r],
-              [e.point.x + r, e.point.y + r],
-            ],
-            SITE_LAYERS,
-          );
-          const site = near.find((f) => f.geometry.type === "Point" || f.geometry.type === "MultiPoint");
-          if (site && site.geometry.type === "Point") p.onMeasureClick(site.geometry.coordinates as [number, number], String(site.properties?.name));
-          else if (site && site.geometry.type === "MultiPoint") {
-            // 有争议的多个候选点：取离点击处最近的一个
-            const pts = site.geometry.coordinates as [number, number][];
-            const best = pts.reduce((a, b) => (map.project(a).dist(e.point) <= map.project(b).dist(e.point) ? a : b));
-            p.onMeasureClick(best, String(site.properties?.name));
-          }
-          else p.onMeasureClick([e.lngLat.lng, e.lngLat.lat]);
-          return;
+    if (!container.current) return;
+    const style = buildStyle(), built = THEME;
+    const v = propsRef.current.initialView;
+    presetModern(style, propsRef.current.visibility);
+    const map = new maplibregl.Map({
+      container: container.current,
+      style,
+      center: v.center,
+      zoom: v.zoom,
+      pitch: v.pitch,
+      bearing: v.bearing,
+      maxPitch: 80,
+      attributionControl: false,
+      hash: false,
+      localIdeographFontFamily: THEME.labelFont,
+    });
+    // 海面花纹：底图样式里引用了它，样式一读完就加好，赶在瓦片来要之前。
+    // 等地图库报缺图（styleimagemissing）再加就晚了：先来要的几块拿不到，以后也不会重画，那几块海就一直空着。
+    // 只加一次：显卡重启以后 style.load 会再来，那时图片和图层地图库自己会补上，再加会报错
+    map.once("style.load", () => {
+      map.addImage(WAVES, wavesIcon(), { pixelRatio: 2 });
+    });
+    mapRef.current = map;
+    map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
+    map.addControl(new maplibregl.ScaleControl({ unit: "metric" }), "bottom-left");
+    attribRef.current = new SourceBar(propsRef.current.attribution);
+    map.addControl(attribRef.current, "bottom-right");
+    if (import.meta.env.DEV) (window as unknown as { __map: MLMap }).__map = map; // 仅开发调试用
+    // 历史图层的数据是自己的，样式一读完就画，不等底图和地形的瓦片下载
+    map.once("style.load", () => {
+      addHistoricalLayers(map, propsRef.current.features, propsRef.current.seatFrom);
+      readyRef.current = true;
+      applyVisibility(map, propsRef.current.visibility, propsRef.current.namesAvoidDots);
+      applySelection(map, propsRef.current.selectedId);
+      updateMeasure(map, propsRef.current.measurePoints);
+      if (built !== THEME) restyle(map); // 地图还没建好就换了风格
+      propsRef.current.onMapReady(map);
+    });
+    // 地形起伏不急，等看得见的都下载完再加
+    map.once("load", () => {
+      map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
+    });
+    map.on("click", (e) => {
+      const p = propsRef.current;
+      if (p.measuring) {
+        // 点在城址附近（14 像素内）时吸附到城址坐标
+        const r = 14;
+        const near = hitsAt(
+          map,
+          [
+            [e.point.x - r, e.point.y - r],
+            [e.point.x + r, e.point.y + r],
+          ],
+          SITE_LAYERS,
+        );
+        const site = near.find((f) => f.geometry.type === "Point" || f.geometry.type === "MultiPoint");
+        if (site && site.geometry.type === "Point") p.onMeasureClick(site.geometry.coordinates as [number, number], String(site.properties?.name));
+        else if (site && site.geometry.type === "MultiPoint") {
+          // 有争议的多个候选点：取离点击处最近的一个
+          const pts = site.geometry.coordinates as [number, number][];
+          const best = pts.reduce((a, b) => (map.project(a).dist(e.point) <= map.project(b).dist(e.point) ? a : b));
+          p.onMeasureClick(best, String(site.properties?.name));
         }
-        p.onSelect(pointedAt(map, e.point), [e.lngLat.lng, e.lngLat.lat]);
-      });
-      // 鼠标移到能点的东西上时变成手形，移开时恢复（测距时是十字）
-      map.on("mousemove", (e) => {
-        const over = pointedAt(map, e.point) !== null;
-        map.getCanvas().style.cursor = over ? "pointer" : propsRef.current.measuring ? "crosshair" : "";
-      });
-      map.on("moveend", () => {
-        const c = map.getCenter();
-        propsRef.current.onViewChange({ center: [c.lng, c.lat], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() });
-      });
+        else p.onMeasureClick([e.lngLat.lng, e.lngLat.lat]);
+        return;
+      }
+      p.onSelect(pointedAt(map, e.point), [e.lngLat.lng, e.lngLat.lat]);
+    });
+    // 鼠标移到能点的东西上时变成手形，移开时恢复（测距时是十字）
+    map.on("mousemove", (e) => {
+      const over = pointedAt(map, e.point) !== null;
+      map.getCanvas().style.cursor = over ? "pointer" : propsRef.current.measuring ? "crosshair" : "";
+    });
+    map.on("moveend", () => {
+      const c = map.getCenter();
+      propsRef.current.onViewChange({ center: [c.lng, c.lat], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() });
     });
     return () => {
-      cancelled = true;
       mapRef.current?.remove();
       mapRef.current = null;
       readyRef.current = false;
@@ -287,6 +274,9 @@ export function MapView(props: Props) {
     const map = mapRef.current;
     if (map && readyRef.current) (map.getSource("hist") as GeoJSONSource).setData(props.features);
   }, [props.features]);
+  useEffect(() => {
+    if (mapRef.current && readyRef.current) restyle(mapRef.current);
+  }, [props.theme]);
   // 换年代：州治、郡国两档的起始级别和地图署名跟着换
   const { top, second } = props.seatFrom;
   useEffect(() => {
@@ -366,7 +356,28 @@ function applySeatFrom(map: MLMap, seat: SeatFrom) {
     }
 }
 
+/**
+ * 换风格：照新的风格把图层清单重算一遍，只换颜色、线宽、图标和字体。
+ * 地图不重建，视角、选中、开关、年代、下载好的瓦片都不动。清单是对着一个只记账的假地图跑一遍加图层的代码得来的。
+ */
+function restyle(map: MLMap) {
+  const layers: LayerSpecification[] = [...buildStyle().layers], images: [string, ImageData][] = [[WAVES, wavesIcon()]];
+  const ledger = { addSource() {}, addLayer: (l: LayerSpecification) => layers.push(l), getLayer: () => true, hasImage: () => false, addImage: (id: string, img: ImageData) => images.push([id, img]) };
+  addHistoricalLayers(ledger as unknown as MLMap, { type: "FeatureCollection", features: [] }, { top: 0, second: 0 });
+  for (const l of layers) for (const [k, v] of Object.entries(l.paint ?? {})) map.setPaintProperty(l.id, k as never, v as never);
+  for (const [id, img] of images) map.updateImage(id, img);
+  // 字体：地图库只在建地图时收，这里直接换掉，再叫它把字重画一遍。map 上的那一份留给显卡重启，那时地图库照它重建
+  const glyphs = map.style.glyphManager;
+  if (glyphs.localIdeographFontFamily !== THEME.labelFont) {
+    glyphs.localIdeographFontFamily = map._localIdeographFontFamily = THEME.labelFont;
+    map.setGlyphs(map.getGlyphs());
+  }
+}
+
 function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat: SeatFrom) {
+  // 颜色和字体来自风格（src/theme.ts）。周边政权用深紫的旗帜和名字，和水系的蓝、郡县的朱红分开；
+  // 传统舆图把河水（黄河）画成黄色，哪条河用黄色由数据里的 lineColor 决定
+  const { ink: INK, paper: PAPER, pass: PASS, disputed: DISPUTED, frontier: FRONTIER, lake: LAKE, riverYellow: RIVER_YELLOW, riverYellowEdge: RIVER_YELLOW_EDGE, riverYellowLabel: RIVER_YELLOW_LABEL } = THEME;
   map.addSource("hist", { type: "geojson", data, promoteId: "id" });
   map.addSource("measure", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
   const isPolygon = ["in", ["geometry-type"], ["literal", ["Polygon", "MultiPolygon"]]];
@@ -376,11 +387,13 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   // 政权的颜色（数据里的 color，如汉的火德红）决定外缘界线、边带、底色和大字的颜色，具体色调由风格决定
   const regimes = Object.entries(THEME.regime);
   type RegimeStyle = (typeof regimes)[number][1];
+  // 有一套风格要用的图层，三套都加上：换风格只换颜色，不加减图层
+  const anyRegime = (has: (r: RegimeStyle) => boolean) => Object.values(THEMES).some((t) => Object.values(t.regime).some(has));
   const byRegime = (pick: (r: RegimeStyle) => string | number, other: string | number) =>
     ["match", ["get", "color"], ...regimes.flatMap(([k, r]) => [k, pick(r)]), other];
   const hasColor = ["!=", ["get", "color"], ""];
   // 底色：铺在晕渲之下、水面之下，海岸由底图的海面盖齐；风格里不透明度都是 0 就不铺
-  if (regimes.some(([, r]) => r.fillOpacity.some((o) => o > 0)))
+  if (anyRegime((r) => r.fillOpacity.some((o) => o > 0)))
     map.addLayer(
       {
         id: "regime-fill",
@@ -447,11 +460,25 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     },
     belowSea,
   );
-  // 各州：留一层看不见的面，点州内的空白处打开州的卡片
-  map.addLayer({ id: "zhou-fill", type: "fill", source: "hist", filter: zhouPoly as never, paint: { "fill-color": "#000", "fill-opacity": 0 } });
+  // 各州：一层面，点州内的空白处打开州的卡片。分色的风格（现代地图集）铺淡色，别的风格看不见；铺在界线底下、海面底下
+  const { colors, opacity } = THEME.zhouFill;
+  map.addLayer(
+    {
+      id: "zhou-fill",
+      type: "fill",
+      source: "hist",
+      filter: zhouPoly as never,
+      paint: {
+        "fill-color": ["match", ["get", "tint"], ...colors.flatMap((c, i) => [i, c]), colors[0]] as never,
+        "fill-opacity": ["interpolate", ["linear"], ["zoom"], 3, opacity[0], 6, opacity[1], 9, opacity[2]] as never,
+        "fill-antialias": false,
+      },
+    },
+    map.getLayer("hillshade") ? "hillshade" : undefined,
+  );
   // 政权名：写在范围中间的大字，像印在纸上（随地图转动、倾斜）；缩小看全国时显示，放大到郡县一级淡出，不挡别的名字。
   // 风格里不透明度为 0 就不写
-  if (regimes.some(([, r]) => r.labelOpacity > 0))
+  if (anyRegime((r) => r.labelOpacity > 0))
     map.addLayer({
       id: "regime-label",
       type: "symbol",
@@ -500,8 +527,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "circle-pitch-alignment": "map",
     },
   });
-  addGroup(map, seat, "lake-extent", lakeExtent);
-  for (const l of lakeSurface) map.addLayer(l);
+  addGroup(map, seat, "lake-extent", lakeExtent());
+  for (const l of lakeSurface()) map.addLayer(l);
   // 河：把史书提到的地方连起来的示意线，画成虚线；照今天的河道画的（1582 年）另有画法，见 landscape.ts
   const isSketch = ["all", ["==", ["get", "kind"], "river"], ["!", ["has", "solid"]]];
   map.addLayer({
@@ -532,7 +559,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": RIVER_YELLOW, "line-width": 3.5, "line-dasharray": dash(3.5) },
   });
-  for (const l of solidRivers) map.addLayer(l);
+  for (const l of solidRivers()) map.addLayer(l);
   // 运河画在河上面：明代徐州到清口借黄河行船，两条线重合，运河细一些，底下的黄色还看得见。
   // 线太细，手指点不中，下面垫一条看不见的宽线专门接点击
   map.addLayer({
@@ -550,7 +577,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     layout: { "line-cap": "butt", "line-join": "round" },
     paint: { "line-color": THEME.canal, "line-width": THEME.canalWidth, "line-dasharray": THEME.canalDash },
   });
-  for (const l of wallRemains) map.addLayer(l);
+  for (const l of wallRemains()) map.addLayer(l);
   // 选中的线（河、长城、州的外框）画在城的圆点和名字底下，红线不从城名上划过
   map.addLayer({
     id: "hist-selected-line",
@@ -566,7 +593,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   addGroup(map, seat, "land-name", landName(true), ["sel"]);
   // 河名写在线旁边，不压河边的城。名字从最上面的层开始摆，这几层在城名、郡名、湖名底下，所以让它们先摆。
   // 河道、运河一直画，名字放大才写。缩小看时写在备好的地方（smallRiverSpots），再放大才顺着线写
-  map.addLayer(smallRiverSpots);
+  map.addLayer(smallRiverSpots());
   const alongLine = (id: string, minzoom: number, filter: unknown, color: unknown) => ({
     id,
     type: "symbol",
@@ -589,7 +616,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   });
   map.addLayer(alongLine("hist-river-label", SPOTS_UNTIL, isSketch, ["case", ["==", ["get", "lineColor"], "yellow"], RIVER_YELLOW_LABEL, THEME.riverLabel]) as never);
   map.addLayer(alongLine("hist-canal-label", Z.waterName, ["==", ["get", "kind"], "canal"], THEME.canalLabel) as never);
-  for (const l of riverNames) map.addLayer(l);
+  for (const l of riverNames()) map.addLayer(l);
   // 山和湖的图标垫在城的圆点、方框底下
   for (const major of [false, true]) {
     const id = major ? "peak-major" : "peak";
@@ -676,7 +703,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     paint: { "text-color": THEME.lakeLabel, "text-halo-color": PAPER, "text-halo-width": 2 },
   });
   // 山、岛、湖的名字，和大河写在挑好的几处的名字：让城名先摆，比河名先摆
-  for (const l of bigRiverNames) map.addLayer(l);
+  for (const l of bigRiverNames()) map.addLayer(l);
   addGroup(map, seat, "land-label", landLabel(), ["p4", "p3", "p2", "p1"]);
   addGroup(map, seat, "land-label", landLabel(RING.name), ["sel"]);
   // 周边政权与民族：只有大致活动中心，不画边界。用一面燕尾旗表示「一股势力在这一带」，
@@ -809,14 +836,14 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     type: "line",
     source: "measure",
     filter: ["==", ["geometry-type"], "LineString"],
-    paint: { "line-color": "#1d4ed8", "line-width": 2.5, "line-dasharray": [2, 1] },
+    paint: { "line-color": THEME.measure, "line-width": 2.5, "line-dasharray": [2, 1] },
   });
   map.addLayer({
     id: "measure-point",
     type: "circle",
     source: "measure",
     filter: ["==", ["geometry-type"], "Point"],
-    paint: { "circle-radius": 5, "circle-color": "#1d4ed8", "circle-stroke-color": "#fff", "circle-stroke-width": 2 },
+    paint: { "circle-radius": 5, "circle-color": THEME.measure, "circle-stroke-color": "#fff", "circle-stroke-width": 2 },
   });
 }
 
@@ -971,14 +998,15 @@ function marshIcon(): ImageData {
   c.width = w;
   c.height = h;
   const g = c.getContext("2d")!;
-  g.fillStyle = "rgba(246,239,223,0.92)";
-  g.strokeStyle = "#2f6f82";
+  const { paper, ink, water, reed } = THEME.marsh;
+  g.fillStyle = paper;
+  g.strokeStyle = ink;
   g.lineWidth = 2;
   g.beginPath();
   g.ellipse(w / 2, h / 2, w / 2 - 2, h / 2 - 2, 0, 0, Math.PI * 2);
   g.fill();
   g.stroke();
-  g.fillStyle = "rgba(79,143,163,0.35)";
+  g.fillStyle = water;
   g.fill();
   g.lineCap = "round";
   g.lineWidth = 2.4;
@@ -991,7 +1019,7 @@ function marshIcon(): ImageData {
     }
     g.stroke();
   }
-  g.strokeStyle = "#4a6b3a";
+  g.strokeStyle = reed;
   g.lineWidth = 1.8;
   for (const bx of [18, 38]) {
     for (const dx of [-3, 0, 3]) {
@@ -1007,8 +1035,9 @@ function marshIcon(): ImageData {
 /** 燕尾旗图标里旗杆的横坐标（逻辑像素）；图层用它把旗杆底端对准标点 */
 const BANNER_POLE_X = 4.5;
 
-/** 画周边政权的旗帜：旗杆 + 燕尾旗（2 倍像素，逻辑尺寸 20×26），颜色取 FRONTIER / FRONTIER_FLAG */
+/** 画周边政权的旗帜：旗杆 + 燕尾旗（2 倍像素，逻辑尺寸 20×26），颜色取风格里的 frontier、frontierFlag */
 function bannerIcon(): ImageData {
+  const { frontier: FRONTIER, frontierFlag: FRONTIER_FLAG } = THEME;
   const S = 2;
   const w = 20 * S, h = 26 * S;
   const c = document.createElement("canvas");
@@ -1034,7 +1063,7 @@ function bannerIcon(): ImageData {
   g.fill();
   g.globalAlpha = 1;
   // 先描一圈纸色的边，压在地形和州色上也看得清
-  g.strokeStyle = "rgba(246,239,223,0.95)";
+  g.strokeStyle = THEME.bannerEdge;
   g.lineJoin = "round";
   g.lineCap = "round";
   g.lineWidth = 3.4;
@@ -1089,15 +1118,15 @@ function squareIcon(color: string, paper: string): ImageData {
 }
 
 /** 海面的鱼鳞波（传统舆图画海的画法）：海色底 + 细弧线，2 倍像素，可平铺 */
-function wavesIcon(water: string, stroke: string): ImageData {
+function wavesIcon(): ImageData {
   const w = 48, h = 24;
   const c = document.createElement("canvas");
   c.width = w;
   c.height = h;
   const g = c.getContext("2d")!;
-  g.fillStyle = water;
+  g.fillStyle = THEME.base.water;
   g.fillRect(0, 0, w, h);
-  g.strokeStyle = stroke;
+  g.strokeStyle = THEME.seaWaves;
   g.lineWidth = 1.2;
   for (const [x, y] of [[12, 14], [36, 14], [0, 26], [24, 26], [48, 26]]) {
     g.beginPath();

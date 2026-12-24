@@ -14,6 +14,7 @@ import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Entity, Source } from "./types";
+import { themeId } from "./theme";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
 // y 是年代：没有 y 的（以前分享出去的链接都没有）进默认年代，配置里没有的年份进最近的年代（见 periods.ts 的 periodFor）
@@ -57,6 +58,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(initial.sel);
   const [visibility, setVisibility] = useState(DEFAULT_VIS);
   const [exaggeration, setExaggeration] = useState(1.5);
+  const [theme] = useState(themeId);
   const [measuring, setMeasuring] = useState(false);
   const [measurePoints, setMeasurePoints] = useState<[number, number][]>([]);
   const [measureLabels, setMeasureLabels] = useState<(string | undefined)[]>([]);
@@ -488,6 +490,7 @@ export default function App() {
         namesAvoidDots={!!period.namesAvoidDots}
         attribution={[`历史数据部分引自 CHGIS：${CHGIS_CITATION} ${period.chgisMethod}`, period.texts]}
         selectedId={pressed === undefined ? selectedId : pressed}
+        theme={theme}
         visibility={visibility}
         exaggeration={exaggeration}
         measuring={measuring}

@@ -162,6 +162,24 @@ const samePlace = ({ geometry: a }: GeoState, e: Entity, year: number) => {
   return a.type === "Point" && b?.type === "Point" && Math.hypot(a.coordinates[0] - b.coordinates[0], a.coordinates[1] - b.coordinates[1]) < 0.05;
 };
 
+/** 一级政区分色：给每个一级政区一个编号（0 到 5），挨着的不一样，用得少的先用。颜色在 theme.ts 的 zhouFill */
+function tints(borders: Border[], year: number): Map<string, number> {
+  const near = new Map<string, Set<string>>();
+  for (const b of borders) {
+    if (b.level !== "zhou" || !within(b, year)) continue;
+    for (const [x, y] of [b.between, [...b.between].reverse()]) near.set(x, (near.get(x) ?? new Set()).add(y));
+  }
+  const out = new Map<string, number>(), used = [0, 0, 0, 0, 0, 0];
+  for (const id of [...near.keys()].sort((a, b) => near.get(b)!.size - near.get(a)!.size || (a < b ? -1 : 1))) {
+    const taken = [...near.get(id)!].map((n) => out.get(n));
+    const free = used.map((n, i) => [n, i]).filter(([, i]) => !taken.includes(i)).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const i = free[0]?.[1] ?? 0;
+    out.set(id, i);
+    used[i]++;
+  }
+  return out;
+}
+
 /**
  * 当前断面上的历史要素，供地图渲染。
  * 这一年没有的地方（以后才有的、已经没有了的）也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
@@ -179,6 +197,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
     const g = p.namesAvoidDots && ["mountain", "lake"].includes(e.kind) && !notYet(e, year) && !gone(e, year) && placeAt(e, year)?.geometry;
     return g && g.type === "Point" ? [g.coordinates] : [];
   });
+  const tint = tints(borders, year);
   for (const b of borders) {
     if (!within(b, year)) continue;
     const color = b.level === "regime" ? (byId.get(b.between[0])?.color ?? "") : "";
@@ -228,6 +247,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         ...(e.kind === "mountain" && nameAt(e, year).level === MAJOR_MOUNTAINS && { major: true }),
         ...(e.kind === "river" && p.solidRivers && { solid: true }),
         ...(seat && { seat }),
+        ...(tier === "zhou" && { tint: tint.get(e.id) ?? 0 }),
       },
       geometry: s.geometry,
     });

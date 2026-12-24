@@ -8,8 +8,8 @@ export const TERRARIUM = "https://s3.amazonaws.com/elevation-tiles-prod/terrariu
 const TERRAIN_ATTRIBUTION =
   '地形：<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank">SRTM、GMTED2010、ETOPO1 等（Mapzen Joerd / AWS Terrain Tiles）</a>';
 
-// 底图配色来自风格（src/theme.ts）
-const PALETTE = { ...THEME.base, land: THEME.base.background };
+/** 海面花纹那张小图的名字，图在 MapView.tsx 里画 */
+export const WAVES = "waves";
 
 /** 现代底图图层分组：现代河湖单独一组，其余是现代底图。 */
 export type ModernGroup = "modern-water" | "modern-base";
@@ -19,7 +19,8 @@ export const modernGroupOf = (layer: LayerSpecification): ModernGroup | null => 
   return sl === "water" || sl === "waterway" ? "modern-water" : "modern-base";
 };
 
-export async function buildStyle(): Promise<StyleSpecification> {
+export function buildStyle(): StyleSpecification {
+  const PALETTE = { ...THEME.base, land: THEME.base.background }; // 底图配色来自风格（src/theme.ts）
   const style = structuredClone(LIBERTY) as unknown as StyleSpecification;
   const layers: LayerSpecification[] = [];
   for (const layer of style.layers) {
@@ -37,7 +38,7 @@ export async function buildStyle(): Promise<StyleSpecification> {
     if (l.type === "fill") {
       if (sl === "water") {
         l.paint["fill-color"] = PALETTE.water;
-        if (THEME.seaPattern) l.paint["fill-pattern"] = THEME.seaPattern.id; // 图案在 MapView 里画好加进来（style.load）
+        l.paint["fill-pattern"] = WAVES; // 图案在 MapView 里画好加进来（style.load）；换风格就换这张图
       }
       else if (sl === "building") l.paint["fill-color"] = PALETTE.building;
       else if (sl === "landcover" || sl === "landuse" || sl === "park") {
@@ -67,37 +68,40 @@ export async function buildStyle(): Promise<StyleSpecification> {
   delete (style.sources as Record<string, unknown>)["ne2_shaded"];
   // 按海拔上色和晕渲放在第一个线图层之前（水面、道路和文字之下）；政权底色插在两者之间（见 MapView）
   const firstLine = style.layers.findIndex((l) => l.type === "line");
-  const ground: LayerSpecification[] = [];
-  if (THEME.relief)
-    ground.push({
+  const ground: LayerSpecification[] = [
+    {
       id: "relief",
       type: "color-relief",
       source: "dem-hillshade",
       paint: { "color-relief-color": ["interpolate", ["linear"], ["elevation"], ...THEME.relief.flat()] as never },
-    } as LayerSpecification);
-  ground.push({
-    id: "hillshade",
-    type: "hillshade",
-    source: "dem-hillshade",
-    paint: {
-      "hillshade-shadow-color": THEME.hillshade.shadow,
-      "hillshade-highlight-color": THEME.hillshade.highlight,
-      "hillshade-accent-color": THEME.hillshade.accent,
-      "hillshade-exaggeration": THEME.hillshade.exaggeration,
-      "hillshade-method": THEME.hillshade.method,
-    } as never,
-  });
+    } as LayerSpecification,
+    {
+      id: "hillshade",
+      type: "hillshade",
+      source: "dem-hillshade",
+      paint: {
+        "hillshade-shadow-color": THEME.hillshade.shadow,
+        "hillshade-highlight-color": THEME.hillshade.highlight,
+        "hillshade-accent-color": THEME.hillshade.accent,
+        "hillshade-exaggeration": THEME.hillshade.exaggeration,
+        "hillshade-method": THEME.hillshade.method,
+      } as never,
+    },
+  ];
   style.layers.splice(firstLine < 0 ? 1 : firstLine, 0, ...ground);
   // 海岸线：画在海面之上（只取海，不取湖）。它不属于现代底图，关掉现代底图也照样显示
   const waterIdx = style.layers.findIndex((l) => l.id === "water");
-  const coast = THEME.coast.map((c, i) => ({
+  const coast = [THEME.shoal, THEME.coast].map((c, i) => ({
     id: `coast-${i}`,
     type: "line",
     source: "openmaptiles",
     "source-layer": "water",
     filter: ["in", ["get", "class"], ["literal", ["ocean", "sea"]]],
-    paint: { "line-color": c.color, "line-width": c.width, "line-opacity": c.opacity },
+    // 边带往海里挪半个线宽，不压到陆地上
+    paint: { "line-color": c.color, "line-width": c.width, "line-opacity": c.opacity, "line-offset": i ? 0 : c.width / 2 },
   })) as LayerSpecification[];
   style.layers.splice(waterIdx + 1, 0, ...coast);
+  // 换风格时颜色一下子换掉，不要渐变：开着立体地形时，画好的地面会存起来，渐变到一半的颜色就留在上面了
+  style.transition = { duration: 0, delay: 0 };
   return style;
 }

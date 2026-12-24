@@ -5,7 +5,6 @@ import { SHOW_FROM_ZOOM } from "./config";
 import { SPOT_FONT, SPOT_LEVELS } from "./riverSpots";
 import { THEME } from "./theme";
 
-const PAPER = THEME.paper;
 const FONT = ["Noto Sans Regular"];
 const kind = ["get", "kind"];
 const isKind = (...ks: string[]) => ["in", kind, ["literal", ks]];
@@ -34,7 +33,7 @@ export const LAND_GROUPS = {
 
 /** 范围待考的湖：图标周围一团水色，大小按数据里的 haloKm（公里），不画岸线 */
 const kmToPx = (z: number) => ["*", ["get", "haloKm"], 0.01475 * 2 ** z]; // 北纬 30 度上下，1 公里在 z 级是几个像素
-export const lakeExtent = {
+export const lakeExtent = () => ({
   type: "circle",
   source: "hist",
   paint: {
@@ -44,11 +43,11 @@ export const lakeExtent = {
     "circle-blur": 0.35,
     "circle-pitch-alignment": "map",
   },
-};
+});
 
 /** 画出湖面的湖 */
 const isSurface = ["all", ["==", kind, "lake"], ["!", isPoint]];
-export const lakeSurface = [
+export const lakeSurface = () => [
   { id: "lake-surface", type: "fill", source: "hist", filter: isSurface, paint: { "fill-color": THEME.lakeSurface, "fill-opacity": 0.95 } },
   { id: "lake-shore", type: "line", source: "hist", filter: isSurface, paint: { "line-color": THEME.lakeShore, "line-width": zooms(0.6, 0.9, 1.3), "line-opacity": 0.8 } },
 ] as unknown as LayerSpecification[];
@@ -65,18 +64,20 @@ const line = (id: string, filter: unknown, color: string, width: unknown, opacit
   layout: { "line-cap": "round", "line-join": "round" },
   paint: { "line-color": color, "line-width": width, "line-opacity": opacity },
 });
-const { width: W, big: B, yellow: Y, yellowEdge: E } = THEME.riverSolid;
-export const solidRivers = [
-  // 线细，手指和鼠标点不中，下面垫一条看不见的宽线专门接点击
-  line("river-solid-hit", true, "#000", 12, 0),
-  line("river-solid", ["!", isYellow], THEME.river, zooms(["case", isBig, B[0], W[0]], ["case", isBig, B[1], W[1]], ["case", isBig, B[2], W[2]]), 0.85),
-  line("river-solid-yellow-edge", isYellow, THEME.riverYellowEdge, zooms(...E), 0.75),
-  line("river-solid-yellow", isYellow, THEME.riverYellow, zooms(...Y)),
-] as unknown as LayerSpecification[];
+export const solidRivers = () => {
+  const { width: W, big: B, yellow: Y, yellowEdge: E } = THEME.riverSolid;
+  return [
+    // 线细，手指和鼠标点不中，下面垫一条看不见的宽线专门接点击
+    line("river-solid-hit", true, "#000", 12, 0),
+    line("river-solid", ["!", isYellow], THEME.river, zooms(["case", isBig, B[0], W[0]], ["case", isBig, B[1], W[1]], ["case", isBig, B[2], W[2]]), 0.85),
+    line("river-solid-yellow-edge", isYellow, THEME.riverYellowEdge, zooms(...E), 0.75),
+    line("river-solid-yellow", isYellow, THEME.riverYellow, zooms(...Y)),
+  ] as unknown as LayerSpecification[];
+};
 
 /** 今天还在的长城遗迹（另有一个开关）：细虚线，不写名字。和河一样，下面垫一条看不见的宽线接点击 */
 const isWall = ["==", kind, "wall"];
-export const wallRemains = [
+export const wallRemains = () => [
   { id: "wall-hit", type: "line", source: "hist", filter: isWall, paint: { "line-opacity": 0, "line-width": 12 } },
   {
     id: "wall",
@@ -88,10 +89,10 @@ export const wallRemains = [
   },
 ] as unknown as LayerSpecification[];
 
-const riverText = { "text-color": ["case", isYellow, THEME.riverYellowLabel, THEME.riverLabel], "text-halo-color": PAPER };
+const riverText = () => ({ "text-color": ["case", isYellow, THEME.riverYellowLabel, THEME.riverLabel], "text-halo-color": THEME.paper });
 /** 河名放大到这一级起顺着河写，位置由地图库挑；再小写在 riverSpots.ts 备好的地方 */
 export const SPOTS_UNTIL = 7.9;
-export const riverNames = [
+export const riverNames = () => [
   {
     id: "river-solid-label",
     type: "symbol",
@@ -111,7 +112,7 @@ export const riverNames = [
       // 隔多少像素写一个
       "symbol-spacing": 200,
     },
-    paint: { ...riverText, "text-halo-width": 2 },
+    paint: { ...riverText(), "text-halo-width": 2 },
   },
 ] as unknown as LayerSpecification[];
 
@@ -143,15 +144,15 @@ const spots = (id: string, from: number, until: number, filter: unknown, overlap
     "text-allow-overlap": overlap,
     "text-ignore-placement": true,
   },
-  paint: { ...riverText, "text-halo-width": 1.8, "text-opacity": ["step", ["zoom"], 1, until, 0] },
+  paint: { ...riverText(), "text-halo-width": 1.8, "text-opacity": ["step", ["zoom"], 1, until, 0] },
 });
-export const bigRiverNames = [spots("river-name-national", 0, ALL_SPOTS_FROM, ["has", "national"], true), spots("river-name", ALL_SPOTS_FROM, BIG_SPOTS_UNTIL, true, false)] as unknown as LayerSpecification[];
+export const bigRiverNames = () => [spots("river-name-national", 0, ALL_SPOTS_FROM, ["has", "national"], true), spots("river-name", ALL_SPOTS_FROM, BIG_SPOTS_UNTIL, true, false)] as unknown as LayerSpecification[];
 
 /**
  * 河名缩小看时写在 riverSpots.ts 备好的地方，哪里空写哪里；放大到 SPOTS_UNTIL 级，才顺着线写。
  * 换手也靠不透明度。瓦片的级别比备好的最大一级还大时（倾斜着看，近处的瓦片早一级），用最大那一级的
  */
-export const smallRiverSpots = {
+export const smallRiverSpots = () => ({
   id: "river-spot",
   type: "symbol",
   source: "hist",
@@ -172,8 +173,8 @@ export const smallRiverSpots = {
     // 鼠标、手指碰到河名时，地图库会再算一遍这一项，那时 spots 成了一串字，读不懂，会在控制台报警告；反正用不上，给个空的
     "text-variable-anchor-offset": ["case", ["==", ["typeof", ["get", "spots"]], "string"], ["literal", ["center", [0, 0]]], ["get", "spots"]],
   },
-  paint: { ...riverText, "text-halo-width": 2, "text-opacity": ["step", ["zoom"], 1, SPOTS_UNTIL, 0] },
-} as unknown as LayerSpecification;
+  paint: { ...riverText(), "text-halo-width": 2, "text-opacity": ["step", ["zoom"], 1, SPOTS_UNTIL, 0] },
+}) as unknown as LayerSpecification;
 
 /** 山脉名、海名：大字，淡，像印在纸上（随地图转动、倾斜），垫在城的圆点和名字底下，不挤别的名字 */
 const isSea = ["==", kind, "sea"];
@@ -194,7 +195,7 @@ export const landName = (selected: boolean) => ({
   paint: {
     "text-color": selected ? THEME.selected : ["case", isSea, THEME.sea, THEME.range],
     "text-opacity": 0.9,
-    "text-halo-color": PAPER,
+    "text-halo-color": THEME.paper,
     "text-halo-width": ["case", isSea, 0, 1.4],
   },
 });
@@ -250,7 +251,7 @@ export const landLabel = (ring = 0) => ({
       isLake, THEME.lakeLabel,
       THEME.mountain.label,
     ],
-    "text-halo-color": PAPER,
+    "text-halo-color": THEME.paper,
     "text-halo-width": 1.8,
   },
 });
@@ -275,7 +276,7 @@ export function peakIcon(major: boolean): ImageData {
       g.closePath();
     };
     outline();
-    g.strokeStyle = PAPER;
+    g.strokeStyle = THEME.paper;
     g.lineWidth = 3;
     g.stroke();
     outline();
@@ -300,5 +301,5 @@ export function peakIcon(major: boolean): ImageData {
 }
 
 /** 不分档的几层（分档的见 LAND_GROUPS）：湖面和实线的河；河名 */
-export const WATERS = [...lakeSurface, ...solidRivers].map((l) => l.id);
-export const RIVER_NAMES = [...riverNames, ...bigRiverNames, smallRiverSpots].map((l) => l.id);
+export const WATERS = [...lakeSurface(), ...solidRivers()].map((l) => l.id);
+export const RIVER_NAMES = [...riverNames(), ...bigRiverNames(), smallRiverSpots()].map((l) => l.id);

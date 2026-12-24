@@ -1,44 +1,23 @@
-/* 墨线舆图：宣纸底、墨线框、朱色点缀。地图本身的配色在 src/theme.ts；
-   图例里和地图一致的颜色（--site、--jun 等）由 theme.ts 写进 CSS 变量，这里的值只是后备。 */
+/* 颜色、框、圆角、字体都随风格变，由 src/theme.ts 写进 CSS 变量；这里只管排版 */
 :root {
-  --paper: #f3ecdc;
-  --paper-2: #e9dfc8;
-  --bar: #f1e9d6;
-  --ink: #2e241b;
-  --ink-soft: #6b5a44;
-  --rule: #3b2f22;
-  --accent: #a8382a;
-  --line: #c9b792;
-  --site: #2e241b;
-  --pass: #46593a;
-  --disputed: #6e3a62;
-  --jun: #a8382a;
-  --river: #40606e;
-  --river-yellow: #c99a2e;
-  --river-yellow-edge: #7d5a12;
-  --zhou-border: #8c5a2b;
-  --han-line: #8a2a1c;
-  --han-band: #a3372a;
   /* 手机的刘海、圆角、底下那条横杠占的边。网页铺满整块屏幕（index.html 的 viewport-fit=cover），要看要点的东西让开它们；电脑上都是 0 */
   --safe-t: env(safe-area-inset-top, 0px);
   --safe-r: env(safe-area-inset-right, 0px);
   --safe-b: env(safe-area-inset-bottom, 0px);
   --safe-l: env(safe-area-inset-left, 0px);
   --bar-h: calc(56px + var(--safe-t));
-  --font-song: "Songti SC", "STSong", "Noto Serif SC", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
-  font-family: var(--font-song);
+  font-family: var(--font);
   color: var(--ink);
 }
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; height: 100%; }
 input, button { font-family: inherit; }
-.app { position: relative; height: 100%; overflow: hidden; background: #eee6d1; }
+.app { position: relative; height: 100%; overflow: hidden; background: var(--ground); }
 .map { position: absolute; inset: var(--bar-h) 0 0 0; }
 
-/* 面板的外框：一道墨线，里面再一道淡线 */
+/* 面板的外框：墨线舆图是一道墨线，里面再一道淡线 */
 .panel, .legend-box, .measure-box, .card, .hits, .era-list {
-  background: rgba(243, 236, 220, 0.97); border: 1px solid var(--rule); border-radius: 2px;
-  box-shadow: inset 0 0 0 3px rgba(243, 236, 220, 0.97), inset 0 0 0 4px rgba(59, 47, 34, 0.4), 0 4px 14px rgba(40, 28, 12, 0.12);
+  background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--frame);
 }
 .close { position: absolute; top: 4px; right: 8px; border: 0; background: none; font-size: 20px; line-height: 1; padding: 4px; cursor: pointer; color: var(--ink-soft); }
 .hidden { display: none !important; }
@@ -47,25 +26,25 @@ input, button { font-family: inherit; }
 .menubar {
   position: absolute; z-index: 5; top: 0; left: 0; right: 0; height: var(--bar-h);
   display: flex; align-items: center; gap: 20px; padding: var(--safe-t) max(16px, var(--safe-r)) 0 max(16px, var(--safe-l));
-  background: var(--bar); border-bottom: 1px solid var(--rule);
-  box-shadow: 0 2px 0 0 var(--bar), 0 3px 0 0 var(--rule), 0 6px 14px rgba(40, 28, 12, 0.1);
+  background: var(--bar); color: var(--bar-ink); border-bottom: 1px solid var(--bar-rule); box-shadow: var(--bar-frame);
 }
 .brand { display: flex; align-items: center; gap: 10px; flex: none; }
 .seal {
   display: inline-flex; writing-mode: vertical-rl; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none;
-  background: var(--accent); color: #f7eddb; font-weight: 700; font-size: 16px; letter-spacing: 1px; border-radius: 3px;
-  box-shadow: inset 0 0 0 2px var(--accent), inset 0 0 0 3px rgba(247, 237, 219, 0.9);
+  background: var(--seal); color: var(--seal-ink); font-weight: 700; font-size: 16px; letter-spacing: 1px; border-radius: 3px;
+  box-shadow: inset 0 0 0 2px var(--seal), inset 0 0 0 3px var(--seal-line);
 }
 .brand-text b { display: none; } /* 印章里已经有「舆图」两字 */
 .brand-text small { font-size: 15px; letter-spacing: 3px; white-space: nowrap; }
 .search { position: relative; width: 300px; flex: none; }
 .search-icon { position: absolute; left: 6px; top: 50%; width: 16px; height: 16px; transform: translateY(-50%); opacity: 0.6; pointer-events: none; }
 .search input {
-  width: 100%; font-size: 15px; padding: 8px 10px 8px 30px; color: var(--ink);
-  background: transparent; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;
+  width: 100%; font-size: 15px; padding: 8px 10px 8px 30px; color: var(--bar-ink);
+  background: transparent; border: 0; border-bottom: 1px solid var(--bar-rule); border-radius: 0;
 }
-.search input:focus { outline: none; border-bottom: 2px solid var(--accent); padding-bottom: 7px; }
-.search .clear { position: absolute; top: 0; bottom: 0; right: 0; width: 30px; height: 30px; margin: auto 0; padding: 0; border: 0; background: none; font-size: 20px; line-height: 1; color: var(--ink-soft); cursor: pointer; }
+.search input::placeholder { color: var(--bar-hint, revert); }
+.search input:focus { outline: none; border-bottom: 2px solid var(--bar-accent); padding-bottom: 7px; }
+.search .clear { position: absolute; top: 0; bottom: 0; right: 0; width: 30px; height: 30px; margin: auto 0; padding: 0; border: 0; background: none; font-size: 20px; line-height: 1; color: var(--bar-soft); cursor: pointer; }
 .search input:not(:placeholder-shown) { padding-right: 30px; } /* 打了字才有清空的 × */
 /* 手机、平板上不能小于 16 像素：iPhone 点进字更小的输入框，会自动把整页放大，离开也不缩回去，页面就能左右拖动 */
 @media (max-width: 720px), (pointer: coarse) {
@@ -93,8 +72,8 @@ input, button { font-family: inherit; }
 .hit-era { flex: none; padding: 0 6px; border: 1px solid var(--accent); border-radius: 2px; font-size: 12px; line-height: 1.6; color: var(--accent); white-space: nowrap; }
 .era { display: flex; flex-direction: column; min-width: 0; flex: 1; line-height: 1.3; overflow: hidden; }
 .era-main { font-weight: 700; font-size: 16px; letter-spacing: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.era-main em { font-style: normal; font-weight: 400; margin-left: 10px; color: var(--ink-soft); }
-.era-note { font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.era-main em { font-style: normal; font-weight: 400; margin-left: 10px; color: var(--bar-soft); }
+.era-note { font-size: 11px; color: var(--bar-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 /* 有几个年代时，年代是个按钮，点开是年代列表（src/PeriodPicker.tsx） */
 .era-picker { position: relative; overflow: visible; }
 /* 年代按钮有定位，会盖住搜索结果（手机上两者上下挨着）：搜索结果放在它上面，年代列表再在搜索结果上面 */
@@ -104,8 +83,8 @@ input, button { font-family: inherit; }
   margin: -3px -8px; padding: 3px 8px; border: 0; border-radius: 2px; background: none; color: inherit; text-align: left; line-height: 1.3; cursor: pointer;
 }
 .era-button .era-main, .era-button .era-note { max-width: 100%; }
-.era-button:hover, .era-button[aria-expanded="true"] { background: var(--paper-2); }
-.era-caret { margin-left: 6px; font-size: 12px; font-weight: 400; color: var(--ink-soft); }
+.era-button:hover, .era-button[aria-expanded="true"] { background: var(--bar-hover); }
+.era-caret { margin-left: 6px; font-size: 12px; font-weight: 400; color: var(--bar-soft); }
 .era-list { position: absolute; z-index: 6; top: calc(100% + 10px); left: -8px; width: 380px; max-width: calc(100vw - 20px); margin: 0; padding: 6px; list-style: none; }
 .era-list button {
   position: relative; display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 7px 9px 7px 28px;
@@ -117,9 +96,9 @@ input, button { font-family: inherit; }
 .era-row-main em { font-style: normal; font-weight: 400; margin-left: 8px; letter-spacing: 0; color: var(--ink-soft); }
 .era-row-note { margin-top: 2px; font-size: 12px; line-height: 1.5; color: var(--ink-soft); }
 .menu { display: flex; margin-left: auto; flex: none; }
-.menu button { border: 0; background: none; cursor: pointer; color: var(--ink); font-size: 15px; letter-spacing: 3px; padding: 6px 10px; white-space: nowrap; }
-.menu button + button::before { content: "·"; margin: 0 10px 0 -10px; color: var(--ink-soft); }
-.menu button:hover, .menu button.on { color: var(--accent); }
+.menu button { border: 0; background: none; cursor: pointer; color: var(--bar-ink); font-size: 15px; letter-spacing: 3px; padding: 6px 10px; white-space: nowrap; }
+.menu button + button::before { content: "·"; margin: 0 10px 0 -10px; color: var(--bar-soft); }
+.menu button:hover, .menu button.on { color: var(--bar-accent); }
 
 /* ---- 左侧：图层面板（上）和图例（下），一起放在一栏里，不会互相盖住 ---- */
 .dock {
@@ -139,7 +118,7 @@ input, button { font-family: inherit; }
 input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .panel button:not(.close) {
   display: block; width: 100%; margin: 4px 0; padding: 5px; font-size: 13px; cursor: pointer; letter-spacing: 2px;
-  background: transparent; color: var(--ink); border: 1px solid var(--rule); border-radius: 0;
+  background: transparent; color: var(--ink); border: 1px solid var(--rule); border-radius: var(--btn-radius);
 }
 .panel button:not(.close):hover { color: var(--accent); border-color: var(--accent); }
 
@@ -162,10 +141,10 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .sw-solid { border-top-style: solid; }
 .sw-canal { height: 0; border-top: 3px dashed var(--canal); }
 .sw-wall { height: 0; border-top: 2px dashed var(--wall); }
-.sw-lake { width: 20px; height: 14px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'><ellipse cx='14' cy='10' rx='13' ry='9' fill='%23c9dde2' stroke='%232f6f82'/><path d='M6 8q2-2 4 0t4 0 4 0 4 0M5 12q2-2 4 0t4 0 4 0 4 0 4 0M8 16q2-2 4 0t4 0 4 0' fill='none' stroke='%232f6f82' stroke-width='1.3'/></svg>") center / contain no-repeat; }
+.sw-lake { width: 20px; height: 14px; background: var(--pic-lake) center / contain no-repeat; }
 /* 名山：三个峰，和地图上的图标一样（landscape.ts 的 peakIcon） */
-.sw-peak { width: 20px; height: 14px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 17' fill='%23b9b48f' stroke='%234c3b28' stroke-width='1.3' stroke-linejoin='round'><path d='M1.6 15.2Q4.6 9.8 6.2 7.6 8 10 10.8 15.2ZM12.9 15.2Q16.1 8.8 17.8 6.6 19.8 9 22.7 15.2ZM6 15.6Q9.9 4.4 12 2.2 14.4 4.6 18 15.6Z'/></svg>") center / contain no-repeat; }
-.sw-frontier { width: 14px; height: 18px; margin-top: -2px; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 26'><path d='M4.5 2.4V25' stroke='%232b1d3a' stroke-width='1.6' stroke-linecap='round'/><circle cx='4.5' cy='2.2' r='1.6' fill='%232b1d3a'/><path d='M5.3 4H18.5L14.6 8.4 18.5 12.8H5.3Z' fill='%234a3366' stroke='%232b1d3a' stroke-width='1.1' stroke-linejoin='round'/></svg>") center / contain no-repeat; }
+.sw-peak { width: 20px; height: 14px; background: var(--pic-peak) center / contain no-repeat; }
+.sw-frontier { width: 14px; height: 18px; margin-top: -2px; background: var(--pic-banner) center / contain no-repeat; }
 
 /* ---- 测距 ---- */
 .measure-box { position: absolute; z-index: 3; top: calc(var(--bar-h) + 12px); left: 50%; transform: translateX(-50%); width: 320px; padding: 8px 14px 10px; font-size: 13px; }
@@ -186,13 +165,13 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .card-kind { font-size: 12px; color: var(--accent); letter-spacing: 3px; }
 .card h2 { font-size: 30px; margin: 2px 0; color: var(--ink); letter-spacing: 2px; }
 .card h2 .trad { font-size: 15px; color: var(--ink-soft); margin-left: 8px; font-weight: 400; letter-spacing: 0; }
-.card h3 { font-size: 12.5px; color: var(--accent); margin: 14px 0 4px; border-bottom: 1px solid rgba(59, 47, 34, 0.35); padding-bottom: 2px; letter-spacing: 2px; }
+.card h3 { font-size: 12.5px; color: var(--accent); margin: 14px 0 4px; border-bottom: 1px solid var(--hair); padding-bottom: 2px; letter-spacing: 2px; }
 .card p { margin: 4px 0; }
 .aliases { font-size: 12.5px; color: var(--ink-soft); }
 .facts { display: grid; grid-template-columns: 64px 1fr; gap: 4px 8px; margin: 10px 0 0; }
 .facts dt { color: var(--ink-soft); }
 .facts dd { margin: 0; }
-.card .later { font-size: 12.5px; margin: 8px 0 0; padding: 4px 10px; border-left: 3px solid var(--accent); background: #ece2c8; }
+.card .later { font-size: 12.5px; margin: 8px 0 0; padding: 4px 10px; border-left: 3px solid var(--accent); background: var(--note); }
 .hint { font-size: 11.5px; color: var(--ink-soft); line-height: 1.45; }
 .muted { color: var(--ink-soft); font-size: 12px; }
 .badge { display: inline-block; font-size: 12px; padding: 0 7px; border-radius: 1px; margin-right: 4px; color: white; }
@@ -203,13 +182,13 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 .p-inferred { background: #3f7482; }
 .rels { margin: 0; padding-left: 18px; }
 .link { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; font-size: inherit; text-decoration: underline; }
-.novel { background: #ece2c8; border-left: 3px solid var(--accent); padding: 2px 10px 6px; margin-top: 12px; }
+.novel { background: var(--note); border-left: 3px solid var(--accent); padding: 2px 10px 6px; margin-top: 12px; }
 .novel h3 { border: 0; }
 .sources { margin: 0; padding-left: 18px; }
 .sources a { color: var(--accent); }
 .card-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 4px; }
 .btn {
-  border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 0;
+  border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: var(--btn-radius);
   padding: 6px 10px; font-size: 13px; cursor: pointer; text-decoration: none; letter-spacing: 1px;
 }
 .card-actions .btn:first-child { background: var(--accent); color: white; border-color: var(--accent); }
@@ -220,8 +199,8 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 /* ---- 关于 ---- */
 .about-backdrop { position: absolute; inset: 0; z-index: 20; background: rgba(40, 25, 10, 0.35); display: flex; align-items: flex-start; justify-content: center; overflow-y: auto; padding: 40px 12px; }
 .about {
-  position: relative; max-width: 640px; background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 18px 24px 22px; line-height: 1.8;
-  box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 5px rgba(59, 47, 34, 0.4), 0 8px 30px rgba(0, 0, 0, 0.25);
+  position: relative; max-width: 640px; background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 24px 22px; line-height: 1.8;
+  box-shadow: var(--frame-about);
 }
 .about h2 { color: var(--accent); margin: 4px 0 8px; letter-spacing: 2px; }
 .about h3 { font-size: 14px; margin: 16px 0 4px; color: var(--accent); letter-spacing: 2px; }
@@ -245,8 +224,8 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 220px - var(--safe-l) - var(--safe-r)); }
 }
 @media (max-height: 480px) and (min-width: 721px) { .maplibregl-ctrl-attrib.maplibregl-compact { max-width: calc(100vw - 334px - var(--safe-l) - var(--safe-r)); } }
-.maplibregl-ctrl-group { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; box-shadow: none !important; }
-.maplibregl-ctrl-scale { font-family: inherit; background: rgba(243, 236, 220, 0.85); border-color: var(--rule); color: var(--rule); }
+.maplibregl-ctrl-group { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: none !important; }
+.maplibregl-ctrl-scale { font-family: inherit; background: var(--scale); border-color: var(--scale-ink); color: var(--scale-ink); }
 
 /* ---- 较窄的电脑窗口、竖着拿的平板 ---- */
 @media (max-width: 1100px) {
@@ -303,6 +282,7 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .menu button + button::before { margin: 0 7px 0 -7px; }
   .dock { inset: auto 0 0 0; top: auto; width: auto; display: block; z-index: 8; }
   .dock > * { position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-height: 55vh; }
+  .panel, .legend-box, .card { border-radius: var(--sheet-radius); }
   .panel, .legend-box { padding: 10px 16px calc(16px + var(--safe-b)); font-size: 14px; }
   /* 图层排两栏，不然占的地方太高，看不见地图 */
   .panel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }

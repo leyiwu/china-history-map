@@ -1,9 +1,25 @@
-// 地图的配色和字体。现在只有一套「墨线舆图」：宣纸底、淡墨山影、墨色海岸、海面鱼鳞波、朱色郡国治所、
-// 赭石色点划线的州界、朱红的汉的外缘。
-// 以后要加别的风格（青绿山水、现代地图集），再加一个同样结构的对象，并做切换（见 docs/todo.md）。
+// 地图和界面的配色、字体。加一套风格，就在 THEMES 里加一个同样结构的对象。
+// 各套的图层、字号、线的虚实要一样，只有颜色、线宽和字体不同：换风格时地图不用重建（见 MapView.tsx 的 restyle），写得出来的名字也不变。
 
 /** 缩放 3、6、9 级时的值 */
 type Zooms = [number, number, number];
+
+/**
+ * 外缘界线（缩放 3 级和 8 级时的线宽）和它内侧的一条淡色边带；
+ * 底色（缩放 3、6、9 级时的不透明度，全是 0 就不铺）；写在范围中间的大字（不透明度为 0 就不写）
+ */
+type Regime = {
+  line: string;
+  lineWidth: [number, number];
+  lineOpacity: number;
+  band: string;
+  bandWidth: [number, number];
+  bandOpacity: number;
+  fill: string;
+  fillOpacity: Zooms;
+  label: string;
+  labelOpacity: number;
+};
 
 export type MapTheme = {
   name: string;
@@ -14,11 +30,13 @@ export type MapTheme = {
   boldFont: string[];
   base: { background: string; water: string; waterLine: string; road: string; roadMajor: string; building: string; boundary: string; text: string; textHalo: string };
   hillshade: { shadow: string; highlight: string; accent: string; exaggeration: number; method: string };
-  /** 按海拔上色：[海拔（米）, 颜色]；null 表示不上色 */
-  relief: [number, string][] | null;
-  /** 海面花纹：waves 是传统舆图画海用的鱼鳞波 */
-  seaPattern: { id: "waves"; stroke: string } | null;
-  coast: { color: string; width: number; opacity: number }[];
+  /** 按海拔上色：[海拔（米）, 颜色] */
+  relief: [number, string][];
+  /** 海面花纹：传统舆图画海用的鱼鳞波。不要花纹的写透明 */
+  seaWaves: string;
+  coast: { color: string; width: number; opacity: number };
+  /** 海岸往海里的一道边带；不要的，不透明度写 0 */
+  shoal: { color: string; width: number; opacity: number };
   ink: string; // 城址点
   siteLabel: string;
   paper: string; // 点的描边、文字光晕
@@ -26,8 +44,12 @@ export type MapTheme = {
   disputed: string;
   frontier: string;
   frontierFlag: string;
+  /** 旗帜外面一圈浅边 */
+  bannerEdge: string;
   lake: string;
   lakeLabel: string;
+  /** 湖泽的符号：底、水波和外框、水色、芦苇；legend 是图例里那个小图的底色 */
+  marsh: { paper: string; ink: string; water: string; reed: string; legend: string };
   river: string;
   riverLabel: string;
   riverWidth: number;
@@ -63,51 +85,35 @@ export type MapTheme = {
   junLabel: string;
   /** 州界：推算的约略界线，海岸不画。缩放 3 级和 8 级时的线宽；dash 以线宽为单位 */
   zhouBorder: { color: string; width: [number, number]; opacity: number; dash: number[] };
-  /**
-   * 政权的颜色（数据里的 color 决定用哪一种，如汉的火德红）：
-   * 外缘界线（缩放 3 级和 8 级时的线宽）和它内侧的一条淡色边带；
-   * 底色（缩放 3、6、9 级时的不透明度，全是 0 就不铺）；写在范围中间的大字（不透明度为 0 就不写）
-   */
-  regime: Record<
-    "red",
-    {
-      line: string;
-      lineWidth: [number, number];
-      lineOpacity: number;
-      band: string;
-      bandWidth: [number, number];
-      bandOpacity: number;
-      fill: string;
-      fillOpacity: [number, number, number];
-      label: string;
-      labelOpacity: number;
-    }
-  >;
+  /** 一级政区分色：六种淡色，挨着的不同色（data.ts 的 tints）；缩放 3、6、9 级时的不透明度，全是 0 就看不见 */
+  zhouFill: { colors: string[]; opacity: Zooms };
+  /** 政权的颜色（数据里的 color 决定用哪一种，如汉的火德红） */
+  regime: Record<"red", Regime>;
+  /** 测距的线和点 */
+  measure: string;
   selected: string;
+  /** 界面（顶栏、面板、卡片）的颜色和框，写成 CSS 变量，见 styles.css */
+  ui: Record<string, string>;
 };
-
-/** 图例里和地图一致的颜色，写成 CSS 变量（styles.css 里用），免得两边各写一份 */
-export function applyThemeToCss(root: HTMLElement) {
-  const vars: Record<string, string> = {
-    "--site": THEME.ink,
-    "--pass": THEME.pass,
-    "--disputed": THEME.disputed,
-    "--jun": THEME.jun,
-    "--river": THEME.river,
-    "--river-yellow": THEME.riverYellow,
-    "--river-yellow-edge": THEME.riverYellowEdge,
-    "--canal": THEME.canal,
-    "--wall": THEME.wall.color,
-    "--zhou-border": THEME.zhouBorder.color,
-    "--han-line": THEME.regime.red.line,
-    "--han-band": THEME.regime.red.band,
-  };
-  for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
-}
 
 const SONG = "'Songti SC', 'STSong', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif";
 
-export const THEME: MapTheme = {
+/** 政权的外缘：一条线，里边一道淡色边带。不铺底色、不写大字（2026-12-12 试过整片淡红和大字「汉」，不好看） */
+const edge = (line: string, band: string, fill: string, label: string, bandOpacity = 0.2): Regime => ({
+  line,
+  lineWidth: [1.4, 2.8],
+  lineOpacity: 1,
+  band,
+  bandWidth: [5, 12],
+  bandOpacity,
+  fill,
+  fillOpacity: [0, 0, 0],
+  label,
+  labelOpacity: 0,
+});
+
+/** 墨线舆图：宣纸底、淡墨山影、墨色海岸、海面鱼鳞波、朱色郡国治所、赭石色点划线的州界、朱红的汉的外缘 */
+const INK: MapTheme = {
   name: "墨线舆图",
   labelFont: SONG,
   siteFont: ["Noto Sans Regular"],
@@ -122,8 +128,9 @@ export const THEME: MapTheme = {
     [3000, "rgba(70,60,45,0.2)"],
     [5000, "rgba(60,52,40,0.26)"],
   ],
-  seaPattern: { id: "waves", stroke: "rgba(70, 92, 88, 0.32)" },
-  coast: [{ color: "#4d5a55", width: 0.9, opacity: 0.8 }],
+  seaWaves: "rgba(70, 92, 88, 0.32)",
+  coast: { color: "#4d5a55", width: 0.9, opacity: 0.8 },
+  shoal: { color: "#4d5a55", width: 6, opacity: 0 },
   ink: "#2e241b",
   siteLabel: "#2e241b",
   paper: "#f3ecdc",
@@ -131,8 +138,10 @@ export const THEME: MapTheme = {
   disputed: "#6e3a62",
   frontier: "#2b1d3a",
   frontierFlag: "#4a3366",
+  bannerEdge: "rgba(246,239,223,0.95)",
   lake: "#5b7f86",
   lakeLabel: "#2c4f57",
+  marsh: { paper: "rgba(246,239,223,0.92)", ink: "#2f6f82", water: "rgba(79,143,163,0.35)", reed: "#4a6b3a", legend: "#c9dde2" },
   river: "#40606e",
   riverLabel: "#2c4a56",
   riverWidth: 2.2,
@@ -162,20 +171,94 @@ export const THEME: MapTheme = {
   // 2026-12-13 先加深：原来州界 #4a3828、透明度 0.85、线宽 1.2–2.4，汉的外缘 #a8382a、透明度 0.85，看着太浅；
   // 州界改成墨色 #2e2219（透明度 0.95）后又和墨色的城点分不清，同一天改成赭石色。不用朱色，朱色已经是郡国治所、汉的外缘和选中
   zhouBorder: { color: "#8c5a2b", width: [1.4, 2.6], opacity: 0.9, dash: [6, 2, 1.2, 2] },
+  zhouFill: { colors: ["#000", "#000", "#000", "#000", "#000", "#000"], opacity: [0, 0, 0] },
   regime: {
-    red: {
-      line: "#8a2a1c",
-      lineWidth: [1.4, 2.8],
-      lineOpacity: 1,
-      band: "#a3372a",
-      bandWidth: [5, 12],
-      bandOpacity: 0.2,
-      // 墨线舆图只画外缘，不铺底色、不写大字（2026-12-12 试过整片淡红和大字「汉」，不好看）
-      fill: "#c0503a",
-      fillOpacity: [0, 0, 0],
-      label: "#a8382a",
-      labelOpacity: 0,
-    },
+    red: edge("#8a2a1c", "#a3372a", "#c0503a", "#a8382a"),
   },
+  measure: "#1d4ed8",
   selected: "#c0392b",
+  ui: {
+    "--paper": "#f3ecdc",
+    "--paper-2": "#e9dfc8",
+    "--card": "rgba(243, 236, 220, 0.97)",
+    "--ink": "#2e241b",
+    "--ink-soft": "#6b5a44",
+    "--rule": "#3b2f22",
+    "--accent": "#a8382a",
+    "--line": "#c9b792",
+    "--hair": "rgba(59, 47, 34, 0.35)",
+    "--note": "#ece2c8",
+    "--scale-ink": "#3b2f22",
+    "--sheet-radius": "2px",
+    // 空的：搜索框里的提示字用浏览器自己的颜色
+    "--bar-hint": "",
+    "--scale": "rgba(243, 236, 220, 0.85)",
+    "--radius": "2px",
+    "--btn-radius": "0px",
+    "--frame": "inset 0 0 0 3px rgba(243, 236, 220, 0.97), inset 0 0 0 4px rgba(59, 47, 34, 0.4), 0 4px 14px rgba(40, 28, 12, 0.12)",
+    "--frame-about": "inset 0 0 0 4px #f3ecdc, inset 0 0 0 5px rgba(59, 47, 34, 0.4), 0 8px 30px rgba(0, 0, 0, 0.25)",
+    "--bar": "#f1e9d6",
+    "--bar-ink": "#2e241b",
+    "--bar-soft": "#6b5a44",
+    "--bar-rule": "#3b2f22",
+    "--bar-accent": "#a8382a",
+    "--bar-hover": "#e9dfc8",
+    "--bar-frame": "0 2px 0 0 #f1e9d6, 0 3px 0 0 #3b2f22, 0 6px 14px rgba(40, 28, 12, 0.1)",
+    "--seal": "#a8382a",
+    "--seal-ink": "#f7eddb",
+    "--seal-line": "rgba(247, 237, 219, 0.9)",
+    "--font": SONG,
+  },
 };
+
+export const THEMES = { ink: INK };
+export type ThemeId = keyof typeof THEMES;
+
+export let themeId: ThemeId = "ink";
+/** 现在用的这一套。换风格时会变：要在用的时候读，不要在文件开头存成常量 */
+export let THEME: MapTheme = THEMES[themeId];
+
+export function chooseTheme(id: ThemeId) {
+  themeId = id;
+  THEME = THEMES[id];
+  applyThemeToCss(document.documentElement);
+}
+
+const svg = (body: string) => `url("data:image/svg+xml,${body.replace(/#/g, "%23")}")`;
+/** 图例里的湖、山、旗帜，和地图上的符号一样（MapView.tsx 的 marshIcon、bannerIcon，landscape.ts 的 peakIcon） */
+const pictures = (t: MapTheme) => ({
+  "--pic-lake": svg(
+    `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 20'><ellipse cx='14' cy='10' rx='13' ry='9' fill='${t.marsh.legend}' stroke='${t.marsh.ink}'/><path d='M6 8q2-2 4 0t4 0 4 0 4 0M5 12q2-2 4 0t4 0 4 0 4 0 4 0M8 16q2-2 4 0t4 0 4 0' fill='none' stroke='${t.marsh.ink}' stroke-width='1.3'/></svg>`,
+  ),
+  "--pic-peak": svg(
+    `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 17' fill='${t.mountain.fillMajor}' stroke='${t.mountain.ink}' stroke-width='1.3' stroke-linejoin='round'><path d='M1.6 15.2Q4.6 9.8 6.2 7.6 8 10 10.8 15.2ZM12.9 15.2Q16.1 8.8 17.8 6.6 19.8 9 22.7 15.2ZM6 15.6Q9.9 4.4 12 2.2 14.4 4.6 18 15.6Z'/></svg>`,
+  ),
+  "--pic-banner": svg(
+    `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 26'><path d='M4.5 2.4V25' stroke='${t.frontier}' stroke-width='1.6' stroke-linecap='round'/><circle cx='4.5' cy='2.2' r='1.6' fill='${t.frontier}'/><path d='M5.3 4H18.5L14.6 8.4 18.5 12.8H5.3Z' fill='${t.frontierFlag}' stroke='${t.frontier}' stroke-width='1.1' stroke-linejoin='round'/></svg>`,
+  ),
+});
+
+/** 界面的颜色，和图例里跟地图一致的颜色，写成 CSS 变量（styles.css 里用），免得两边各写一份 */
+export function applyThemeToCss(root: HTMLElement) {
+  const t = THEME;
+  const vars: Record<string, string> = {
+    ...t.ui,
+    ...pictures(t),
+    "--ground": t.base.background,
+    "--site": t.ink,
+    "--pass": t.pass,
+    "--disputed": t.disputed,
+    "--jun": t.jun,
+    "--river": t.river,
+    "--river-yellow": t.riverYellow,
+    "--river-yellow-edge": t.riverYellowEdge,
+    "--canal": t.canal,
+    "--wall": t.wall.color,
+    "--zhou-border": t.zhouBorder.color,
+    "--han-line": t.regime.red.line,
+    "--han-band": t.regime.red.band,
+  };
+  for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
+  // 手机浏览器顶上那一条跟着顶栏走
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", t.ui["--bar"]);
+}
