@@ -71,7 +71,7 @@ export function About({ period: p, onClose }: { period: Period; onClose: () => v
         <ul>
           <li>{p.about.texts}</li>
           <li>
-            古地名坐标：主要取自 CHGIS（中国历史地理信息系统）的单条记录，每条都注明编号。{p.chgisMethod}{CHGIS_CITATION}
+            古地名坐标：取自 CHGIS（中国历史地理信息系统）的单条记录、Wikidata，少数取自 OpenStreetMap；用的是哪一条，详情卡里都写明。{p.chgisMethod}{CHGIS_CITATION}
           </li>
           <li>{p.about.gaps}</li>
           <li>底图：OpenFreeMap / OpenStreetMap；地形：AWS Terrain Tiles；海岸线：Natural Earth。</li>
