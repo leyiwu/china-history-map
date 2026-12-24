@@ -93,7 +93,7 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 |---|---|---|---|
 | 各州的约略范围、州界、汉的范围 | `data/curated/generated/zhou-voronoi-196.geojson`、`zhou-borders-196.geojson`、`han-196.geojson` | 公开 | 推算结果（回信第 2 点：不算 CHGIS 数据）。用治所点做泰森多边形，按 196 年的隶属合并成州（大体同《续汉书·郡国志》）；治所点是本站录的郡国治所和县城，加上下一行的县治点。方法写在「关于」、地图的引用文字和每个州的详情卡里。由 `scripts/build_zhou_voronoi.py` 生成 |
 | 《郡国志》各县的 CHGIS 县治点 | `data/local/county-seeds-196.geojson` | 不公开，只在本机 | V6 Time Series County Points 里和《郡国志》县名对得上、140 年（不行再找 196 年）有效的记录的坐标，取 X_COOR、Y_COOR 字段（见下）。1181 个县对上 871 个。由 `scripts/build_county_seeds.py` 生成，只用来推算上一行 |
-| 明 1582 年两京十三司的约略范围、它们之间的界线、明的范围 | `data/curated/generated/sheng-voronoi-1582.geojson`、`sheng-borders-1582.geojson`、`ming-1582.geojson` | 公开 | 推算结果（回信第 2 点）。用治所点做泰森多边形，按 1582 年的隶属合并成省（《明史·地理志》，万历十年以后的改动倒推回去）；治所点是本站录的治所和城，加上下一行的点。方法写在「关于」、地图的引用文字和每个省的详情卡里。由 `scripts/build_sheng_voronoi.py` 生成 |
+| 明 1582 年两京十三司的约略范围、它们之间的界线、明的范围 | `data/curated/generated/sheng-voronoi-1582.geojson`、`sheng-borders-1582.geojson`、`ming-1582.geojson` | 公开 | 推算结果（回信第 2 点）。用治所点做泰森多边形，按 1582 年的隶属合并成省（《明史·地理志》，万历十年以后的改动倒推回去）；治所点是本站录的治所和城，加上下一行的点；辽东的东边另外用到女真各城的点（本站的记录）、鸭绿江的线（Natural Earth）和汤站堡今天的位置（Wikidata）。方法写在「关于」、地图的引用文字和每个省的详情卡里。由 `scripts/build_sheng_voronoi.py` 生成 |
 | 《明史·地理志》各府州县、卫所、土司的治所点 | `data/local/ming-seeds-1582.geojson`（清单在同名的 `.txt`） | 不公开，只在本机 | V6 Time Series County Points、Prefecture Points 里和《明史》名单对得上、1582 年有效的记录的坐标；1582 年没有的，43 处取清代同一座城或同名治所的点，24 处取今天县城的位置（Wikidata）。1751 处州县等和 200 个府级里找到 1577 处；另有 170 处 CHGIS 有、名单里对不上的（多是卫所、土司和字形不同的县），看它落在 CHGIS 的哪个府级多边形里，就算哪个府。由 `scripts/build_ming_seeds.py` 生成，只用来推算上一行 |
 | CHGIS 1582 年的府级多边形各属哪个省 | `data/local/ming-pref-prov-1582.json` | 不公开，只在本机 | 只有多边形的编号、名字和它归哪个省，没有几何。`scripts/check_sheng_1582.py` 用它在本机逐省核对推算结果。多边形本身没有进任何公开文件：只用来认同名的点、给上一行的 170 处定府，和核对 |
 

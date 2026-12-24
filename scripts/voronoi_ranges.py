@@ -6,11 +6,12 @@
 
 方法（详见各年代脚本开头的说明）：
   1. 对全部治所点做泰森多边形，每块归入点所属的一级政区，再合并
-  2. 裁剪：陆地 ∩ 各点外扩一定距离（再把相邻的空隙连起来）的范围；没有治所点的大岛（约 1 万平方公里以上）不分给任何一级政区
+  2. 裁剪：陆地 ∩ 各点外扩一定距离（再把相邻的空隙连起来）的范围；没有治所点的大岛（约 1 万平方公里以上）不分给任何一级政区。
+     给了界外的城的，它们在第 1 步也各占一格，这些格子不算，界线就落在两边的城中间；给了界外的大片地方的，也去掉
   3. 隔着海分到对岸、又和对岸别的一级政区连在一起的一块，并给对岸那个
   4. 补空白：被政权的范围和海围住、在外扩范围以外、不在任何一级政区里的陆地，按最近的治所点补上
   5. 放在一起简化（coverage simplify），相邻两块的公共边简化后仍然重合，不会出现缝或重叠
-  6. 界线：两块的公共边是一级政区之间的界线；合起来的外缘里，落在外扩范围边上的是政权与外面之间的界线，
+  6. 界线：两块的公共边是一级政区之间的界线；合起来的外缘里，落在外扩范围边上、挨着界外的格子或地方的，是政权与外面之间的界线，
      落在海岸上的不要。界线碰到海岸的一头再往海里伸约 5 公里：地图把界线画在海面之下，由底图的海岸盖齐，
      免得两份海岸线对不齐时留下缺口
   7. 核对：每个治所点应当落在它所属的一级政区里；落错的、和主体不相连的「飞地」，都打印出来
@@ -32,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SIMPLIFY_DEG = 0.01  # 简化容差（约 1 公里）
 GRID_DEG = 0.0001  # 坐标取到万分之一度（约 10 米）
 EXTEND_DEG = 0.05  # 界线在海岸处往海里多伸约 5 公里
+ESTUARY_DEG = 0.03  # 江口的水面，江心两边约 3 公里当陆地算（见 build() 的 estuaries）
 MIN_BORDER_DEG = 0.05  # 比约 5 公里还短的界线碎段不要
 # 一级政区的名字放在哪里：挡住一座城的名字扣多少分由 label_towns 给；另外名字有多少落在范围外面、离边界多近也扣分，取扣得最少的
 LABEL_OUT_COST = 100  # 名字全在范围外面（按打开时的大小算，见 LABEL_OPEN_ZOOM）
@@ -115,7 +117,8 @@ def as_lines(lines):
 
 
 def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, out_ranges, out_borders,
-          range_changes, unit_border_changes, regime_border, words, label_seats=None, label_towns=(), label_chars=None, frame=FRAME):
+          range_changes, unit_border_changes, regime_border, words, outside_points=(), outside_areas=(), estuaries=(),
+          label_seats=None, label_towns=(), label_chars=None, frame=FRAME):
     """
     seeds：[(点, 一级政区 id, 说明)]；radii：每个点外扩多少度
     unit_ids：一级政区 id（决定输出的顺序）
@@ -126,6 +129,8 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
     unit_border_changes：一级政区之间的界线的说明
     regime_border：政权外缘那一条界线的 (id, refs, changes)
     words：打印用的叫法 {"unit": "州", "regime": "汉"}
+    outside_points：界外的城（周边政权与民族的），可不给；outside_areas：界外的大片地方（多边形），可不给。怎么用见上面第 2 步
+    estuaries：[线]，界线沿着走的江，可不给。海岸线数据把江口画成伸进陆地的窄海湾，界线到湾顶就断了；江在海湾里的那一段当陆地算，界线就跟到江的尽头
     label_seats：{一级政区 id: 治所点}，可不给。隔着海分成几块的，标签放在治所所在的那一块（如山东和辽东，标签要在山东）；
       没给的，放在最大的一块
     label_towns：[(从哪一级开始写名字, [点], 挡住一座扣多少分)]，可不给。一级政区的名字先摆，盖在城上，城名就出不来；
@@ -135,6 +140,8 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
     """
     unit, regime = words["unit"], words["regime"]
     land = load_land(frame)
+    if estuaries:
+        land = unary_union([land, *[r.difference(land).buffer(ESTUARY_DEG, cap_style="flat") for r in estuaries]])
     land_parts = list(getattr(land, "geoms", [land]))
     mainland = max(land_parts, key=lambda g: g.area)
     big_islands = [g for g in land_parts if g is not mainland and g.area > BIG_ISLAND_DEG2
@@ -145,11 +152,15 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
             print(f"  没有治所点的大岛，不分给任何{unit}：东经 {c.x:.1f}、北纬 {c.y:.1f}，约 {g.area * 111 * 111 * math.cos(math.radians(c.y)):.0f} 平方公里")
     land = unary_union([g for g in land_parts if not any(g is b for b in big_islands)])
 
-    pts = MultiPoint([p for p, _, _ in seeds])
+    pts = MultiPoint([p for p, _, _ in seeds] + list(outside_points))
     # ordered=True：第 i 块就是第 i 个点的
     cells = list(shapely.voronoi_polygons(pts, extend_to=frame.buffer(5), ordered=True).geoms)
+    cells, outside_cells = cells[:len(seeds)], cells[len(seeds):]
     reach = unary_union([p.buffer(r, quad_segs=16) for (p, _, _), r in zip(seeds, radii)]).buffer(close_deg).buffer(-close_deg)
     clip = land.intersection(reach)
+    beyond = unary_union([*outside_cells, *outside_areas]) if outside_cells or outside_areas else None
+    if beyond is not None:
+        clip = clip.difference(beyond)
 
     by_unit = {z: [] for z in unit_ids}
     for cell, (_, z, _) in zip(cells, seeds):
@@ -269,8 +280,8 @@ def build(seeds, radii, unit_ids, *, polity_points, close_deg, island_note_deg, 
     print(f"{len(features)} 个{unit} → {out_ranges.relative_to(ROOT)}（{out_ranges.stat().st_size // 1024} KB）")
 
     # ---- 界线 ----
-    # 没简化的外缘：落在外扩范围边上的是陆上的外缘，其余是海岸
-    reach_edge = reach.boundary.buffer(1e-6)
+    # 没简化的外缘：落在外扩范围边上、挨着界外的，是陆上的外缘，其余是海岸
+    reach_edge = (reach.boundary if beyond is None else unary_union([reach.boundary, beyond.boundary])).buffer(1e-6)
     raw_outline = unary_union(coverage).boundary
     raw_frontier = raw_outline.intersection(reach_edge)
     raw_coast = raw_outline.difference(reach_edge)
