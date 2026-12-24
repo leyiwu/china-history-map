@@ -165,6 +165,8 @@ const MOUSE: Step[] = [...around(0), [0, SYMBOLS], [0, BIG_NAMES], ...around(4),
 // 手指粗，找得远一些。省名、州名占的地方宽，紧挨着手指有圆点的，先算圆点
 const FINGER: Step[] = [...around(0), [0, SYMBOLS], ...around(4), [0, BIG_NAMES], ...around(8), ...around(12), [0, AREAS]];
 const coarse = matchMedia("(pointer: coarse)");
+/** 湖、山的符号垫在大字（省名、州名、山脉名）底下时，手指离符号的正中多少像素以内才算点它，不然算大字 */
+const SYMBOL_CORE = 4;
 /** 选中的点套的红圈，外缘离圆点中心 17 像素；它的名字离中心 21 像素，写在圈外面 */
 const RING = { radius: 14, width: 3, name: 21 };
 /** 郡国名字的字号，和写在方框底下时离方框中心多远（以字号为单位；选中的写到红圈外面） */
@@ -325,18 +327,16 @@ function hitsAt(map: MLMap, where: PointLike | [PointLike, PointLike], layers: s
 
 /** 点的是哪个地方，先后见 MOUSE、FINGER */
 function pointedAt(map: MLMap, at: Point): string | null {
-  for (const [r, layers] of coarse.matches ? FINGER : MOUSE) {
-    const hits = hitsAt(map, r ? [[at.x - r, at.y - r], [at.x + r, at.y + r]] : at, layers);
-    if (hits.length) return String((layers === MARKS ? nearest(map, at, hits) : hits[0]).properties?.id);
-  }
-  return null;
-}
-
-/** 几个记号里离得最近的。有争议的地方有几个候选点，按最近的那个算 */
-function nearest(map: MLMap, at: Point, marks: MapGeoJSONFeature[]): MapGeoJSONFeature {
+  // 圆点、符号离点的地方多远。有争议的地方有几个候选点，按最近的那个算
   const away = ({ geometry: g }: MapGeoJSONFeature) =>
     Math.min(...(g.type === "Point" ? [g.coordinates] : g.type === "MultiPoint" ? g.coordinates : []).map((c) => map.project(c as [number, number]).dist(at)));
-  return marks.sort((a, b) => away(a) - away(b))[0];
+  for (const [r, layers] of coarse.matches ? FINGER : MOUSE) {
+    let hits = hitsAt(map, r ? [[at.x - r, at.y - r], [at.x + r, at.y + r]] : at, layers);
+    if (layers === MARKS) hits.sort((a, b) => away(a) - away(b));
+    if (layers === SYMBOLS && hits.length && coarse.matches && hitsAt(map, at, BIG_NAMES).length) hits = hits.filter((h) => away(h) <= SYMBOL_CORE);
+    if (hits.length) return String(hits[0].properties?.id);
+  }
+  return null;
 }
 
 /**
