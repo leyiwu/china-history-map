@@ -102,7 +102,8 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   // 都城的名字，缩得很小时单独一组：196 年摆在州名前面（见 applyVisibility）
   "capital-label": { base: isFarCapital, tiers: [{ key: "all", from: () => 0, filter: true }] },
   "jun-point": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
-  "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
+  // 和都城、州治同在一处的郡国（数据里的 seat），名字另一层：底下写着城名，就写到两边或上面
+  "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: ["!", ["has", "seat"]] }, { key: "shared", from: (s) => s.second, filter: ["has", "seat"] }] },
   // 替圆点、方框占位的看不见的图标，和它们同一级出现（用处见 addHistoricalLayers 里的河名）
   "hist-site-keepout": { base: isTown, tiers: byRank },
   "jun-keepout": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
@@ -166,6 +167,15 @@ const FINGER: Step[] = [...around(0), [0, SYMBOLS], ...around(4), [0, BIG_NAMES]
 const coarse = matchMedia("(pointer: coarse)");
 /** 选中的点套的红圈，外缘离圆点中心 17 像素；它的名字离中心 21 像素，写在圈外面 */
 const RING = { radius: 14, width: 3, name: 21 };
+/** 郡国名字的字号，和写在方框底下时离方框中心多远（以字号为单位；选中的写到红圈外面） */
+const JUN_NAME = { size: 12, below: 0.6, ringed: 1.5 };
+/** 和都城、州治同在一处的郡国，名字写在哪里：先试底下（和别的郡国一样），再试两边、上面、四角 */
+const junSpots = (ringed: boolean) => {
+  // 地图库会把可以换位置的名字往上提 7/24 个字，补回来才和固定写在底下的一样
+  const below = (ringed ? JUN_NAME.ringed : JUN_NAME.below) + 7 / 24;
+  const r = ringed ? RING.name / JUN_NAME.size : 0.7, s = r * Math.SQRT1_2;
+  return ["top", [0, below], "left", [r, 0], "right", [-r, 0], "bottom", [0, -r], "bottom-right", [-s, -s], "bottom-left", [s, -s], "top-right", [-s, s], "top-left", [s, s]];
+};
 /** 红圈和写在它下面的名字，从圆点中心往下占多少像素：不能被手机上的详情卡盖住 */
 const BELOW = 38;
 
@@ -709,15 +719,19 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-halo-width": 2,
     },
   };
-  addGroup(map, seat, "hist-site-label", siteLabel, ["minor", "r4", "r3", "r2"]);
-  const junLabel = (offset: number) => ({
+  addGroup(map, seat, "hist-site-label", siteLabel, ["minor", "r4", "r3"]);
+  const junLabel = (offset: number, more: object = {}) => ({
     type: "symbol",
     source: "hist",
-    layout: { "text-field": ["get", "name"], "text-font": font, "text-size": 12, "text-offset": [0, offset], "text-anchor": "top" },
+    layout: { "text-field": ["get", "name"], "text-font": font, "text-size": JUN_NAME.size, "text-offset": [0, offset], "text-anchor": "top", ...more },
     paint: { "text-color": THEME.junLabel, "text-halo-color": PAPER, "text-halo-width": 1.5 },
   });
-  addGroup(map, seat, "jun-label", junLabel(0.6), ["all"]);
-  addGroup(map, seat, "jun-label", junLabel(1.5), ["sel"]);
+  // 和都城、州治同在一处的，写在哪里见 applySelection；比郡国治所的城名后摆，不挤掉它们
+  addGroup(map, seat, "jun-label", junLabel(JUN_NAME.below), ["shared"]);
+  addGroup(map, seat, "hist-site-label", siteLabel, ["r2"]);
+  addGroup(map, seat, "jun-label", junLabel(JUN_NAME.below), ["all"]);
+  const ringedSpots = junSpots(true);
+  addGroup(map, seat, "jun-label", junLabel(JUN_NAME.ringed, { "text-variable-anchor-offset": ["case", ["has", "seat"], ["literal", ringedSpots], ["literal", ringedSpots.slice(0, 2)]] }), ["sel"]);
   addGroup(map, seat, "hist-site-label", siteLabel, ["r1", "r0"]);
   addGroup(map, seat, "capital-label", { ...siteLabel, maxzoom: FAR_UNTIL }, ["all"]);
   // 圆点、方框先占位，底下各层的名字就写不到它们上面；选中的那个名字在最上面，不受影响。
@@ -845,7 +859,7 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
   // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）
   const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
-  for (const id of ["hist-site-label", "capital-label", "jun-label"].flatMap(tierIds))
+  for (const id of [...["hist-site-label", "capital-label"].flatMap(tierIds), "jun-label-all"])
     for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：
   // 图标占的位只挡河名；山名等圆点、顺着线写的河名都摆好了再写，写不下的，放大了再写。缩小看时的河名备的地方多，比山名还后摆
@@ -869,6 +883,8 @@ function applySelection(map: MLMap, id: string | null) {
   }
   map.setFilter("hist-selected-line", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]]);
   map.setFilter("hist-selected-point", ["all", ["==", ["get", "id"], id ?? ""], ["!", ["in", ["get", "kind"], ["literal", WORDS_ONLY]]], ["in", ["geometry-type"], ["literal", ["Point", "MultiPoint"]]]]);
+  // 和都城、州治同在一处的郡国：选中的是那座城时，郡名也让到红圈外面
+  map.setLayoutProperty("jun-label-shared", "text-variable-anchor-offset", ["case", ["==", ["get", "seat"], id ?? ""], ["literal", junSpots(true)], ["literal", junSpots(false)]] as never);
   // 湖泽、旗帜没有单独画选中的那一层：选中时，名字从平时的地方让到红圈外面
   for (const [layer, usual, small, big] of [["lake-label", 1, 11, 14], ["frontier-label", 0.6, 14, 20]] as const) {
     const offset = (size: number) => ["case", ["==", ["get", "id"], id ?? ""], RING.name / size, usual];

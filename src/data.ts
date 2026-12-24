@@ -146,6 +146,12 @@ const isSeatCity = (e: Entity, p: Period) => e.kind === "site" && !!p.admin.seco
 const otherRank = (e: Entity, year: number) =>
   e.kind === "pass" || (nameAt(e, year).level ?? "").split("/").some((l) => TOWN_LEVELS.includes(l)) ? 3 : 4;
 
+/** 一个点和一个地方是不是同在一处：相距不到 0.05 度，约 5 公里，缩小看时两个点叠在一起 */
+const samePlace = ({ geometry: a }: GeoState, e: Entity, year: number) => {
+  const b = placeAt(e, year)?.geometry;
+  return a.type === "Point" && b?.type === "Point" && Math.hypot(a.coordinates[0] - b.coordinates[0], a.coordinates[1] - b.coordinates[1]) < 0.05;
+};
+
 /**
  * 当前断面上的历史要素，供地图渲染。
  * 这一年没有的地方（以后才有的、已经没有了的）也放进来，但 kind 写成 later：各图层都不画它，只有选中时的圈会用到。
@@ -182,6 +188,8 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
     const level = prominenceAt(e, year);
     const prominence = level && { prominence: level };
     const rank = ranks.get(e.id) ?? otherRank(e, year);
+    // 郡国的治所就是都城、州治，方框和城的圆点叠在一处的，记下是哪座城：两个名字要错开写（见 MapView.tsx 的 jun-label）
+    const seat = tier === "jun" && e.relations?.find((r) => r.type === "seat_of" && within(r, year) && (ranks.get(r.target) ?? 9) <= 1 && samePlace(s, byId.get(r.target)!, year))?.target;
     features.push({
       type: "Feature",
       id: e.id,
@@ -204,6 +212,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         ...(s.haloKm && { haloKm: s.haloKm }),
         ...(e.kind === "mountain" && nameAt(e, year).level === MAJOR_MOUNTAINS && { major: true }),
         ...(e.kind === "river" && p.solidRivers && { solid: true }),
+        ...(seat && { seat }),
       },
       geometry: s.geometry,
     });
