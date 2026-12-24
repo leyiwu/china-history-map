@@ -37,6 +37,8 @@ export const SHOW_FROM_ZOOM = {
   place: 6,
   /** 次要地名（数据里的 minorLabel）的名字；它们的点和同一档的地名一起出现 */
   minorName: 7,
+  /** 成批补录的属州、县（数据里 prominence 写 3、4 的城，见 types.ts）：比别的城晚出现，点和字也小一号 */
+  lesserTown: [6, 7],
   /** 山、岛、湖按主次（数据里的 prominence，1 到 4）：打开就有的、大约一个省的、大约一两个府的、再小的 */
   land: [0, 5, 6.5, 7.5],
 };

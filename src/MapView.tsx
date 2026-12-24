@@ -75,9 +75,11 @@ const RIVER_YELLOW_LABEL = THEME.riverYellowLabel;
  * 每种画法另有一层（后缀 -sel）只画选中的那一个，不管放大到哪一级；分档的层就不画它，免得名字写两遍。
  */
 type Tier = { key: string; from: (s: SeatFrom) => number; filter: unknown };
-const rankFrom = (s: SeatFrom) => [0, s.top, s.second, Z.town, Z.place];
+const rankFrom = (s: SeatFrom) => [0, s.top, s.second, Z.town, Z.place, ...Z.lesserTown];
 const isMinor = ["boolean", ["get", "minor"], false];
 const isCapital = ["==", ["get", "rank"], 0];
+/** 成批补录的属州、县（见 data.ts 的 otherRank）：点和字小一号 */
+const isLesser = [">=", ["get", "rank"], 5];
 const isJunPoint = ["all", ["==", ["get", "tier"], "jun"], ["==", ["geometry-type"], "Point"]];
 /** 缩得很小（按瓦片的级别，整数），刚打开网页时就是 */
 const isFar = ["<", ["zoom"], 4];
@@ -88,16 +90,20 @@ const isFarCapital = ["all", isTown, isCapital, isFar];
 /** 画方框的城：二级政区的治所，辖区没有另立记录（1582 年的府城、直隶州城，见 data.ts） */
 const isSquare = ["boolean", ["get", "square"], false];
 /** 每个等级一层，从下往上加：等级低的在下面 */
-const byRank: Tier[] = [4, 3, 2, 1, 0].map((r) => ({ key: `r${r}`, from: (s) => rankFrom(s)[r], filter: ["==", ["get", "rank"], r] }));
+const ranked = (ranks: number[]): Tier[] => ranks.map((r) => ({ key: `r${r}`, from: (s) => rankFrom(s)[r], filter: ["==", ["get", "rank"], r] }));
+const byRank = ranked([4, 3, 2, 1, 0]);
+/** 成批补录的属州、县，只有城有（关口、画方框的城没有） */
+const lesser = ranked([6, 5]);
+const LESSER = lesser.map((t) => t.key);
 const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
-  "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"], ["!", isSquare]], tiers: byRank },
-  "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"], ["!", isSquare]], tiers: byRank },
+  "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"], ["!", isSquare]], tiers: [...lesser, ...byRank] },
+  "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"], ["!", isSquare]], tiers: [...lesser, ...byRank] },
   "hist-seat": { base: ["all", ["==", ["get", "kind"], "site"], isSquare], tiers: byRank },
   "hist-pass": { base: ["==", ["get", "kind"], "pass"], tiers: byRank },
   // 次要的地名（数据里的 minorLabel）：点和同一档的地名一起出现，名字单独一层，再放大才写，挤的时候最后摆
   "hist-site-label": {
     base: ["all", isTown, ["!", isFarCapital]],
-    tiers: [{ key: "minor", from: () => Z.minorName, filter: isMinor }, ...byRank.map((t) => ({ ...t, filter: ["all", t.filter, ["!", isMinor]] }))],
+    tiers: [...lesser, { key: "minor", from: () => Z.minorName, filter: isMinor }, ...byRank.map((t) => ({ ...t, filter: ["all", t.filter, ["!", isMinor]] }))],
   },
   // 都城的名字，缩得很小时单独一组：196 年摆在州名前面（见 applyVisibility）
   "capital-label": { base: isFarCapital, tiers: [{ key: "all", from: () => 0, filter: true }] },
@@ -105,10 +111,10 @@ const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   // 和都城、州治同在一处的郡国（数据里的 seat），名字另一层：底下写着城名，就写到两边或上面
   "jun-label": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: ["!", ["has", "seat"]] }, { key: "shared", from: (s) => s.second, filter: ["has", "seat"] }] },
   // 替圆点、方框占位的看不见的图标，和它们同一级出现（用处见 addHistoricalLayers 里的河名）
-  "hist-site-keepout": { base: isTown, tiers: byRank },
+  "hist-site-keepout": { base: isTown, tiers: [...lesser, ...byRank] },
   "jun-keepout": { base: isJunPoint, tiers: [{ key: "all", from: (s) => s.second, filter: true }] },
   // 同样的占位，小一号，摆在城名前面：城名避开别处的圆点、方框（只有一些年代打开，见 periods.ts 的 namesAvoidDots）
-  "hist-site-dodge": { base: isTown, tiers: byRank },
+  "hist-site-dodge": { base: isTown, tiers: [...lesser, ...byRank] },
   // 山、海、岛、湖（见 landscape.ts）
   ...LAND_GROUPS,
 };
@@ -341,13 +347,13 @@ function pointedAt(map: MLMap, at: Point): string | null {
 
 /**
  * 加一组分档的图层（见 GROUPS）：每档一层，从下往上；最上面再加只画选中的那一层（sel）。
- * 给了 keys 就只加其中几层，用来把一组拆开、中间插别的层
+ * 给了 keys 就只加其中几层，用来把一组拆开、中间插别的层；给了 before 就垫在那一层底下
  */
-function addGroup(map: MLMap, seat: SeatFrom, g: string, spec: Record<string, unknown>, keys?: string[]) {
+function addGroup(map: MLMap, seat: SeatFrom, g: string, spec: Record<string, unknown>, keys?: string[], before?: string) {
   const want = (k: string) => !keys || keys.includes(k);
   for (const t of GROUPS[g].tiers)
-    if (want(t.key)) map.addLayer({ ...spec, id: `${g}-${t.key}`, minzoom: t.from(seat), filter: tierFilter(g, t, null) } as never);
-  if (want("sel")) map.addLayer({ ...spec, id: `${g}-sel`, filter: selFilter(g, null) } as never);
+    if (want(t.key)) map.addLayer({ ...spec, id: `${g}-${t.key}`, minzoom: t.from(seat), filter: tierFilter(g, t, null) } as never, before);
+  if (want("sel")) map.addLayer({ ...spec, id: `${g}-sel`, filter: selFilter(g, null) } as never, before);
 }
 
 /** 换年代时，分档的层按新年代的州治、郡国两档重设起始级别 */
@@ -609,9 +615,13 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   if (!map.hasImage("blank")) map.addImage("blank", { width: 1, height: 1, data: new Uint8Array(4) });
   const keepout = { type: "symbol", source: "hist", layout: { "icon-image": "blank", "icon-padding": 9, "icon-allow-overlap": true } };
   addGroup(map, seat, "jun-keepout", keepout);
-  addGroup(map, seat, "hist-site-keepout", keepout);
+  // 属州、县的点小，占的地方也小
+  addGroup(map, seat, "hist-site-keepout", { ...keepout, layout: { ...keepout.layout, "icon-padding": 5 } }, LESSER);
+  addGroup(map, seat, "hist-site-keepout", keepout, [...byRank.map((t) => t.key), "sel"]);
   const isDisputed = ["==", ["get", "precision"], "disputed"];
-  const siteR = (base: number) => ["interpolate", ["linear"], ["zoom"], 3.5, base * 0.45, 6, base * 0.8, 9, base];
+  /** 圆点的半径：放大到 9 级是 base。属州、县的另给三个数（3.5、6、9 级） */
+  const siteR = (base: number, small = [1.6, 2.6, 4.2]) =>
+    ["interpolate", ["linear"], ["zoom"], ...[[3.5, 0.45], [6, 0.8], [9, 1]].flatMap(([z, k], i) => [z, ["case", isLesser, small[i], base * k]])];
   // 郡国治所用方框（传统舆图里府州画方框），和县城的圆点分开
   if (!map.hasImage("jun-square")) map.addImage("jun-square", squareIcon(THEME.jun, PAPER), { pixelRatio: 2 });
   const square = {
@@ -629,7 +639,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "circle-radius": siteR(7),
       "circle-color": PAPER,
       "circle-stroke-color": ["case", isDisputed, DISPUTED, INK],
-      "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 4, 1.5, 8, 2.5],
+      "circle-stroke-width": ["interpolate", ["linear"], ["zoom"], 4, ["case", isLesser, 1, 1.5], 8, ["case", isLesser, 1.5, 2.5]],
     },
   });
   addGroup(map, seat, "hist-site-exact", {
@@ -695,10 +705,10 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   // 等级高的层在上面，名字先摆（都城、州治、郡国治所、县城关隘、其余地名），次要的地名最后摆，重叠时让位；
   // 次要地名那一层里先摆县城一档的。郡国的名字夹在中间：都城、州治的名字比它先摆（5 级时许、汉寿的名字曾被郡名挤掉），
   // 郡国治所和更低的城邑比它后摆，郡名总在方框下面，城名换到别的位置
-  // 城名的字号：[放大级别, 都城, 别的]。偏移以字号为单位，选中的名字离圆点多少像素要按它换算
+  // 城名的字号：[放大级别, 都城, 别的]，属州、县再小 1.5。偏移以字号为单位，选中的名字离圆点多少像素要按它换算
   const nameSizes = [[4, 14, 11], [5, 15, 12], [9, 17, 15]];
   const byNameSize = (f: (size: number) => number) =>
-    ["interpolate", ["linear"], ["zoom"], ...nameSizes.flatMap(([z, big, small]) => [z, ["case", isCapital, f(big), f(small)]])];
+    ["interpolate", ["linear"], ["zoom"], ...nameSizes.flatMap(([z, big, small]) => [z, ["case", isCapital, f(big), isLesser, f(small - 1.5), f(small)]])];
   const siteLabel = {
     type: "symbol",
     source: "hist",
@@ -719,6 +729,8 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-halo-width": 2,
     },
   };
+  // 属州、县的名字最后摆，山、湖的名字都在它们前面
+  addGroup(map, seat, "hist-site-label", siteLabel, LESSER, "lake-label");
   addGroup(map, seat, "hist-site-label", siteLabel, ["minor", "r4", "r3"]);
   const junLabel = (offset: number, more: object = {}) => ({
     type: "symbol",
@@ -737,7 +749,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   // 圆点、方框先占位，底下各层的名字就写不到它们上面；选中的那个名字在最上面，不受影响。
   // 占到离中心 4.5 像素：自己的名字最近也有约 5 像素，碰不到自己的占位
   const dodge = { ...keepout, layout: { ...keepout.layout, "icon-padding": 4 } };
-  addGroup(map, seat, "hist-site-dodge", dodge, byRank.map((t) => t.key));
+  addGroup(map, seat, "hist-site-dodge", dodge, [...LESSER, ...byRank.map((t) => t.key)]);
   addGroup(map, seat, "land-dodge", { ...dodge, layout: { ...dodge.layout, "icon-padding": 5 } });
   // 山脉名的字垫在最底下，5 级上下会被城名盖住（「太行山」的「山」曾被「彰德」盖住），所以 4 到 6 级也占位，占到比字的半边小 1 像素。
   // 再缩小时不占：打开全国图时写出来的名字不变；再放大，字大了，空地方也多，城名碰不上几个
@@ -857,9 +869,10 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   show(groupIds("land-dodge"), keepout);
   show(groupIds("range-dodge"), dodge && v.histRivers);
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
-  // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）
+  // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）。
+  // 属州、县不多备：它们挨得近，名字挪远了，看着像旁边那个县的（昆山和太仓）
   const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
-  for (const id of [...["hist-site-label", "capital-label"].flatMap(tierIds), "jun-label-all"])
+  for (const id of [...["hist-site-label", "capital-label"].flatMap(tierIds), "jun-label-all"].filter((id) => !LESSER.some((k) => id.endsWith(k))))
     for (const [k, value] of Object.entries(roomy)) map.setLayoutProperty(id, k as never, (namesAvoidDots ? value : undefined) as never);
   for (const id of tierIds("land-label")) map.setLayoutProperty(id, "text-variable-anchor-offset", landSpots(0, namesAvoidDots) as never);
   // 五岳的图标占的位，城名也要避开；山名比河名先摆。没有打开 namesAvoidDots 的年代（196 年）都往后排，免得动了别的名字：

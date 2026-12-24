@@ -120,7 +120,7 @@ export const adminTier = (e: Entity, p: Period): "zhou" | "jun" | null => {
  * 0 = 都城：到这一年为止，做过这一年还在的政权的都城（capital_of）；
  * 1、2 = 一级、二级政区的治所（196 年是州治、郡国治所）：这一年是某个辖区的治所（seat_of）；
  *     二级政区只录了城、没有给辖区另立记录的年代，按城的名称类别认（1582 年的府城、直隶州城，见 periods.ts 的 secondSeatLevels）；
- * 3 = 县城、关隘等，4 = 山、谷、渡口、战场等其余地名（见 otherRank）。
+ * 3 = 县城、关隘等，4 = 山、谷、渡口、战场等其余地名，5、6 = 成批补录的属州、县（见 otherRank）。
  * 一处有几种身份的，取最高的。这里只算 0–2。
  */
 function siteRanks(entities: Entity[], p: Period, byId: Map<string, Entity>): Map<string, number> {
@@ -142,9 +142,19 @@ function siteRanks(entities: Entity[], p: Period, byId: Map<string, Entity>): Ma
 /** 二级政区的治所，但辖区没有另立记录，从城的名称类别认出来的（见 periods.ts 的 secondSeatLevels） */
 const isSeatCity = (e: Entity, p: Period) => e.kind === "site" && !!p.admin.secondSeatLevels?.test(nameAt(e, p.year).level ?? "");
 
-/** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4 */
-const otherRank = (e: Entity, year: number) =>
-  e.kind === "pass" || (nameAt(e, year).level ?? "").split("/").some((l) => TOWN_LEVELS.includes(l)) ? 3 : 4;
+/** 成批补录的属州、县（数据里 prominence 写 3、4 的城，见 types.ts）：3、4，别的城是 undefined */
+const lesserTown = (e: Entity, year: number) => (e.kind === "site" ? prominenceAt(e, year) : undefined);
+
+/** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4；成批补录的属州是 5，县是 6 */
+const otherRank = (e: Entity, year: number) => {
+  const lesser = lesserTown(e, year);
+  if (lesser) return lesser + 2;
+  return e.kind === "pass" || (nameAt(e, year).level ?? "").split("/").some((l) => TOWN_LEVELS.includes(l)) ? 3 : 4;
+};
+
+/** 写「隶属」时上级的名字：府只录了治所那座城的年代（1582 年），写它的府名（note 以「府名」「州名」开头的别名），如「苏州」写成「苏州府」 */
+export const unitAt = (e: Entity, year: number) =>
+  e.names.find((n) => n.alias && within(n, year) && /^[府州]名/.test(n.note ?? ""))?.name ?? nameAt(e, year).name;
 
 /** 一个点和一个地方是不是同在一处：相距不到 0.05 度，约 5 公里，缩小看时两个点叠在一起 */
 const samePlace = ({ geometry: a }: GeoState, e: Entity, year: number) => {
