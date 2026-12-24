@@ -4,6 +4,7 @@ import distance from "@turf/distance";
 import { MapView, coverBelow, flyToGeometry, uncover, type LayerVisibility, type ViewState } from "./MapView";
 import { DetailCard } from "./DetailCard";
 import type { CardSize } from "./useSheet";
+import { useDoubleTap } from "./useDoubleTap";
 import { About } from "./About";
 import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
@@ -174,6 +175,20 @@ export default function App() {
   );
   const close = useCallback(() => select(null), [select]);
 
+  /** 退回刚才点地图之前的样子：那一下原来是连点两下（放大）的第一下 */
+  const undoTap = useRef(() => {});
+  useDoubleTap(map, undoTap);
+  const tapMap = (id: string | null, at: [number, number]) => {
+    undoTap.current = () => {
+      setSelectedId(selectedId);
+      setCardSize(cardSize);
+      setPanelOpen(panelOpen);
+      setLegendOpen(legendOpen);
+      writeUrl(selectedId, viewRef.current, year);
+    };
+    select(id, at);
+  };
+
   /**
    * 换年代：地图视角不动，好看同一块地方在别的年代是什么样。
    * 选中的地方在新年代也有就留着，没有就关掉详情卡；给了 sel 就换成选中它，再飞过去。
@@ -280,10 +295,14 @@ export default function App() {
     [selectedId, year],
   );
 
-  const onMeasureClick = useCallback((p: [number, number], label?: string) => {
+  const onMeasureClick = (p: [number, number], label?: string) => {
+    undoTap.current = () => {
+      setMeasurePoints(measurePoints);
+      setMeasureLabels(measureLabels);
+    };
     setMeasurePoints((pts) => (pts.length >= 2 ? [p] : [...pts, p]));
     setMeasureLabels((ls) => (ls.length >= 2 ? [label] : [...ls, label]));
-  }, []);
+  };
 
   const km = measurePoints.length === 2 ? distance(measurePoints[0], measurePoints[1], { units: "kilometers" }) : null;
   const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
@@ -395,7 +414,7 @@ export default function App() {
         exaggeration={exaggeration}
         measuring={measuring}
         measurePoints={measurePoints}
-        onSelect={select}
+        onSelect={tapMap}
         onMeasureClick={onMeasureClick}
         onViewChange={onViewChange}
         onMapReady={setMap}
