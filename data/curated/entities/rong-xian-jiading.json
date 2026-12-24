@@ -1,0 +1,52 @@
+{
+  "id": "rong-xian-jiading",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荣县",
+      "trad": "榮縣",
+      "pinyin": "Rong Xian",
+      "begin": 1376,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.4184,
+          29.455
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省荣县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiading",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉定州的县城，在州城东面（《明史·地理志四》：「榮州東」）。1376 年由州改县。坐标取今天的荣县城（Wikidata Q1341912）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

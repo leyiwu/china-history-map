@@ -1,0 +1,61 @@
+{
+  "id": "lushan-yazhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "芦山",
+      "trad": "蘆山",
+      "pinyin": "Lushan",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "芦山县",
+      "trad": "蘆山縣",
+      "pinyin": "Lushan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.9237,
+          30.154
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省芦山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yazhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "雅州的县城，在州城西北面（《明史·地理志四》：「蘆山州西北」）。1373 年设县。坐标取今天的芦山县城（Wikidata Q1345456）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

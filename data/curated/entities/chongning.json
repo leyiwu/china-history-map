@@ -1,0 +1,61 @@
+{
+  "id": "chongning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇宁",
+      "trad": "崇寧",
+      "pinyin": "Chongning",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "崇宁县",
+      "trad": "崇寧縣",
+      "pinyin": "Chongning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.823,
+          30.9293
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省成都市郫都区唐昌镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城西北面（《明史·地理志四》：「崇寧府西北」）。1377 年裁撤，1380 年复设。坐标取今天的唐昌镇（Wikidata Q10922800）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

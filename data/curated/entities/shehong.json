@@ -1,0 +1,61 @@
+{
+  "id": "shehong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "射洪",
+      "trad": "射洪",
+      "pinyin": "Shehong",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "射洪县",
+      "trad": "射洪縣",
+      "pinyin": "Shehong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2852,
+          30.9912
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省射洪市金华镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tongchuan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潼川州的县城，在州城东南面（《明史·地理志四》写作「射洪州南」）。1377 年裁撤，1380 年复设。坐标取今天的金华镇（Wikidata Q13816758）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

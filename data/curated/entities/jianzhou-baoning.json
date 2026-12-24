@@ -1,0 +1,52 @@
+{
+  "id": "jianzhou-baoning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "剑州",
+      "trad": "劍州",
+      "pinyin": "Jianzhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.4687,
+          32.032
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省剑阁县普安镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoning",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "保宁府的州城，在府城西北面，隔三百二十里（《明史·地理志四》：「東南距府三百二十里」）。1376 年裁撤，1380 年复设。坐标取今天的普安镇（Wikidata Q11089685）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

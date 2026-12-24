@@ -1,0 +1,62 @@
+{
+  "id": "jiangyou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江油",
+      "trad": "江油",
+      "pinyin": "Jiangyou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "江油县",
+      "trad": "江油縣",
+      "pinyin": "Jiangyou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7763,
+          31.8834
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省江油市武都镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "long-an",
+      "begin": 1566,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "龙安府的县城，在府城东南面（《明史·地理志四》：「江油府東南」）。1377 年裁撤，1380 年复设，1566 年改属龙安府。今天的江油城区不在这里：《读史方舆纪要》卷七十三说窦圌山在「縣北十里」，和武都镇相合。坐标取今天的武都镇（Wikidata Q11124979）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "fyjy-73"
+  ]
+}

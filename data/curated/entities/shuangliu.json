@@ -1,0 +1,61 @@
+{
+  "id": "shuangliu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "双流",
+      "trad": "雙流",
+      "pinyin": "Shuangliu",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "双流县",
+      "trad": "雙流縣",
+      "pinyin": "Shuangliu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9153,
+          30.5758
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省成都市双流区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城西南面（《明史·地理志四》：「雙流府西南」）。1377 年裁撤，1380 年复设。坐标取今天的双流区（Wikidata Q1339981）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

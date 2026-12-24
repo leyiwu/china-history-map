@@ -1,0 +1,61 @@
+{
+  "id": "weiyuan-jiading",
+  "kind": "site",
+  "names": [
+    {
+      "name": "威远",
+      "trad": "威遠",
+      "pinyin": "Weiyuan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "威远县",
+      "trad": "威遠縣",
+      "pinyin": "Weiyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6635,
+          29.5269
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省威远县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiading",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉定州的县城，在州城东面（《明史·地理志四》：「威遠州東」）。1377 年裁撤，1380 年复设。坐标取今天的威远县城（Wikidata Q1199663）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "zhaohua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昭化",
+      "trad": "昭化",
+      "pinyin": "Zhaohua",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "昭化县",
+      "trad": "昭化縣",
+      "pinyin": "Zhaohua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7142,
+          32.3368
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省广元市昭化区昭化镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoning",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保宁府的县城，在府城西北面（《明史·地理志四》：「昭化府西北」）。1377 年裁撤，1380 年复设。坐标取今天的昭化镇（Wikidata Q11088916）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

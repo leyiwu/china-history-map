@@ -1,0 +1,52 @@
+{
+  "id": "weizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "威州",
+      "trad": "威州",
+      "pinyin": "Weizhou",
+      "begin": 1435,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1435,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.5836,
+          31.4802
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省汶川县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1435,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "成都府的州城，在府城西北面，隔四百五十里（《明史·地理志四》：「東南距府四百五十里」）。1435 年州城迁到这里。坐标取今天的威州镇（Wikidata Q1001029）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

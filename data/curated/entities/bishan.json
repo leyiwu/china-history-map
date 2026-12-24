@@ -1,0 +1,70 @@
+{
+  "id": "bishan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "壁山",
+      "trad": "壁山",
+      "pinyin": "Bishan",
+      "begin": 1483,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "壁山县",
+      "trad": "壁山縣",
+      "pinyin": "Bishan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1483,
+      "end": 1644
+    },
+    {
+      "name": "璧山",
+      "trad": "璧山",
+      "pinyin": "Bishan",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1483,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1483,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2271,
+          29.5961
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市璧山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1483,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府的县城，在府城西面（《明史·地理志四》：「成化十九年三月析巴縣地置」）。1483 年设县。坐标取今天的璧城街道（Wikidata Q13693003）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ziyang-chengdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "资阳",
+      "trad": "資陽",
+      "pinyin": "Ziyang",
+      "begin": 1465,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "资阳县",
+      "trad": "資陽縣",
+      "pinyin": "Ziyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1465,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1465,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6397,
+          30.1256
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省资阳市雁江区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1465,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府简州的县城，在州城南面（《明史·地理志四》写作「資陽州東」）。1465 年设县。坐标取今天的资阳市区（Wikidata Q207030）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

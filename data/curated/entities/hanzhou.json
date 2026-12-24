@@ -1,0 +1,52 @@
+{
+  "id": "hanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汉州",
+      "trad": "漢州",
+      "pinyin": "Hanzhou",
+      "begin": 1371,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2823,
+          30.9826
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省广汉市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "成都府的州城，在府城东北面，隔一百十里（《明史·地理志四》：「西南距府百十里」）。坐标取今天的雒城街道（Wikidata Q13764569）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

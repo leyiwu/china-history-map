@@ -1,0 +1,61 @@
+{
+  "id": "weiyuan-lintao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "渭源",
+      "trad": "渭源",
+      "pinyin": "Weiyuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "渭源县",
+      "trad": "渭源縣",
+      "pinyin": "Weiyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2116,
+          35.1347
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省渭源县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lintao",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "临洮府的县城，在府城东面偏南（《明史·地理志三》：「渭源府東少南」）。坐标取今天的渭源县城（Wikidata Q693353）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

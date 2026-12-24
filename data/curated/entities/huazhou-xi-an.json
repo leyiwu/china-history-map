@@ -1,0 +1,52 @@
+{
+  "id": "huazhou-xi-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "华州",
+      "trad": "華州",
+      "pinyin": "Huazhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7532,
+          34.5112
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省渭南市华州区华州街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "西安府的州城，在府城东面，隔二百里（《明史·地理志三》：「西距府二百里」）。坐标取今天的华州街道（Wikidata Q10905741）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

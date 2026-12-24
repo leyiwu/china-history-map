@@ -1,0 +1,69 @@
+{
+  "id": "luonan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洛南",
+      "trad": "洛南",
+      "pinyin": "Luonan",
+      "begin": 1369,
+      "end": 1620,
+      "level": "县"
+    },
+    {
+      "name": "雒南",
+      "trad": "雒南",
+      "pinyin": "Luonan",
+      "begin": 1621,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "洛南县",
+      "trad": "洛南縣",
+      "pinyin": "Luonan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1417,
+          34.0913
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省洛南县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府商州的县城，在州城北面偏东（《明史·地理志三》：「雒南州北少東」）。1582 年写作「洛南」，天启初年才改写成「雒南」。坐标取今天的洛南县城关街道（Wikidata Q13870010）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

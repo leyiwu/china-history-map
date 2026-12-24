@@ -1,0 +1,61 @@
+{
+  "id": "jinzhou-hanzhong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金州",
+      "trad": "金州",
+      "pinyin": "Jinzhou",
+      "begin": 1370,
+      "end": 1583,
+      "level": "州城"
+    },
+    {
+      "name": "兴安州",
+      "trad": "興安州",
+      "pinyin": "Xing'an Zhou",
+      "alias": true,
+      "note": "1583 年改的州名",
+      "begin": 1583,
+      "end": 1583
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1583,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0309,
+          32.6982
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省安康市汉滨区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1583,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "汉中府的州城，在府城东南面（《明史·地理志三》：「興安州元金州」）。1583 年改名兴安州，同一年州城「又遷故城南三里許」；1582 年还在老城。坐标取今天的老城街道（Wikidata Q13833605）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

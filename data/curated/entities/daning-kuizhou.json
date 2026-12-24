@@ -1,0 +1,61 @@
+{
+  "id": "daning-kuizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大宁",
+      "trad": "大寧",
+      "pinyin": "Daning",
+      "begin": 1376,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大宁县",
+      "trad": "大寧縣",
+      "pinyin": "Daning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6143,
+          31.395
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市巫溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城东北面（《明史·地理志四》：「大寧府東北」）。1376 年由州改县。坐标取今天的城厢镇（Wikidata Q10929693）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "hancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "韩城",
+      "trad": "韓城",
+      "pinyin": "Hancheng",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "韩城县",
+      "trad": "韓城縣",
+      "pinyin": "Hancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4419,
+          35.4768
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省韩城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府同州的县城，在州城东北面（《明史·地理志三》：「韓城州東北」）。坐标取今天的韩城市区（Wikidata Q577415）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

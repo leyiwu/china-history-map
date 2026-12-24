@@ -1,0 +1,61 @@
+{
+  "id": "renshou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仁寿",
+      "trad": "仁壽",
+      "pinyin": "Renshou",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仁寿县",
+      "trad": "仁壽縣",
+      "pinyin": "Renshou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.142,
+          29.9979
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省仁寿县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城南面偏东（《明史·地理志四》：「仁壽府南少東」）。坐标取今天的仁寿县城（Wikidata Q1339237）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

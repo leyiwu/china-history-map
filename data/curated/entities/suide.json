@@ -1,0 +1,61 @@
+{
+  "id": "suide",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绥德",
+      "trad": "綏德",
+      "pinyin": "Suide",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "绥德州",
+      "trad": "綏德州",
+      "pinyin": "Suide Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.2588,
+          37.5055
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省绥德县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "延安府的州城，在府城东北面，隔三百六十里（《明史·地理志三》：「西南距府三百六十里」）。1377 年裁撤，后来复设。坐标取今天的绥德县城（Wikidata Q1201296）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ningyuan-gongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁远",
+      "trad": "寧遠",
+      "pinyin": "Ningyuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁远县",
+      "trad": "寧遠縣",
+      "pinyin": "Ningyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.8906,
+          34.723
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省武山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府的县城，在府城东南面（《明史·地理志三》写作「寧遠府東」）。坐标取今天的武山县城关镇（Wikidata Q10929467）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

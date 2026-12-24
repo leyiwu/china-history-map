@@ -1,0 +1,61 @@
+{
+  "id": "anding-gongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安定",
+      "trad": "安定",
+      "pinyin": "Anding",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安定县",
+      "trad": "安定縣",
+      "pinyin": "Anding Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1377,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6226,
+          35.5834
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省定西市安定区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府的县城，在府城北面（《明史·地理志三》：「安定府北」）。1377 年由州改县。坐标取今天的安定区（Wikidata Q492100）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

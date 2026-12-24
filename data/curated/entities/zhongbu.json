@@ -1,0 +1,61 @@
+{
+  "id": "zhongbu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中部",
+      "trad": "中部",
+      "pinyin": "Zhongbu",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "中部县",
+      "trad": "中部縣",
+      "pinyin": "Zhongbu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2579,
+          35.5823
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省黄陵县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府鄜州的县城，在州城南面（《明史·地理志三》：「中部州南」）。坐标取今天的桥山街道（Wikidata Q11113492）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

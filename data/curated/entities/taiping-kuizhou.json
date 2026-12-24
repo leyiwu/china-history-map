@@ -1,0 +1,61 @@
+{
+  "id": "taiping-kuizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太平",
+      "trad": "太平",
+      "pinyin": "Taiping",
+      "begin": 1515,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太平县",
+      "trad": "太平縣",
+      "pinyin": "Taiping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1515,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1515,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.033,
+          32.0689
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省万源市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1515,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府达州的县城，在州城东北面（《明史·地理志四》：「太平州東北」）。1515 年设县。坐标取今天的太平镇（Wikidata Q10941493）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

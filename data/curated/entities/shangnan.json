@@ -1,0 +1,61 @@
+{
+  "id": "shangnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "商南",
+      "trad": "商南",
+      "pinyin": "Shangnan",
+      "begin": 1477,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "商南县",
+      "trad": "商南縣",
+      "pinyin": "Shangnan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1477,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1477,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.878,
+          33.5269
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省商南县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1477,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府商州的县城，在州城东面偏南（《明史·地理志三》：「商南州東少南」）。1477 年设县。坐标取今天的商南县城关街道（Wikidata Q10929392）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

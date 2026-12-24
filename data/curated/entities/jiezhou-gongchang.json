@@ -1,0 +1,52 @@
+{
+  "id": "jiezhou-gongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阶州",
+      "trad": "階州",
+      "pinyin": "Jiezhou",
+      "begin": 1377,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9285,
+          33.3886
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省陇南市武都区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "巩昌府的州城，在府城东南面，隔八百里（《明史·地理志三》：「西北距府八百里」）。1372 年州城迁到这里，1377 年由县升为州。坐标取今天的武都区城关镇（Wikidata Q10929545）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tongliang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "铜梁",
+      "trad": "銅梁",
+      "pinyin": "Tongliang",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "铜梁县",
+      "trad": "銅梁縣",
+      "pinyin": "Tongliang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.0533,
+          29.8401
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市铜梁区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府合州的县城，在州城西南面（《明史·地理志四》写作「銅梁州南」）。坐标取今天的铜梁区（Wikidata Q1331358）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

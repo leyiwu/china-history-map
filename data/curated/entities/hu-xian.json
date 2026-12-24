@@ -1,0 +1,52 @@
+{
+  "id": "hu-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鄠县",
+      "trad": "鄠縣",
+      "pinyin": "Hu Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.6,
+          34.1108
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省西安市鄠邑区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府的县城，在府城西南面（《明史·地理志三》：「鄠府西南」）。坐标取城里的户县文庙（Wikidata Q11075431）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

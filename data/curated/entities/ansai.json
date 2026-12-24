@@ -1,0 +1,63 @@
+{
+  "id": "ansai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安塞",
+      "trad": "安塞",
+      "pinyin": "Ansai",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安塞县",
+      "trad": "安塞縣",
+      "pinyin": "Ansai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3677,
+          36.7523
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省延安市安塞区沿河湾镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府的县城，在府城西北面（《明史·地理志三》：「安塞府西北」）。县城的确切位置待考：《读史方舆纪要》卷五十七说在「府西北四十里」，照它取沿河湾镇；CHGIS 标在更北面约 17 公里。坐标取今天的沿河湾镇（Wikidata Q13746189）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "fyjy-57",
+    "chgis-cnty"
+  ]
+}

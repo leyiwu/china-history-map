@@ -1,0 +1,61 @@
+{
+  "id": "dingyuan-chongqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定远",
+      "trad": "定遠",
+      "pinyin": "Dingyuan",
+      "begin": 1551,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "定远县",
+      "trad": "定遠縣",
+      "pinyin": "Dingyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1551,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1551,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2858,
+          30.3293
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省武胜县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1551,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府合州的县城，在州城北面（《明史·地理志四》：「定遠州北」）。1551 年县城迁到这里。坐标取今天的旧县乡（Wikidata Q11086922）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

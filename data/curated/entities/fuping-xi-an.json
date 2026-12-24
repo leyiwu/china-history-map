@@ -1,0 +1,61 @@
+{
+  "id": "fuping-xi-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "富平",
+      "trad": "富平",
+      "pinyin": "Fuping",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "富平县",
+      "trad": "富平縣",
+      "pinyin": "Fuping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1713,
+          34.7514
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省富平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府耀州的县城，1608 年才改由府直辖，在府城东北面（《明史·地理志三》：「富平府東北」）。坐标取今天的富平县城关街道（Wikidata Q10929416）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

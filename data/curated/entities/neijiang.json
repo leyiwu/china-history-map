@@ -1,0 +1,61 @@
+{
+  "id": "neijiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "内江",
+      "trad": "內江",
+      "pinyin": "Neijiang",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "内江县",
+      "trad": "內江縣",
+      "pinyin": "Neijiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0635,
+          29.5872
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省内江市市中区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城东南面（《明史·地理志四》：「內江府東南」）。洪武年间设县。坐标取今天的内江市区（Wikidata Q426756）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

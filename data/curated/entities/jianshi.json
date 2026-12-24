@@ -1,0 +1,61 @@
+{
+  "id": "jianshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建始",
+      "trad": "建始",
+      "pinyin": "Jianshi",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "建始县",
+      "trad": "建始縣",
+      "pinyin": "Jianshi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7183,
+          30.6027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省建始县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城东南面（《明史·地理志四》：「建始府東南」）。坐标取今天的建始县城（Wikidata Q959160）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

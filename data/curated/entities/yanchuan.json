@@ -1,0 +1,61 @@
+{
+  "id": "yanchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "延川",
+      "trad": "延川",
+      "pinyin": "Yanchuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "延川县",
+      "trad": "延川縣",
+      "pinyin": "Yanchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1837,
+          36.8818
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省延川县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府的县城，在府城东面偏北（《明史·地理志三》：「延川府東少北」）。坐标取今天的大禹街道（Wikidata Q11065008）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

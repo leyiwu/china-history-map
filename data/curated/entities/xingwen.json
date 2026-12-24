@@ -1,0 +1,70 @@
+{
+  "id": "xingwen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴文",
+      "trad": "興文",
+      "pinyin": "Xingwen",
+      "begin": 1574,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴文县",
+      "trad": "興文縣",
+      "pinyin": "Xingwen Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1574,
+      "end": 1644
+    },
+    {
+      "name": "戎县",
+      "trad": "戎縣",
+      "pinyin": "Rong Xian",
+      "alias": true,
+      "note": "原来的县名，1574 年改",
+      "begin": 1371,
+      "end": 1573
+    }
+  ],
+  "states": [
+    {
+      "begin": 1574,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0954,
+          28.3376
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省兴文县僰王山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1574,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府的县城，在府城东南面（《明史·地理志四》：「興文府東南」）。原来叫戎县，1371 年由州改县，1574 年改名。坐标取今天的僰王山镇（Wikidata Q10889390）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

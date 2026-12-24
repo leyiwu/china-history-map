@@ -1,0 +1,61 @@
+{
+  "id": "longchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "隆昌",
+      "trad": "隆昌",
+      "pinyin": "Longchang",
+      "begin": 1567,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "隆昌县",
+      "trad": "隆昌縣",
+      "pinyin": "Longchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1567,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1567,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.2868,
+          29.3395
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省隆昌市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1567,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府的县城，在府城东北面（《明史·地理志四》：「隆昌府東北」）。1567 年设县。坐标取今天的隆昌市区（Wikidata Q1199688）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

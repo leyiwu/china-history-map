@@ -1,0 +1,61 @@
+{
+  "id": "yingshan-shunqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "营山",
+      "trad": "營山",
+      "pinyin": "Yingshan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "营山县",
+      "trad": "營山縣",
+      "pinyin": "Yingshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5637,
+          31.0757
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省营山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunqing",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺庆府蓬州的县城，在州城东面偏北（《明史·地理志四》：「營山州東少北」）。1377 年裁撤，1380 年复设。坐标取今天的营山县城（Wikidata Q1267430）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

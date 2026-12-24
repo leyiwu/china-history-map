@@ -1,0 +1,52 @@
+{
+  "id": "gaozhou-xuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高州",
+      "trad": "高州",
+      "pinyin": "Gaozhou",
+      "begin": 1518,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1518,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5604,
+          28.3964
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省高县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1518,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "叙州府的州城，在府城南面，隔一百五十里（《明史·地理志四》：「北距府百五十里」）。1372 年降为县，1518 年又升为州，同年州城迁到这里。坐标取今天的高县城（Wikidata Q693612）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

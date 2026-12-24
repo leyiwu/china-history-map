@@ -1,0 +1,61 @@
+{
+  "id": "xinfan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新繁",
+      "trad": "新繁",
+      "pinyin": "Xinfan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新繁县",
+      "trad": "新繁縣",
+      "pinyin": "Xinfan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.0163,
+          30.8757
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省成都市新都区新繁街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城西北面（《明史·地理志四》：「新繁府西北」）。1377 年裁撤，1380 年复设。坐标取今天的新繁街道（Wikidata Q11084124）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

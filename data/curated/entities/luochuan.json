@@ -1,0 +1,61 @@
+{
+  "id": "luochuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洛川",
+      "trad": "洛川",
+      "pinyin": "Luochuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "洛川县",
+      "trad": "洛川縣",
+      "pinyin": "Luochuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5635,
+          35.8588
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省洛川县旧县镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府鄜州的县城，在州城东南面（《明史·地理志三》：「洛川州東南」）。坐标取今天的旧县镇（Wikidata Q11086935）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

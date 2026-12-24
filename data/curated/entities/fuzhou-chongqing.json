@@ -1,0 +1,52 @@
+{
+  "id": "fuzhou-chongqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "涪州",
+      "trad": "涪州",
+      "pinyin": "Fuzhou",
+      "begin": 1371,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.3874,
+          29.7131
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市涪陵区崇义街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "重庆府的州城，在府城东面，隔四百三十里（《明史·地理志四》：「西距府四百三十里」）。坐标取今天的崇义街道（Wikidata Q11052550）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

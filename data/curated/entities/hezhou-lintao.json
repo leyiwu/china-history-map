@@ -1,0 +1,52 @@
+{
+  "id": "hezhou-lintao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河州",
+      "trad": "河州",
+      "pinyin": "Hezhou",
+      "begin": 1473,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1473,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2167,
+          35.6
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省临夏市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lintao",
+      "begin": 1473,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "临洮府的州城，在府城西北面（《明史·地理志三》写作「東北距府百八十里」）。明初设过河州府，1379 年裁掉，只留卫，1473 年又设州。坐标取今天的临夏市区（Wikidata Q653608）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kai-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开县",
+      "trad": "開縣",
+      "pinyin": "Kai Xian",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.4172,
+          31.1899
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市开州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城西面偏北（《明史·地理志四》：「開府西少北」）。1373 年由州改县。坐标取开县故城（Wikidata Q125929259）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yilong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仪陇",
+      "trad": "儀隴",
+      "pinyin": "Yilong",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仪陇县",
+      "trad": "儀隴縣",
+      "pinyin": "Yilong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4045,
+          31.5214
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省仪陇县金城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunqing",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺庆府蓬州的县城，在州城北面偏东（《明史·地理志四》：「儀隴州北少東」）。1377 年裁撤，1380 年复设。坐标取城里的仪陇文庙（Wikidata Q21017250）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

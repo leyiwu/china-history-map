@@ -1,0 +1,61 @@
+{
+  "id": "nanchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南川",
+      "trad": "南川",
+      "pinyin": "Nanchuan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南川县",
+      "trad": "南川縣",
+      "pinyin": "Nanchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0941,
+          29.1582
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市南川区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府的县城，在府城东南面（《明史·地理志四》：「南川府東南」）。1377 年裁撤，1380 年复设。坐标取今天的南川区（Wikidata Q714170）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

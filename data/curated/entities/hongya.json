@@ -1,0 +1,61 @@
+{
+  "id": "hongya",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洪雅",
+      "trad": "洪雅",
+      "pinyin": "Hongya",
+      "begin": 1482,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "洪雅县",
+      "trad": "洪雅縣",
+      "pinyin": "Hongya Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1482,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1482,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.3724,
+          29.9069
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省洪雅县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiading",
+      "begin": 1482,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉定州的县城，在州城西北面（《明史·地理志四》：「洪雅州西北」）。1482 年设县。坐标取今天的洪雅县城（Wikidata Q1200093）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

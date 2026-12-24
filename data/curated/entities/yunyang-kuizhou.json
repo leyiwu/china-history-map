@@ -1,0 +1,61 @@
+{
+  "id": "yunyang-kuizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "云阳",
+      "trad": "雲陽",
+      "pinyin": "Yunyang",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "云阳县",
+      "trad": "雲陽縣",
+      "pinyin": "Yunyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.8943,
+          30.9581
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市云阳县云阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城西面（《明史·地理志四》：「雲陽府西」）。1373 年由州改县。坐标取今天的云阳镇（Wikidata Q10881338）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

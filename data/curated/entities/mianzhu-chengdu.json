@@ -1,0 +1,61 @@
+{
+  "id": "mianzhu-chengdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绵竹",
+      "trad": "綿竹",
+      "pinyin": "Mianzhu",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "绵竹县",
+      "trad": "綿竹縣",
+      "pinyin": "Mianzhu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1994,
+          31.3446
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省绵竹市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府汉州的县城，在州城西北面（《明史·地理志四》：「綿竹州西北」）。坐标取今天的绵竹市区（Wikidata Q1209118）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

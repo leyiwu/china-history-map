@@ -1,0 +1,61 @@
+{
+  "id": "yuechi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "岳池",
+      "trad": "嶽池",
+      "pinyin": "Yuechi",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "岳池县",
+      "trad": "嶽池縣",
+      "pinyin": "Yuechi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4411,
+          30.5359
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省岳池县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunqing",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺庆府广安州的县城，在州城西北面（《明史·地理志四》：「嶽池州西北」）。坐标取今天的岳池县城（Wikidata Q1200100）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

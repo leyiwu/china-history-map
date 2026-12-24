@@ -9,6 +9,23 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "梓潼",
+      "trad": "梓潼",
+      "pinyin": "Zitong",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "梓潼县",
+      "trad": "梓潼縣",
+      "pinyin": "Zitong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,13 +43,43 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.1613,
+          31.6374
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "四川省梓潼县治"
   },
-  "notes": "广汉郡属县。 坐标依据：CHGIS SYS_ID 96107（梓潼县，23–552）。",
+  "notes": "广汉郡属县。 坐标依据：CHGIS SYS_ID 96107（梓潼县，23–552）。 明代：梓潼，保宁府剑州的县城，在州城西南面（《明史·地理志四》：「梓潼州西南」）。坐标取今天的梓潼县城（Wikidata Q206329）。",
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "wikidata",
+    "mingshi-dili4"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoning",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
   ]
 }

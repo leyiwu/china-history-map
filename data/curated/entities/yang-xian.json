@@ -1,0 +1,52 @@
+{
+  "id": "yang-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洋县",
+      "trad": "洋縣",
+      "pinyin": "Yang Xian",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5457,
+          33.2278
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省洋县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府的县城，在府城东面（《明史·地理志三》写作「洋府東南」）。1370 年由州改县；1377 年裁撤，后来复设。坐标取今天的洋州街道（Wikidata Q11145577）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

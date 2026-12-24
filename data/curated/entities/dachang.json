@@ -1,0 +1,61 @@
+{
+  "id": "dachang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大昌",
+      "trad": "大昌",
+      "pinyin": "Dachang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大昌县",
+      "trad": "大昌縣",
+      "pinyin": "Dachang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7933,
+          31.2659
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市巫山县大昌镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城东面（《明史·地理志四》：「大昌府東」）。1380 年设县。坐标取今天的大昌镇（Wikidata Q10935610）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

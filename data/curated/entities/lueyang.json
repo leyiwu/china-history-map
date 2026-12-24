@@ -1,0 +1,61 @@
+{
+  "id": "lueyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "略阳",
+      "trad": "略陽",
+      "pinyin": "Lueyang",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "略阳县",
+      "trad": "略陽縣",
+      "pinyin": "Lueyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.1496,
+          33.3317
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省略阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府宁羌州的县城，在州城北面（《明史·地理志三》：「略陽州北」）。1370 年改属汉中府。坐标取今天的略阳县城（Wikidata Q1201600）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

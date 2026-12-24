@@ -1,0 +1,61 @@
+{
+  "id": "yongshou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永寿",
+      "trad": "永壽",
+      "pinyin": "Yongshou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永寿县",
+      "trad": "永壽縣",
+      "pinyin": "Yongshou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.0425,
+          34.8125
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省永寿县永平镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府乾州的县城，在州城北面（《明史·地理志三》：「永壽州北」）。坐标取今天的永平镇（Wikidata Q11131968）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

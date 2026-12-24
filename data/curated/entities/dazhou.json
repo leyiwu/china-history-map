@@ -1,0 +1,52 @@
+{
+  "id": "dazhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "达州",
+      "trad": "達州",
+      "pinyin": "Dazhou",
+      "begin": 1514,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1514,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.4947,
+          31.2152
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省达州市通川区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1514,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "夔州府的州城，在府城西北面，隔八百里（《明史·地理志四》：「東南距府八百里」）。1376 年降为县，1514 年又升为州。坐标取今天的达州市区（Wikidata Q427488）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

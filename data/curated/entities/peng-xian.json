@@ -1,0 +1,52 @@
+{
+  "id": "peng-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "彭县",
+      "trad": "彭縣",
+      "pinyin": "Peng Xian",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9382,
+          30.9875
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省彭州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城北面（《明史·地理志四》：「彭府北」）。1377 年由州改县。坐标取今天的彭州市区（Wikidata Q1360118）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

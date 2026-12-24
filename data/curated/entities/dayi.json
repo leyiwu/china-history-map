@@ -1,0 +1,61 @@
+{
+  "id": "dayi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大邑",
+      "trad": "大邑",
+      "pinyin": "Dayi",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大邑县",
+      "trad": "大邑縣",
+      "pinyin": "Dayi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.523,
+          30.588
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省大邑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-sichuan",
+      "begin": 1483,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "邛州的县城，在州城北面偏东（《明史·地理志四》：「大邑州北少東」）。1377 年裁撤，1380 年复设，1483 年改属邛州。坐标取今天的大邑县城（Wikidata Q1179111）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "wen-xian-gongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "文县",
+      "trad": "文縣",
+      "pinyin": "Wen Xian",
+      "begin": 1473,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1473,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.687,
+          32.9421
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省文县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1473,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府阶州的县城，在州城西南面（《明史·地理志三》写作「文州東南」）。1473 年设县。坐标取今天的文县城关镇（Wikidata Q10929449）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

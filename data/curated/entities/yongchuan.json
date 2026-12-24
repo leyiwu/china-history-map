@@ -1,0 +1,61 @@
+{
+  "id": "yongchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永川",
+      "trad": "永川",
+      "pinyin": "Yongchuan",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永川县",
+      "trad": "永川縣",
+      "pinyin": "Yongchuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.9127,
+          29.3618
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市永川区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府的县城，在府城西面偏南（《明史·地理志四》：「永川府西少南」）。1373 年设县。坐标取今天的中山路街道（Wikidata Q10875373）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

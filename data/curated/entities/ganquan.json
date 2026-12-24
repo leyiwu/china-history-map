@@ -1,0 +1,61 @@
+{
+  "id": "ganquan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "甘泉",
+      "trad": "甘泉",
+      "pinyin": "Ganquan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "甘泉县",
+      "trad": "甘泉縣",
+      "pinyin": "Ganquan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3456,
+          36.2766
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省甘泉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府的县城，在府城西南面（《明史·地理志三》：「甘泉府西南」）。坐标取今天的甘泉县城（Wikidata Q1153538）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xixiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西乡",
+      "trad": "西鄉",
+      "pinyin": "Xixiang",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "西乡县",
+      "trad": "西鄉縣",
+      "pinyin": "Xixiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7639,
+          32.9869
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省西乡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府的县城，在府城东南面（《明史·地理志三》：「西鄉府東南」）。坐标取 Wikidata Q31852328（西乡）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

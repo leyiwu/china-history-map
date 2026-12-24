@@ -1,0 +1,61 @@
+{
+  "id": "jiajiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "夹江",
+      "trad": "夾江",
+      "pinyin": "Jiajiang",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "夹江县",
+      "trad": "夾江縣",
+      "pinyin": "Jiajiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.577,
+          29.74
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省夹江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiading",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉定州的县城，在州城西北面（《明史·地理志四》：「夾江州西北」）。坐标取今天的漹城街道（Wikidata Q13864504）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

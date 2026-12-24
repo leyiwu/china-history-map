@@ -1,0 +1,61 @@
+{
+  "id": "qianyang-fengxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汧阳",
+      "trad": "汧陽",
+      "pinyin": "Qianyang",
+      "begin": 1548,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "汧阳县",
+      "trad": "汧陽縣",
+      "pinyin": "Qianyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1548,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1548,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.1357,
+          34.6412
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省千阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengxiang",
+      "begin": 1548,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤翔府的县城，在府城西面偏北（《明史·地理志三》：「汧陽府西少北」）。1548 年县城迁到这里。坐标取今天的千阳县城关镇（Wikidata Q10929377）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

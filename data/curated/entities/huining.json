@@ -1,0 +1,61 @@
+{
+  "id": "huining",
+  "kind": "site",
+  "names": [
+    {
+      "name": "会宁",
+      "trad": "會寧",
+      "pinyin": "Huining",
+      "begin": 1377,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "会宁县",
+      "trad": "會寧縣",
+      "pinyin": "Huining Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1377,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1377,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0518,
+          35.6922
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省会宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1377,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府的县城，在府城东北面（《明史·地理志三》：「會寧府東北」）。1377 年由州改县。坐标取今天的会宁县城（Wikidata Q1201383）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

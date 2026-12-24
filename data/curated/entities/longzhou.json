@@ -1,0 +1,52 @@
+{
+  "id": "longzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陇州",
+      "trad": "隴州",
+      "pinyin": "Longzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8513,
+          34.8937
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省陇县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengxiang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "凤翔府的州城，在府城西北面，隔一百八十里（《明史·地理志三》：「東南距府百八十里」）。1369 年改属凤翔府。坐标取今天的陇县城（Wikidata Q1200943）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

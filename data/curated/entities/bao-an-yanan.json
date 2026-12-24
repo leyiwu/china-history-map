@@ -1,0 +1,61 @@
+{
+  "id": "bao-an-yanan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保安",
+      "trad": "保安",
+      "pinyin": "Bao'an",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "保安县",
+      "trad": "保安縣",
+      "pinyin": "Bao'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.7604,
+          36.8266
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省志丹县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府的县城，在府城西北面（《明史·地理志三》：「保安府西北」）。坐标取今天的保安街道（Wikidata Q10887625）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

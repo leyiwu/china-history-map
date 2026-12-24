@@ -1,0 +1,61 @@
+{
+  "id": "jiang-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江安",
+      "trad": "江安",
+      "pinyin": "Jiang'an",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "江安县",
+      "trad": "江安縣",
+      "pinyin": "Jiang'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0593,
+          28.7313
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省江安县江安镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "luzhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泸州的县城，在州城西面偏南（《明史·地理志四》：「江安州西少南」）。坐标取今天的江安镇（Wikidata Q11134249）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "anding-yanan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安定",
+      "trad": "安定",
+      "pinyin": "Anding",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安定县",
+      "trad": "安定縣",
+      "pinyin": "Anding Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5125,
+          37.1758
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省子长市安定镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府的县城，在府城东北面（《明史·地理志三》：「安定府東北」）。坐标取今天的安定镇（Wikidata Q10946590）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "qin-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "秦安",
+      "trad": "秦安",
+      "pinyin": "Qin'an",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "秦安县",
+      "trad": "秦安縣",
+      "pinyin": "Qin'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.6658,
+          34.8603
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省秦安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府秦州的县城，在州城北面（《明史·地理志三》：「秦安州北」）。坐标取今天的兴国镇（Wikidata Q10894135）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

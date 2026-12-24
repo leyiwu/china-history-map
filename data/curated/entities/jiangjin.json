@@ -1,0 +1,61 @@
+{
+  "id": "jiangjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江津",
+      "trad": "江津",
+      "pinyin": "Jiangjin",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "江津县",
+      "trad": "江津縣",
+      "pinyin": "Jiangjin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.252,
+          29.2844
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市江津区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府的县城，在府城西南面（《明史·地理志四》：「江津府西南」）。坐标取今天的江津区（Wikidata Q201723）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

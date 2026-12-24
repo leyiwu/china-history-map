@@ -1,0 +1,61 @@
+{
+  "id": "guangyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广元",
+      "trad": "廣元",
+      "pinyin": "Guangyuan",
+      "begin": 1389,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "广元县",
+      "trad": "廣元縣",
+      "pinyin": "Guangyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8398,
+          32.4353
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省广元市利州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoning",
+      "begin": 1389,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保宁府的县城，在府城北面偏西（《明史·地理志四》：「廣元府北少西」）。1389 年由州改县。坐标取今天的广元市区（Wikidata Q426237）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "nanxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南溪",
+      "trad": "南溪",
+      "pinyin": "Nanxi",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南溪县",
+      "trad": "南溪縣",
+      "pinyin": "Nanxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9828,
+          28.8421
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省宜宾市南溪区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府的县城，在府城东面（《明史·地理志四》：「南溪府東」）。坐标取今天的南溪街道（Wikidata Q10908633）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

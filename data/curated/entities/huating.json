@@ -1,0 +1,61 @@
+{
+  "id": "huating",
+  "kind": "site",
+  "names": [
+    {
+      "name": "华亭",
+      "trad": "華亭",
+      "pinyin": "Huating",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "华亭县",
+      "trad": "華亭縣",
+      "pinyin": "Huating Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.6545,
+          35.2175
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省华亭市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingliang",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平凉府的县城，在府城南面（《明史·地理志三》：「華亭府南」）。坐标取今天的华亭市区（Wikidata Q1201540）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "danleng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "丹棱",
+      "trad": "丹棱",
+      "pinyin": "Danleng",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "丹棱县",
+      "trad": "丹棱縣",
+      "pinyin": "Danleng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.514,
+          30.0167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省丹棱县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "meizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "眉州的县城，在州城西面（《明史·地理志四》：「丹棱州西」）。1377 年裁撤，1380 年复设。坐标取今天的丹棱县城（Wikidata Q1164309）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

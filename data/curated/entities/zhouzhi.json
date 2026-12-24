@@ -1,0 +1,61 @@
+{
+  "id": "zhouzhi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "盩厔",
+      "trad": "盩厔",
+      "pinyin": "Zhouzhi",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "盩厔县",
+      "trad": "盩厔縣",
+      "pinyin": "Zhouzhi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.214,
+          34.1614
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省周至县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府的县城，在府城西南面（《明史·地理志三》：「盩厔府西南」）。坐标取今天的周至县城（Wikidata Q198072）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

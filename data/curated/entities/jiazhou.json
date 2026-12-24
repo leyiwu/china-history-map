@@ -1,0 +1,52 @@
+{
+  "id": "jiazhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "葭州",
+      "trad": "葭州",
+      "pinyin": "Jiazhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.488,
+          38.0207
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省佳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "延安府的州城，在府城东北面，隔五百八十里（《明史·地理志三》：「西南距府五百八十里」）。1380 年由县升为州。坐标取今天的佳州街道（Wikidata Q10887033）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

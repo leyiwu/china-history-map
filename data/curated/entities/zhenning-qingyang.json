@@ -1,0 +1,61 @@
+{
+  "id": "zhenning-qingyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "真宁",
+      "trad": "真寧",
+      "pinyin": "Zhenning",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "真宁县",
+      "trad": "真寧縣",
+      "pinyin": "Zhenning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2112,
+          35.3217
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省正宁县罗川"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庆阳府宁州的县城，1601 年才改由府直辖，在府城东南面（《明史·地理志三》：「真寧府東南」）。坐标取今天的罗川（OpenStreetMap 节点 3671154359）。",
+  "sources": [
+    "osm",
+    "mingshi-dili3"
+  ]
+}

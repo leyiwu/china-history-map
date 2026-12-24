@@ -1,0 +1,61 @@
+{
+  "id": "qingfu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "庆符",
+      "trad": "慶符",
+      "pinyin": "Qingfu",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "庆符县",
+      "trad": "慶符縣",
+      "pinyin": "Qingfu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5225,
+          28.44
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省高县庆符镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府的县城，在府城南面（《明史·地理志四》：「慶符府南」）。1377 年裁撤，1380 年复设。坐标取今天的庆符镇（Wikidata Q11062749）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

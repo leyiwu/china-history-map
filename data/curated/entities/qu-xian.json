@@ -1,0 +1,52 @@
+{
+  "id": "qu-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "渠县",
+      "trad": "渠縣",
+      "pinyin": "Qu Xian",
+      "begin": 1376,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9653,
+          30.8371
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省渠县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunqing",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺庆府广安州的县城，在州城东北面（《明史·地理志四》：「渠州東北」）。1376 年由州改县。坐标取今天的渠县城（Wikidata Q1199861）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

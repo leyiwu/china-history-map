@@ -1,0 +1,52 @@
+{
+  "id": "huizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "徽州",
+      "trad": "徽州",
+      "pinyin": "Huizhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.0818,
+          33.7681
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省徽县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "巩昌府的州城，在府城东南面，隔四百八十里（《明史·地理志三》：「西北距府四百八十里」）。1377 年降为县，后来又升为州。坐标取今天的徽县城关镇（Wikidata Q10929439）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

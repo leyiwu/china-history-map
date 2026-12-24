@@ -1,0 +1,61 @@
+{
+  "id": "hejiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "合江",
+      "trad": "合江",
+      "pinyin": "Hejiang",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "合江县",
+      "trad": "合江縣",
+      "pinyin": "Hejiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8297,
+          28.8122
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省合江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "luzhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泸州的县城，在州城东面偏北（《明史·地理志四》：「合江州東少北」）。洪武初年从神臂山南面搬来。坐标取今天的合江县城（Wikidata Q1199413）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

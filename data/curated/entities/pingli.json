@@ -1,0 +1,61 @@
+{
+  "id": "pingli",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平利",
+      "trad": "平利",
+      "pinyin": "Pingli",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平利县",
+      "trad": "平利縣",
+      "pinyin": "Pingli Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1404,
+          32.5457
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省平利县老县镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府金州的县城，在州城南面偏东（《明史·地理志三》：「平利州南少東」）。1370 年设县；1377 年裁撤，后来复设。金州 1583 年改名兴安州，1595 年不再属汉中府。坐标取今天的老县镇（Wikidata Q13864806）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

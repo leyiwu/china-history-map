@@ -1,0 +1,61 @@
+{
+  "id": "shanyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "山阳",
+      "trad": "山陽",
+      "pinyin": "Shanyang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "山阳县",
+      "trad": "山陽縣",
+      "pinyin": "Shanyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.8741,
+          33.5336
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省山阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府商州的县城，在州城南面偏东（《明史·地理志三》：「山陽州南少東」）。坐标取今天的山阳县城关街道（Wikidata Q10929421）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

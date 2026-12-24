@@ -1,0 +1,61 @@
+{
+  "id": "dongxiang-kuizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东乡",
+      "trad": "東鄉",
+      "pinyin": "Dongxiang",
+      "begin": 1465,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东乡县",
+      "trad": "東鄉縣",
+      "pinyin": "Dongxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1465,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1465,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7209,
+          31.3566
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省宣汉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1465,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府达州的县城，在州城东面偏北（《明史·地理志四》：「東鄉州東少北」）。1465 年设县。坐标取今天的东乡街道（Wikidata Q10869375）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

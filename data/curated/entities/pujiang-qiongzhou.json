@@ -1,0 +1,61 @@
+{
+  "id": "pujiang-qiongzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蒲江",
+      "trad": "蒲江",
+      "pinyin": "Pujiang",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "蒲江县",
+      "trad": "蒲江縣",
+      "pinyin": "Pujiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.5106,
+          30.1977
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省蒲江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qiongzhou-sichuan",
+      "begin": 1483,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "邛州的县城，在州城东南面（《明史·地理志四》：「蒲江州東南」）。1373 年设县，1483 年改属邛州。坐标取今天的蒲江县城（Wikidata Q1355890）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "shenmu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "神木",
+      "trad": "神木",
+      "pinyin": "Shenmu",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "神木县",
+      "trad": "神木縣",
+      "pinyin": "Shenmu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.499,
+          38.827
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省神木市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府葭州的县城，在州城北面（《明史·地理志三》：「神木州北」）。洪武初年裁撤，1380 年复设。坐标取今天的神木镇（Wikidata Q13783642）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

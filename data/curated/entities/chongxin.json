@@ -1,0 +1,61 @@
+{
+  "id": "chongxin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇信",
+      "trad": "崇信",
+      "pinyin": "Chongxin",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "崇信县",
+      "trad": "崇信縣",
+      "pinyin": "Chongxin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0216,
+          35.3015
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省崇信县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingliang",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平凉府的县城，在府城东南面（《明史·地理志三》：「崇信府東南」）。坐标取今天的锦屏镇（Wikidata Q13918234）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

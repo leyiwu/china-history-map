@@ -1,0 +1,61 @@
+{
+  "id": "xunyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洵阳",
+      "trad": "洵陽",
+      "pinyin": "Xunyang",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "洵阳县",
+      "trad": "洵陽縣",
+      "pinyin": "Xunyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3588,
+          32.837
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省旬阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府金州的县城，在州城东面（《明史·地理志三》：「洵陽州東」）。1370 年设县。金州 1583 年改名兴安州，1595 年不再属汉中府。坐标取今天的旬阳市城关镇（Wikidata Q10929456）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

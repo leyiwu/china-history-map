@@ -1,0 +1,61 @@
+{
+  "id": "lintong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临潼",
+      "trad": "臨潼",
+      "pinyin": "Lintong",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "临潼县",
+      "trad": "臨潼縣",
+      "pinyin": "Lintong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2104,
+          34.371
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省西安市临潼区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府的县城，在府城东面偏北（《明史·地理志三》：「臨潼府東少北」）。坐标取今天的临潼区（Wikidata Q35717427）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ziyang-xingan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "紫阳",
+      "trad": "紫陽",
+      "pinyin": "Ziyang",
+      "begin": 1556,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "紫阳县",
+      "trad": "紫陽縣",
+      "pinyin": "Ziyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1556,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1556,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.5303,
+          32.5224
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省紫阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1556,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府金州的县城，在州城西南面（《明史·地理志三》：「紫陽州西南」）。1512 年设县，1556 年县城迁到这里。金州 1583 年改名兴安州，1595 年不再属汉中府。坐标取今天的紫阳县城关镇（Wikidata Q13843540）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "yingjing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荣经",
+      "trad": "榮經",
+      "pinyin": "Yingjing",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荣经县",
+      "trad": "榮經縣",
+      "pinyin": "Yingjing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "荥经",
+      "trad": "滎經",
+      "pinyin": "Yingjing",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8432,
+          29.7956
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省荥经县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yazhou-sichuan",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "雅州的县城，在州城西南面（《明史·地理志四》：「榮經州西南」）。洪武年间复设。坐标取今天的严道街道（Wikidata Q10871605）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

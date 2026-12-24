@@ -1,0 +1,61 @@
+{
+  "id": "ningqiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁羌",
+      "trad": "寧羌",
+      "pinyin": "Ningqiang",
+      "begin": 1485,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "宁羌州",
+      "trad": "寧羌州",
+      "pinyin": "Ningqiang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1485,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1485,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.253,
+          32.8324
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省宁强县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1485,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "汉中府的州城，在府城西南面，隔三百里（《明史·地理志三》：「東北距府三百里」）。1485 年设州。坐标取今天的宁强县城（Wikidata Q1201059）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

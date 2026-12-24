@@ -1,0 +1,71 @@
+{
+  "id": "fengdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "酆都",
+      "trad": "酆都",
+      "pinyin": "Fengdu",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "酆都县",
+      "trad": "酆都縣",
+      "pinyin": "Fengdu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    },
+    {
+      "name": "丰都",
+      "trad": "豐都",
+      "pinyin": "Fengdu",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7008,
+          29.8798
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市丰都县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府忠州的县城，在州城西南面（《明史·地理志四》：「酆都州西南」）。1377 年裁撤，1380 年复设。老县城已被三峡水库淹没（维基百科「丰都县」）。坐标取今天的名山街道（Wikidata Q10917771）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "zhwiki-fengdu-xian"
+  ]
+}

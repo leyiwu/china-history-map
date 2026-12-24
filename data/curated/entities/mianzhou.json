@@ -1,0 +1,52 @@
+{
+  "id": "mianzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "绵州",
+      "trad": "綿州",
+      "pinyin": "Mianzhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7542,
+          31.4575
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省绵阳市涪城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "成都府的州城，在府城东北面，隔三百六十里（《明史·地理志四》：「西南距府三百六十里」）。1377 年一度降为县，1380 年又升为州。坐标取今天的城厢街道（Wikidata Q10929684）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "zhen-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇安",
+      "trad": "鎮安",
+      "pinyin": "Zhen'an",
+      "begin": 1463,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "镇安县",
+      "trad": "鎮安縣",
+      "pinyin": "Zhen'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1463,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1463,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1497,
+          33.4244
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省镇安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1463,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府商州的县城，在州城西南面（《明史·地理志三》：「鎮安州西南」）。1452 年设县，1463 年县城迁到这里。坐标取今天的镇安县城（Wikidata Q197570）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

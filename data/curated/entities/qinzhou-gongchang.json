@@ -1,0 +1,52 @@
+{
+  "id": "qinzhou-gongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "秦州",
+      "trad": "秦州",
+      "pinyin": "Qinzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7228,
+          34.5816
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省天水市秦州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "巩昌府的州城，在府城东面，隔三百里（《明史·地理志三》：「西距府三百里」）。1369 年改属巩昌府。坐标取今天的大城街道（Wikidata Q10934559）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

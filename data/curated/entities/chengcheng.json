@@ -1,0 +1,61 @@
+{
+  "id": "chengcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "澄城",
+      "trad": "澄城",
+      "pinyin": "Chengcheng",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "澄城县",
+      "trad": "澄城縣",
+      "pinyin": "Chengcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.932,
+          35.1821
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省澄城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府同州的县城，在州城北面（《明史·地理志三》：「澄城州北」）。坐标取今天的澄城县城（Wikidata Q1069933）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

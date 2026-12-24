@@ -1,0 +1,61 @@
+{
+  "id": "sanshui-xi-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "三水",
+      "trad": "三水",
+      "pinyin": "Sanshui",
+      "begin": 1477,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "三水县",
+      "trad": "三水縣",
+      "pinyin": "Sanshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1477,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1477,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3246,
+          35.1095
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省旬邑县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1477,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府邠州的县城，在州城东北面（《明史·地理志三》：「三水州東北」）。1477 年设县。坐标取今天的旬邑县城关街道（Wikidata Q10929455）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

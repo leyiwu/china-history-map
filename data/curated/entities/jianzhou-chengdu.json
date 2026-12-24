@@ -1,0 +1,52 @@
+{
+  "id": "jianzhou-chengdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "简州",
+      "trad": "簡州",
+      "pinyin": "Jianzhou",
+      "begin": 1513,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1513,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5473,
+          30.395
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省简阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1513,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "成都府的州城，在府城东南面，隔一百五十里（《明史·地理志四》：「西北距府百五十里」）。1373 年降为县，1513 年又升为州，同年州城迁到这里。坐标取今天的简城街道（Wikidata Q14060574）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

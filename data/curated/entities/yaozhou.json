@@ -1,0 +1,52 @@
+{
+  "id": "yaozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "耀州",
+      "trad": "耀州",
+      "pinyin": "Yaozhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.97,
+          34.9053
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省铜川市耀州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "西安府的州城，在府城北面，隔一百八十里（《明史·地理志三》：「南距府百八十里」）。坐标取 Wikidata Q31852275（耀州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

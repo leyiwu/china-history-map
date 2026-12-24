@@ -1,0 +1,52 @@
+{
+  "id": "zi-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "资县",
+      "trad": "資縣",
+      "pinyin": "Zi Xian",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.8451,
+          29.7719
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省资中县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城东南面（《明史·地理志四》写作「資府東」）。洪武初年由州改县。坐标取今天的资中县城（Wikidata Q207069）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

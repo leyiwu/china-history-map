@@ -1,0 +1,61 @@
+{
+  "id": "nanjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南江",
+      "trad": "南江",
+      "pinyin": "Nanjiang",
+      "begin": 1516,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南江县",
+      "trad": "南江縣",
+      "pinyin": "Nanjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1516,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1516,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8405,
+          32.3564
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省南江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoning",
+      "begin": 1516,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "保宁府巴州的县城，在州城北面（《明史·地理志四》：「南江州北」）。1516 年设县。坐标取今天的南江县城（Wikidata Q1200064）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

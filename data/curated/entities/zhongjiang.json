@@ -1,0 +1,61 @@
+{
+  "id": "zhongjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中江",
+      "trad": "中江",
+      "pinyin": "Zhongjiang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "中江县",
+      "trad": "中江縣",
+      "pinyin": "Zhongjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.6761,
+          31.0355
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省中江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tongchuan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潼川州的县城，在州城西面（《明史·地理志四》：「中江州西」）。1377 年裁撤，1380 年复设。坐标取今天的中江县城（Wikidata Q197863）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yijun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宜君",
+      "trad": "宜君",
+      "pinyin": "Yijun",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宜君县",
+      "trad": "宜君縣",
+      "pinyin": "Yijun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.1112,
+          35.3941
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省宜君县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府鄜州的县城，在州城南面（《明史·地理志三》：「宜君州南」）。坐标取今天的宜君县城（Wikidata Q1200864）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

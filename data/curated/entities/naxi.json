@@ -1,0 +1,61 @@
+{
+  "id": "naxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "纳溪",
+      "trad": "納溪",
+      "pinyin": "Naxi",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "纳溪县",
+      "trad": "納溪縣",
+      "pinyin": "Naxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3721,
+          28.7776
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省泸州市纳溪区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "luzhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泸州的县城，在州城西南面（《明史·地理志四》：「納溪州西南」）。坐标取今天的纳溪区（Wikidata Q1209106）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "qianwei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "犍为",
+      "trad": "犍爲",
+      "pinyin": "Qianwei",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "犍为县",
+      "trad": "犍爲縣",
+      "pinyin": "Qianwei Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9433,
+          29.209
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省犍为县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiading",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉定州的县城，在州城东南面（《明史·地理志四》：「犍爲州東南」）。洪武年间从玉津镇搬来。坐标取今天的犍为县城（Wikidata Q1199630）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

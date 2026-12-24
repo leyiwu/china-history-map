@@ -1,0 +1,52 @@
+{
+  "id": "lanzhou-lintao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兰州",
+      "trad": "蘭州",
+      "pinyin": "Lanzhou",
+      "begin": 1477,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1477,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8318,
+          36.0617
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省兰州市城关区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lintao",
+      "begin": 1477,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "临洮府的州城，在府城北面，隔二百十里（《明史·地理志三》：「南距府二百十里」）。1369 年降为县，1477 年又升为州。坐标取今天的兰州市区（Wikidata Q183584）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

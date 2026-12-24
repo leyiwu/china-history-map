@@ -1,0 +1,52 @@
+{
+  "id": "mei-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郿县",
+      "trad": "郿縣",
+      "pinyin": "Mei Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.7442,
+          34.2744
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省眉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengxiang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤翔府的县城，在府城东南面（《明史·地理志三》：「郿府東南」）。1369 年改属凤翔府。坐标取今天的眉县城（Wikidata Q1200956）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

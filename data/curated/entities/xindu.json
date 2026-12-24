@@ -1,0 +1,61 @@
+{
+  "id": "xindu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新都",
+      "trad": "新都",
+      "pinyin": "Xindu",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新都县",
+      "trad": "新都縣",
+      "pinyin": "Xindu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1652,
+          30.8303
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省成都市新都区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城北面（《明史·地理志四》：「新都府北」）。坐标取今天的新都街道（Wikidata Q11084417）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

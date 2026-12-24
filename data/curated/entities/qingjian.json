@@ -1,0 +1,70 @@
+{
+  "id": "qingjian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "青涧",
+      "trad": "青澗",
+      "pinyin": "Qingjian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "青涧县",
+      "trad": "青澗縣",
+      "pinyin": "Qingjian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "清涧",
+      "trad": "清澗",
+      "pinyin": "Qingjian",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.115,
+          37.087
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省清涧县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府的县城，在府城东北面（《明史·地理志三》：「青澗府東北」）。坐标取今天的宽洲镇（Wikidata Q13826001）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "jin-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金县",
+      "trad": "金縣",
+      "pinyin": "Jin Xian",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.1059,
+          35.8417
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省榆中县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lintao",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "临洮府兰州的县城，在州城东面偏南（《明史·地理志三》：「金州東少南」）。1369 年由州改县；洪武年间从南面搬来。坐标取今天的榆中县城关镇（Wikidata Q10929466）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

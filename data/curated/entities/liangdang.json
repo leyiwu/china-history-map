@@ -1,0 +1,61 @@
+{
+  "id": "liangdang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "两当",
+      "trad": "兩當",
+      "pinyin": "Liangdang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "两当县",
+      "trad": "兩當縣",
+      "pinyin": "Liangdang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.3039,
+          33.9144
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省两当县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府徽州的县城，在州城东面（《明史·地理志三》：「兩當州東」）。1377 年裁撤，后来复设。坐标取今天的两当县城关镇（Wikidata Q10929354）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

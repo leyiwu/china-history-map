@@ -1,0 +1,52 @@
+{
+  "id": "hezhou-chongqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "合州",
+      "trad": "合州",
+      "pinyin": "Hezhou",
+      "begin": 1371,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2577,
+          30.0019
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市合川区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "重庆府的州城，在府城北面（《明史·地理志四》：「合州府北」）。坐标取今天的合阳城街道（Wikidata Q10916979）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

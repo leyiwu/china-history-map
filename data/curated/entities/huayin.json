@@ -1,0 +1,61 @@
+{
+  "id": "huayin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "华阴",
+      "trad": "華陰",
+      "pinyin": "Huayin",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "华阴县",
+      "trad": "華陰縣",
+      "pinyin": "Huayin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0867,
+          34.5664
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省华阴市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府华州的县城，在州城东面（《明史·地理志三》：「華陰州東」）。坐标取 Wikidata Q111602293（华阴县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

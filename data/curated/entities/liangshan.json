@@ -1,0 +1,61 @@
+{
+  "id": "liangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "梁山",
+      "trad": "梁山",
+      "pinyin": "Liangshan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "梁山县",
+      "trad": "梁山縣",
+      "pinyin": "Liangshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.792,
+          30.6719
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市梁平区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城西面（《明史·地理志四》：「梁山府西」）。1373 年裁掉梁山州，只留县。坐标取今天的梁山街道（Wikidata Q11113916）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

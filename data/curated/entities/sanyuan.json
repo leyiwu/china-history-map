@@ -1,0 +1,61 @@
+{
+  "id": "sanyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "三原",
+      "trad": "三原",
+      "pinyin": "Sanyuan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "三原县",
+      "trad": "三原縣",
+      "pinyin": "Sanyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9399,
+          34.6142
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省三原县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府的县城，在府城北面偏东（《明史·地理志三》：「三原府北少東」）。坐标取今天的三原县城关街道（Wikidata Q10929351）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

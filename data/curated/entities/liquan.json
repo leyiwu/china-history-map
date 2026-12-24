@@ -1,0 +1,61 @@
+{
+  "id": "liquan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "醴泉",
+      "trad": "醴泉",
+      "pinyin": "Liquan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "醴泉县",
+      "trad": "醴泉縣",
+      "pinyin": "Liquan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.4184,
+          34.4897
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省礼泉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府的县城，在府城西北面（《明史·地理志三》：「醴泉府西北」）。坐标取今天的礼泉县城关街道（Wikidata Q10929512）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

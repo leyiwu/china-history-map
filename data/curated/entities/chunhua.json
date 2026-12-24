@@ -1,0 +1,61 @@
+{
+  "id": "chunhua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淳化",
+      "trad": "淳化",
+      "pinyin": "Chunhua",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "淳化县",
+      "trad": "淳化縣",
+      "pinyin": "Chunhua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.5762,
+          34.7992
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省淳化县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府邠州的县城，在州城东面（《明史·地理志三》：「淳化州東」）。坐标取今天的淳化县城关街道（Wikidata Q10929487）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

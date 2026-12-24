@@ -1,0 +1,61 @@
+{
+  "id": "changning-xuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长宁",
+      "trad": "長寧",
+      "pinyin": "Changning",
+      "begin": 1372,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长宁县",
+      "trad": "長寧縣",
+      "pinyin": "Changning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1372,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.8847,
+          28.3829
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省长宁县双河镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府的县城，在府城东南面（《明史·地理志四》：「長寧府東南」）。1372 年由州改县。坐标取城里的双河文庙（Wikidata Q21018371）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

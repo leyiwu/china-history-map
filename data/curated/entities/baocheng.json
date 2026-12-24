@@ -1,0 +1,61 @@
+{
+  "id": "baocheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "褒城",
+      "trad": "褒城",
+      "pinyin": "Baocheng",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "褒城县",
+      "trad": "褒城縣",
+      "pinyin": "Baocheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9534,
+          33.2034
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省勉县褒城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府的县城，在府城西北面（《明史·地理志三》：「褒城府西北」）。1377 年裁撤，后来复设。坐标取今天的褒城镇（Wikidata Q31855447）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

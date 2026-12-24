@@ -1,0 +1,61 @@
+{
+  "id": "fushun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "富顺",
+      "trad": "富順",
+      "pinyin": "Fushun",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "富顺县",
+      "trad": "富順縣",
+      "pinyin": "Fushun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.9877,
+          29.1832
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省富顺县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府的县城，在府城东北面（《明史·地理志四》：「富順府東北」）。洪武年间由州改县。坐标取今天的富世街道（Wikidata Q10953871）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

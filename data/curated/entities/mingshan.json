@@ -1,0 +1,61 @@
+{
+  "id": "mingshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "名山",
+      "trad": "名山",
+      "pinyin": "Mingshan",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "名山县",
+      "trad": "名山縣",
+      "pinyin": "Mingshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.1101,
+          30.0861
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省雅安市名山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yazhou-sichuan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "雅州的县城，在州城东北面（《明史·地理志四》：「名山州東北」）。1377 年裁撤，1380 年复设。坐标取今天的名山区（Wikidata Q1030615）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

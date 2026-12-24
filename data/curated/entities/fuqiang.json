@@ -1,0 +1,61 @@
+{
+  "id": "fuqiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "伏羌",
+      "trad": "伏羌",
+      "pinyin": "Fuqiang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "伏羌县",
+      "trad": "伏羌縣",
+      "pinyin": "Fuqiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.3297,
+          34.7397
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省甘谷县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "gongchang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "巩昌府的县城，在府城东面（《明史·地理志三》：「伏羌府東」）。坐标取今天的甘谷县城（Wikidata Q1201599）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

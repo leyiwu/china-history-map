@@ -1,0 +1,61 @@
+{
+  "id": "fufeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "扶风",
+      "trad": "扶風",
+      "pinyin": "Fufeng",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "扶风县",
+      "trad": "扶風縣",
+      "pinyin": "Fufeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.8711,
+          34.3616
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省扶风县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengxiang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤翔府的县城，在府城东面（《明史·地理志三》：「扶鳳府東」）。坐标取今天的扶风县城（Wikidata Q1339481）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

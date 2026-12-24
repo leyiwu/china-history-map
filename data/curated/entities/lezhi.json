@@ -1,0 +1,61 @@
+{
+  "id": "lezhi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐至",
+      "trad": "樂至",
+      "pinyin": "Lezhi",
+      "begin": 1465,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乐至县",
+      "trad": "樂至縣",
+      "pinyin": "Lezhi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1465,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1465,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.0273,
+          30.2784
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省乐至县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tongchuan",
+      "begin": 1522,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "潼川州的县城，在州城南面偏西（《明史·地理志四》：「樂至州南少西」）。1465 年设县，1522 年改属潼川州。坐标取今天的乐至县城（Wikidata Q1200041）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

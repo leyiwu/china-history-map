@@ -1,0 +1,52 @@
+{
+  "id": "wan-xian-kuizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "万县",
+      "trad": "萬縣",
+      "pinyin": "Wan Xian",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.3709,
+          30.8154
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市万州区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuizhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "夔州府的县城，在府城西面偏南（《明史·地理志四》：「萬府西少南」）。1373 年由州改县。坐标取 Wikidata Q9378711（万县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

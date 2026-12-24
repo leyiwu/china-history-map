@@ -1,0 +1,61 @@
+{
+  "id": "wenjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "温江",
+      "trad": "溫江",
+      "pinyin": "Wenjiang",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "温江县",
+      "trad": "溫江縣",
+      "pinyin": "Wenjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8336,
+          30.6955
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省成都市温江区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府的县城，在府城西面偏南（《明史·地理志四》：「溫江府西少南」）。坐标取今天的温江区（Wikidata Q1355972）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "heshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "合水",
+      "trad": "合水",
+      "pinyin": "Heshui",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "合水县",
+      "trad": "合水縣",
+      "pinyin": "Heshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1177,
+          36.0125
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省合水县老城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qingyang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "庆阳府的县城，在府城东南面（《明史·地理志三》：「合水府東南」）。坐标取今天的老城镇（Wikidata Q13929488）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

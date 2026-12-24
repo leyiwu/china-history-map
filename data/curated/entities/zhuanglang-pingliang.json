@@ -1,0 +1,61 @@
+{
+  "id": "zhuanglang-pingliang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "庄浪",
+      "trad": "莊浪",
+      "pinyin": "Zhuanglang",
+      "begin": 1375,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "庄浪县",
+      "trad": "莊浪縣",
+      "pinyin": "Zhuanglang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1375,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1375,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.963,
+          35.3394
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省庄浪县南湖镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingliang",
+      "begin": 1375,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平凉府静宁州的县城，在州城东南面（《明史·地理志三》：「莊浪州東南」）。1375 年由州改县。坐标取今天的南湖镇（Wikidata Q10908589）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

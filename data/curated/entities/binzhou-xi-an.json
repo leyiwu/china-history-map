@@ -1,0 +1,52 @@
+{
+  "id": "binzhou-xi-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "邠州",
+      "trad": "邠州",
+      "pinyin": "Binzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.0797,
+          35.0384
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省彬州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "西安府的州城，在府城西北面，隔三百五十里（《明史·地理志三》：「東南距府三百五十里」）。坐标取今天的彬州市城关街道（Wikidata Q10929435）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

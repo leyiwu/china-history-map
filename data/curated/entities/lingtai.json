@@ -1,0 +1,61 @@
+{
+  "id": "lingtai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵台",
+      "trad": "靈臺",
+      "pinyin": "Lingtai",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "灵台县",
+      "trad": "靈臺縣",
+      "pinyin": "Lingtai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.613,
+          35.0675
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省灵台县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingliang",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "平凉府泾州的县城，在州城东南面（《明史·地理志三》：「靈臺州東南」）。坐标取今天的中台镇（Wikidata Q10872638）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

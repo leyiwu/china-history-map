@@ -1,0 +1,61 @@
+{
+  "id": "baoji",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宝鸡",
+      "trad": "寶雞",
+      "pinyin": "Baoji",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宝鸡县",
+      "trad": "寶雞縣",
+      "pinyin": "Baoji Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.1645,
+          34.3725
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省宝鸡市金台区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fengxiang",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "凤翔府的县城，在府城西南面（《明史·地理志三》：「寶雞府西南」）。坐标取今天的宝鸡市区（Wikidata Q49345351）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

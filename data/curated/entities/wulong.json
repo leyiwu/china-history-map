@@ -1,0 +1,61 @@
+{
+  "id": "wulong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武隆",
+      "trad": "武隆",
+      "pinyin": "Wulong",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武隆县",
+      "trad": "武隆縣",
+      "pinyin": "Wulong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.6785,
+          29.3777
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市武隆区土坎镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府涪州的县城，在州城南面（《明史·地理志四》：「武隆州南」）。1377 年裁撤，1380 年复设。坐标取今天的土坎镇（Wikidata Q10927684）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "rongchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荣昌",
+      "trad": "榮昌",
+      "pinyin": "Rongchang",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "荣昌县",
+      "trad": "榮昌縣",
+      "pinyin": "Rongchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.5932,
+          29.407
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市荣昌区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府的县城，在府城西面偏南（《明史·地理志四》：「榮昌府西少南」）。1373 年设县。坐标取今天的荣昌区（Wikidata Q1331275）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

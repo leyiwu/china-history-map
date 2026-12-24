@@ -1,0 +1,61 @@
+{
+  "id": "junlian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "筠连",
+      "trad": "筠連",
+      "pinyin": "Junlian",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "筠连县",
+      "trad": "筠連縣",
+      "pinyin": "Junlian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5022,
+          28.1592
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省筠连县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xuzhou-sichuan",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "叙州府高州的县城，在州城南面（《明史·地理志四》写作「筠連州西」，方向对不上）。1377 年裁撤，1380 年复设。坐标取今天的筠连镇（Wikidata Q13982113）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

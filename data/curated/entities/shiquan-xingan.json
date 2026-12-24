@@ -1,0 +1,61 @@
+{
+  "id": "shiquan-xingan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石泉",
+      "trad": "石泉",
+      "pinyin": "Shiquan",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "石泉县",
+      "trad": "石泉縣",
+      "pinyin": "Shiquan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.2462,
+          33.0394
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省石泉县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1594,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府的县城，在金州西面（《明史·地理志三》：「石泉州西」）。1370 年设县，1559 年由金州改归汉中府直辖，1583 年又归州管。坐标取今天的石泉县城（Wikidata Q1201603）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

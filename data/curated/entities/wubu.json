@@ -1,0 +1,62 @@
+{
+  "id": "wubu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吴堡",
+      "trad": "吳堡",
+      "pinyin": "Wubu",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "吴堡县",
+      "trad": "吳堡縣",
+      "pinyin": "Wubu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.7454,
+          37.468
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省吴堡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延安府葭州的县城，在州城南面（《明史·地理志三》：「吳堡州南」）。1374 年裁撤，1380 年复设。老县城是黄河边山上的石头城，《读史方舆纪要》卷五十七说黄河「在縣東一里」。坐标取吴堡石城（Wikidata Q133261115）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "fyjy-57"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tongguan-xi-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "同官",
+      "trad": "同官",
+      "pinyin": "Tongguan",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "同官县",
+      "trad": "同官縣",
+      "pinyin": "Tongguan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0956,
+          35.1076
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省铜川市印台区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府耀州的县城，在州城东北面（《明史·地理志三》：「同官州東北」）。坐标取今天的印台区城关街道（Wikidata Q10929350）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

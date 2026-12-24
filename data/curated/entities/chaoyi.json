@@ -1,0 +1,61 @@
+{
+  "id": "chaoyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "朝邑",
+      "trad": "朝邑",
+      "pinyin": "Chaoyi",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "朝邑县",
+      "trad": "朝邑縣",
+      "pinyin": "Chaoyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0985,
+          34.7935
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省大荔县朝邑镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府同州的县城，在州城东面（《明史·地理志三》：「朝邑州東」）。坐标取今天的朝邑镇（Wikidata Q11092573）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

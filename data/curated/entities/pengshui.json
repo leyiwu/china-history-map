@@ -1,0 +1,61 @@
+{
+  "id": "pengshui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "彭水",
+      "trad": "彭水",
+      "pinyin": "Pengshui",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "彭水县",
+      "trad": "彭水縣",
+      "pinyin": "Pengshui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1636,
+          29.2943
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市彭水苗族土家族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府涪州的县城，在州城东南面（《明史·地理志四》写作「彭水州南」）。1371 年改属重庆府。坐标取今天的彭水苗族土家族自治县城（Wikidata Q1378017）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

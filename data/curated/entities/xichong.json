@@ -1,0 +1,61 @@
+{
+  "id": "xichong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西充",
+      "trad": "西充",
+      "pinyin": "Xichong",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "西充县",
+      "trad": "西充縣",
+      "pinyin": "Xichong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8897,
+          30.9935
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省西充县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shunqing",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "顺庆府的县城，在府城西北面（《明史·地理志四》：「西充府西北」）。1377 年裁撤，1380 年复设。坐标取今天的西充县城（Wikidata Q1199888）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

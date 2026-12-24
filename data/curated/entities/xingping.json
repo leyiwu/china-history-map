@@ -1,0 +1,61 @@
+{
+  "id": "xingping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴平",
+      "trad": "興平",
+      "pinyin": "Xingping",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴平县",
+      "trad": "興平縣",
+      "pinyin": "Xingping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.4816,
+          34.2999
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省兴平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xi-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "西安府的县城，在府城西面偏北（《明史·地理志三》：「興平府西少北」）。坐标取今天的兴平市区（Wikidata Q1201091）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "chongqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇庆",
+      "trad": "崇慶",
+      "pinyin": "Chongqing",
+      "begin": 1371,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "崇庆州",
+      "trad": "崇慶州",
+      "pinyin": "Chongqing Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6835,
+          30.6353
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省崇州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "成都府的州城，在府城西南面，隔一百十里（《明史·地理志四》：「東北距府百十里」）。坐标取今天的崇阳街道（Wikidata Q13733371）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

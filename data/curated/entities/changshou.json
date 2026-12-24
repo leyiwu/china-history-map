@@ -1,0 +1,61 @@
+{
+  "id": "changshou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长寿",
+      "trad": "長壽",
+      "pinyin": "Changshou",
+      "begin": 1373,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长寿县",
+      "trad": "長壽縣",
+      "pinyin": "Changshou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.0619,
+          29.8271
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆市长寿区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangzhou",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "重庆府的县城，在府城东面偏北（《明史·地理志四》：「長壽府東少北」）。1373 年设县。坐标取今天的凤城街道（Wikidata Q10896203）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

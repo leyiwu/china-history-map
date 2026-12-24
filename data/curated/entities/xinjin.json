@@ -1,0 +1,61 @@
+{
+  "id": "xinjin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新津",
+      "trad": "新津",
+      "pinyin": "Xinjin",
+      "begin": 1371,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新津县",
+      "trad": "新津縣",
+      "pinyin": "Xinjin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8097,
+          30.4167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省成都市新津区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengdu",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "成都府崇庆州的县城，在州城东南面（《明史·地理志四》写作「新津州東」）。坐标取今天的新津区（Wikidata Q549700）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

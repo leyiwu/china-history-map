@@ -1,0 +1,61 @@
+{
+  "id": "chenggu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "城固",
+      "trad": "城固",
+      "pinyin": "Chenggu",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "城固县",
+      "trad": "城固縣",
+      "pinyin": "Chenggu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.3258,
+          33.1542
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省城固县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanzheng",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉中府的县城，在府城东面偏北（《明史·地理志三》：「城固府東少北」）。坐标取今天的城固县城（Wikidata Q31855439）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}

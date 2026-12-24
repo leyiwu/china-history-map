@@ -1,0 +1,52 @@
+{
+  "id": "fuzhou-yanan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鄜州",
+      "trad": "鄜州",
+      "pinyin": "Fuzhou",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3743,
+          35.9861
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省富县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yan-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "延安府的州城，在府城南面，隔一百八十里（《明史·地理志三》：「北距府百八十里」）。坐标取今天的富县城（Wikidata Q1201532）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3"
+  ]
+}
