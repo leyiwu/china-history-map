@@ -23,6 +23,8 @@ type Regime = {
 
 export type MapTheme = {
   name: string;
+  /** 按钮上的两三个字 */
+  short: string;
   /** 图例里说明底色的一句；ramp：底色按海拔上的，图例画一条色带 */
   ground?: { text: string; ramp?: boolean };
   /** 地图上的汉字用本机字体画（MapLibre 的 localIdeographFontFamily） */
@@ -118,6 +120,7 @@ const edge = (line: string, band: string, fill: string, label: string, bandOpaci
 /** 墨线舆图：宣纸底、淡墨山影、墨色海岸、海面鱼鳞波、朱色郡国治所、赭石色点划线的州界、朱红的汉的外缘 */
 const INK: MapTheme = {
   name: "墨线舆图",
+  short: "墨线",
   labelFont: SONG,
   siteFont: ["Noto Sans Regular"],
   boldFont: ["Noto Sans Bold"],
@@ -218,6 +221,7 @@ const INK: MapTheme = {
 const QINGLU: MapTheme = {
   ...INK,
   name: "青绿山水",
+  short: "青绿",
   ground: { text: "底色照今天的地势高低上，不是当时的草木。", ramp: true },
   base: { background: "#ecdfc0", water: "#a3c3bf", waterLine: "#5f8f96", road: "#d6c6a2", roadMajor: "#c9b383", building: "#dfd0b0", boundary: "#8a7a62", text: "#2f271d", textHalo: "#f1e7cf" },
   hillshade: { shadow: "#27504a", highlight: "#fff6dc", accent: "#2f5a50", exaggeration: 0.42, method: "standard" },
@@ -306,6 +310,7 @@ const QINGLU: MapTheme = {
 const ATLAS: MapTheme = {
   ...INK,
   name: "现代地图集",
+  short: "地图集",
   ground: { text: "各个政区的底色只为分得清，颜色没有别的意思。" },
   labelFont: SANS,
   base: { background: "#f7f5ef", water: "#cfe3ee", waterLine: "#9ec0d0", road: "#e3ded3", roadMajor: "#d6cfc0", building: "#e6e2da", boundary: "#a7a39b", text: "#3d4047", textHalo: "#ffffff" },
@@ -392,7 +397,19 @@ const ATLAS: MapTheme = {
 export const THEMES = { ink: INK, qinglu: QINGLU, atlas: ATLAS };
 export type ThemeId = keyof typeof THEMES;
 
-export let themeId: ThemeId = "ink";
+/** 读者选的风格记在这台设备的浏览器里，不写进链接 */
+const KEY = "yutu-style";
+function saved(): ThemeId {
+  try {
+    const id = localStorage.getItem(KEY);
+    if (id && id in THEMES) return id as ThemeId;
+  } catch {
+    // 浏览器不让存的，用默认的
+  }
+  return "ink";
+}
+
+export let themeId = saved();
 /** 现在用的这一套。换风格时会变：要在用的时候读，不要在文件开头存成常量 */
 export let THEME: MapTheme = THEMES[themeId];
 
@@ -400,6 +417,11 @@ export function chooseTheme(id: ThemeId) {
   themeId = id;
   THEME = THEMES[id];
   applyThemeToCss(document.documentElement);
+  try {
+    localStorage.setItem(KEY, id);
+  } catch {
+    // 存不了就只管这一次
+  }
 }
 
 const svg = (body: string) => `url("data:image/svg+xml,${body.replace(/#/g, "%23")}")`;

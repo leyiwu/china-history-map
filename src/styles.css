@@ -122,6 +122,12 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
 }
 .panel button:not(.close):hover { color: var(--accent); border-color: var(--accent); }
 
+/* 选风格：三张小图，一张一套 */
+.styles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.panel .styles button { margin: 0; padding: 3px 3px 4px; letter-spacing: 1px; line-height: 1.3; }
+.panel .styles button[aria-checked="true"] { color: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); font-weight: 700; }
+.styles svg { display: block; width: 100%; height: auto; margin-bottom: 3px; border-radius: calc(var(--btn-radius) - 2px); }
+
 /* ---- 图例 ---- */
 .legend { list-style: none; margin: 0; padding: 0; }
 .legend li { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
@@ -290,7 +296,7 @@ input[type="checkbox"], input[type="range"] { accent-color: var(--accent); }
   .panel, .legend-box { padding: 10px 16px calc(16px + var(--safe-b)); font-size: 14px; }
   /* 图层排两栏，不然占的地方太高，看不见地图 */
   .panel { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8px; }
-  .panel h3, .panel .range, .panel label:nth-of-type(odd):has(+ h3) { grid-column: 1 / -1; }
+  .panel h3, .panel .styles, .panel .range, .panel label:nth-of-type(odd):has(+ h3) { grid-column: 1 / -1; }
   /* 标题不动，正文在下面滚；往上拖拉高，往下拖收成只剩标题的一条（src/useSheet.ts） */
   .card { top: auto; bottom: 0; left: 0; right: 0; width: auto; max-height: 52vh; z-index: 7; display: flex; flex-direction: column; padding: 0; overflow: hidden; }
   .card-head { display: block; position: relative; flex: none; padding: 14px 44px 4px 18px; touch-action: none; } /* 拖它的时候，浏览器不去滚网页 */

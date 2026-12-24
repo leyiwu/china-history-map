@@ -14,7 +14,7 @@ import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Entity, Source } from "./types";
-import { THEMES, themeId } from "./theme";
+import { THEMES, chooseTheme, themeId, type MapTheme, type ThemeId } from "./theme";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
 // y 是年代：没有 y 的（以前分享出去的链接都没有）进默认年代，配置里没有的年份进最近的年代（见 periods.ts 的 periodFor）
@@ -50,6 +50,20 @@ const SearchIcon = () => (
   </svg>
 );
 
+/** 风格按钮上的小图：左边陆地，右边海 */
+const Swatch = ({ t }: { t: MapTheme }) => (
+  <svg viewBox="0 0 60 34" aria-hidden="true">
+    <rect width="60" height="34" fill={t.base.background} />
+    <path d="M0 0H27L21 34H0Z" fill={t.zhouFill.colors[1]} opacity={t.zhouFill.opacity[0] * 1.5} />
+    <path d="M27 0H60V34H21Z" fill={t.zhouFill.colors[0]} opacity={t.zhouFill.opacity[0] * 1.5} />
+    <path d="M2 22Q6 15 8 13 11 16 15 22ZM9 25Q14 14 17 10 20 14 25 25Z" fill={t.mountain.fill} stroke={t.mountain.ink} strokeWidth="0.9" strokeLinejoin="round" />
+    <path d="M60 3Q45 7 48 17T39 34H60Z" fill={t.base.water} stroke={t.coast.color} />
+    <path d="M27 0L21 34" stroke={t.zhouBorder.color} strokeWidth="1.2" strokeDasharray="5 1.6 1 1.6" />
+    <rect x="33" y="11" width="5" height="5" fill={t.paper} stroke={t.jun} strokeWidth="1.4" />
+    <path d="M0 30Q18 26 28 29T43 27" fill="none" stroke={t.river} strokeWidth="1.3" />
+  </svg>
+);
+
 export default function App() {
   const initial = useRef(readUrl()).current;
   const [period, setPeriod] = useState(() => periodFor(initial.y));
@@ -58,7 +72,7 @@ export default function App() {
   const [selectedId, setSelectedId] = useState<string | null>(initial.sel);
   const [visibility, setVisibility] = useState(DEFAULT_VIS);
   const [exaggeration, setExaggeration] = useState(1.5);
-  const [theme] = useState(themeId);
+  const [theme, setTheme] = useState(themeId);
   const { ground } = THEMES[theme];
   const [measuring, setMeasuring] = useState(false);
   const [measurePoints, setMeasurePoints] = useState<[number, number][]>([]);
@@ -505,6 +519,25 @@ export default function App() {
       <div className="dock">
       <div className={`panel${panelOpen ? "" : " hidden"}`}>
         <button className="close" onClick={() => setPanelOpen(false)} aria-label="收起图层">×</button>
+        <h3>风格</h3>
+        <div className="styles" role="radiogroup" aria-label="地图风格">
+          {(Object.keys(THEMES) as ThemeId[]).map((id) => (
+            <button
+              key={id}
+              type="button"
+              role="radio"
+              aria-checked={id === theme}
+              title={THEMES[id].name}
+              onClick={() => {
+                chooseTheme(id);
+                setTheme(id);
+              }}
+            >
+              <Swatch t={THEMES[id]} />
+              {THEMES[id].short}
+            </button>
+          ))}
+        </div>
         <h3>图层</h3>
         <label><input type="checkbox" checked={visibility.modernBase} onChange={() => toggleVis("modernBase")} /> 现代底图</label>
         <label><input type="checkbox" checked={visibility.modernWater} onChange={() => toggleVis("modernWater")} /> 现代河湖（海始终显示）</label>
