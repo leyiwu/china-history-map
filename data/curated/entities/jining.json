@@ -74,8 +74,8 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "shandong-buzhengsi",
-      "begin": 1376,
+      "target": "yanzhou-fu",
+      "begin": 1385,
       "end": 1644,
       "sourceIds": [
         "mingshi-dili2"

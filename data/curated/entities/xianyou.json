@@ -44,8 +44,8 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "fujian-buzhengsi",
-      "begin": 1376,
+      "target": "xinghua",
+      "begin": 1368,
       "end": 1644,
       "sourceIds": [
         "mingshi-dili6"

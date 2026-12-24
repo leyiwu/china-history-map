@@ -57,7 +57,7 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "shandong-buzhengsi",
+      "target": "dongchang",
       "begin": 1450,
       "end": 1644,
       "sourceIds": [

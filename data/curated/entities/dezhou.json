@@ -46,8 +46,8 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "shandong-buzhengsi",
-      "begin": 1376,
+      "target": "jinan",
+      "begin": 1374,
       "end": 1644,
       "sourceIds": [
         "mingshi-dili2"

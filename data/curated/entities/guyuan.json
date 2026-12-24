@@ -85,6 +85,15 @@
       "type": "part_of",
       "target": "shaanxi-buzhengsi",
       "begin": 1452,
+      "end": 1501,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "pingliang",
+      "begin": 1502,
       "end": 1644,
       "sourceIds": [
         "mingshi-dili3"

@@ -101,8 +101,8 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "nan-zhili",
-      "begin": 1369,
+      "target": "wu-xian",
+      "begin": 1375,
       "end": 1644,
       "sourceIds": [
         "mingshi-dili1"

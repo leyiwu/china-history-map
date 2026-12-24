@@ -55,7 +55,7 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "zhejiang-buzhengsi",
+      "target": "jiaxing",
       "begin": 1430,
       "end": 1644,
       "sourceIds": [

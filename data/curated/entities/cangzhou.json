@@ -45,8 +45,8 @@
   "relations": [
     {
       "type": "part_of",
-      "target": "bei-zhili",
-      "begin": 1403,
+      "target": "hejian",
+      "begin": 1369,
       "end": 1644,
       "sourceIds": [
         "mingshi-dili1"
