@@ -6,8 +6,8 @@
       "name": "普宁",
       "trad": "普寧",
       "pinyin": "Puning",
-      "begin": 1582,
-      "end": 1644,
+      "begin": 1563,
+      "end": 1586,
       "level": "县"
     },
     {
@@ -16,47 +16,58 @@
       "pinyin": "Puning Xian",
       "alias": true,
       "note": "县名",
-      "begin": 1582,
-      "end": 1644
+      "begin": 1563,
+      "end": 1586
+    },
+    {
+      "name": "普安县",
+      "trad": "普安縣",
+      "pinyin": "Pu'an Xian",
+      "alias": true,
+      "note": "《读史方舆纪要》说的旧名，1582 年改",
+      "begin": 1563,
+      "end": 1581
     }
   ],
   "states": [
     {
-      "begin": 1582,
-      "end": 1644,
+      "begin": 1563,
+      "end": 1586,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.2182,
-          23.4375
+          116.3436,
+          23.3224
         ]
       },
       "precision": "approx",
       "sourceIds": [
         "wikidata",
+        "fyjy-103",
         "mingshi-dili6"
       ]
     }
   ],
   "modern": {
-    "name": "广东省普宁市洪阳镇"
+    "name": "广东省汕头市潮阳区贵屿镇"
   },
   "relations": [
     {
       "type": "part_of",
       "target": "chaozhou",
-      "begin": 1582,
-      "end": 1644,
+      "begin": 1563,
+      "end": 1586,
       "sourceIds": [
         "mingshi-dili6"
       ]
     }
   ],
   "prominence": 4,
-  "notes": "潮州府的县城，在府城西南面（《明史·地理志六》：「普寧府西南」）。1563 年设县，1582 年正好从贵屿搬到这里（《明史》：「萬曆十年移治黃坑」）；《读史方舆纪要》卷一百三说 1582 年只改了名字，1586 年城建成了才搬。坐标取今天的洪阳镇（Wikidata Q11147352）。",
+  "notes": "潮州府的县城，在府城西南面（《明史·地理志六》：「普寧府西南」）。1563 年设县，县城暂设在贵屿（《明史》：「寄治貴山都之貴嶼」），后来搬到黄坑，就是今天的洪阳镇。哪年搬的说法不一：《明史》作 1582 年；《读史方舆纪要》卷一百三说 1582 年只把普安县改名普宁县，1586 年新城建成才搬，CHGIS 也作 1586 年。这里照后一说，1582 年还在贵屿。坐标取今天的贵屿镇（Wikidata Q1019072）。",
   "sources": [
     "wikidata",
+    "fyjy-103",
     "mingshi-dili6",
-    "fyjy-103"
+    "chgis-cnty"
   ]
 }
