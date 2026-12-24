@@ -60,6 +60,10 @@ export default function App() {
   const [measureLabels, setMeasureLabels] = useState<(string | undefined)[]>([]);
   const [query, setQuery] = useState("");
   const [hits, setHits] = useState<SearchHit[]>([]);
+  /** hits 是搜哪几个字得来的 */
+  const [asked, setAsked] = useState("");
+  /** 输入法里正在拼的字也会进搜索框，如「太hua」 */
+  const [spelling, setSpelling] = useState(false);
   const [elevation, setElevation] = useState<number | null>(null);
   const [map, setMap] = useState<MLMap | null>(null);
   /** 自己的数据到了（或者没下载下来）才建地图：一建地图就会去下底图和地形，慢网上会和自己的数据抢。建了就一直留着 */
@@ -117,7 +121,13 @@ export default function App() {
   // 搜索覆盖所有年代的名字（设计原则 8），每条结果归到一个年代。别的年代到了，它们的结果接在后面
   const search = useMemo(() => (data ? lazySearch(data, PERIODS, [...parts.keys()]) : null), [data, parts]);
 
-  useEffect(() => setHits(search && query ? search.find(query, period) : []), [query, search, period]);
+  useEffect(() => {
+    const found = search && query ? search.find(query, period) : [];
+    // 字拼到一半，常常什么都对不上：先留着上一次的结果，拼完再说有没有
+    if (spelling && query && !found.length) return;
+    setHits(found);
+    setAsked(query);
+  }, [query, search, period, spelling]);
   // 目录等图画好了、各年代的数据也都到了再建，不和画图抢；读者先打了字，上面那一句当场就建
   const settled = PERIODS.every((p) => parts.has(p) || failed.includes(p));
   useEffect(() => {
@@ -340,8 +350,12 @@ export default function App() {
             value={query}
             placeholder="搜古地名或今地名：小沛、下邳、南京…"
             onChange={(e) => setQuery(e.target.value)}
+            onCompositionStart={() => setSpelling(true)}
+            onCompositionEnd={() => setSpelling(false)}
+            onBlur={() => setSpelling(false)}
             onKeyDown={(e) => {
-              if (e.key === "Enter" && hits[0]) pick(hits[0]);
+              // 229：这一下回车是给输入法的，不是要打开第一条
+              if (e.key === "Enter" && e.keyCode !== 229 && hits[0]) pick(hits[0]);
               if (e.key === "Escape") setQuery("");
             }}
           />
@@ -354,7 +368,7 @@ export default function App() {
                     {i === firstOther &&
                       (i === 0 ? (
                         <li className="hits-note">
-                          {periodLabel(period)} 没有找到「{query}」，其他年代有：
+                          {periodLabel(period)} 没有找到「{asked}」，其他年代有：
                         </li>
                       ) : (
                         <li className="hits-divider">其他年代</li>
@@ -378,15 +392,15 @@ export default function App() {
               {rest && <li className="hits-rest">{rest}</li>}
             </ul>
           )}
-          {query && hits.length === 0 && search && (
+          {asked && hits.length === 0 && search && (
             <div className="hits empty">
               {rest ? (
                 <>
-                  {periodLabel(period)} 没有找到「{query}」。{rest}
+                  {periodLabel(period)} 没有找到「{asked}」。{rest}
                 </>
               ) : (
                 <>
-                  没有找到「{query}」。目前收录了{PERIODS.map((p) => p.coverage).join("；")}；缺的地方欢迎在 GitHub 上提出。
+                  没有找到「{asked}」。目前收录了{PERIODS.map((p) => p.coverage).join("；")}；缺的地方欢迎在 GitHub 上提出。
                 </>
               )}
             </div>
