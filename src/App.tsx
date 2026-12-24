@@ -14,7 +14,7 @@ import { useEraData } from "./useEraData";
 import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Entity, Source } from "./types";
-import { themeId } from "./theme";
+import { THEMES, themeId } from "./theme";
 
 // ---- URL 状态：?y=196&sel=xiapi&c=lng,lat,zoom,pitch,bearing ----
 // y 是年代：没有 y 的（以前分享出去的链接都没有）进默认年代，配置里没有的年份进最近的年代（见 periods.ts 的 periodFor）
@@ -59,6 +59,7 @@ export default function App() {
   const [visibility, setVisibility] = useState(DEFAULT_VIS);
   const [exaggeration, setExaggeration] = useState(1.5);
   const [theme] = useState(themeId);
+  const { ground } = THEMES[theme];
   const [measuring, setMeasuring] = useState(false);
   const [measurePoints, setMeasurePoints] = useState<[number, number][]>([]);
   const [measureLabels, setMeasureLabels] = useState<(string | undefined)[]>([]);
@@ -561,6 +562,12 @@ export default function App() {
           )}
           {hasWall && visibility.histWall && <li><span className="sw sw-wall" />今天还在的长城遗迹，各个朝代的都有</li>}
         </ul>
+        {ground && (
+          <div className="legend-ground">
+            {ground.ramp && <div className="ramp"><span>低</span><i /><span>高</span></div>}
+            {ground.text}
+          </div>
+        )}
         <p className="legend-note">{period.labels.zoomHint}</p>
       </div>
       </div>

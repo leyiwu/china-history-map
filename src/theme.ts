@@ -1,5 +1,5 @@
-// 地图和界面的配色、字体。加一套风格，就在 THEMES 里加一个同样结构的对象。
-// 各套的图层、字号、线的虚实要一样，只有颜色、线宽和字体不同：换风格时地图不用重建（见 MapView.tsx 的 restyle），写得出来的名字也不变。
+// 地图和界面的配色、字体，三套：墨线舆图、青绿山水、现代地图集。加一套，就在 THEMES 里加一个同样结构的对象。
+// 三套的图层、字号、线的虚实都一样，只有颜色、线宽和字体不同：换风格时地图不用重建（见 MapView.tsx 的 restyle），写得出来的名字也不变。
 
 /** 缩放 3、6、9 级时的值 */
 type Zooms = [number, number, number];
@@ -23,6 +23,8 @@ type Regime = {
 
 export type MapTheme = {
   name: string;
+  /** 图例里说明底色的一句；ramp：底色按海拔上的，图例画一条色带 */
+  ground?: { text: string; ramp?: boolean };
   /** 地图上的汉字用本机字体画（MapLibre 的 localIdeographFontFamily） */
   labelFont: string;
   /** 字体栈名里的 Bold / Regular 决定本机字体的粗细 */
@@ -97,6 +99,7 @@ export type MapTheme = {
 };
 
 const SONG = "'Songti SC', 'STSong', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'SimSun', serif";
+const SANS = "'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif";
 
 /** 政权的外缘：一条线，里边一道淡色边带。不铺底色、不写大字（2026-12-12 试过整片淡红和大字「汉」，不好看） */
 const edge = (line: string, band: string, fill: string, label: string, bandOpacity = 0.2): Regime => ({
@@ -211,7 +214,182 @@ const INK: MapTheme = {
   },
 };
 
-export const THEMES = { ink: INK };
+/** 青绿山水：绢色的平地，赭石的山脚，石绿的山，石青的高原；海面淡青，浅色水纹 */
+const QINGLU: MapTheme = {
+  ...INK,
+  name: "青绿山水",
+  ground: { text: "底色照今天的地势高低上，不是当时的草木。", ramp: true },
+  base: { background: "#ecdfc0", water: "#a3c3bf", waterLine: "#5f8f96", road: "#d6c6a2", roadMajor: "#c9b383", building: "#dfd0b0", boundary: "#8a7a62", text: "#2f271d", textHalo: "#f1e7cf" },
+  hillshade: { shadow: "#27504a", highlight: "#fff6dc", accent: "#2f5a50", exaggeration: 0.42, method: "standard" },
+  relief: [
+    [-1, "rgba(0,0,0,0)"],
+    [0, "#ecdfc0"],
+    [120, "#e7d9b3"],
+    [350, "#d8d2a8"],
+    [800, "#b7cda8"],
+    [1400, "#92bda4"],
+    [2200, "#75aa9e"],
+    [3200, "#689ba8"],
+    [4200, "#7ba4b8"],
+    [5200, "#a6c1ce"],
+    [6200, "#e3eae4"],
+  ],
+  seaWaves: "rgba(247, 243, 226, 0.42)",
+  coast: { color: "#3d6a6c", width: 1, opacity: 0.85 },
+  shoal: { color: "#e6eedf", width: 6, opacity: 0.55 },
+  ink: "#2a1d12",
+  siteLabel: "#2a1d12",
+  paper: "#f6edd6",
+  pass: "#12694c",
+  disputed: "#74317a",
+  frontier: "#3a1a4a",
+  frontierFlag: "#6b3a86",
+  bannerEdge: "rgba(246,237,214,0.95)",
+  lake: "#3f86a0",
+  lakeLabel: "#164a5e",
+  marsh: { paper: "rgba(240,244,228,0.94)", ink: "#1f6a80", water: "rgba(79,152,170,0.35)", reed: "#2f6b45", legend: "#bfdcdc" },
+  river: "#1f6388",
+  riverLabel: "#174b66",
+  riverYellow: "#e0a925",
+  riverYellowEdge: "#7d560a",
+  riverYellowLabel: "#634405",
+  canal: "#0f5570",
+  canalLabel: "#0d4358",
+  wall: { ...INK.wall, color: "#4a3320" },
+  lakeSurface: "#a3c3bf",
+  lakeShore: "#3d6a6c",
+  mountain: { fill: "#9cc39a", fillMajor: "#5b95ab", ink: "#23413a", label: "#2c4030" },
+  range: "#4a4a2c",
+  sea: "#3c6f74",
+  island: "#2a1d12",
+  zhouLabel: "#2a1d12",
+  zhouLabelOpacity: 0.8,
+  jun: "#b03020",
+  junLabel: "#7e2716",
+  zhouBorder: { ...INK.zhouBorder, color: "#7a4315" },
+  regime: {
+    red: edge("#8f1f14", "#b5382a", "#c0503a", "#8f1f14", 0.26),
+  },
+  measure: "#1d4ed8",
+  selected: "#d0301c",
+  ui: {
+    ...INK.ui,
+    "--paper": "#f7efdb",
+    "--paper-2": "#ece4c8",
+    "--card": "rgba(247, 239, 219, 0.97)",
+    "--ink": "#2a2418",
+    "--ink-soft": "#62593f",
+    "--rule": "#a98a45",
+    "--accent": "#a2341f",
+    "--line": "#d4c396",
+    "--hair": "rgba(140, 112, 50, 0.5)",
+    "--note": "#e9ecd2",
+    "--scale-ink": "#2a2418",
+    "--sheet-radius": "4px 4px 0 0",
+    "--bar-hint": "#b9c4ae",
+    "--scale": "rgba(247, 239, 219, 0.85)",
+    "--radius": "4px",
+    "--btn-radius": "3px",
+    "--frame": "inset 0 3px 0 0 #2b5f57, 0 4px 16px rgba(20, 48, 42, 0.22)",
+    "--frame-about": "inset 0 4px 0 0 #2b5f57, 0 8px 30px rgba(0, 0, 0, 0.3)",
+    "--bar": "#234b46",
+    "--bar-ink": "#f5ecd4",
+    "--bar-soft": "#c3cdb6",
+    "--bar-rule": "#c9a95c",
+    "--bar-accent": "#f0cb74",
+    "--bar-hover": "rgba(255, 255, 255, 0.1)",
+    "--bar-frame": "0 2px 0 0 #c9a95c, 0 6px 14px rgba(20, 48, 42, 0.22)",
+  },
+};
+
+/** 现代地图集：白纸、灰影、淡蓝的海，一级政区分色，黑体字 */
+const ATLAS: MapTheme = {
+  ...INK,
+  name: "现代地图集",
+  ground: { text: "各个政区的底色只为分得清，颜色没有别的意思。" },
+  labelFont: SANS,
+  base: { background: "#f7f5ef", water: "#cfe3ee", waterLine: "#9ec0d0", road: "#e3ded3", roadMajor: "#d6cfc0", building: "#e6e2da", boundary: "#a7a39b", text: "#3d4047", textHalo: "#ffffff" },
+  hillshade: { shadow: "#4b5563", highlight: "#ffffff", accent: "#5b6472", exaggeration: 0.36, method: "igor" },
+  relief: [
+    [-1, "rgba(0,0,0,0)"],
+    [0, "#f7f5ef"],
+    [500, "#f4f1e9"],
+    [1500, "#efebe0"],
+    [3000, "#e9e4d7"],
+    [5000, "#e3ddce"],
+  ],
+  seaWaves: "rgba(0, 0, 0, 0)",
+  coast: { color: "#6fa0ba", width: 1, opacity: 0.95 },
+  shoal: { color: "#a9cde0", width: 6, opacity: 0.6 },
+  ink: "#23272e",
+  siteLabel: "#23272e",
+  paper: "#ffffff",
+  pass: "#1f7a55",
+  disputed: "#8a3fb0",
+  frontier: "#3b2170",
+  frontierFlag: "#6a4bb0",
+  bannerEdge: "rgba(255,255,255,0.95)",
+  lake: "#4f9bc4",
+  lakeLabel: "#1f5f82",
+  marsh: { paper: "rgba(255,255,255,0.95)", ink: "#2f83b5", water: "rgba(120,186,220,0.35)", reed: "#4c8a5a", legend: "#d3e8f3" },
+  river: "#2f83b5",
+  riverLabel: "#1f6490",
+  riverYellow: "#eab219",
+  riverYellowEdge: "#966706",
+  riverYellowLabel: "#765104",
+  canal: "#0f6f8c",
+  canalLabel: "#0c566d",
+  wall: { ...INK.wall, color: "#6b7280" },
+  lakeSurface: "#cfe3ee",
+  lakeShore: "#6fa0ba",
+  mountain: { fill: "#d9d3c4", fillMajor: "#b7ad97", ink: "#5a5343", label: "#5b5546" },
+  range: "#7c7565",
+  sea: "#4f8fb0",
+  island: "#374151",
+  zhouLabel: "#374151",
+  zhouLabelOpacity: 0.8,
+  jun: "#c2402b",
+  junLabel: "#9b3322",
+  zhouBorder: { ...INK.zhouBorder, color: "#7b7486" },
+  zhouFill: { colors: ["#f0b429", "#6bb37a", "#ef8a7a", "#9b8ad6", "#54b3c4", "#d98cc0"], opacity: [0.24, 0.17, 0.09] },
+  regime: {
+    red: edge("#b3261e", "#d6453a", "#e57368", "#b3261e", 0.22),
+  },
+  selected: "#e0481c",
+  ui: {
+    ...INK.ui,
+    "--paper": "#ffffff",
+    "--paper-2": "#f1f3f5",
+    "--card": "rgba(255, 255, 255, 0.98)",
+    "--ink": "#1f2937",
+    "--ink-soft": "#667085",
+    "--rule": "#d0d5dd",
+    "--accent": "#b5432a",
+    "--line": "#e4e7ec",
+    "--hair": "#e4e7ec",
+    "--note": "#fbf3ea",
+    "--scale-ink": "#475467",
+    "--sheet-radius": "14px 14px 0 0",
+    "--scale": "rgba(255, 255, 255, 0.88)",
+    "--radius": "10px",
+    "--btn-radius": "7px",
+    "--frame": "0 1px 2px rgba(16, 24, 40, 0.08), 0 6px 18px rgba(16, 24, 40, 0.12)",
+    "--frame-about": "0 10px 34px rgba(16, 24, 40, 0.28)",
+    "--bar": "#ffffff",
+    "--bar-ink": "#1f2937",
+    "--bar-soft": "#667085",
+    "--bar-rule": "#d0d5dd",
+    "--bar-accent": "#b5432a",
+    "--bar-hover": "#f1f3f5",
+    "--bar-frame": "0 4px 14px rgba(16, 24, 40, 0.08)",
+    "--seal": "#b5432a",
+    "--seal-ink": "#ffffff",
+    "--seal-line": "rgba(255, 255, 255, 0.85)",
+    "--font": SANS,
+  },
+};
+
+export const THEMES = { ink: INK, qinglu: QINGLU, atlas: ATLAS };
 export type ThemeId = keyof typeof THEMES;
 
 export let themeId: ThemeId = "ink";
@@ -257,6 +435,8 @@ export function applyThemeToCss(root: HTMLElement) {
     "--zhou-border": t.zhouBorder.color,
     "--han-line": t.regime.red.line,
     "--han-band": t.regime.red.band,
+    // 图例的色带：低处变化密，按海拔的平方根排开
+    "--ramp": t.relief.filter(([h]) => h >= 0).map(([h, c]) => `${c} ${Math.round(100 * Math.sqrt(h / t.relief[t.relief.length - 1][0]))}%`).join(", "),
   };
   for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
   // 手机浏览器顶上那一条跟着顶栏走
