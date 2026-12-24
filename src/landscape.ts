@@ -20,13 +20,14 @@ const byProminence = [4, 3, 2, 1].map((p) => ({ key: `p${p}`, from: () => SHOW_F
 
 /**
  * 分档的几组，和城邑一样由 MapView.tsx 的 addGroup 加（每组另有一层 -sel，只画选中的那一个）。
- * land-dodge：五岳的图标先占位，城名就写不到它们上面（用法见 MapView.tsx 的 dodge）
+ * land-dodge、range-dodge：五岳的图标、山脉名的字先占位，城名就写不到它们上面（用法见 MapView.tsx 的 dodge）
  */
 export const LAND_GROUPS = {
   "lake-extent": { base: ["has", "haloKm"], tiers: byProminence },
   "land-icon": { base: ["all", isPoint, isKind("mountain", "lake"), ["has", "prominence"]], tiers: byProminence },
   "land-label": { base: ["all", isPoint, isKind("mountain", "lake", "lake-name", "island"), ["has", "prominence"]], tiers: byProminence },
   "land-dodge": { base: ["has", "major"], tiers: [{ key: "all", from: () => 0, filter: true }] },
+  "range-dodge": { base: isKind("range"), tiers: [{ key: "all", from: () => 4, filter: true }] },
   "land-name": { base: isKind("range", "sea"), tiers: [{ key: "all", from: () => 0, filter: true }] },
 };
 

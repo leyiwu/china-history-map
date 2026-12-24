@@ -110,8 +110,8 @@ const tierFilter = (g: string, t: Tier, selectedId: string | null) =>
   ["all", GROUPS[g].base, t.filter, ["!=", ["get", "id"], selectedId ?? ""]] as never;
 const selFilter = (g: string, selectedId: string | null) => ["all", GROUPS[g].base, ["==", ["get", "id"], selectedId ?? ""]] as never;
 
-/** 山川湖海的各层，一起开关（land-dodge 看不见，只占位） */
-const LAND = [...WATERS, ...RIVER_NAMES, ...Object.keys(LAND_GROUPS).filter((g) => g !== "land-dodge").flatMap(groupIds)];
+/** 山川湖海的各层，一起开关（两组 dodge 看不见，只占位） */
+const LAND = [...WATERS, ...RIVER_NAMES, ...Object.keys(LAND_GROUPS).filter((g) => !g.endsWith("-dodge")).flatMap(groupIds)];
 const HIST_LAYERS = {
   // 州界、「汉」的外缘和底色都由各州而来，和州名一起开关
   histZhou: ["regime-fill", "regime-border-band", "zhou-border", "regime-border", "regime-label", "zhou-fill", "zhou-label"],
@@ -712,6 +712,10 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
   const dodge = { ...keepout, layout: { ...keepout.layout, "icon-padding": 4 } };
   addGroup(map, seat, "hist-site-dodge", dodge, byRank.map((t) => t.key));
   addGroup(map, seat, "land-dodge", { ...dodge, layout: { ...dodge.layout, "icon-padding": 5 } });
+  // 山脉名的字垫在最底下，5 级上下会被城名盖住（「太行山」的「山」曾被「彰德」盖住），所以 4 到 6 级也占位，占到比字的半边小 1 像素。
+  // 再缩小时不占：打开全国图时写出来的名字不变；再放大，字大了，空地方也多，城名碰不上几个
+  const letters = ["interpolate", ["linear"], ["zoom"], 3, 5, 5, 8, 7, 13];
+  addGroup(map, seat, "range-dodge", { ...dodge, minzoom: 4, maxzoom: 6, layout: { ...dodge.layout, "icon-padding": letters } });
   // 选中的圆点什么名字都不能压，包括 MAY_COVER_DOTS 的几层
   addGroup(map, seat, "hist-site-dodge", { ...dodge, layout: { ...dodge.layout, "icon-allow-overlap": false } }, ["sel"]);
   addGroup(map, seat, "hist-site-label", { ...siteLabel, layout: { ...siteLabel.layout, "text-radial-offset": byNameSize((size) => RING.name / size) } }, ["sel"]);
@@ -820,6 +824,7 @@ function applyVisibility(map: MLMap, v: LayerVisibility, namesAvoidDots: boolean
   const dodge = namesAvoidDots && v.histSites && !v.modernBase;
   show(groupIds("hist-site-dodge"), dodge);
   show(groupIds("land-dodge"), keepout);
+  show(groupIds("range-dodge"), dodge && v.histRivers);
   for (const id of MAY_COVER_DOTS) map.setLayoutProperty(id, "text-overlap", dodge ? "cooperative" : undefined);
   // 圆点占掉了好些地方，就多备几处写名字，字也排紧一点（选中的那一层不变，名字写在红圈外面）
   const roomy = { "text-variable-anchor-offset": NAME_SPOTS, "text-line-height": 1, "text-padding": 1 };
