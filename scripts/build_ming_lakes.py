@@ -31,6 +31,9 @@ LAKES = {
     "chaohu": ("Chao Hu", (117.5227, 31.5282)),
     "xihai-ming": ("Qinghai Hu", (100.0, 37.0)),
 }
+# 城就在湖边、湖面抹平以后会压到城的，把城四周约 1 公里从湖面里去掉：湖 → 城的记录 id
+TOWN_ON_SHORE = {"poyanghu-ming": "hukou"}
+TOWN_DEG = 0.01
 
 
 def main():
@@ -50,6 +53,10 @@ def main():
     features = []
     for rid, (name, at) in LAKES.items():
         g = today[name].simplify(SMOOTH_DEG)
+        if rid in TOWN_ON_SHORE:
+            town = json.loads((ROOT / f"data/curated/entities/{TOWN_ON_SHORE[rid]}.json").read_text(encoding="utf-8"))
+            at_town = next(s for s in town["states"] if s["begin"] <= 1582 <= s["end"])["geometry"]["coordinates"]
+            g = g.difference(Point(at_town).buffer(TOWN_DEG, 4))
         parts = [
             Polygon(ring(p.exterior), [ring(h) for h in p.interiors if Polygon(h).area > SMALLEST_DEG2])
             for p in getattr(g, "geoms", [g])
