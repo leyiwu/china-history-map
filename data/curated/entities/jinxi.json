@@ -1,0 +1,61 @@
+{
+  "id": "jinxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金溪",
+      "trad": "金谿",
+      "pinyin": "Jinxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "金溪县",
+      "trad": "金谿縣",
+      "pinyin": "Jinxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.75,
+          27.9
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省金溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fuzhou-jiangxi",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "抚州府的县城，在府城东南面（《明史·地理志四》：「金谿府東南」）。坐标取今天的金溪县城（Wikidata Q1362463）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

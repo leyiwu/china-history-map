@@ -1,0 +1,61 @@
+{
+  "id": "taishun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泰顺",
+      "trad": "泰順",
+      "pinyin": "Taishun",
+      "begin": 1452,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "泰顺县",
+      "trad": "泰順縣",
+      "pinyin": "Taishun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1452,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1452,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7126,
+          27.5595
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省泰顺县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wenzhou",
+      "begin": 1452,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "温州府的县城，在府城西南面（《明史·地理志五》：「泰順府西南」）。1452 年设县。坐标取今天的泰顺县城（Wikidata Q701879）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

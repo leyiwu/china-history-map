@@ -1,0 +1,61 @@
+{
+  "id": "zhuxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "竹溪",
+      "trad": "竹溪",
+      "pinyin": "Zhuxi",
+      "begin": 1476,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "竹溪县",
+      "trad": "竹溪縣",
+      "pinyin": "Zhuxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1476,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1476,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7073,
+          32.3148
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省竹溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunyang",
+      "begin": 1476,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "郧阳府的县城，在府城西南面（《明史·地理志五》：「竹溪府西南」）。1476 年设县。坐标取今天的竹溪县城关镇（Wikidata Q10929514）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

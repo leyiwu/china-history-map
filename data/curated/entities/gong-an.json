@@ -1,0 +1,61 @@
+{
+  "id": "gong-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "公安",
+      "trad": "公安",
+      "pinyin": "Gong'an",
+      "begin": 1368,
+      "end": 1628,
+      "level": "县"
+    },
+    {
+      "name": "公安县",
+      "trad": "公安縣",
+      "pinyin": "Gong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1628
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1628,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2192,
+          30.0632
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省公安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangling",
+      "begin": 1368,
+      "end": 1628,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "荆州府的县城，在府城东南面（《明史·地理志五》：「公安府東南」）。1628 年县城才搬走。坐标取今天的公安县城（Wikidata Q1198857）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

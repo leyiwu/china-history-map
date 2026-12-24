@@ -1,0 +1,61 @@
+{
+  "id": "changshan-quzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "常山",
+      "trad": "常山",
+      "pinyin": "Changshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "常山县",
+      "trad": "常山縣",
+      "pinyin": "Changshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.514,
+          28.9037
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省常山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衢州府的县城，在府城西面（《明史·地理志五》：「常山府西」）。坐标取今天的常山县城（Wikidata Q1062122）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

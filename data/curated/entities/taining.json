@@ -1,0 +1,61 @@
+{
+  "id": "taining",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泰宁",
+      "trad": "泰寧",
+      "pinyin": "Taining",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "泰宁县",
+      "trad": "泰寧縣",
+      "pinyin": "Taining Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1743,
+          26.9
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省泰宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaowu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "邵武府的县城，在府城西南面（《明史·地理志六》：「泰寧府西南」）。坐标取今天的泰宁县城（Wikidata Q1375194）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

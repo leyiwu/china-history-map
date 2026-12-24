@@ -1,0 +1,61 @@
+{
+  "id": "anhua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安化",
+      "trad": "安化",
+      "pinyin": "Anhua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安化县",
+      "trad": "安化縣",
+      "pinyin": "Anhua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6398,
+          28.1419
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省安化县梅城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changsha-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "长沙府的县城，在府城西面（《明史·地理志五》：「安化府西」）。坐标取城里的安化文庙（Wikidata Q139891902）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

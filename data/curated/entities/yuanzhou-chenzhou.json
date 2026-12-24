@@ -1,0 +1,52 @@
+{
+  "id": "yuanzhou-chenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沅州",
+      "trad": "沅州",
+      "pinyin": "Yuanzhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6859,
+          27.4396
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省芷江侗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenzhou-fu",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "辰州府的州城，在府城西南面，隔二百七十里（《明史·地理志五》：「東北距府二百七十里」）。元代是沅州路，1376 年改为州。坐标取今天的芷江侗族自治县城（Wikidata Q197787）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

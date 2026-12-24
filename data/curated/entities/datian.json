@@ -1,0 +1,61 @@
+{
+  "id": "datian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大田",
+      "trad": "大田",
+      "pinyin": "Datian",
+      "begin": 1536,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "大田县",
+      "trad": "大田縣",
+      "pinyin": "Datian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1536,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1536,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8451,
+          25.6934
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省大田县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanping",
+      "begin": 1536,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延平府的县城，在府城西南面（《明史·地理志六》：「大田府西南」）。1536 年设县。坐标取今天的大田县城（Wikidata Q1172602）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

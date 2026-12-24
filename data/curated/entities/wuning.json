@@ -1,0 +1,61 @@
+{
+  "id": "wuning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武宁",
+      "trad": "武寧",
+      "pinyin": "Wuning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武宁县",
+      "trad": "武寧縣",
+      "pinyin": "Wuning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0996,
+          29.2775
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省武宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanchang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南昌府的县城，在府城西北面（《明史·地理志四》：「武寧府西北」）。坐标取 CHGIS SYS_ID 41122（武宁县，800–1911），原注「江西武宁县附近」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili4"
+  ]
+}

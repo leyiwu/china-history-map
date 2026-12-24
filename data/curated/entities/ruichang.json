@@ -1,0 +1,61 @@
+{
+  "id": "ruichang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "瑞昌",
+      "trad": "瑞昌",
+      "pinyin": "Ruichang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "瑞昌县",
+      "trad": "瑞昌縣",
+      "pinyin": "Ruichang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6611,
+          29.6792
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省瑞昌市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiujiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "九江府的县城，在府城西面（《明史·地理志四》：「瑞昌府西」）。坐标取今天的瑞昌市区（Wikidata Q1207850）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xianju",
+  "kind": "site",
+  "names": [
+    {
+      "name": "仙居",
+      "trad": "仙居",
+      "pinyin": "Xianju",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "仙居县",
+      "trad": "仙居縣",
+      "pinyin": "Xianju Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7317,
+          28.8547
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省仙居县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taizhou-zhejiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "台州府的县城，在府城西面（《明史·地理志五》写作「仙居府西南」）。坐标取 Wikidata Q28795384（仙居）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

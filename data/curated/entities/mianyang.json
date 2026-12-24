@@ -1,0 +1,61 @@
+{
+  "id": "mianyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沔阳",
+      "trad": "沔陽",
+      "pinyin": "Mianyang",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "沔阳州",
+      "trad": "沔陽州",
+      "pinyin": "Mianyang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2263,
+          30.2035
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省仙桃市沔城回族镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengtian",
+      "begin": 1531,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "承天府的州城，在府城东南面，隔三百二十五里（《明史·地理志五》：「西北距府三百二十五里」）。元代是沔阳府，1376 年改为州，1531 年改属承天府。坐标取今天的沔城回族镇（Wikidata Q11139324）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

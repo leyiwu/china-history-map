@@ -1,0 +1,52 @@
+{
+  "id": "junzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "均州",
+      "trad": "均州",
+      "pinyin": "Junzhou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1656,
+          32.6681
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省丹江口市均县镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xiangyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "襄阳府的州城，在府城西北面，隔三百九十里（《明史·地理志五》：「東南距府三百九十里」）。坐标取 CHGIS SYS_ID 45757（均州，1282–1911），原注「今湖北丹江口市西北旧均县」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili5"
+  ]
+}

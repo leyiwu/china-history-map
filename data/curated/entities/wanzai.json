@@ -1,0 +1,61 @@
+{
+  "id": "wanzai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "万载",
+      "trad": "萬載",
+      "pinyin": "Wanzai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "万载县",
+      "trad": "萬載縣",
+      "pinyin": "Wanzai Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4419,
+          28.1059
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省万载县康乐街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "袁州府的县城，在府城北面（《明史·地理志四》：「萬載府北」）。坐标取今天的康乐街道（Wikidata Q11063562）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

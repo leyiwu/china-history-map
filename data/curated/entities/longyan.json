@@ -1,0 +1,61 @@
+{
+  "id": "longyan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙岩",
+      "trad": "龍巖",
+      "pinyin": "Longyan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "龙岩县",
+      "trad": "龍巖縣",
+      "pinyin": "Longyan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0244,
+          25.0881
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省龙岩市新罗区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "漳州府的县城，在府城西面（《明史·地理志六》：「龍巖府西」）。坐标取今天的龙岩市区（Wikidata Q68862）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

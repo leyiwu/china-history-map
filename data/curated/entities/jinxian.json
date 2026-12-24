@@ -1,0 +1,61 @@
+{
+  "id": "jinxian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "进贤",
+      "trad": "進賢",
+      "pinyin": "Jinxian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "进贤县",
+      "trad": "進賢縣",
+      "pinyin": "Jinxian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2636,
+          28.3672
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省进贤县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanchang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南昌府的县城，在府城东南面（《明史·地理志四》：「進賢府東南」）。坐标取今天的进贤县城（Wikidata Q31855334）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

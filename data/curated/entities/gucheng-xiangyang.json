@@ -1,0 +1,61 @@
+{
+  "id": "gucheng-xiangyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "谷城",
+      "trad": "穀城",
+      "pinyin": "Gucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "谷城县",
+      "trad": "穀城縣",
+      "pinyin": "Gucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6505,
+          32.2674
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省谷城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xiangyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "襄阳府的县城，在府城西面偏北（《明史·地理志五》：「谷城府西少北」）。坐标取今天的谷城县城关镇（Wikidata Q10929532）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

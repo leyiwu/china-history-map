@@ -1,0 +1,61 @@
+{
+  "id": "jing-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "靖安",
+      "trad": "靖安",
+      "pinyin": "Jing'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "靖安县",
+      "trad": "靖安縣",
+      "pinyin": "Jing'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3625,
+          28.8646
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省靖安县双溪镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanchang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南昌府的县城，在府城西北面（《明史·地理志四》：「靖安府西北」）。坐标取今天的双溪镇（Wikidata Q10912346）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "leping-raozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐平",
+      "trad": "樂平",
+      "pinyin": "Leping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "乐平县",
+      "trad": "樂平縣",
+      "pinyin": "Leping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1203,
+          28.9632
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省乐平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "raozhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "饶州府的县城，在府城东面（《明史·地理志四》：「樂平府東」）。洪武初年由州改县。坐标取今天的乐平市区（Wikidata Q1335313）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

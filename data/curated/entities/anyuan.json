@@ -1,0 +1,61 @@
+{
+  "id": "anyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安远",
+      "trad": "安遠",
+      "pinyin": "Anyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安远县",
+      "trad": "安遠縣",
+      "pinyin": "Anyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3893,
+          25.1412
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省安远县欣山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城南面（《明史·地理志四》：「安遠府南」）。坐标取今天的欣山镇（Wikidata Q11122660）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

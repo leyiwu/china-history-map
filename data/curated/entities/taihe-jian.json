@@ -1,0 +1,70 @@
+{
+  "id": "taihe-jian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泰和",
+      "trad": "泰和",
+      "pinyin": "Taihe",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "泰和县",
+      "trad": "泰和縣",
+      "pinyin": "Taihe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "太和州",
+      "trad": "太和州",
+      "pinyin": "Taihe Zhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9167,
+          26.7833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省泰和县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "吉安府的县城，在府城南面偏西（《明史·地理志四》：「泰和府南少西」）。元代叫太和州，1369 年改名。坐标取今天的泰和县城（Wikidata Q1375378）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yongfu-fuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永福",
+      "trad": "永福",
+      "pinyin": "Yongfu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永福县",
+      "trad": "永福縣",
+      "pinyin": "Yongfu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.9314,
+          25.8667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省永泰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "houguan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福州府的县城，在府城西南面（《明史·地理志六》：「永福府西南」）。坐标取今天的永泰县城（Wikidata Q1374876）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

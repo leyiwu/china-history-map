@@ -1,0 +1,61 @@
+{
+  "id": "chongyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇义",
+      "trad": "崇義",
+      "pinyin": "Chongyi",
+      "begin": 1519,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "崇义县",
+      "trad": "崇義縣",
+      "pinyin": "Chongyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1519,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1519,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3011,
+          25.7004
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省崇义县横水镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-an",
+      "begin": 1519,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南安府的县城，在府城北面（《明史·地理志四》：「崇義府北」）。1519 年设县。坐标取今天的横水镇（Wikidata Q31853578）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

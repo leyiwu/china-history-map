@@ -1,0 +1,61 @@
+{
+  "id": "fenyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "分宜",
+      "trad": "分宜",
+      "pinyin": "Fenyi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "分宜县",
+      "trad": "分宜縣",
+      "pinyin": "Fenyi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6936,
+          27.767
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省分宜县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "袁州府的县城，在府城东面（《明史·地理志四》：「分宜府東」）。坐标取 CHGIS SYS_ID 40970（分宜县，984–1911），原注「江西分宜县东南江口水库中北部」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "zaoyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "枣阳",
+      "trad": "棗陽",
+      "pinyin": "Zaoyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "枣阳县",
+      "trad": "棗陽縣",
+      "pinyin": "Zaoyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7581,
+          32.1287
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省枣阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xiangyang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "襄阳府的县城，在府城东北面（《明史·地理志五》：「棗陽府東北」）。1377 年裁撤，后来复设。坐标取今天的枣阳市区（Wikidata Q147171）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

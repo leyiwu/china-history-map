@@ -1,0 +1,61 @@
+{
+  "id": "changning-hengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "常宁",
+      "trad": "常寧",
+      "pinyin": "Changning",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "常宁县",
+      "trad": "常寧縣",
+      "pinyin": "Changning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3913,
+          26.4103
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省常宁市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hengzhou",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衡州府的县城，在府城南面（《明史·地理志五》：「常寧府南」）。1370 年由州改县。坐标取今天的常宁市区（Wikidata Q574675）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

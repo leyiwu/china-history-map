@@ -1,0 +1,61 @@
+{
+  "id": "baokang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "保康",
+      "trad": "保康",
+      "pinyin": "Baokang",
+      "begin": 1497,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "保康县",
+      "trad": "保康縣",
+      "pinyin": "Baokang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1497,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1497,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2568,
+          31.8782
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省保康县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunyang",
+      "begin": 1497,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "郧阳府的县城，在府城东南面（《明史·地理志五》：「保康府東南」）。1497 年设县。坐标取今天的保康县城关镇（Wikidata Q10929365）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

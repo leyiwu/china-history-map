@@ -1,0 +1,61 @@
+{
+  "id": "hengshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "衡山",
+      "trad": "衡山",
+      "pinyin": "Hengshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "衡山县",
+      "trad": "衡山縣",
+      "pinyin": "Hengshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8636,
+          27.2402
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省衡山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hengzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衡州府的县城，在府城东北面（《明史·地理志五》：「衡山府東北」）。坐标取今天的开云镇（Wikidata Q11065642）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

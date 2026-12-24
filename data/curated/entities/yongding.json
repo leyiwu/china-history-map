@@ -1,0 +1,61 @@
+{
+  "id": "yongding",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永定",
+      "trad": "永定",
+      "pinyin": "Yongding",
+      "begin": 1478,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永定县",
+      "trad": "永定縣",
+      "pinyin": "Yongding Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1478,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1478,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7244,
+          24.7229
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省龙岩市永定区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tingzhou",
+      "begin": 1478,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汀州府的县城，在府城南面（《明史·地理志六》：「永定府南」）。1478 年设县。坐标取今天的永定区（Wikidata Q1335184）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

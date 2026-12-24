@@ -1,0 +1,61 @@
+{
+  "id": "chenxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "辰溪",
+      "trad": "辰溪",
+      "pinyin": "Chenxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "辰溪县",
+      "trad": "辰溪縣",
+      "pinyin": "Chenxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1917,
+          28.0084
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省辰溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "辰州府的县城，在府城西南面（《明史·地理志五》：「辰溪府西南」）。坐标取今天的辰溪县城（Wikidata Q1199540）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

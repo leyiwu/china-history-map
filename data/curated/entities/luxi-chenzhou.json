@@ -1,0 +1,70 @@
+{
+  "id": "luxi-chenzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "卢溪",
+      "trad": "盧溪",
+      "pinyin": "Luxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "卢溪县",
+      "trad": "盧溪縣",
+      "pinyin": "Luxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "泸溪",
+      "trad": "瀘溪",
+      "pinyin": "Luxi",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.1534,
+          28.2652
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省泸溪县武溪镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "辰州府的县城，在府城西面偏南（《明史·地理志五》：「盧溪府西少南」）。坐标取今天的武溪镇（Wikidata Q11124775）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

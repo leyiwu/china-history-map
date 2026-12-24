@@ -1,0 +1,61 @@
+{
+  "id": "hui-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "惠安",
+      "trad": "惠安",
+      "pinyin": "Hui'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "惠安县",
+      "trad": "惠安縣",
+      "pinyin": "Hui'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7968,
+          25.0342
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省惠安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泉州府的县城，在府城东北面（《明史·地理志六》：「惠安府東北」）。坐标取今天的惠安县城（Wikidata Q1374978）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "wukang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武康",
+      "trad": "武康",
+      "pinyin": "Wukang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武康县",
+      "trad": "武康縣",
+      "pinyin": "Wukang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9631,
+          30.5381
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省德清县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "湖州府的县城，在府城西南面（《明史·地理志五》：「武康府西南」）。坐标取今天的德清县城（Wikidata Q112299466）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

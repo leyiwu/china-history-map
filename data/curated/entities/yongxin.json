@@ -1,0 +1,61 @@
+{
+  "id": "yongxin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永新",
+      "trad": "永新",
+      "pinyin": "Yongxin",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永新县",
+      "trad": "永新縣",
+      "pinyin": "Yongxin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2333,
+          26.95
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省永新县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "吉安府的县城，在府城西南面（《明史·地理志四》：「永新府西南」）。1369 年由州改县。坐标取今天的永新县城（Wikidata Q257817）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

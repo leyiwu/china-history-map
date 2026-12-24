@@ -1,0 +1,61 @@
+{
+  "id": "shangyu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上虞",
+      "trad": "上虞",
+      "pinyin": "Shangyu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上虞县",
+      "trad": "上虞縣",
+      "pinyin": "Shangyu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9752,
+          29.9509
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省绍兴市上虞区丰惠镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaoxing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "绍兴府的县城，在府城东面（《明史·地理志五》：「上虞府東」）。坐标取今天的丰惠镇（Wikidata Q10876944）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

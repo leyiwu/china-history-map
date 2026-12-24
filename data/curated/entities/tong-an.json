@@ -1,0 +1,61 @@
+{
+  "id": "tong-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "同安",
+      "trad": "同安",
+      "pinyin": "Tong'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "同安县",
+      "trad": "同安縣",
+      "pinyin": "Tong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1437,
+          24.7254
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省厦门市同安区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泉州府的县城，在府城西南面（《明史·地理志六》：「同安府西南」）。坐标取今天的同安区（Wikidata Q1025342）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

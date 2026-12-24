@@ -1,0 +1,61 @@
+{
+  "id": "xincheng-jianchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新城",
+      "trad": "新城",
+      "pinyin": "Xincheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新城县",
+      "trad": "新城縣",
+      "pinyin": "Xincheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.91,
+          27.2942
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省黎川县日峰镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianchang-jiangxi",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建昌府的县城，在府城东南面（《明史·地理志四》：「新城府東南」）。坐标取今天的日峰镇（Wikidata Q11086124）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

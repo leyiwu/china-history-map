@@ -1,0 +1,61 @@
+{
+  "id": "lianjiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "连江",
+      "trad": "連江",
+      "pinyin": "Lianjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "连江县",
+      "trad": "連江縣",
+      "pinyin": "Lianjiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.535,
+          26.2008
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省连江县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "houguan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福州府的县城，在府城东北面（《明史·地理志六》：「連江府東北」）。坐标取今天的连江县城（Wikidata Q204827）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

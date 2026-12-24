@@ -1,0 +1,61 @@
+{
+  "id": "jiayu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嘉鱼",
+      "trad": "嘉魚",
+      "pinyin": "Jiayu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "嘉鱼县",
+      "trad": "嘉魚縣",
+      "pinyin": "Jiayu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9263,
+          29.9736
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省嘉鱼县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuchang-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "武昌府的县城，在府城西南面（《明史·地理志五》：「嘉魚府西南」）。坐标取今天的嘉鱼县城（Wikidata Q1236870）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

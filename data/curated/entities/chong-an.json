@@ -1,0 +1,61 @@
+{
+  "id": "chong-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇安",
+      "trad": "崇安",
+      "pinyin": "Chong'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "崇安县",
+      "trad": "崇安縣",
+      "pinyin": "Chong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0318,
+          27.7576
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省武夷山市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianning",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建宁府的县城，在府城西北面（《明史·地理志六》：「崇安府西北」）。坐标取今天的崇安街道（Wikidata Q11052789）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

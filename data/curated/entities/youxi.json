@@ -1,0 +1,61 @@
+{
+  "id": "youxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "尤溪",
+      "trad": "尤溪",
+      "pinyin": "Youxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "尤溪县",
+      "trad": "尤溪縣",
+      "pinyin": "Youxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1829,
+          26.172
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省尤溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延平府的县城，在府城南面（《明史·地理志六》：「尤溪府南」）。坐标取今天的尤溪县城关镇（Wikidata Q10929420）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

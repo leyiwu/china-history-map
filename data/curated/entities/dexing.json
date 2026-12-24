@@ -1,0 +1,61 @@
+{
+  "id": "dexing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "德兴",
+      "trad": "德興",
+      "pinyin": "Dexing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "德兴县",
+      "trad": "德興縣",
+      "pinyin": "Dexing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5786,
+          28.9464
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省德兴市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "raozhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "饶州府的县城，在府城东面（《明史·地理志四》：「德興府東」）。坐标取今天的德兴市区（Wikidata Q1207214）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jinyun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "缙云",
+      "trad": "縉雲",
+      "pinyin": "Jinyun",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "缙云县",
+      "trad": "縉雲縣",
+      "pinyin": "Jinyun Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0735,
+          28.6578
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省缙云县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuzhou-zhejiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "处州府的县城，在府城北面（《明史·地理志五》：「縉雲府北」）。坐标取今天的缙云县城（Wikidata Q1335083）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "qizhou-huangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蕲州",
+      "trad": "蘄州",
+      "pinyin": "Qizhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3375,
+          30.0769
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省蕲春县蕲州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huangzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "黄州府的州城，在府城东面，隔二百十里（《明史·地理志五》：「西距府二百十里」）。元代是蕲州路，1376 年改为州。坐标取今天的蕲州镇（Wikidata Q14135188）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

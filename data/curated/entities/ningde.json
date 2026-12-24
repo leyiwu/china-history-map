@@ -1,0 +1,61 @@
+{
+  "id": "ningde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁德",
+      "trad": "寧德",
+      "pinyin": "Ningde",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁德县",
+      "trad": "寧德縣",
+      "pinyin": "Ningde Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5228,
+          26.6617
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省宁德市蕉城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "funing",
+      "begin": 1473,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福宁州的县城，在州城西南面（《明史·地理志六》：「寧德州西南」）。1473 年改属福宁州。坐标取今天的宁德市区（Wikidata Q68919）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

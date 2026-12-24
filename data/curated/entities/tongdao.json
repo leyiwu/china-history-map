@@ -1,0 +1,61 @@
+{
+  "id": "tongdao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "通道",
+      "trad": "通道",
+      "pinyin": "Tongdao",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "通道县",
+      "trad": "通道縣",
+      "pinyin": "Tongdao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6281,
+          26.3194
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省通道侗族自治县县溪镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhou-huguang",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "靖州的县城，在州城南面（《明史·地理志五》：「通道州南」）。1377 年裁撤，1380 年复设。坐标取今天的县溪镇（Wikidata Q10911498）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

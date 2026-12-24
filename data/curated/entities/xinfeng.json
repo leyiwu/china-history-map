@@ -1,0 +1,61 @@
+{
+  "id": "xinfeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "信丰",
+      "trad": "信豐",
+      "pinyin": "Xinfeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "信丰县",
+      "trad": "信豐縣",
+      "pinyin": "Xinfeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9289,
+          25.3732
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省信丰县嘉定镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城东南面（《明史·地理志四》：「信豐府東南」）。坐标取今天的嘉定镇（Wikidata Q31853447）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

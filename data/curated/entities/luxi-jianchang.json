@@ -1,0 +1,61 @@
+{
+  "id": "luxi-jianchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "泸溪",
+      "trad": "瀘溪",
+      "pinyin": "Luxi",
+      "begin": 1578,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "泸溪县",
+      "trad": "瀘溪縣",
+      "pinyin": "Luxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1578,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1578,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0667,
+          27.7119
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省资溪县鹤城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianchang-jiangxi",
+      "begin": 1578,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建昌府的县城，在府城东面（《明史·地理志四》写作「瀘溪府東南」）。1578 年设县。坐标取今天的鹤城镇（Wikidata Q11174670）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

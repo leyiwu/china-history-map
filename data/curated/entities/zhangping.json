@@ -1,0 +1,61 @@
+{
+  "id": "zhangping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "漳平",
+      "trad": "漳平",
+      "pinyin": "Zhangping",
+      "begin": 1470,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "漳平县",
+      "trad": "漳平縣",
+      "pinyin": "Zhangping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1470,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1470,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.4148,
+          25.2938
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省漳平市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangzhou",
+      "begin": 1470,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "漳州府的县城，在府城西北面（《明史·地理志六》：「漳平府西北」）。1470 年设县。坐标取今天的漳平市区（Wikidata Q197378）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

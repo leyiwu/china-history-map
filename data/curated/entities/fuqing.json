@@ -1,0 +1,61 @@
+{
+  "id": "fuqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "福清",
+      "trad": "福清",
+      "pinyin": "Fuqing",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "福清县",
+      "trad": "福清縣",
+      "pinyin": "Fuqing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3735,
+          25.7232
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省福清市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "houguan",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福州府的县城，在府城南面偏东（《明史·地理志六》：「福清府南少東」）。1369 年由州改县。坐标取今天的福清市区（Wikidata Q262208）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

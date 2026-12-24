@@ -9,6 +9,32 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "夷陵",
+      "trad": "夷陵",
+      "pinyin": "Yiling",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "夷陵州",
+      "trad": "夷陵州",
+      "pinyin": "Yiling Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "峡州",
+      "trad": "峽州",
+      "pinyin": "Xiazhou",
+      "alias": true,
+      "note": "旧称，元代叫峡州路",
+      "begin": 1376,
+      "end": 1644
     }
   ],
   "states": [
@@ -26,14 +52,44 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2803,
+          30.7083
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "湖北宜昌市东南"
   },
-  "notes": "南郡属县。章武二年（222 年）刘备「連圍至夷陵界」，为陆逊所败（《三国志·陆逊传》）。 坐标依据：CHGIS SYS_ID 45796（夷陵县，131–221）。",
+  "notes": "南郡属县。章武二年（222 年）刘备「連圍至夷陵界」，为陆逊所败（《三国志·陆逊传》）。 坐标依据：CHGIS SYS_ID 45796（夷陵县，131–221）。 明代：夷陵州，荆州府的州城，在府城西面，隔三百四十里（《明史·地理志五》：「東距府三百四十里」）。元代叫峡州，1376 年改名。坐标取今天的宜昌市区（Wikidata Q71266）。",
   "sources": [
     "chgis-cnty",
-    "sgz-58"
+    "sgz-58",
+    "wikidata",
+    "mingshi-dili5"
+  ],
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangling",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
   ]
 }

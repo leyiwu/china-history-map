@@ -1,0 +1,61 @@
+{
+  "id": "anren-raozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安仁",
+      "trad": "安仁",
+      "pinyin": "Anren",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安仁县",
+      "trad": "安仁縣",
+      "pinyin": "Anren Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9106,
+          28.4024
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省鹰潭市余江区锦江镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "raozhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "饶州府的县城，在府城南面偏东（《明史·地理志四》：「安仁府南少東」）。坐标取今天的锦江镇（Wikidata Q14547592）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

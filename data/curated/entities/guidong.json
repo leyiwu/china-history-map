@@ -1,0 +1,61 @@
+{
+  "id": "guidong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桂东",
+      "trad": "桂東",
+      "pinyin": "Guidong",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "桂东县",
+      "trad": "桂東縣",
+      "pinyin": "Guidong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9406,
+          26.079
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省桂东县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "郴州的县城，在州城东面（《明史·地理志五》：「桂東州東」）。坐标取今天的桂东城关镇（Wikidata Q31853638）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

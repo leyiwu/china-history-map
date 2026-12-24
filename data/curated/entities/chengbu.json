@@ -1,0 +1,61 @@
+{
+  "id": "chengbu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "城步",
+      "trad": "城步",
+      "pinyin": "Chengbu",
+      "begin": 1504,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "城步县",
+      "trad": "城步縣",
+      "pinyin": "Chengbu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1504,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1504,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3085,
+          26.3627
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省城步苗族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoqing",
+      "begin": 1504,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "宝庆府的县城，在府城西南面（《明史·地理志五》：「城步府西南」）。1504 年设县。坐标取今天的城步苗族自治县城（Wikidata Q1069937）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

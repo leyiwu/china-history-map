@@ -1,0 +1,61 @@
+{
+  "id": "yunhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "云和",
+      "trad": "雲和",
+      "pinyin": "Yunhe",
+      "begin": 1451,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "云和县",
+      "trad": "雲和縣",
+      "pinyin": "Yunhe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1451,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1451,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5658,
+          28.1128
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省云和县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuzhou-zhejiang",
+      "begin": 1451,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "处州府的县城，在府城西南面（《明史·地理志五》：「雲和府西南」）。1451 年设县。坐标取今天的云和县城（Wikidata Q1335038）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

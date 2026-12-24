@@ -1,0 +1,61 @@
+{
+  "id": "ruijin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "瑞金",
+      "trad": "瑞金",
+      "pinyin": "Ruijin",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "瑞金县",
+      "trad": "瑞金縣",
+      "pinyin": "Ruijin Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0333,
+          25.8833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省瑞金市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城东面（《明史·地理志四》：「瑞金府東」）。坐标取今天的瑞金市区（Wikidata Q1025459）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

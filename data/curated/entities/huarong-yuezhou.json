@@ -1,0 +1,61 @@
+{
+  "id": "huarong-yuezhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "华容",
+      "trad": "華容",
+      "pinyin": "Huarong",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "华容县",
+      "trad": "華容縣",
+      "pinyin": "Huarong Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5484,
+          29.5189
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省华容县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baqiu-yueyang",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "岳州府的县城，在府城西北面（《明史·地理志五》：「華容府西北」）。坐标取今天的华容城关镇（Wikidata Q31853479）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

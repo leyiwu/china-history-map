@@ -1,0 +1,61 @@
+{
+  "id": "huangyan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黄岩",
+      "trad": "黃岩",
+      "pinyin": "Huangyan",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "黄岩县",
+      "trad": "黃岩縣",
+      "pinyin": "Huangyan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2635,
+          28.6461
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省台州市黄岩区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taizhou-zhejiang",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "台州府的县城，在府城东南面（《明史·地理志五》：「黃岩府東南」）。1370 年由州改县。坐标取今天的东城街道（Wikidata Q10869878）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

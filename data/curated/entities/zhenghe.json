@@ -1,0 +1,61 @@
+{
+  "id": "zhenghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "政和",
+      "trad": "政和",
+      "pinyin": "Zhenghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "政和县",
+      "trad": "政和縣",
+      "pinyin": "Zhenghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8524,
+          27.3678
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省政和县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianning",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建宁府的县城，在府城东面（《明史·地理志六》：「政和府東」）。坐标取今天的政和县城（Wikidata Q197680）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

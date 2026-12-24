@@ -1,0 +1,61 @@
+{
+  "id": "ningyang-zhangzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁洋",
+      "trad": "寧洋",
+      "pinyin": "Ningyang",
+      "begin": 1566,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁洋县",
+      "trad": "寧洋縣",
+      "pinyin": "Ningyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1566,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1566,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.3626,
+          25.6117
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省漳平市双洋镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangzhou",
+      "begin": 1566,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "漳州府的县城，在府城西北面（《明史·地理志六》：「寧洋府西北」）。1566 年设县。坐标取今天的双洋镇（Wikidata Q10912256）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

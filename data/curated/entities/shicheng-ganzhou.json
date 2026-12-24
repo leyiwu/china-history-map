@@ -1,0 +1,61 @@
+{
+  "id": "shicheng-ganzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石城",
+      "trad": "石城",
+      "pinyin": "Shicheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "石城县",
+      "trad": "石城縣",
+      "pinyin": "Shicheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.335,
+          26.3292
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省石城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城东北面（《明史·地理志四》：「石城府東北」）。坐标取今天的石城县城（Wikidata Q1335761）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -9,6 +9,14 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "归州",
+      "trad": "歸州",
+      "pinyin": "Guizhou",
+      "begin": 1561,
+      "end": 1644,
+      "level": "州城"
     }
   ],
   "states": [
@@ -26,6 +34,23 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1561,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6942,
+          30.9996
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
@@ -40,12 +65,22 @@
       "sourceIds": [
         "hhs-jgz4"
       ]
+    },
+    {
+      "type": "part_of",
+      "target": "jiangling",
+      "begin": 1561,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
     }
   ],
-  "notes": "南郡属县。章武二年（222 年）刘备伐吴，「自秭歸率諸將進軍，緣山截嶺，於夷道猇亭駐營」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 45809（秭归县，-202–560）。",
+  "notes": "南郡属县。章武二年（222 年）刘备伐吴，「自秭歸率諸將進軍，緣山截嶺，於夷道猇亭駐營」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 45809（秭归县，-202–560）。 明代：归州，荆州府的州城，在府城西面，隔五百二十里（《明史·地理志五》：「東距府五百二十里」）。1376 年降为县，1380 年又升为州；州城一度在江南，1561 年「復還江北舊治」，就是这里。坐标取 CHGIS SYS_ID 45817（归州，1561–1727），原注「今湖北秭归县」。",
   "sources": [
     "chgis-cnty",
     "hhs-jgz4",
-    "sgz-32"
+    "sgz-32",
+    "mingshi-dili5"
   ]
 }

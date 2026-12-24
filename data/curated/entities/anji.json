@@ -1,0 +1,61 @@
+{
+  "id": "anji",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安吉",
+      "trad": "安吉",
+      "pinyin": "Anji",
+      "begin": 1506,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "安吉州",
+      "trad": "安吉州",
+      "pinyin": "Anji Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1506,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1506,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6864,
+          30.7125
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省安吉县安城"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huzhou",
+      "begin": 1506,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "湖州府的州城，在府城西南面，隔二十里（《明史·地理志五》：「東北距府二十里」）。1506 年由县升为州。坐标取安城城墙（Wikidata Q10946511）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

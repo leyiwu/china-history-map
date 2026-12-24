@@ -1,0 +1,61 @@
+{
+  "id": "wugang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武冈",
+      "trad": "武岡",
+      "pinyin": "Wugang",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "武冈州",
+      "trad": "武岡州",
+      "pinyin": "Wugang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.6293,
+          26.7345
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省武冈市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baoqing",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "宝庆府的州城，在府城西面，隔二百八十里（《明史·地理志五》：「東距府二百八十里」）。元代是武冈路，1376 年改为州。坐标取今天的武冈市区（Wikidata Q1344873）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

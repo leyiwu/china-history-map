@@ -1,0 +1,61 @@
+{
+  "id": "mayang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "麻阳",
+      "trad": "麻陽",
+      "pinyin": "Mayang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "麻阳县",
+      "trad": "麻陽縣",
+      "pinyin": "Mayang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.6059,
+          27.7149
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省麻阳苗族自治县锦和镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "辰州府沅州的县城，在州城北面偏西（《明史·地理志五》：「麻陽州北少西」）。坐标取今天的锦和镇（Wikidata Q14296045）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

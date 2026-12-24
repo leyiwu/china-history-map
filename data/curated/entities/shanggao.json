@@ -1,0 +1,61 @@
+{
+  "id": "shanggao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上高",
+      "trad": "上高",
+      "pinyin": "Shanggao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上高县",
+      "trad": "上高縣",
+      "pinyin": "Shanggao Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9294,
+          28.2382
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省上高县敖阳街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ruizhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "瑞州府的县城，在府城西南面（《明史·地理志四》：「上高府西南」）。坐标取今天的敖阳街道（Wikidata Q11079189）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

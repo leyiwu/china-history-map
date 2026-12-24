@@ -1,0 +1,61 @@
+{
+  "id": "shouning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "寿宁",
+      "trad": "壽寧",
+      "pinyin": "Shouning",
+      "begin": 1455,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "寿宁县",
+      "trad": "壽寧縣",
+      "pinyin": "Shouning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1455,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1455,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5097,
+          27.4571
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省寿宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianning",
+      "begin": 1455,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建宁府的县城，在府城东面（《明史·地理志六》：「壽寧府東」）。1455 年设县。坐标取今天的寿宁县城（Wikidata Q1149660）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

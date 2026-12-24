@@ -1,0 +1,61 @@
+{
+  "id": "pinghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平和",
+      "trad": "平和",
+      "pinyin": "Pinghe",
+      "begin": 1519,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平和县",
+      "trad": "平和縣",
+      "pinyin": "Pinghe Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1519,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1519,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0192,
+          24.2558
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省平和县九峰镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangzhou",
+      "begin": 1519,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "漳州府的县城，在府城西南面（《明史·地理志六》：「平和府西南」）。1519 年设县。坐标取城里的平和城隍庙（Wikidata Q11060755）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

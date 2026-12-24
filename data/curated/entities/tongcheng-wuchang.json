@@ -1,0 +1,61 @@
+{
+  "id": "tongcheng-wuchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "通城",
+      "trad": "通城",
+      "pinyin": "Tongcheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "通城县",
+      "trad": "通城縣",
+      "pinyin": "Tongcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8069,
+          29.2491
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省通城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuchang-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "武昌府的县城，在府城西南面（《明史·地理志五》：「通城府西南」）。坐标取今天的通城县城（Wikidata Q1356459）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yiyang-guangxin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "弋阳",
+      "trad": "弋陽",
+      "pinyin": "Yiyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "弋阳县",
+      "trad": "弋陽縣",
+      "pinyin": "Yiyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.431,
+          28.4028
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省弋阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广信府的县城，在府城西面（《明史·地理志四》：「弋陽府西」）。坐标取今天的弋阳县城（Wikidata Q611478）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

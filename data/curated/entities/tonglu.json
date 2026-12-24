@@ -1,0 +1,61 @@
+{
+  "id": "tonglu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桐庐",
+      "trad": "桐廬",
+      "pinyin": "Tonglu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "桐庐县",
+      "trad": "桐廬縣",
+      "pinyin": "Tonglu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6872,
+          29.7953
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省桐庐县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-zhejiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "严州府的县城，在府城东北面（《明史·地理志五》：「桐廬府東北」）。坐标取今天的桐庐县城（Wikidata Q112342616）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "jishui",
+  "kind": "site",
+  "names": [
+    {
+      "name": "吉水",
+      "trad": "吉水",
+      "pinyin": "Jishui",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "吉水县",
+      "trad": "吉水縣",
+      "pinyin": "Jishui Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1302,
+          27.2169
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省吉水县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "吉安府的县城，在府城东北面（《明史·地理志四》：「吉水府東北」）。1369 年由州改县。坐标取今天的吉水县城（Wikidata Q1356384）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

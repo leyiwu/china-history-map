@@ -1,0 +1,70 @@
+{
+  "id": "fengcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "丰城",
+      "trad": "豐城",
+      "pinyin": "Fengcheng",
+      "begin": 1376,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "丰城县",
+      "trad": "豐城縣",
+      "pinyin": "Fengcheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "富州",
+      "trad": "富州",
+      "pinyin": "Fuzhou",
+      "alias": true,
+      "note": "旧称，元代的州名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7833,
+          28.1958
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省丰城市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanchang",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南昌府的县城，在府城南面偏西（《明史·地理志四》：「豐城府南少西」）。元代叫富州，1376 年改名。坐标取今天的丰城市区（Wikidata Q1375351）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

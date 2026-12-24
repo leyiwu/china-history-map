@@ -1,0 +1,61 @@
+{
+  "id": "nanwei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南渭",
+      "trad": "南渭",
+      "pinyin": "Nanwei",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "南渭州",
+      "trad": "南渭州",
+      "pinyin": "Nanwei Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.7261,
+          28.7605
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省永顺县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongshun",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "永顺宣慰司的州城，在司城西南面（《明史·地理志五》写作「南渭州司西」）。1369 年设州。坐标取 CHGIS SYS_ID 42059（南渭州，1369–1728），原注「湖南永顺县西南」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili5"
+  ]
+}

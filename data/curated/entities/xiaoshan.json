@@ -1,0 +1,61 @@
+{
+  "id": "xiaoshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "萧山",
+      "trad": "蕭山",
+      "pinyin": "Xiaoshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "萧山县",
+      "trad": "蕭山縣",
+      "pinyin": "Xiaoshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2695,
+          30.163
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省杭州市萧山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaoxing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "绍兴府的县城，在府城西北面（《明史·地理志五》：「蕭山府西北」）。坐标取今天的城厢街道（Wikidata Q10929682）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

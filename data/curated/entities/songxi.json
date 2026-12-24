@@ -1,0 +1,61 @@
+{
+  "id": "songxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "松溪",
+      "trad": "松溪",
+      "pinyin": "Songxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "松溪县",
+      "trad": "松溪縣",
+      "pinyin": "Songxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7794,
+          27.5274
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省松溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianning",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建宁府的县城，在府城东北面（《明史·地理志六》写作「松溪府東」）。坐标取今天的松溪县城（Wikidata Q1338228）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

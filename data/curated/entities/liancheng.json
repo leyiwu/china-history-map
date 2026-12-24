@@ -1,0 +1,70 @@
+{
+  "id": "liancheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "连城",
+      "trad": "連城",
+      "pinyin": "Liancheng",
+      "begin": 1384,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "连城县",
+      "trad": "連城縣",
+      "pinyin": "Liancheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1384,
+      "end": 1644
+    },
+    {
+      "name": "莲城",
+      "trad": "蓮城",
+      "pinyin": "Liancheng",
+      "alias": true,
+      "note": "原来的写法，1384 年以后才改",
+      "begin": 1368,
+      "end": 1384
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7499,
+          25.7126
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省连城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tingzhou",
+      "begin": 1384,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汀州府的县城，在府城东南面（《明史·地理志六》：「連城府東南」）。原来写「莲城」，1384 年以后才改成「连城」。坐标取今天的连城县城（Wikidata Q1209125）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dong-an-yongzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东安",
+      "trad": "東安",
+      "pinyin": "Dong'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东安县",
+      "trad": "東安縣",
+      "pinyin": "Dong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2407,
+          26.331
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省东安县紫溪市镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "永州府的县城，在府城西北面（《明史·地理志五》：「東安府西北」）。坐标取今天的紫溪市镇（Wikidata Q14283392）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

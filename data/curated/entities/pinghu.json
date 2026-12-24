@@ -1,0 +1,61 @@
+{
+  "id": "pinghu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平湖",
+      "trad": "平湖",
+      "pinyin": "Pinghu",
+      "begin": 1430,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "平湖县",
+      "trad": "平湖縣",
+      "pinyin": "Pinghu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0173,
+          30.6918
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省平湖市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiaxing",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉兴府的县城，在府城东面（《明史·地理志五》：「平湖府東」）。1430 年设县。坐标取今天的当湖街道（Wikidata Q11069504）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

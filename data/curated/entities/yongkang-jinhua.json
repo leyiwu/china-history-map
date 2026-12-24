@@ -1,0 +1,61 @@
+{
+  "id": "yongkang-jinhua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永康",
+      "trad": "永康",
+      "pinyin": "Yongkang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永康县",
+      "trad": "永康縣",
+      "pinyin": "Yongkang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.0284,
+          28.9008
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省永康市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinhua",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "金华府的县城，在府城东南面（《明史·地理志五》：「永康府東南」）。坐标取今天的永康市区（Wikidata Q1285102）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

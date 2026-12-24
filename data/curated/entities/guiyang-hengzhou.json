@@ -1,0 +1,61 @@
+{
+  "id": "guiyang-hengzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桂阳",
+      "trad": "桂陽",
+      "pinyin": "Guiyang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "桂阳州",
+      "trad": "桂陽州",
+      "pinyin": "Guiyang Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7283,
+          25.7486
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省桂阳县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hengzhou",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "衡州府的州城，在府城东南面，隔三百里（《明史·地理志五》：「西北距府三百里」）。1376 年降为县，1380 年又升为州。坐标取今天的桂阳县城（Wikidata Q1338770）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "longyou-quzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙游",
+      "trad": "龍游",
+      "pinyin": "Longyou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "龙游县",
+      "trad": "龍游縣",
+      "pinyin": "Longyou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1672,
+          29.0311
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省龙游县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衢州府的县城，在府城东面（《明史·地理志五》：「龍遊府東」）。坐标取今天的龙游县城（Wikidata Q922280）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lanxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兰溪",
+      "trad": "蘭谿",
+      "pinyin": "Lanxi",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兰溪县",
+      "trad": "蘭谿縣",
+      "pinyin": "Lanxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4722,
+          29.2167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省兰溪市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinhua",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "金华府的县城，在府城西面（《明史·地理志五》：「蘭谿府西」）。1370 年由州改县。坐标取今天的兰溪市区（Wikidata Q1023793）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

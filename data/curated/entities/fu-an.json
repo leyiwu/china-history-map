@@ -1,0 +1,61 @@
+{
+  "id": "fu-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "福安",
+      "trad": "福安",
+      "pinyin": "Fu'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "福安县",
+      "trad": "福安縣",
+      "pinyin": "Fu'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6333,
+          27.1
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省福安市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "funing",
+      "begin": 1473,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福宁州的县城，在州城西北面（《明史·地理志六》：「福安州西北」）。1473 年改属福宁州。坐标取今天的福安市区（Wikidata Q1374581）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

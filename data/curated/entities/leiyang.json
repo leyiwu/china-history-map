@@ -1,0 +1,61 @@
+{
+  "id": "leiyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "耒阳",
+      "trad": "耒陽",
+      "pinyin": "Leiyang",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "耒阳县",
+      "trad": "耒陽縣",
+      "pinyin": "Leiyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8457,
+          26.4179
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省耒阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hengzhou",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衡州府的县城，在府城东南面（《明史·地理志五》：「耒陽府東南」）。1370 年由州改县。坐标取今天的耒阳市区（Wikidata Q1025448）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

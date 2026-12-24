@@ -1,0 +1,61 @@
+{
+  "id": "jiashan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "嘉善",
+      "trad": "嘉善",
+      "pinyin": "Jiashan",
+      "begin": 1430,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "嘉善县",
+      "trad": "嘉善縣",
+      "pinyin": "Jiashan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9164,
+          30.8453
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省嘉善县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiaxing",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉兴府的县城，在府城东面（《明史·地理志五》：「嘉善府東」）。1430 年设县。坐标取今天的嘉善县城（Wikidata Q1361347）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

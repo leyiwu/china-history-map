@@ -1,0 +1,61 @@
+{
+  "id": "wannian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "万年",
+      "trad": "萬年",
+      "pinyin": "Wannian",
+      "begin": 1512,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "万年县",
+      "trad": "萬年縣",
+      "pinyin": "Wannian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1512,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1512,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.9284,
+          28.6614
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省万年县青云镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "raozhou",
+      "begin": 1512,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "饶州府的县城，在府城东南面（《明史·地理志四》：「萬年府東南」）。1512 年设县。坐标取今天的青云镇（Wikidata Q31854719）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

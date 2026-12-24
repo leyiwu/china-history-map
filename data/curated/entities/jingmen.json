@@ -1,0 +1,61 @@
+{
+  "id": "jingmen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "荆门",
+      "trad": "荊門",
+      "pinyin": "Jingmen",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "荆门州",
+      "trad": "荊門州",
+      "pinyin": "Jingmen Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2047,
+          31.0336
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省荆门市东宝区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengtian",
+      "begin": 1531,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "承天府的州城，在府城西南面，隔九十里（《明史·地理志五》：「東北距府九十里」）。1376 年一度降为县，1380 年又升为州，1531 年改属承天府。坐标取今天的荆门市区（Wikidata Q49355500）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

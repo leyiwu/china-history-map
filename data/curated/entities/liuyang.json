@@ -1,0 +1,61 @@
+{
+  "id": "liuyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浏阳",
+      "trad": "瀏陽",
+      "pinyin": "Liuyang",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "浏阳县",
+      "trad": "瀏陽縣",
+      "pinyin": "Liuyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6285,
+          28.1475
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省浏阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changsha-fu",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "长沙府的县城，在府城东面（《明史·地理志五》：「瀏陽府東」）。1369 年由州改县。坐标取城里的浏阳文庙（Wikidata Q11148323）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

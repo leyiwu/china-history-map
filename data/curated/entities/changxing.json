@@ -1,0 +1,61 @@
+{
+  "id": "changxing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "长兴",
+      "trad": "長興",
+      "pinyin": "Changxing",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "长兴县",
+      "trad": "長興縣",
+      "pinyin": "Changxing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9033,
+          31.0084
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省长兴县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "湖州府的县城，在府城西北面（《明史·地理志五》：「長興府西北」）。1369 年由州改县。坐标取今天的长兴县城（Wikidata Q1062178）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

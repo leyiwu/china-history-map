@@ -1,0 +1,61 @@
+{
+  "id": "wuping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武平",
+      "trad": "武平",
+      "pinyin": "Wuping",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "武平县",
+      "trad": "武平縣",
+      "pinyin": "Wuping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1002,
+          25.1
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省武平县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汀州府的县城，在府城西南面（《明史·地理志六》：「武平府西南」）。坐标取今天的城厢镇（Wikidata Q10929678）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

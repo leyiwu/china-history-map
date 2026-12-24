@@ -1,0 +1,61 @@
+{
+  "id": "nan-an-quanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南安",
+      "trad": "南安",
+      "pinyin": "Nan'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南安县",
+      "trad": "南安縣",
+      "pinyin": "Nan'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5321,
+          24.9565
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省南安市丰州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泉州府的县城，在府城西面偏北（《明史·地理志六》：「南安府西少北」）。坐标取今天的丰州镇（Wikidata Q10876931）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

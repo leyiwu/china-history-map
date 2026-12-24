@@ -1,0 +1,61 @@
+{
+  "id": "anxiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安乡",
+      "trad": "安鄉",
+      "pinyin": "Anxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安乡县",
+      "trad": "安鄉縣",
+      "pinyin": "Anxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1658,
+          29.4146
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省安乡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "baqiu-yueyang",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "岳州府澧州的县城，在州城东南面（《明史·地理志五》：「安鄉州東南」）。坐标取今天的安乡县城（Wikidata Q613672）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

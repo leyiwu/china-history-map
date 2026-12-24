@@ -1,0 +1,52 @@
+{
+  "id": "you-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "攸县",
+      "trad": "攸縣",
+      "pinyin": "You Xian",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.341,
+          27.0078
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省攸县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changsha-fu",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "长沙府的县城，在府城南面偏东（《明史·地理志五》：「攸府南少東」）。1370 年由州改县。坐标取今天的攸县城（Wikidata Q1356807）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "anfu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安福",
+      "trad": "安福",
+      "pinyin": "Anfu",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安福县",
+      "trad": "安福縣",
+      "pinyin": "Anfu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6167,
+          27.3833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省安福县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ji-an",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "吉安府的县城，在府城西面偏北（《明史·地理志四》：「安福府西少北」）。1369 年由州改县。坐标取今天的安福县城（Wikidata Q530091）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

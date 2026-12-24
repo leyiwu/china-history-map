@@ -1,0 +1,52 @@
+{
+  "id": "daozhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "道州",
+      "trad": "道州",
+      "pinyin": "Daozhou",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.5861,
+          25.5177
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省道县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongzhou-fu",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "永州府的州城，在府城南面，隔一百五十里（《明史·地理志五》：「北距府百五十里」）。元代是道州路，1376 年改为州。坐标取今天的道县城（Wikidata Q1165386）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

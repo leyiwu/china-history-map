@@ -1,0 +1,61 @@
+{
+  "id": "xingshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴山",
+      "trad": "興山",
+      "pinyin": "Xingshan",
+      "begin": 1490,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴山县",
+      "trad": "興山縣",
+      "pinyin": "Xingshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1490,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1490,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.75,
+          31.2333
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省兴山县昭君镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangling",
+      "begin": 1490,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "荆州府归州的县城，在州城北面（《明史·地理志五》写作「興山州西北」）。1444 年裁撤，1490 年复设。坐标取今天的昭君镇（Wikidata Q11088923）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

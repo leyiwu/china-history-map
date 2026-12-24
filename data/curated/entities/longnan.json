@@ -1,0 +1,61 @@
+{
+  "id": "longnan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙南",
+      "trad": "龍南",
+      "pinyin": "Longnan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "龙南县",
+      "trad": "龍南縣",
+      "pinyin": "Longnan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7853,
+          24.9138
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省龙南市龙南镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城南面（《明史·地理志四》：「龍南府南」）。坐标取今天的龙南镇（Wikidata Q11180933）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

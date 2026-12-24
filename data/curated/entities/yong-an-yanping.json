@@ -1,0 +1,61 @@
+{
+  "id": "yong-an-yanping",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永安",
+      "trad": "永安",
+      "pinyin": "Yong'an",
+      "begin": 1452,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "永安县",
+      "trad": "永安縣",
+      "pinyin": "Yong'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1452,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1452,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.3593,
+          25.9733
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省永安市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanping",
+      "begin": 1452,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延平府的县城，在府城西南面（《明史·地理志六》：「永安府西南」）。1452 年设县。坐标取今天的永安市区（Wikidata Q1375570）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "shunchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "顺昌",
+      "trad": "順昌",
+      "pinyin": "Shunchang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "顺昌县",
+      "trad": "順昌縣",
+      "pinyin": "Shunchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8042,
+          26.7968
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省顺昌县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延平府的县城，在府城西面偏北（《明史·地理志六》：「順昌府西少北」）。坐标取今天的顺昌县城（Wikidata Q1209363）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

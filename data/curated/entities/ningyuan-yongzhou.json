@@ -1,0 +1,61 @@
+{
+  "id": "ningyuan-yongzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁远",
+      "trad": "寧遠",
+      "pinyin": "Ningyuan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁远县",
+      "trad": "寧遠縣",
+      "pinyin": "Ningyuan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.9378,
+          25.5878
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省宁远县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "永州府道州的县城，在州城东面偏北（《明史·地理志五》：「寧遠州東少北」）。坐标取今天的宁远县城（Wikidata Q540493）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

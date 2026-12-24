@@ -1,0 +1,61 @@
+{
+  "id": "xingguo-wuchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴国",
+      "trad": "興國",
+      "pinyin": "Xingguo",
+      "begin": 1376,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "兴国州",
+      "trad": "興國州",
+      "pinyin": "Xingguo Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2079,
+          29.8383
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省阳新县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wuchang-fu",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "武昌府的州城，在府城东南面，隔三百八十里（《明史·地理志五》：「西北距府三百八十里」）。元代是兴国路，1376 年改为州。坐标取今天的阳新县城（Wikidata Q1356685）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

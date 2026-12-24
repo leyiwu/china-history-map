@@ -1,0 +1,61 @@
+{
+  "id": "nanfeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南丰",
+      "trad": "南豐",
+      "pinyin": "Nanfeng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "南丰县",
+      "trad": "南豐縣",
+      "pinyin": "Nanfeng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.531,
+          27.2086
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省南丰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianchang-jiangxi",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建昌府的县城，在府城南面偏西（《明史·地理志四》：「南豐府南少西」）。洪武初年由州改县。坐标取今天的南丰县城（Wikidata Q1356725）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

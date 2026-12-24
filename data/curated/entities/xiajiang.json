@@ -1,0 +1,61 @@
+{
+  "id": "xiajiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "峡江",
+      "trad": "峽江",
+      "pinyin": "Xiajiang",
+      "begin": 1526,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "峡江县",
+      "trad": "峽江縣",
+      "pinyin": "Xiajiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1526,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1526,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1516,
+          27.5542
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省峡江县巴邱镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "linjiang",
+      "begin": 1526,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "临江府的县城，在府城南面（《明史·地理志四》：「峽江府南」）。1526 年设县。坐标取今天的巴邱镇（Wikidata Q49281297）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

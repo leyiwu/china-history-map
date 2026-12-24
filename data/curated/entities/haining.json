@@ -1,0 +1,61 @@
+{
+  "id": "haining",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海宁",
+      "trad": "海寧",
+      "pinyin": "Haining",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "海宁县",
+      "trad": "海寧縣",
+      "pinyin": "Haining Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5375,
+          30.4063
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省海宁市盐官镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hangzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "杭州府的县城，在府城东面偏北（《明史·地理志五》：「海寧府東少北」）。1369 年由州改县。坐标取 Wikidata Q10387058（海宁州）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

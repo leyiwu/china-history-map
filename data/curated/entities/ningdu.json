@@ -1,0 +1,61 @@
+{
+  "id": "ningdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宁都",
+      "trad": "寧都",
+      "pinyin": "Ningdu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宁都县",
+      "trad": "寧都縣",
+      "pinyin": "Ningdu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0172,
+          26.4715
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省宁都县梅江镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城东北面（《明史·地理志四》：「寧都府東北」）。洪武初年由州改县。坐标取今天的梅江镇（Wikidata Q11114979）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

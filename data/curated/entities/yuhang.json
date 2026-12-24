@@ -1,0 +1,61 @@
+{
+  "id": "yuhang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "余杭",
+      "trad": "餘杭",
+      "pinyin": "Yuhang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "余杭县",
+      "trad": "餘杭縣",
+      "pinyin": "Yuhang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9361,
+          30.272
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省杭州市余杭区余杭街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hangzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "杭州府的县城，在府城西面（《明史·地理志五》写作「餘杭府西北」）。坐标取今天的余杭街道（Wikidata Q10886612）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

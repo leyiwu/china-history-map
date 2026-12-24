@@ -1,0 +1,61 @@
+{
+  "id": "zhuji",
+  "kind": "site",
+  "names": [
+    {
+      "name": "诸暨",
+      "trad": "諸暨",
+      "pinyin": "Zhuji",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "诸暨县",
+      "trad": "諸暨縣",
+      "pinyin": "Zhuji Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2314,
+          29.7169
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省诸暨市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaoxing",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "绍兴府的县城，在府城西南面（《明史·地理志五》：「諸暨府西南」）。坐标取 Wikidata Q10530312（诸暨县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

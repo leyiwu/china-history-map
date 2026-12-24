@@ -1,0 +1,61 @@
+{
+  "id": "xinchang-ruizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新昌",
+      "trad": "新昌",
+      "pinyin": "Xinchang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "新昌县",
+      "trad": "新昌縣",
+      "pinyin": "Xinchang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7817,
+          28.39
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省宜丰县新昌镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ruizhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "瑞州府的县城，在府城西面（《明史·地理志四》：「新昌府西」）。洪武初年由州改县。坐标取今天的新昌镇（Wikidata Q49371108）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

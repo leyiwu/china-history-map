@@ -1,0 +1,61 @@
+{
+  "id": "shanghang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上杭",
+      "trad": "上杭",
+      "pinyin": "Shanghang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上杭县",
+      "trad": "上杭縣",
+      "pinyin": "Shanghang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4194,
+          25.0547
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省上杭县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tingzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汀州府的县城，在府城南面（《明史·地理志六》：「上杭府南」）。坐标取今天的上杭县城（Wikidata Q1338218）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

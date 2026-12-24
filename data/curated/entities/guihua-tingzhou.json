@@ -1,0 +1,61 @@
+{
+  "id": "guihua-tingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "归化",
+      "trad": "歸化",
+      "pinyin": "Guihua",
+      "begin": 1471,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "归化县",
+      "trad": "歸化縣",
+      "pinyin": "Guihua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1471,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1471,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.198,
+          26.3606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省明溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "tingzhou",
+      "begin": 1471,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汀州府的县城，在府城东北面（《明史·地理志六》：「歸化府東北」）。1471 年设县。坐标取今天的明溪县城（Wikidata Q648969）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

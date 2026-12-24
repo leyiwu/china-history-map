@@ -1,0 +1,61 @@
+{
+  "id": "shirong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "施溶",
+      "trad": "施溶",
+      "pinyin": "Shirong",
+      "begin": 1369,
+      "end": 1644,
+      "level": "州城"
+    },
+    {
+      "name": "施溶州",
+      "trad": "施溶州",
+      "pinyin": "Shirong Zhou",
+      "alias": true,
+      "note": "州名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.8609,
+          28.7775
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省永顺县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yongshun",
+      "begin": 1373,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "永顺宣慰司的州城，在司城南面（《明史·地理志五》写作「施溶州司東南」）。1369 年设州。坐标取 CHGIS SYS_ID 42063（施溶州，1369–1726），原注「湖南永顺县东南」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili5"
+  ]
+}

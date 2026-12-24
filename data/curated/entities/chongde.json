@@ -1,0 +1,61 @@
+{
+  "id": "chongde",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇德",
+      "trad": "崇德",
+      "pinyin": "Chongde",
+      "begin": 1369,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "崇德县",
+      "trad": "崇德縣",
+      "pinyin": "Chongde Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4309,
+          30.5311
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省桐乡市崇福镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiaxing",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉兴府的县城，在府城西南面（《明史·地理志五》：「崇德府西南」）。1369 年由州改县。坐标取今天的崇福镇（Wikidata Q11053146）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

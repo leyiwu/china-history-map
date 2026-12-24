@@ -1,0 +1,61 @@
+{
+  "id": "pucheng-jianning",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浦城",
+      "trad": "浦城",
+      "pinyin": "Pucheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "浦城县",
+      "trad": "浦城縣",
+      "pinyin": "Pucheng Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5309,
+          27.9221
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省浦城县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianning",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建宁府的县城，在府城东北面（《明史·地理志六》：「浦城府東北」）。坐标取今天的浦城县城（Wikidata Q1338032）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

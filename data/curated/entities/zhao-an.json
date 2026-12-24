@@ -1,0 +1,61 @@
+{
+  "id": "zhao-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "诏安",
+      "trad": "詔安",
+      "pinyin": "Zhao'an",
+      "begin": 1530,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "诏安县",
+      "trad": "詔安縣",
+      "pinyin": "Zhao'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1530,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1530,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1754,
+          23.7105
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省诏安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangzhou",
+      "begin": 1530,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "漳州府的县城，在府城南面（《明史·地理志六》：「詔安府南」）。1530 年设县。坐标取今天的诏安县城（Wikidata Q197421）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xiangtan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "湘潭",
+      "trad": "湘潭",
+      "pinyin": "Xiangtan",
+      "begin": 1370,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "湘潭县",
+      "trad": "湘潭縣",
+      "pinyin": "Xiangtan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9,
+          27.85
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省湘潭市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changsha-fu",
+      "begin": 1370,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "长沙府的县城，在府城西南面（《明史·地理志五》：「湘潭府西南」）。1370 年由州改县。坐标取今天的湘潭市区（Wikidata Q28795380）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

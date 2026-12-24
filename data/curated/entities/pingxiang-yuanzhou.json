@@ -1,0 +1,61 @@
+{
+  "id": "pingxiang-yuanzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "萍乡",
+      "trad": "萍鄉",
+      "pinyin": "Pingxiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "萍乡县",
+      "trad": "萍鄉縣",
+      "pinyin": "Pingxiang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.85,
+          27.6333
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省萍乡市安源区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yuanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "袁州府的县城，在府城西面（《明史·地理志四》：「萍鄉府西」）。洪武初年由州改县。坐标取今天的萍乡市区（Wikidata Q362865）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

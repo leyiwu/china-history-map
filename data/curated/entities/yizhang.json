@@ -1,0 +1,61 @@
+{
+  "id": "yizhang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宜章",
+      "trad": "宜章",
+      "pinyin": "Yizhang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "宜章县",
+      "trad": "宜章縣",
+      "pinyin": "Yizhang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.946,
+          25.4023
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省宜章县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenzhou",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "郴州的县城，在州城南面（《明史·地理志五》：「宜章州南」）。坐标取今天的宜章县城（Wikidata Q188427）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

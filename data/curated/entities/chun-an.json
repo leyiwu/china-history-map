@@ -1,0 +1,61 @@
+{
+  "id": "chun-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淳安",
+      "trad": "淳安",
+      "pinyin": "Chun'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "淳安县",
+      "trad": "淳安縣",
+      "pinyin": "Chun'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.9652,
+          29.6123
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省淳安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-zhejiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "严州府的县城，在府城西面（《明史·地理志五》：「淳安府西」）。坐标取 CHGIS SYS_ID 40811（淳安县，1121–1911），原注「治今浙江淳安县（排岭镇）西约8公里新安江」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili5"
+  ]
+}

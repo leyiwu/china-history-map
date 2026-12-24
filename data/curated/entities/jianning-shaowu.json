@@ -1,0 +1,61 @@
+{
+  "id": "jianning-shaowu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建宁",
+      "trad": "建寧",
+      "pinyin": "Jianning",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "建宁县",
+      "trad": "建寧縣",
+      "pinyin": "Jianning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8403,
+          26.8342
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省建宁县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaowu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "邵武府的县城，在府城西南面（《明史·地理志六》：「建寧府西南」）。坐标取今天的建宁县城（Wikidata Q781559）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

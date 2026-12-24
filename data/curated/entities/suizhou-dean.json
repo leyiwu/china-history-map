@@ -1,0 +1,52 @@
+{
+  "id": "suizhou-dean",
+  "kind": "site",
+  "names": [
+    {
+      "name": "随州",
+      "trad": "隨州",
+      "pinyin": "Suizhou",
+      "begin": 1380,
+      "end": 1644,
+      "level": "州城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3658,
+          31.7175
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省随州市曾都区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "de-an",
+      "begin": 1380,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "德安府的州城，在府城西北面，隔一百八十里（《明史·地理志五》：「東南距府百八十里」）。1376 年一度降为县，1380 年又升为州。坐标取今天的随州市区（Wikidata Q71401）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

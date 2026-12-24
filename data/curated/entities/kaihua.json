@@ -1,0 +1,61 @@
+{
+  "id": "kaihua",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开化",
+      "trad": "開化",
+      "pinyin": "Kaihua",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "开化县",
+      "trad": "開化縣",
+      "pinyin": "Kaihua Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.409,
+          29.1459
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省开化县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衢州府的县城，在府城西北面（《明史·地理志五》：「開化府西北」）。坐标取今天的开化城关镇（Wikidata Q31853332）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xing-an-guangxin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴安",
+      "trad": "興安",
+      "pinyin": "Xing'an",
+      "begin": 1560,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "兴安县",
+      "trad": "興安縣",
+      "pinyin": "Xing'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1560,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1560,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.603,
+          28.4156
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省横峰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxin-fu",
+      "begin": 1560,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "广信府的县城，在府城西面（《明史·地理志四》：「興安府西」）。1560 年设县。坐标取今天的横峰县城（Wikidata Q1356651）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

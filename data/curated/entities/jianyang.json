@@ -1,0 +1,61 @@
+{
+  "id": "jianyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建阳",
+      "trad": "建陽",
+      "pinyin": "Jianyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "建阳县",
+      "trad": "建陽縣",
+      "pinyin": "Jianyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1162,
+          27.3349
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省南平市建阳区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianning",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "建宁府的县城，在府城西北面（《明史·地理志六》：「建陽府西北」）。坐标取今天的建阳区（Wikidata Q639862）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

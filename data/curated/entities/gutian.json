@@ -1,0 +1,61 @@
+{
+  "id": "gutian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "古田",
+      "trad": "古田",
+      "pinyin": "Gutian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "古田县",
+      "trad": "古田縣",
+      "pinyin": "Gutian Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7849,
+          26.6017
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省古田县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "houguan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福州府的县城，在府城西北面（《明史·地理志六》：「古田府西北」）。坐标取 CHGIS SYS_ID 40207（古田县，988–1911），原注「福建省古田县东北水库中」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili6"
+  ]
+}

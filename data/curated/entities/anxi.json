@@ -1,0 +1,61 @@
+{
+  "id": "anxi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安溪",
+      "trad": "安溪",
+      "pinyin": "Anxi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "安溪县",
+      "trad": "安溪縣",
+      "pinyin": "Anxi Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1892,
+          25.0498
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省安溪县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "quanzhou",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "泉州府的县城，在府城西面（《明史·地理志六》：「安溪府西」）。坐标取今天的城厢镇（Wikidata Q10929692）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

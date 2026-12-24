@@ -1,0 +1,61 @@
+{
+  "id": "taiping-taizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "太平",
+      "trad": "太平",
+      "pinyin": "Taiping",
+      "begin": 1469,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "太平县",
+      "trad": "太平縣",
+      "pinyin": "Taiping Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1469,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1469,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3664,
+          28.3745
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省温岭市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taizhou-zhejiang",
+      "begin": 1469,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "台州府的县城，在府城东南面（《明史·地理志五》：「太平府東南」）。1469 年设县。坐标取今天的太平街道（Wikidata Q10941472）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

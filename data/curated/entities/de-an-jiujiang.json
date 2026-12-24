@@ -1,0 +1,61 @@
+{
+  "id": "de-an-jiujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "德安",
+      "trad": "德安",
+      "pinyin": "De'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "德安县",
+      "trad": "德安縣",
+      "pinyin": "De'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7656,
+          29.315
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省德安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiujiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "九江府的县城，在府城西南面（《明史·地理志四》：「德安府西南」）。坐标取今天的蒲亭镇（Wikidata Q14485065）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "lanshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蓝山",
+      "trad": "藍山",
+      "pinyin": "Lanshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "蓝山县",
+      "trad": "藍山縣",
+      "pinyin": "Lanshan Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1902,
+          25.3787
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省蓝山县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "hengzhou",
+      "begin": 1369,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "衡州府桂阳州的县城，在州城西南面（《明史·地理志五》：「藍山州西南」）。1368 年县城迁到这里，1369 年改属衡州府。坐标取今天的蓝山县城（Wikidata Q1199634）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

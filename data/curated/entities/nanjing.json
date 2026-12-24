@@ -1,0 +1,61 @@
+{
+  "id": "nanjing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南靖",
+      "trad": "南靖",
+      "pinyin": "Nanjing",
+      "begin": 1566,
+      "end": 1595,
+      "level": "县"
+    },
+    {
+      "name": "南靖县",
+      "trad": "南靖縣",
+      "pinyin": "Nanjing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1566,
+      "end": 1595
+    }
+  ],
+  "states": [
+    {
+      "begin": 1566,
+      "end": 1595,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.5106,
+          24.5811
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省南靖县靖城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhangzhou",
+      "begin": 1566,
+      "end": 1595,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "漳州府的县城，在府城西面（《明史·地理志六》：「南靖府西」）。1566 年县城从靖城迁到北面的大帽山麓，1595 年又搬了回去。坐标取 CHGIS SYS_ID 40337（南靖县，1566–1594），原注「福建省南靖县东北靖城北二里」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili6"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "yuan-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "远安",
+      "trad": "遠安",
+      "pinyin": "Yuan'an",
+      "begin": 1468,
+      "end": 1640,
+      "level": "县"
+    },
+    {
+      "name": "远安县",
+      "trad": "遠安縣",
+      "pinyin": "Yuan'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1468,
+      "end": 1640
+    }
+  ],
+  "states": [
+    {
+      "begin": 1468,
+      "end": 1640,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.6385,
+          31.0745
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省远安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangling",
+      "begin": 1468,
+      "end": 1640,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "荆州府夷陵州的县城，在州城东北面（《明史·地理志五》：「遠安州東北」）。1468 年县城迁到这里，1640 年又迁到附近的凤凰山麓，就是今天的县城。坐标取 CHGIS SYS_ID 45787（远安县，1468–1639），原注「今湖北远安县治稍北」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili5"
+  ]
+}

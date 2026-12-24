@@ -1,0 +1,61 @@
+{
+  "id": "yudu-ganzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "雩都",
+      "trad": "雩都",
+      "pinyin": "Yudu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "雩都县",
+      "trad": "雩都縣",
+      "pinyin": "Yudu Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4128,
+          25.9642
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省于都县贡江镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ganzhou-fu",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "赣州府的县城，在府城东面（《明史·地理志四》：「雩都府東」）。坐标取今天的贡江镇（Wikidata Q14570698）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

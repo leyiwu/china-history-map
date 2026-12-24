@@ -1,0 +1,61 @@
+{
+  "id": "dongyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东阳",
+      "trad": "東陽",
+      "pinyin": "Dongyang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "东阳县",
+      "trad": "東陽縣",
+      "pinyin": "Dongyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2282,
+          29.2785
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省东阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jinhua",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "金华府的县城，在府城东面（《明史·地理志五》：「東陽府東」）。坐标取今天的东阳市区（Wikidata Q1023774）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

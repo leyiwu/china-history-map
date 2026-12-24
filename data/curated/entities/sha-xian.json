@@ -1,0 +1,52 @@
+{
+  "id": "sha-xian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沙县",
+      "trad": "沙縣",
+      "pinyin": "Sha Xian",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.7953,
+          26.4019
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省三明市沙县区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanping",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "延平府的县城，在府城西南面（《明史·地理志六》：「沙府西南」）。坐标取城里的沙县城隍庙（Wikidata Q11139588）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

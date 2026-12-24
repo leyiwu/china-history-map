@@ -1,0 +1,61 @@
+{
+  "id": "dangyang-chengtian",
+  "kind": "site",
+  "names": [
+    {
+      "name": "当阳",
+      "trad": "當陽",
+      "pinyin": "Dangyang",
+      "begin": 1380,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "当阳县",
+      "trad": "當陽縣",
+      "pinyin": "Dangyang Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1380,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1380,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7833,
+          30.8333
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省当阳市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chengtian",
+      "begin": 1531,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "承天府荆门州的县城，在州城西面（《明史·地理志五》：「當陽州西」）。1377 年裁撤，1380 年复设，1531 年改属承天府。坐标取 Wikidata Q124211569（当阳县）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

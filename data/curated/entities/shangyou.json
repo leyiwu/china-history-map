@@ -1,0 +1,70 @@
+{
+  "id": "shangyou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "上犹",
+      "trad": "上猶",
+      "pinyin": "Shangyou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "上犹县",
+      "trad": "上猶縣",
+      "pinyin": "Shangyou Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "永清",
+      "trad": "永清",
+      "pinyin": "Yongqing",
+      "alias": true,
+      "note": "旧称，元代的县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5395,
+          25.8014
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省上犹县东山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-an",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "南安府的县城，在府城东北面（《明史·地理志四》：「上猶府東北」）。元代叫永清，洪武初年改名。坐标取今天的东山镇（Wikidata Q31853793）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4"
+  ]
+}

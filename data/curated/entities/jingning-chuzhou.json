@@ -1,0 +1,61 @@
+{
+  "id": "jingning-chuzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "景宁",
+      "trad": "景寧",
+      "pinyin": "Jingning",
+      "begin": 1454,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "景宁县",
+      "trad": "景寧縣",
+      "pinyin": "Jingning Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1454,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1454,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.631,
+          27.9801
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省景宁畲族自治县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chuzhou-zhejiang",
+      "begin": 1454,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "处州府的县城，在府城南面（《明史·地理志五》：「景寧府南」）。1454 年设县。坐标取今天的景宁畲族自治县城（Wikidata Q971469）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "minqing",
+  "kind": "site",
+  "names": [
+    {
+      "name": "闽清",
+      "trad": "閩清",
+      "pinyin": "Minqing",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "闽清县",
+      "trad": "閩清縣",
+      "pinyin": "Minqing Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.8633,
+          26.2264
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省闽清县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "houguan",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "福州府的县城，在府城西北面（《明史·地理志六》：「閩清府西北」）。坐标取今天的闽清县城（Wikidata Q1374756）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6"
+  ]
+}

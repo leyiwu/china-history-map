@@ -1,0 +1,61 @@
+{
+  "id": "sui-an",
+  "kind": "site",
+  "names": [
+    {
+      "name": "遂安",
+      "trad": "遂安",
+      "pinyin": "Sui'an",
+      "begin": 1368,
+      "end": 1644,
+      "level": "县"
+    },
+    {
+      "name": "遂安县",
+      "trad": "遂安縣",
+      "pinyin": "Sui'an Xian",
+      "alias": true,
+      "note": "县名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7384,
+          29.4808
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省淳安县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yanzhou-zhejiang",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "严州府的县城，在府城西面偏南（《明史·地理志五》：「遂安府西少南」）。坐标取 CHGIS SYS_ID 40822（遂安县，603–1911），原注「治今浙江淳安县（排岭镇）西南34公里水库中」。",
+  "sources": [
+    "chgis-cnty",
+    "mingshi-dili5"
+  ]
+}
