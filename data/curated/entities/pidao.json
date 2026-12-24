@@ -1,0 +1,72 @@
+{
+  "id": "pidao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "皮岛",
+      "trad": "皮島",
+      "pinyin": "Pidao",
+      "begin": 1368,
+      "end": 1644,
+      "level": "岛"
+    },
+    {
+      "name": "椵岛",
+      "trad": "椵島",
+      "pinyin": "Jiadao",
+      "alias": true,
+      "note": "今天的名字",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "东江",
+      "trad": "東江",
+      "pinyin": "Dongjiang",
+      "alias": true,
+      "note": "《明史》说「皮島亦謂之東江」",
+      "begin": 1621,
+      "end": 1637
+    },
+    {
+      "name": "东江镇",
+      "trad": "東江鎮",
+      "pinyin": "Dongjiang Zhen",
+      "alias": true,
+      "note": "毛文龙在这里设的军镇",
+      "begin": 1622,
+      "end": 1637
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.6587,
+          39.5577
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jiadao"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "朝鲜平安北道铁山郡椵岛"
+  },
+  "notes": "鸭绿江口外的海岛，今天叫椵岛，属朝鲜。《明史·地理志二》把它列在金州卫下面：「又東有皮島」；《读史方舆纪要》卷三十七说它在卫「東七百餘里」，再往东北就是朝鲜的铁山。1582 年岛上还没有明军，当时归哪边管待考。1621 年辽东失陷，很多百姓逃到岛上；次年毛文龙做总兵，驻在这里，「設軍鎮皮島如內地。皮島亦謂之東江」（《明史·袁崇焕传》，年份据维基百科「毛文龙」）。1629 年袁崇焕杀了毛文龙；1637 年四月，「大清兵克皮島，副總兵金日觀力戰死之」（《庄烈帝本纪一》）。坐标取椵岛（Wikidata Q6746350）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "mingshi-259",
+    "mingshi-23",
+    "zhwiki-jiadao",
+    "zhwiki-maowenlong"
+  ]
+}

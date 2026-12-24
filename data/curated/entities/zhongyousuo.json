@@ -1,0 +1,74 @@
+{
+  "id": "zhongyousuo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中右所",
+      "trad": "中右所",
+      "pinyin": "Zhongyousuo",
+      "begin": 1430,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "小沙河所",
+      "trad": "小沙河所",
+      "pinyin": "Xiaoshahe Suo",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1430,
+      "end": 1644
+    },
+    {
+      "name": "沙后所",
+      "trad": "沙後所",
+      "pinyin": "Shahou Suo",
+      "alias": true,
+      "note": "今天的叫法，今沙后所镇",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5624,
+          40.4796
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2",
+        "dqytz-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省兴城市沙后所镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "宁远西南的所城，归宁远卫管，在宁远去山海关的大路上。《明史·地理志二》宁远卫：「西有小沙河中右千戶所，轄東關驛至曹莊驛」，宣德五年（1430）设；《读史方舆纪要》卷三十七作宣德三年（1428），又说「所城周三里有奇」。《大清一统志》卷四十四：「中右所城在州西南三十里周三里」，那时已经废了。天启六年（1626）宁远之战时，守将刘永昌、尤岱守在这里（据维基百科「宁远之战」）。坐标取今天的沙后所镇（Wikidata Q11139608），离宁远约 20 公里，和「三十里」大致对得上。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "dqytz-44",
+    "zhwiki-ningyuan-zhizhan"
+  ]
+}

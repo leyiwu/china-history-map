@@ -1,0 +1,64 @@
+{
+  "id": "xingshan-liaodong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "杏山",
+      "trad": "杏山",
+      "pinyin": "Xingshan",
+      "begin": 1430,
+      "end": 1642,
+      "level": "驿站"
+    },
+    {
+      "name": "杏山驿",
+      "trad": "杏山驛",
+      "pinyin": "Xingshan Yi",
+      "alias": true,
+      "note": "驿名",
+      "begin": 1430,
+      "end": 1642
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1642,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0412,
+          40.9219
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-37"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省锦州市太和区杏山街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1642,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "锦州西南的驿站，在锦州去山海关的大路上。《明史·地理志二》说松山的千户所管「杏山驛至小淩河驛」，塔山的千户所管「連山驛山至杏山驛」，两所宣德五年（1430）设，图上从这一年算起；《读史方舆纪要》卷三十七：「杏山，在衛西南四十里。今有杏山驛」。这里后来有城，1582 年有没有待考。崇祯十四年（1641）八月松山大败，吴三桂等人逃到这里；次年四月城破，和松山、塔山一起被拆毁（《清史稿·太宗本纪二》）。坐标取今天的杏山街道（Wikidata Q11098455），离锦州约 23 公里，和「四十里」对得上。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "qingshigao-3"
+  ]
+}

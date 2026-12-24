@@ -1,0 +1,83 @@
+{
+  "id": "yehe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "叶赫",
+      "trad": "葉赫",
+      "pinyin": "Yehe",
+      "begin": 1574,
+      "end": 1619,
+      "level": "城"
+    },
+    {
+      "name": "北关",
+      "trad": "北關",
+      "pinyin": "Beiguan",
+      "alias": true,
+      "note": "明朝对叶赫的叫法；哈达叫南关",
+      "begin": 1574,
+      "end": 1619
+    },
+    {
+      "name": "叶赫西城",
+      "trad": "葉赫西城",
+      "pinyin": "Yehe Xicheng",
+      "alias": true,
+      "note": "两座城里的一座，清佳砮住",
+      "begin": 1574,
+      "end": 1619
+    },
+    {
+      "name": "叶赫东城",
+      "trad": "葉赫東城",
+      "pinyin": "Yehe Dongcheng",
+      "alias": true,
+      "note": "两座城里的一座，杨吉砮住",
+      "begin": 1574,
+      "end": 1619
+    }
+  ],
+  "states": [
+    {
+      "begin": 1574,
+      "end": 1619,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.5175,
+          42.9344
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yehe-chengzhi",
+        "qingshigao-223"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "吉林省四平市铁东区叶赫满族镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "haixi-nuzhen",
+      "begin": 1574,
+      "end": 1619,
+      "sourceIds": [
+        "qingshigao-223"
+      ]
+    }
+  ],
+  "notes": "海西女真四部之一，叶赫部的城，有两座。《清史稿》卷二百二十三：清佳砮、杨吉砮兄弟「依險築二城，相距可數里，清佳砮居西城，楊吉砮居東城」。哪年筑的没有写，从前后的事看，在 1574 年明军攻打王杲以前，图上从这一年算起，1582 年有城是**推定**的。叶赫入贡走镇北关，「地近北，故明謂之北關」。1619 年八月，努尔哈赤攻下两座城，「葉赫亡」（《清史稿·太祖本纪》）。坐标取叶赫部城址（Wikidata Q10916464），两座城只画一个点。",
+  "sources": [
+    "wikidata",
+    "qingshigao-223",
+    "mingshi-238",
+    "qingshigao-1",
+    "zhwiki-yehe-chengzhi"
+  ]
+}

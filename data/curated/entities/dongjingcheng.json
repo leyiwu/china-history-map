@@ -1,0 +1,44 @@
+{
+  "id": "dongjingcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东京城",
+      "trad": "東京城",
+      "pinyin": "Dongjingcheng",
+      "begin": 1622,
+      "end": 1625,
+      "level": "城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1622,
+      "end": 1625,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.2312,
+          41.2715
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-dongjingcheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省辽阳市文圣区东京陵街道新城村",
+    "formerly": [
+      "辽阳市太子河区东京陵乡"
+    ]
+  },
+  "notes": "努尔哈赤在辽阳城东、太子河对岸新筑的都城。1621 年他攻下辽阳；次年「遼陽城圮，遷於太子河濱」；1625 年三月又「遷都瀋陽」（《清史稿·太祖本纪》），宫殿、城墙的砖瓦木料拆去修沈阳，这里就荒废了（据维基百科「东京城」）。宋朝的东京是开封，不是这里。坐标取东京城遗址（Wikidata Q9383997）。",
+  "sources": [
+    "wikidata",
+    "qingshigao-1",
+    "zhwiki-dongjingcheng"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "zhongqiansuo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中前所",
+      "trad": "中前所",
+      "pinyin": "Zhongqiansuo",
+      "begin": 1430,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "急水河堡",
+      "trad": "急水河堡",
+      "pinyin": "Jishuihe Bao",
+      "alias": true,
+      "note": "《明史·地理志》说千户所设在这座堡里",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.9456,
+          40.0931
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2",
+        "dqytz-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省绥中县前所镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1643,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "前屯卫西边的所城，离山海关最近的一座，归广宁前屯卫管。《明史·地理志二》广宁前屯卫：「又有急水河堡，宣德五年正月置中前千戶所於此，轄山海東關至高嶺驛」；《读史方舆纪要》卷三十七作宣德三年（1428）。崇祯十六年（1643）十月，清兵攻下前屯卫后到了这里，「明總兵官黃色棄城遁」（《清史稿·世祖本纪一》；《地理志二》记在次年）。所城的城墙今天还在，清代重修过（据维基百科「中前所城」）。坐标取中前所城（Wikidata Q20687959）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "dqytz-44",
+    "qingshigao-4",
+    "qingshigao-dili2",
+    "zhwiki-zhongqiansuo"
+  ]
+}

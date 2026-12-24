@@ -1,0 +1,64 @@
+{
+  "id": "huifa",
+  "kind": "site",
+  "names": [
+    {
+      "name": "辉发",
+      "trad": "輝發",
+      "pinyin": "Huifa",
+      "begin": 1566,
+      "end": 1607,
+      "level": "城"
+    },
+    {
+      "name": "扈尔奇山城",
+      "trad": "扈爾奇山城",
+      "pinyin": "Hu'erqi Shancheng",
+      "alias": true,
+      "note": "城筑在扈尔奇山上，维基百科用的名字",
+      "begin": 1566,
+      "end": 1607
+    }
+  ],
+  "states": [
+    {
+      "begin": 1566,
+      "end": 1607,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.1854,
+          42.7363
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-huifa-chengzhi",
+        "qingshigao-223"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "吉林省辉南县辉发城镇（辉发山上）"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "haixi-nuzhen",
+      "begin": 1566,
+      "end": 1607,
+      "sourceIds": [
+        "qingshigao-223"
+      ]
+    }
+  ],
+  "notes": "海西女真四部之一，辉发部的城。《清史稿》卷二百二十三：王机褚「度輝發河濱扈爾奇山，築城以居，因號輝發」，「城負險堅峻」，蒙古的图们汗亲自来攻，也没有打下来。哪年筑的没有写；维基百科「辉发城址」说四部在嘉靖年间已经形成，图上从 1566 年（嘉靖最后一年）算起，1582 年有城是**推定**的。1607 年九月，努尔哈赤「親征，克之，遂滅輝發」（《清史稿·太祖本纪》），城从此荒废。坐标取辉发城址（Wikidata Q1636129）。",
+  "sources": [
+    "wikidata",
+    "qingshigao-223",
+    "qingshigao-1",
+    "zhwiki-huifa-chengzhi"
+  ]
+}

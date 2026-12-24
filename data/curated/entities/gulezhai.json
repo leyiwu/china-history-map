@@ -1,0 +1,73 @@
+{
+  "id": "gulezhai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "古勒寨",
+      "trad": "古勒寨",
+      "pinyin": "Gulezhai",
+      "begin": 1582,
+      "end": 1583,
+      "level": "寨"
+    },
+    {
+      "name": "古勒塞",
+      "trad": "古勒塞",
+      "pinyin": "Gulesai",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1582,
+      "end": 1583
+    },
+    {
+      "name": "古勒城",
+      "trad": "古勒城",
+      "pinyin": "Gulecheng",
+      "alias": true,
+      "note": "《清史稿·太祖本纪》的写法",
+      "begin": 1582,
+      "end": 1583
+    }
+  ],
+  "states": [
+    {
+      "begin": 1582,
+      "end": 1583,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.486,
+          41.8501
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-guleshan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省新宾满族自治县上夹河镇古楼村一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianzhou-nuzhen",
+      "begin": 1582,
+      "end": 1583,
+      "sourceIds": [
+        "qingshigao-222"
+      ]
+    }
+  ],
+  "notes": "建州女真阿台的寨子。阿台是王杲的儿子，常带人抢掠明朝边地。《清史稿》卷二百二十二：「阿台居古勒寨」，「寨陡峻，三面壁立，壕塹甚設」；1582 年有这座寨子，是从次年的记载**推定**的。万历十一年（1583），李成梁「從撫順出塞百餘里，火攻古勒塞，射死阿台」（《明史·李成梁传》）。努尔哈赤的祖父、父亲当时也在寨里，「皆及於難」，他当年五月就起兵了（《清史稿·太祖本纪》）。寨子在今古楼村一带（据维基百科「古勒山之战」），确切的地点待考；坐标取村子所在的上夹河镇（Wikidata Q10867320）。",
+  "sources": [
+    "wikidata",
+    "qingshigao-222",
+    "mingshi-238",
+    "qingshigao-1",
+    "zhwiki-guleshan"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "songshan-liaodong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "松山",
+      "trad": "松山",
+      "pinyin": "Songshan",
+      "begin": 1430,
+      "end": 1642,
+      "level": "所城"
+    },
+    {
+      "name": "松山堡",
+      "trad": "松山堡",
+      "pinyin": "Songshan Bao",
+      "alias": true,
+      "note": "《明史·地理志》的写法",
+      "begin": 1430,
+      "end": 1642
+    },
+    {
+      "name": "中左所",
+      "trad": "中左所",
+      "pinyin": "Zhongzuo Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归广宁中屯卫管",
+      "begin": 1430,
+      "end": 1642
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1642,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1459,
+          41.0264
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省锦州市太和区松山街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1642,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-24"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "锦州南边的所城，后来松锦之战的主战场。《明史·地理志二》广宁中屯卫：「南有松山堡，在松山西，宣德五年正月置中左千戶所於此」；《读史方舆纪要》卷三十七说在「衛南二十里」，设所作宣德三年（1428）。崇祯十四年（1641）七月，「洪承疇援錦州，駐師松山」；八月援军大败，吴三桂等人「自松山遁，諸軍夜潰」；次年二月，「大清兵克松山，洪承疇降」（《明史·庄烈帝本纪二》）；四月，城和杏山、塔山一起被拆毁（《清史稿·太宗本纪二》）。坐标取今天的松山街道（Wikidata Q3540789），在锦州城南约 10 公里，和「二十里」对得上。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "mingshi-24",
+    "qingshigao-3"
+  ]
+}

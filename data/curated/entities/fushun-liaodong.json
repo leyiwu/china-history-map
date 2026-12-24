@@ -1,0 +1,78 @@
+{
+  "id": "fushun-liaodong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "抚顺",
+      "trad": "撫順",
+      "pinyin": "Fushun",
+      "begin": 1388,
+      "end": 1618,
+      "level": "所城"
+    },
+    {
+      "name": "抚顺所",
+      "trad": "撫順所",
+      "pinyin": "Fushun Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归沈阳中卫管",
+      "begin": 1388,
+      "end": 1618
+    },
+    {
+      "name": "抚顺关",
+      "trad": "撫順關",
+      "pinyin": "Fushun Guan",
+      "alias": true,
+      "nearby": true,
+      "note": "城东二十里，和女真人做买卖的马市设在这里",
+      "begin": 1388,
+      "end": 1618,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1618,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.9082,
+          41.8776
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2",
+        "zhwiki-fushuncheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省抚顺市顺城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1388,
+      "end": 1618,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-21"
+      ]
+    }
+  ],
+  "notes": "辽东东边的所城，归沈阳中卫管，再往东就是建州女真的地方。《明史·地理志二》沈阳中卫：「又東北有撫順千戶所，洪武二十一年置。所東有撫順關」。《读史方舆纪要》卷三十七：所城在卫「東北八十里」，「城周二里」；抚顺关在城东二十里，「置馬市於此」，建州女真的王杲等人就来这里做买卖（《明史·李成梁传》）。万历四十六年（1618）四月，努尔哈赤「以七大恨告天」，起兵攻明，亲自带兵来打这里：游击李永芳投降，城被拆毁（《清史稿·太祖本纪》）；来救的总兵张承胤也「敗沒」（《明史·神宗本纪二》）。明代的城在今抚顺北站西边不远，清代在它南面另筑了新城（据维基百科「抚顺城」）。坐标取今天的抚顺城街道（Wikidata Q11076589）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "mingshi-238",
+    "qingshigao-1",
+    "mingshi-21",
+    "zhwiki-fushuncheng"
+  ]
+}

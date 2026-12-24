@@ -1,0 +1,74 @@
+{
+  "id": "wula",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乌拉",
+      "trad": "烏拉",
+      "pinyin": "Wula",
+      "begin": 1561,
+      "end": 1613,
+      "level": "城"
+    },
+    {
+      "name": "乌喇",
+      "trad": "烏喇",
+      "pinyin": "Wula",
+      "alias": true,
+      "note": "《清史稿》卷二百二十三的写法",
+      "begin": 1561,
+      "end": 1613
+    },
+    {
+      "name": "洪尼",
+      "trad": "洪尼",
+      "pinyin": "Hongni",
+      "alias": true,
+      "note": "筑城的地方原来的名字，见《清史稿》",
+      "begin": 1561,
+      "end": 1613
+    }
+  ],
+  "states": [
+    {
+      "begin": 1561,
+      "end": 1613,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.458,
+          44.094
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wulabu-gucheng",
+        "qingshigao-223"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "吉林省吉林市龙潭区乌拉街满族镇旧街村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "haixi-nuzhen",
+      "begin": 1561,
+      "end": 1613,
+      "sourceIds": [
+        "qingshigao-223"
+      ]
+    }
+  ],
+  "notes": "海西女真四部之一，乌拉部的城，在松花江边。《清史稿》卷二百二十三：「布顏收附近諸部，築城洪尼，濱烏喇河，因號烏喇，為貝勒」；维基百科「乌拉」说布颜 1561 年称贝勒，图上从这一年算起，1582 年有城是**推定**的。1613 年正月，努尔哈赤打败布占泰，攻进城里，「遂滅烏拉」（《清史稿·太祖本纪》），城也毁于这一仗（据维基百科「乌拉部故城」）。坐标取乌拉部故城（Wikidata Q10878041）。",
+  "sources": [
+    "wikidata",
+    "qingshigao-223",
+    "qingshigao-1",
+    "zhwiki-wula",
+    "zhwiki-wulabu-gucheng"
+  ]
+}

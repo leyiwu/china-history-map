@@ -1,0 +1,65 @@
+{
+  "id": "qinghebao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清河堡",
+      "trad": "清河堡",
+      "pinyin": "Qinghebao",
+      "begin": 1573,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "清河城",
+      "trad": "清河城",
+      "pinyin": "Qinghe Cheng",
+      "alias": true,
+      "note": "今天的叫法，今清河城镇",
+      "begin": 1573,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1573,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.2254,
+          41.4546
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-37"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省本溪满族自治县清河城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1573,
+      "end": 1618,
+      "sourceIds": [
+        "fyjy-37",
+        "mingshi-21"
+      ]
+    }
+  ],
+  "notes": "辽阳东边山里的堡，往东出鸦鹘关，就是建州女真的地方。《读史方舆纪要》卷三十七：在都司「東南三百里」，「其東接鴉鶻關往來」；《大清一统志》卷三十六：「周四里一百八十步門四」。哪年筑的待考：查到的最早记载是「撫順以北，清河以南，皆遵約束」，写在 1574 年攻打王杲的前一年（《明史·张学颜传》），图上就从 1573 年算起。没过几年，这里也开了互市（《清史稿》卷二百二十二）。万历四十六年（1618）七月，「大清兵克清河堡，守將鄒儲賢、張斾死之」（《明史·神宗本纪二》）。坐标取今天的清河城镇（Wikidata Q13748179）。",
+  "sources": [
+    "wikidata",
+    "fyjy-37",
+    "dqytz-36",
+    "mingshi-222",
+    "qingshigao-222",
+    "mingshi-21"
+  ]
+}

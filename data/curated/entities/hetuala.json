@@ -1,0 +1,129 @@
+{
+  "id": "hetuala",
+  "kind": "site",
+  "names": [
+    {
+      "name": "赫图阿拉",
+      "trad": "赫圖阿拉",
+      "pinyin": "Hetu'ala",
+      "begin": 1440,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "赫图阿喇",
+      "trad": "赫圖阿喇",
+      "pinyin": "Hetu'ala",
+      "alias": true,
+      "note": "《清史稿·太祖本纪》的写法",
+      "begin": 1440,
+      "end": 1644
+    },
+    {
+      "name": "黑图阿拉",
+      "trad": "黑圖阿拉",
+      "pinyin": "Heitu'ala",
+      "alias": true,
+      "note": "另一种译写",
+      "begin": 1440,
+      "end": 1644
+    },
+    {
+      "name": "兴京",
+      "trad": "興京",
+      "pinyin": "Xingjing",
+      "alias": true,
+      "note": "后金天聪八年（1634）起的名字",
+      "begin": 1634,
+      "end": 1644
+    },
+    {
+      "name": "佛阿拉",
+      "trad": "佛阿拉",
+      "pinyin": "Fo'ala",
+      "alias": true,
+      "nearby": true,
+      "note": "南边八里的旧城，努尔哈赤 1587 到 1603 年住在那里",
+      "begin": 1587,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "费阿拉",
+      "trad": "費阿拉",
+      "pinyin": "Fei'ala",
+      "alias": true,
+      "nearby": true,
+      "note": "就是佛阿拉，另一种译写",
+      "begin": 1587,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "老城",
+      "trad": "老城",
+      "pinyin": "Laocheng",
+      "alias": true,
+      "nearby": true,
+      "note": "《大清一统志》指佛阿拉；今天的老城村却是赫图阿拉",
+      "begin": 1587,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "阿布达里冈",
+      "trad": "阿布達里岡",
+      "pinyin": "Abudali Gang",
+      "alias": true,
+      "nearby": true,
+      "note": "南面的山冈，1619 年刘綎在这里战死；确切的位置待考",
+      "begin": 1619,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1440,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.858,
+          41.702
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "qingshigao-1",
+        "qingshigao-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省新宾满族自治县永陵镇老城村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianzhou-nuzhen",
+      "begin": 1440,
+      "end": 1616,
+      "sourceIds": [
+        "qingshigao-222",
+        "qingshigao-1"
+      ]
+    }
+  ],
+  "notes": "努尔哈赤的老家。正统五年（1440），建州左卫的凡察、董山带人来到苏子河（《清史稿》卷二百二十二），图上从这一年算起；到努尔哈赤的祖父觉昌安，「承祖業，居赫圖阿喇」（《清史稿·太祖本纪》），1582 年一家人就住在这里。1587 年努尔哈赤在南边八里另筑一座城（《大清一统志》卷三十六叫它老城，也叫佛阿拉）；1603 年「遷於赫圖阿喇，肇祖以來舊所居也」，筑城；1616 年在这里称汗，「建元天命，定國號曰金」（《太祖本纪》）。1634 年改叫兴京（《清史稿·地理志二》）。坐标取兴京（Wikidata Q842950）。",
+  "sources": [
+    "wikidata",
+    "qingshigao-222",
+    "qingshigao-1",
+    "dqytz-36",
+    "qingshigao-dili2",
+    "zhwiki-hetuala",
+    "zhwiki-feialacheng"
+  ]
+}

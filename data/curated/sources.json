@@ -1783,7 +1783,7 @@
   },
   {
     "id": "mingshi-239",
-    "title": "《明史·达云传》",
+    "title": "《明史·达云传、杜松传等》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7239",
     "citation": "张廷玉等《明史》卷二百三十九，列传第一百二十七。维基文库点校本。"
   },
@@ -3394,5 +3394,149 @@
     "title": "《读史方舆纪要》卷一百十七（大理府、鹤庆军民府、丽江军民府等）",
     "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%80%E7%99%BE%E5%8D%81%E4%B8%83",
     "citation": "顾祖禹《读史方舆纪要》卷一百十七。清初成书。维基文库本。"
+  },
+  {
+    "id": "mingshi-21",
+    "title": "《明史·神宗本纪二》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B721",
+    "citation": "张廷玉等《明史》卷二十一，本纪第二十一。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-23",
+    "title": "《明史·庄烈帝本纪一》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B723",
+    "citation": "张廷玉等《明史》卷二十三，本纪第二十三。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-250",
+    "title": "《明史·孙承宗传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7250",
+    "citation": "张廷玉等《明史》卷二百五十，列传第一百三十八。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-259",
+    "title": "《明史·熊廷弼传、袁崇焕传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7259",
+    "citation": "张廷玉等《明史》卷二百五十九，列传第一百四十七，附毛文龙。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-271",
+    "title": "《明史·罗一贯传、黄龙传等》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7271",
+    "citation": "张廷玉等《明史》卷二百七十一，列传第一百五十九。维基文库点校本。"
+  },
+  {
+    "id": "qingshigao-2",
+    "title": "《清史稿·太宗本纪一》",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B72",
+    "citation": "赵尔巽等《清史稿》卷二，本纪二。维基文库。"
+  },
+  {
+    "id": "qingshigao-3",
+    "title": "《清史稿·太宗本纪二》",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B73",
+    "citation": "赵尔巽等《清史稿》卷三，本纪三。维基文库。"
+  },
+  {
+    "id": "qingshigao-4",
+    "title": "《清史稿·世祖本纪一》",
+    "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B74",
+    "citation": "赵尔巽等《清史稿》卷四，本纪四。维基文库。"
+  },
+  {
+    "id": "fyjy-37",
+    "title": "《读史方舆纪要》卷三十七（辽东都司）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B8%83",
+    "citation": "顾祖禹《读史方舆纪要》卷三十七。清初成书。维基文库本。"
+  },
+  {
+    "id": "dqytz-36",
+    "title": "《大清一统志》卷三十六（兴京）",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7036",
+    "citation": "和珅等《钦定大清一统志》卷三十六。维基文库，四库全书本。"
+  },
+  {
+    "id": "dqytz-44",
+    "title": "《大清一统志》卷四十四（锦州府，城堡）",
+    "url": "https://zh.wikisource.org/zh/%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E4%B8%80%E7%B5%B1%E5%BF%97_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7044",
+    "citation": "和珅等《钦定大清一统志》卷四十四。维基文库，四库全书本。"
+  },
+  {
+    "id": "zhwiki-fushuncheng",
+    "title": "维基百科「抚顺城」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%8A%9A%E9%A1%BA%E5%9F%8E",
+    "citation": "维基百科中文版「抚顺城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-ningyuan-zhizhan",
+    "title": "维基百科「宁远之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%81%E8%BF%9C%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「宁远之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zhongqiansuo",
+    "title": "维基百科「中前所城」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%89%8D%E6%89%80%E5%9F%8E",
+    "citation": "维基百科中文版「中前所城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-juehuadao",
+    "title": "维基百科「觉华岛」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%A6%BA%E8%8F%AF%E5%B3%B6",
+    "citation": "维基百科中文版「觉华岛」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-saerhucheng",
+    "title": "维基百科「萨尔浒城」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%88%BE%E6%BB%B8%E5%9F%8E",
+    "citation": "维基百科中文版「萨尔浒城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-guleshan",
+    "title": "维基百科「古勒山之战」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%8B%92%E5%B1%B1%E4%B9%8B%E6%88%98",
+    "citation": "维基百科中文版「古勒山之战」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-feialacheng",
+    "title": "维基百科「费阿拉城」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E9%98%BF%E6%8B%89%E5%9F%8E",
+    "citation": "维基百科中文版「费阿拉城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-huifa-chengzhi",
+    "title": "维基百科「辉发城址」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%BE%89%E5%8F%91%E5%9F%8E%E5%9D%80",
+    "citation": "维基百科中文版「辉发城址」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wula",
+    "title": "维基百科「乌拉」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%8B%89",
+    "citation": "维基百科中文版「乌拉」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wulabu-gucheng",
+    "title": "维基百科「乌拉部故城」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E6%8B%89%E9%83%A8%E6%95%85%E5%9F%8E",
+    "citation": "维基百科中文版「乌拉部故城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jiadao",
+    "title": "维基百科「椵岛」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%A4%B5%E5%B2%9B",
+    "citation": "维基百科中文版「椵岛」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-maowenlong",
+    "title": "维基百科「毛文龙」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E6%96%87%E9%BE%99",
+    "citation": "维基百科中文版「毛文龙」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-dongjingcheng",
+    "title": "维基百科「东京城」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E4%BA%AC%E5%9F%8E",
+    "citation": "维基百科中文版「东京城」条目（2026-12 查阅）。二手资料。"
   }
 ]

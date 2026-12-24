@@ -1,0 +1,82 @@
+{
+  "id": "lushunkou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "旅顺口",
+      "trad": "旅順口",
+      "pinyin": "Lüshunkou",
+      "begin": 1387,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "旅顺",
+      "trad": "旅順",
+      "pinyin": "Lüshun",
+      "alias": true,
+      "note": "《明史》里常这样写",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "旅顺口关",
+      "trad": "旅順口關",
+      "pinyin": "Lüshunkou Guan",
+      "alias": true,
+      "note": "《明史·地理志》的写法",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "中左所",
+      "trad": "中左所",
+      "pinyin": "Zhongzuo Suo",
+      "alias": true,
+      "note": "驻北城的千户所，归金州卫管",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.2667,
+          38.8
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省大连市旅顺口区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1387,
+      "end": 1633,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-23"
+      ]
+    }
+  ],
+  "notes": "辽东半岛最南头的所城，海船从山东过来，在这里上岸。《明史·地理志二》金州卫：「旅順口關在南，海運之舟由此登岸，有南、北二城，其北城有中左千戶所，洪武二十年置」。天启五年（1625）正月，「大清兵取旅順」（《熹宗本纪》），城被拆毁（《清史稿·太祖本纪》）；后来明军又回来守，崇祯六年（1633）七月再次被攻下，「總兵官黃龍死之」（《庄烈帝本纪一》）。坐标取今天的旅顺口区（Wikidata Q35721903），南北两城的确切位置待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "mingshi-22",
+    "qingshigao-1",
+    "mingshi-23"
+  ]
+}

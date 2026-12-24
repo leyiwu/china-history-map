@@ -1,0 +1,140 @@
+{
+  "id": "saerhu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "萨尔浒",
+      "trad": "薩爾滸",
+      "pinyin": "Sa'erhu",
+      "begin": 1582,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "萨尔虎",
+      "trad": "薩爾虎",
+      "pinyin": "Sa'erhu",
+      "alias": true,
+      "note": "《清史稿》有一处这样写",
+      "begin": 1582,
+      "end": 1644
+    },
+    {
+      "name": "撒尔湖",
+      "trad": "撒爾湖",
+      "pinyin": "Sa'erhu",
+      "alias": true,
+      "note": "《明史·杜松传》的写法",
+      "begin": 1582,
+      "end": 1644
+    },
+    {
+      "name": "界凡",
+      "trad": "界凡",
+      "pinyin": "Jiefan",
+      "alias": true,
+      "nearby": true,
+      "note": "附近铁背山上的城，1619 年萨尔浒之战后努尔哈赤先住在这里",
+      "begin": 1585,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "界藩",
+      "trad": "界藩",
+      "pinyin": "Jiefan",
+      "alias": true,
+      "nearby": true,
+      "note": "就是界凡，《大清一统志》这样写",
+      "begin": 1585,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "吉林崖",
+      "trad": "吉林崖",
+      "pinyin": "Jilin Ya",
+      "alias": true,
+      "nearby": true,
+      "note": "界凡旁边的山崖，1619 年杜松在这里战死",
+      "begin": 1585,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "尚间崖",
+      "trad": "尚間崖",
+      "pinyin": "Shangjian Ya",
+      "alias": true,
+      "nearby": true,
+      "note": "1619 年马林在这里兵败；确切的位置待考",
+      "begin": 1619,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "斐芬山",
+      "trad": "斐芬山",
+      "pinyin": "Feifen Shan",
+      "alias": true,
+      "nearby": true,
+      "note": "1619 年潘宗颜在这里战死，见《大清一统志》；确切的位置待考",
+      "begin": 1619,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "飞芬山",
+      "trad": "飛芬山",
+      "pinyin": "Feifen Shan",
+      "alias": true,
+      "nearby": true,
+      "note": "就是斐芬山，《明史》这样写",
+      "begin": 1619,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1582,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.2647,
+          41.9071
+        ]
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "qingshigao-1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省抚顺县（大伙房水库边）"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jianzhou-nuzhen",
+      "begin": 1582,
+      "end": 1616,
+      "sourceIds": [
+        "qingshigao-1"
+      ]
+    }
+  ],
+  "notes": "建州女真的一座城，明末萨尔浒之战的战场。1583 年的记载里已经有「薩爾虎城主諾米納」（《清史稿·太祖本纪》），所以推定 1582 年就有这座城，哪年筑的待考。万历四十七年（1619）三月，明军分四路来攻：杜松一路在萨尔浒扎营，「遇大清兵於吉林崖，戰死」；第二天，马林一路「兵敗於飛芬山」（《明史·神宗本纪二》）。努尔哈赤打完仗先住在界凡，1620 年十月「自界凡遷於薩爾滸」，次年打下辽阳又搬走；1626 年这里还有守将（《清史稿·太祖本纪》）。今天是大伙房水库边的山城遗址，坐标取萨尔浒城（Wikidata Q19851412）；1582 年的城是不是就在这里，待考。",
+  "sources": [
+    "wikidata",
+    "qingshigao-1",
+    "mingshi-21",
+    "mingshi-239",
+    "dqytz-36",
+    "zhwiki-saerhucheng"
+  ]
+}

@@ -41,46 +41,6 @@
       "note": "明朝对哈达的叫法"
     },
     {
-      "name": "叶赫",
-      "trad": "葉赫",
-      "pinyin": "",
-      "begin": 1522,
-      "end": 1619,
-      "level": "部族",
-      "alias": true,
-      "note": "四部之一，城在今吉林四平铁东区"
-    },
-    {
-      "name": "北关",
-      "trad": "北關",
-      "pinyin": "",
-      "begin": 1522,
-      "end": 1619,
-      "level": "部族",
-      "alias": true,
-      "note": "明朝对叶赫的叫法"
-    },
-    {
-      "name": "乌拉",
-      "trad": "烏拉",
-      "pinyin": "",
-      "begin": 1522,
-      "end": 1613,
-      "level": "部族",
-      "alias": true,
-      "note": "四部之一，在今松花江上游"
-    },
-    {
-      "name": "辉发",
-      "trad": "輝發",
-      "pinyin": "",
-      "begin": 1522,
-      "end": 1607,
-      "level": "部族",
-      "alias": true,
-      "note": "四部之一，辉发城在今吉林辉南"
-    },
-    {
       "name": "女真",
       "trad": "女真",
       "pinyin": "",
@@ -121,7 +81,6 @@
     "qingshigao-dili2",
     "mingshi-238",
     "zhwiki-hada",
-    "zhwiki-yehe-chengzhi",
     "chgis-cnty"
   ]
 }

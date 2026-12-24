@@ -1,0 +1,67 @@
+{
+  "id": "zhonghousuo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "中后所",
+      "trad": "中後所",
+      "pinyin": "Zhonghousuo",
+      "begin": 1430,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "杏林堡",
+      "trad": "杏林堡",
+      "pinyin": "Xinglin Bao",
+      "alias": true,
+      "note": "《明史·地理志》说千户所设在这座堡里",
+      "begin": 1430,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3352,
+          40.324
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2",
+        "dqytz-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省绥中县绥中镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1643,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "前屯卫东边的所城，归广宁前屯卫管，在宁远去山海关的大路上。《明史·地理志二》广宁前屯卫：「又東有杏林堡，宣德五年正月置中後千戶所於此，轄沙河驛至東關驛」；《读史方舆纪要》卷三十七说在「衛東五十里」，设所作宣德三年（1428）。崇祯十六年（1643）九月，「大軍攻明中後所，丁巳拔之」（《清史稿·世祖本纪一》；《地理志二》记在次年）。《大清一统志》卷四十四说中后所城在宁远州「西南八十里」，按里程就在今天的绥中县城一带；坐标取绥中镇（Wikidata Q13806960）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "dqytz-44",
+    "qingshigao-4",
+    "qingshigao-dili2"
+  ]
+}

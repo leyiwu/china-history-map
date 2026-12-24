@@ -1,0 +1,93 @@
+{
+  "id": "dalinghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大凌河",
+      "trad": "大淩河",
+      "pinyin": "Dalinghe",
+      "begin": 1430,
+      "end": 1631,
+      "level": "所城"
+    },
+    {
+      "name": "大凌河堡",
+      "trad": "大淩河堡",
+      "pinyin": "Dalinghe Bao",
+      "alias": true,
+      "note": "《明史·地理志》的写法",
+      "begin": 1430,
+      "end": 1631
+    },
+    {
+      "name": "大凌城",
+      "trad": "大凌城",
+      "pinyin": "Daling Cheng",
+      "alias": true,
+      "note": "《明史·庄烈帝本纪》的写法",
+      "begin": 1430,
+      "end": 1631
+    },
+    {
+      "name": "中右所",
+      "trad": "中右所",
+      "pinyin": "Zhongyou Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归广宁中屯卫管，见《明史》",
+      "begin": 1430,
+      "end": 1631
+    },
+    {
+      "name": "中左所",
+      "trad": "中左所",
+      "pinyin": "Zhongzuo Suo",
+      "alias": true,
+      "note": "一说驻这里的是广宁左屯卫的中左所，见《读史方舆纪要》",
+      "begin": 1430,
+      "end": 1631
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1631,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3652,
+          41.1716
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省凌海市大凌河街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1631,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "锦州东边的所城，靠着大凌河。《明史·地理志二》广宁中屯卫：「東有大淩河堡」，「宣德五年正月置中右千戶所於此」；《读史方舆纪要》卷三十七说是宣德三年（1428）设的中左所，归左屯卫，这里照《明史》。天启年间，明军在这里驻过兵，撤走以后城被毁（《明史·孙承宗传》）。崇祯四年（1631）七月重新筑城，刚筑好，后金兵就到了，八月「圍祖大壽於大凌城」；十月城里粮尽投降，祖大寿脱身回了锦州（《庄烈帝本纪一》《孙承宗传》），十一月城又被拆毁（《清史稿·太宗本纪一》）。坐标取今天的大凌河街道（Wikidata Q10933728）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "mingshi-23",
+    "mingshi-250",
+    "qingshigao-2"
+  ]
+}

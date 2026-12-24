@@ -1,0 +1,74 @@
+{
+  "id": "zhenjiangbao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇江堡",
+      "trad": "鎮江堡",
+      "pinyin": "Zhenjiangbao",
+      "begin": 1601,
+      "end": 1621,
+      "level": "堡城"
+    },
+    {
+      "name": "镇江城",
+      "trad": "鎮江城",
+      "pinyin": "Zhenjiang Cheng",
+      "alias": true,
+      "note": "《明史·兵志》的写法",
+      "begin": 1601,
+      "end": 1621
+    },
+    {
+      "name": "九连城",
+      "trad": "九連城",
+      "pinyin": "Jiuliancheng",
+      "alias": true,
+      "note": "今天的地名；《明史·兵志》作「九聯城」，说镇江城筑在它外面",
+      "begin": 1601,
+      "end": 1621
+    }
+  ],
+  "states": [
+    {
+      "begin": 1601,
+      "end": 1621,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.4626,
+          40.2013
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省丹东市振安区九连城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1601,
+      "end": 1621,
+      "sourceIds": [
+        "mingshi-dili2",
+        "mingshi-91"
+      ]
+    }
+  ],
+  "notes": "鸭绿江边的堡，辽东去朝鲜的路口。《明史·地理志二》都司东南「有鎮江堡城」；《兵志三》：「九聯城外創鎮江城，設遊擊，統兵千七百」。哪年筑的待考：查到的最早记载是万历二十九年（1601），《明史·朝鲜传》说「鎮江為咽喉」，年份就从这一年算起；1582 年有没有这座堡，也待考。天启元年（1621）辽东失陷后归了后金，七月「鎮江城人殺守將佟養真，降於明將毛文龍」（《清史稿·太祖本纪》）；后金派兵来夺，毛文龙退到朝鲜（据维基百科「毛文龙」）。和长江边的镇江府不是一处。坐标取今天的九连城镇（Wikidata Q10879020）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "mingshi-91",
+    "mingshi-320",
+    "qingshigao-1",
+    "zhwiki-maowenlong"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "tashan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "塔山",
+      "trad": "塔山",
+      "pinyin": "Tashan",
+      "begin": 1430,
+      "end": 1642,
+      "level": "所城"
+    },
+    {
+      "name": "塔山所",
+      "trad": "塔山所",
+      "pinyin": "Tashan Suo",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1430,
+      "end": 1642
+    },
+    {
+      "name": "中左所",
+      "trad": "中左所",
+      "pinyin": "Zhongzuo Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归宁远卫管",
+      "begin": 1430,
+      "end": 1642
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1642,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9339,
+          40.8468
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "辽宁省葫芦岛市连山区塔山乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liaodong-dusi",
+      "begin": 1430,
+      "end": 1642,
+      "sourceIds": [
+        "mingshi-dili2",
+        "qingshigao-3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "宁远东边的所城，归宁远卫管。《明史·地理志二》宁远卫：「又東有塔山，有中左千戶所，轄連山驛山至杏山驛」，宣德五年（1430）设；《读史方舆纪要》卷三十七作宣德三年（1428），又说「所城周三里有奇，嘉靖三年修築」。崇祯十五年（1642）四月被清兵攻下，和松山、杏山一起拆毁（《清史稿·太宗本纪二》）。坐标取今天的塔山乡（Wikidata Q10930784）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-37",
+    "qingshigao-3"
+  ]
+}
