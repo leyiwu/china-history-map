@@ -9,6 +9,39 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "章乡",
+      "trad": "章鄉",
+      "pinyin": "Zhangxiang",
+      "begin": 25,
+      "end": 280,
+      "level": "乡",
+      "alias": true,
+      "note": "关羽父子被捉的地方；一作漳乡",
+      "nearby": true
+    },
+    {
+      "name": "漳乡",
+      "trad": "漳鄉",
+      "pinyin": "Zhangxiang",
+      "begin": 25,
+      "end": 280,
+      "level": "乡",
+      "alias": true,
+      "note": "就是章乡",
+      "nearby": true
+    },
+    {
+      "name": "决石",
+      "trad": "決石",
+      "pinyin": "Jueshi",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说里关羽父子被捉的地方；《三国志》作夹石",
+      "nearby": true
     }
   ],
   "states": [
@@ -31,9 +64,20 @@
   "modern": {
     "name": "湖北当阳市西北界清溪场东沮水东岸"
   },
-  "notes": "南郡属县。建安二十四年（219 年）孙权遣将「斬羽及子平於臨沮」（《三国志·关羽传》）。 坐标依据：CHGIS SYS_ID 45783（临沮县，193–588）。",
+  "notes": "南郡属县。建安二十四年（219 年）孙权遣将「斬羽及子平於臨沮」（《三国志·关羽传》）。关羽父子被捉的地方，《三国志》有三种写法：《吴主传》作章乡，《吕蒙传》作漳乡，《潘璋传》说潘璋、朱然「到臨沮，住夾石」。漳水经过「臨沮縣之章鄉南」（《水经注》卷三十二）。 坐标依据：CHGIS SYS_ID 45783（临沮县，193–588）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十七回关羽走到决石中了埋伏，和关平先后被捉。"
+    }
+  ],
   "sources": [
     "chgis-cnty",
-    "sgz-36"
+    "sgz-36",
+    "sgz-47",
+    "sgz-54",
+    "sgz-55",
+    "sjz-32",
+    "sgyy-77"
   ]
 }

@@ -11,6 +11,17 @@
       "level": "县"
     },
     {
+      "name": "鹊尾坡",
+      "trad": "鵲尾坡",
+      "pinyin": "Queweipo",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语；诸葛亮用红旗、青旗布疑兵",
+      "nearby": true
+    },
+    {
       "name": "新野",
       "trad": "新野",
       "pinyin": "Xinye",
@@ -65,13 +76,6 @@
   "modern": {
     "name": "河南新野"
   },
-  "notes": "南阳郡属县。刘备投刘表，刘表「使屯新野」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 82749（新野县，-207–452）。 明代：新野，南阳府邓州的县城，在州城东南面（《明史·地理志三》：「新野州東南」）。坐标取今天的新野县城（Wikidata Q520582）。",
-  "sources": [
-    "chgis-cnty",
-    "sgz-32",
-    "wikidata",
-    "mingshi-dili3"
-  ],
   "relations": [
     {
       "type": "part_of",
@@ -82,5 +86,19 @@
         "mingshi-dili3"
       ]
     }
+  ],
+  "notes": "南阳郡属县。刘备投刘表，刘表「使屯新野」（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 82749（新野县，-207–452）。 明代：新野，南阳府邓州的县城，在州城东南面（《明史·地理志三》：「新野州東南」）。坐标取今天的新野县城（Wikidata Q520582）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第四十回糜芳、刘封带兵在「新野城外三十里鵲尾坡」布疑兵。"
+    }
+  ],
+  "sources": [
+    "chgis-cnty",
+    "sgz-32",
+    "wikidata",
+    "mingshi-dili3",
+    "sgyy-40"
   ]
 }

@@ -9,6 +9,17 @@
       "begin": 25,
       "end": 280,
       "level": "地名"
+    },
+    {
+      "name": "聚铁山",
+      "trad": "聚鐵山",
+      "pinyin": "Jutieshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；曹军屯粮的地方",
+      "nearby": true
     }
   ],
   "states": [
@@ -33,8 +44,15 @@
     "name": "湖北洪湖市乌林镇"
   },
   "notes": "据维基百科，在今湖北洪湖市，与长江南岸的赤壁隔江相望。曹军在赤壁战败后退据乌林。 坐标依据：Wikidata Q10878106。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第四十五回周瑜说曹军粮草「俱屯於聚鐵山」。《三国志》里没有这座山。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "zhwiki-wulin"
+    "zhwiki-wulin",
+    "sgyy-45"
   ]
 }

@@ -18,6 +18,39 @@
       "end": 220,
       "alias": true,
       "note": "《三国志》也这样写"
+    },
+    {
+      "name": "金雁桥",
+      "trad": "金雁橋",
+      "pinyin": "Jinyanqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "桥",
+      "alias": true,
+      "note": "小说里张任被捉的地方；《三国志》注作雁桥",
+      "nearby": true
+    },
+    {
+      "name": "落凤坡",
+      "trad": "落鳳坡",
+      "pinyin": "Luofengpo",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语；小说里庞统中箭的地方",
+      "nearby": true
+    },
+    {
+      "name": "锦屏山",
+      "trad": "錦屏山",
+      "pinyin": "Jinpingshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；紫虚上人住的山",
+      "nearby": true
     }
   ],
   "states": [
@@ -49,6 +82,10 @@
     {
       "book": "三国演义",
       "note": "第六十二回「攻雒城黃魏爭功」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第六十三回庞统在落凤坡中箭，第六十四回张任在金雁桥被捉。《三国志》只说庞统带兵攻雒县，「為流矢所中，卒」（《庞统传》）；张任「勒兵出於雁橋」，兵败被捉（《先主传》注引《益部耆旧杂记》）。"
     }
   ],
   "sources": [
@@ -56,6 +93,9 @@
     "hhs-jgz5",
     "wikidata",
     "sgz-32",
-    "sgyy-62"
+    "sgyy-62",
+    "sgz-37",
+    "sgyy-63",
+    "sgyy-64"
   ]
 }

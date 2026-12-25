@@ -61,6 +61,17 @@
       "alias": true,
       "note": "小说用语，诸葛亮祭风的地方",
       "nearby": true
+    },
+    {
+      "name": "南屏山",
+      "trad": "南屏山",
+      "pinyin": "Nanpingshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；诸葛亮筑坛借风的地方",
+      "nearby": true
     }
   ],
   "states": [

@@ -19,6 +19,28 @@
       "level": "地名",
       "alias": true,
       "note": "小说用语"
+    },
+    {
+      "name": "豫山",
+      "trad": "豫山",
+      "pinyin": "Yushan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；关羽埋伏的地方",
+      "nearby": true
+    },
+    {
+      "name": "安林",
+      "trad": "安林",
+      "pinyin": "Anlin",
+      "begin": 25,
+      "end": 280,
+      "level": "树林",
+      "alias": true,
+      "note": "小说用语；张飞埋伏的地方",
+      "nearby": true
     }
   ],
   "states": [

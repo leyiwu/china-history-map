@@ -9,6 +9,17 @@
       "begin": 25,
       "end": 280,
       "level": "地名"
+    },
+    {
+      "name": "马鞍山",
+      "trad": "馬鞍山",
+      "pinyin": "Maanshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "刘备兵败后退守的山",
+      "nearby": true
     }
   ],
   "states": [
@@ -29,12 +40,14 @@
       ]
     }
   ],
-  "notes": "据维基百科「夷陵之战」条，在今湖北宜昌东南。点位取今宜昌市猇亭区。 坐标依据：Wikidata Q1199234。",
-  "sources": [
-    "wikidata",
-    "zhwiki-yilingzhizhan"
-  ],
   "modern": {
     "name": "湖北宜昌市猇亭区"
-  }
+  },
+  "notes": "据维基百科「夷陵之战」条，在今湖北宜昌东南。点位取今宜昌市猇亭区。刘备兵败，「升馬鞍山，陳兵自繞」（《三国志·陆逊传》）；「今峽州夷陵縣有馬鞍山」（《资治通鉴》卷六十九胡三省注）。 坐标依据：Wikidata Q1199234。",
+  "sources": [
+    "wikidata",
+    "zhwiki-yilingzhizhan",
+    "sgz-58",
+    "tjhz-69"
+  ]
 }

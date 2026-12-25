@@ -9,6 +9,17 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "景山",
+      "trad": "景山",
+      "pinyin": "Jingshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；曹操在山顶看赵云冲杀",
+      "nearby": true
     }
   ],
   "states": [
@@ -32,7 +43,15 @@
     "name": "湖北荆门市南"
   },
   "notes": "南郡属县。长坂在其境内。 坐标依据：CHGIS SYS_ID 45776（当阳县，-278–419）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第四十一回刘备在当阳县景山扎营，被曹军追上；曹操在景山顶上看见赵云。《水经注》里另有一座景山，是沮水的源头（卷三十二）。"
+    }
+  ],
   "sources": [
-    "chgis-cnty"
+    "chgis-cnty",
+    "sgyy-41",
+    "sjz-32"
   ]
 }

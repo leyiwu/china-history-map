@@ -18,6 +18,17 @@
       "end": 280,
       "level": "城",
       "alias": true
+    },
+    {
+      "name": "易州",
+      "trad": "易州",
+      "pinyin": "Yizhou",
+      "begin": 25,
+      "end": 280,
+      "level": "州城",
+      "alias": true,
+      "note": "小说用语；郭嘉在这里养病",
+      "nearby": true
     }
   ],
   "states": [
@@ -47,6 +58,10 @@
     {
       "book": "三国演义",
       "note": "第二十一回，满宠向曹操、刘备讲公孙瓒败亡的经过，提到「易京樓」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第三十三回曹操打乌桓，「留郭嘉於易州養病」。易州是隋代才有的州名，在今河北易县（CHGIS SYS_ID 88278，581 年起）。"
     }
   ],
   "sources": [
@@ -54,6 +69,8 @@
     "zhwiki-yijing",
     "sgz-8",
     "sjz-11",
-    "sgyy-21"
+    "sgyy-21",
+    "chgis-pref-pts",
+    "sgyy-33"
   ]
 }

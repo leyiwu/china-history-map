@@ -9,12 +9,177 @@
       "begin": 25,
       "end": 280,
       "level": "区域"
+    },
+    {
+      "name": "乌戈国",
+      "trad": "烏戈國",
+      "pinyin": "Wugeguo",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "小说用语；藤甲兵的国",
+      "nearby": true
+    },
+    {
+      "name": "盘蛇谷",
+      "trad": "盤蛇谷",
+      "pinyin": "Panshegu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷",
+      "alias": true,
+      "note": "小说用语；诸葛亮火烧藤甲兵的地方",
+      "nearby": true
+    },
+    {
+      "name": "桃花渡口",
+      "trad": "桃花渡口",
+      "pinyin": "Taohuadukou",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "小说用语；藤甲兵扎营的地方",
+      "nearby": true
+    },
+    {
+      "name": "三江城",
+      "trad": "三江城",
+      "pinyin": "Sanjiangcheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城",
+      "alias": true,
+      "note": "小说用语；三面靠江，朵思大王守着",
+      "nearby": true
+    },
+    {
+      "name": "西洱河",
+      "trad": "西洱河",
+      "pinyin": "Xierhe",
+      "begin": 25,
+      "end": 280,
+      "level": "河",
+      "alias": true,
+      "note": "小说用语；诸葛亮搭竹桥过的河",
+      "nearby": true
+    },
+    {
+      "name": "沙口",
+      "trad": "沙口",
+      "pinyin": "Shakou",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "小说用语；泸水下游，马岱渡河的地方",
+      "nearby": true
+    },
+    {
+      "name": "秃龙洞",
+      "trad": "禿龍洞",
+      "pinyin": "Tulongdong",
+      "begin": 25,
+      "end": 280,
+      "level": "洞",
+      "alias": true,
+      "note": "小说用语；朵思大王的洞",
+      "nearby": true
+    },
+    {
+      "name": "哑泉",
+      "trad": "啞泉",
+      "pinyin": "Yaquan",
+      "begin": 25,
+      "end": 280,
+      "level": "泉",
+      "alias": true,
+      "note": "小说用语；喝了说不出话的毒泉",
+      "nearby": true
+    },
+    {
+      "name": "银坑洞",
+      "trad": "銀坑洞",
+      "pinyin": "Yinkengdong",
+      "begin": 25,
+      "end": 280,
+      "level": "洞",
+      "alias": true,
+      "note": "小说用语；孟获的老家",
+      "nearby": true
+    },
+    {
+      "name": "银坑山",
+      "trad": "銀坑山",
+      "pinyin": "Yinkengshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；环抱着孟获的洞，出银矿",
+      "nearby": true
+    },
+    {
+      "name": "八纳洞",
+      "trad": "八納洞",
+      "pinyin": "Banadong",
+      "begin": 25,
+      "end": 280,
+      "level": "洞",
+      "alias": true,
+      "note": "小说用语；木鹿大王的洞",
+      "nearby": true
+    },
+    {
+      "name": "锦带山",
+      "trad": "錦帶山",
+      "pinyin": "Jindaishan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；孟获第一次败逃去的山",
+      "nearby": true
+    },
+    {
+      "name": "梁都洞",
+      "trad": "梁都洞",
+      "pinyin": "Liangdudong",
+      "begin": 25,
+      "end": 280,
+      "level": "洞",
+      "alias": true,
+      "note": "小说用语；在孟获的洞南面",
+      "nearby": true
+    },
+    {
+      "name": "塔郎甸",
+      "trad": "塔郎甸",
+      "pinyin": "Talangdian",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语；在盘蛇谷前面",
+      "nearby": true
     }
   ],
   "states": [],
   "notes": "据维基百科：三国时期古地区名，相当今四川大渡河以南和云南、贵州两省。刘备死后「南中諸郡，并皆叛亂」，后由诸葛亮平定（《三国志·诸葛亮传》）。没有明确边界，地图上不画范围；大致相当于益州郡、永昌郡、越巂郡、牂牁郡一带（这一对应关系待核）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第八十七到九十回「七擒孟獲」写到的乌戈国、盘蛇谷、桃花渡口、三江城、西洱河、沙口、秃龙洞、哑泉、银坑洞（银坑山）、八纳洞、锦带山、梁都洞、塔郎甸，《三国志》里都没有，找不到实地，搜到时打开的是这里。今天云南大理有一条西洱河，是洱海的出水口（维基百科「西洱河」），和小说写的是不是同一条，待考。"
+    }
+  ],
   "sources": [
     "zhwiki-nanzhongdiming",
-    "sgz-35"
+    "sgz-35",
+    "sgyy-87",
+    "sgyy-88",
+    "sgyy-89",
+    "sgyy-90",
+    "zhwiki-xierhe"
   ]
 }

@@ -48,6 +48,28 @@
       "alias": true,
       "note": "小说用语，八阵图所在的江滩",
       "nearby": true
+    },
+    {
+      "name": "永安宫",
+      "trad": "永安宮",
+      "pinyin": "Yongangong",
+      "begin": 222,
+      "end": 280,
+      "level": "宫殿",
+      "alias": true,
+      "note": "刘备 223 年死在这里",
+      "nearby": true
+    },
+    {
+      "name": "夔关",
+      "trad": "夔關",
+      "pinyin": "Kuiguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "小说用语",
+      "nearby": true
     }
   ],
   "states": [
@@ -93,6 +115,10 @@
     {
       "book": "三国演义",
       "note": "「白帝城托孤」（223 年）。第八十四回，陆逊追到鱼腹浦，困在八阵图里，是**小说情节**。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第八十二回「先主起大軍至夔關，駕屯白帝城」。夔关是小说用语，《三国志》里没有。"
     }
   ],
   "sources": [
@@ -101,6 +127,7 @@
     "sjz-27",
     "sjz-33",
     "zhwiki-fengjie",
-    "sgyy-84"
+    "sgyy-84",
+    "sgyy-82"
   ]
 }
