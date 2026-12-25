@@ -384,7 +384,11 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
   for (const d of docs) for (const p of periodsNearSpan((d.seat ?? d.span)!, periods)) indexes.get(p)!.add(d);
 
   return (query: string, current: Period): SearchHit[] => {
-    const q = t2cn(query.trim());
+    const raw = query.trim();
+    // 「乾」「於」在繁体里多半是「干」「于」，简体的地名里却照样用（乾县、於潜县），换掉就对不上了：
+    // 打了两个字以上，又在哪个地名里原样有，就不换。只打一个字的分不清是哪一种，照旧换
+    const kept = raw.length > 1 && /[乾於]/.test(raw) && (docs.some((d) => d.name.includes(raw)) || entities.some((e) => e.modern?.name.includes(raw)));
+    const q = kept ? raw : t2cn(raw);
     if (!q) return [];
     /** 这个地方归哪个年代 */
     const home = (e: Entity): Period => {
@@ -414,7 +418,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     for (const id of new Set(found)) {
       const doc = docById.get(id)!;
       // 中文：要求整个查询串出现在名称里，避免「沛」把所有含一个字的都带出来又排序混乱
-      if (isCjk && !(doc.name.includes(q) || doc.trad.includes(query.trim()))) continue;
+      if (isCjk && !(doc.name.includes(q) || doc.trad.includes(raw))) continue;
       // 「某地治所」归治所关系的年份所在的年代（进索引的关系至少落在一个年代里）。
       // 只在别的年代用的名字也归那个年代（如蓟这条记录上明代的「北京」：196 年搜「北京」，这一条算 1582 年的），
       // 排在当前年代的结果后面，显示那个年代的名字和年份；这个地方在那个年代不在的，仍归它自己所在的年代
@@ -426,7 +430,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       const e = inPeriod(doc.entityId, p);
       // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后。
       // 完全一致：中文名、繁体，或者拼音（不分大小写、不管空格，如搜 changbanpo 对上「长坂坡」）
-      const exact = doc.name === q || doc.trad === query.trim() || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(typed));
+      const exact = doc.name === q || doc.trad === raw || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(typed));
       // 同一个名字在一条记录里可以写两次（沛县：东汉是别名，明代是正名；江陵反过来）。到这一年已经做过正名的，认这一年用的那一次；
       // 以后才做正名的（196 年的沛县、华山），认先写的那一次
       const same = doc.via ? [] : e.names.filter((x) => x.name === doc.name);
