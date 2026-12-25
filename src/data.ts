@@ -302,8 +302,8 @@ function modernMatch(text: string, q: string): number {
   return found;
 }
 
-/** 去掉空格和隔音的撇号，比较拼音用（打 linan 要对上 Lin'an） */
-const flat = (t: string) => t.replace(/[\s'’]+/g, "");
+/** 比较拼音用：去掉空格和隔音的撇号（打 linan 要对上 Lin'an）；ü 在键盘上打 v，也有人打 u，都当成 u（打 lushun 要对上 Lüshun） */
+const flat = (t: string) => t.replace(/[\s'’]+/g, "").replace(/[üv]/g, "u");
 
 /** 搜索结果里的年代提示：这一年还没有的、已经没有的 */
 const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(year)} 年时还没有` : gone(e, year) ? `${formatYear(year)} 年时已经没有` : "");
