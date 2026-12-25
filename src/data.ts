@@ -474,6 +474,8 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。属州、县照旧排在别的后面（搜「西安市」，先出西安，再出高陵）。
     // 今天的市、县和古城同名的，不让城外的卫所、市镇抢先：打「余姚市」「浙江省余姚市」，先出余姚，再出余姚市里的临山卫。省也一样：打「福建省」，先出福建
     const bare = q.match(/([^省市县区旗]+)[市县区旗]$/)?.[1];
+    // 城没分大小的年代（196 年）：今天的地名写到这个词为止的排前面。打「定州」，先出中山国（治所在河北定州市），再出安憙（河北省定州市东南）
+    const stem = (s: string) => s.replace(/[市县区旗]$/, "");
     if (isCjk && q.length >= 2) {
       for (const e0 of entities) {
         const m = e0.modern?.name;
@@ -488,7 +490,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
         const e = inPeriod(e0.id, p);
         const n = nameAt(e, p.year);
         const s = placeAt(e, p.year);
-        const itself = tiered.has(p) && (e.kind === "admin" ? m === q : e.names.some((x) => within(x, p.year) && x.name === bare));
+        const itself = tiered.has(p) ? (e.kind === "admin" ? m === q : e.names.some((x) => within(x, p.year) && x.name === bare)) : !scores[0] && stem(m).endsWith(stem(q));
         hits.push({
           rank: 6 + Math.min(...scores) + (itself ? -0.1 : lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
           entityId: e.id,
