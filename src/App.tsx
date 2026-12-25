@@ -11,7 +11,7 @@ import { elevationAt } from "./elevation";
 import { PeriodPicker } from "./PeriodPicker";
 import { existsAt, formatYear, lazySearch, nameAt, periodData, placeAt, prominenceAt, snapshotFeatures, stateAt, type SearchHit } from "./data";
 import { useEraData } from "./useEraData";
-import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, viewZoom } from "./config";
+import { CHGIS_CITATION, INITIAL_VIEW, PRECISION_LABEL, REPO_URL, viewZoom } from "./config";
 import { PERIODS, periodFor, periodLabel, type Period } from "./periods";
 import type { Entity, Source } from "./types";
 import { THEMES, chooseTheme, themeId, type MapTheme, type ThemeId } from "./theme";
@@ -36,6 +36,10 @@ function writeUrl(sel: string | null, v: ViewState | null, year: number) {
   if (v) q.set("c", [v.center[0].toFixed(4), v.center[1].toFixed(4), v.zoom.toFixed(2), v.pitch.toFixed(0), v.bearing.toFixed(0)].join(","));
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
+
+/** 打开「新增地名」表单，地名先填好（.github/ISSUE_TEMPLATE/new-place.yml，name 是地名那一格的编号） */
+const newPlaceUrl = (name: string) =>
+  `${REPO_URL}/issues/new?${new URLSearchParams({ template: "new-place.yml", title: `[新增] ${name}`, name })}`;
 
 // 周边政权与民族一打开画不画，看年代（periods.ts 的 flagsShown）；在「图层」里点过以后，换年代也照点过的来
 type Layers = Omit<LayerVisibility, "histFrontier"> & { histFrontier?: boolean };
@@ -486,7 +490,12 @@ export default function App() {
                 </>
               ) : (
                 <>
-                  没有找到「{asked}」。目前收录了{PERIODS.map((p) => p.coverage).join("；")}；缺的地方欢迎在 GitHub 上提出。
+                  没有找到「{asked}」。缺的地方，欢迎
+                  <a href={newPlaceUrl(asked.trim())} target="_blank" rel="noreferrer">
+                    在 GitHub 上提出
+                  </a>
+                  ，写上为什么该加就行。
+                  <p>目前收录了{PERIODS.map((p) => p.coverage).join("；")}。</p>
                 </>
               )}
             </div>
