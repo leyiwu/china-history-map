@@ -304,6 +304,11 @@ function modernMatch(text: string, q: string): number {
 
 /** 比较拼音用：去掉空格和隔音的撇号（打 linan 要对上 Lin'an）；ü 在键盘上打 v，也有人打 u，都当成 u（打 lushun 要对上 Lüshun） */
 const flat = (t: string) => t.replace(/[\s'’]+/g, "").replace(/[üv]/g, "u");
+/** 连着打、还没打完的拼音（nanzhil）是不是这个名字的开头。这里 ü 和 u 要分开：打 lvs 是要旅顺，不是庐山；j、q、x、y 后面打的 v 就是 u */
+const halfOf = (pinyin: string, typed: string) => {
+  const half = typed.replace(/ü/g, "v").replace(/([jqxy])v/g, "$1u");
+  return ["v", "u"].some((u) => pinyin.replace(/[\s'’]+/g, "").replace(/ü/g, u).startsWith(half));
+};
 
 /** 搜索结果里的年代提示：这一年还没有的、已经没有的 */
 const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(year)} 年时还没有` : gone(e, year) ? `${formatYear(year)} 年时已经没有` : "");
@@ -356,6 +361,9 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     });
   }
   const docById = new Map(docs.map((d) => [d.id, d]));
+  // 拼音里有空格的名字（南直隶 Nan Zhili），下面的索引里是分开的几个词，连着打（nanzhili）对不上：连着写的另外记一份
+  const joined = new Map<string, string[]>();
+  for (const d of docs) if (/\s/.test(d.pinyin)) joined.set(flat(d.pinyin), [...(joined.get(flat(d.pinyin)) ?? []), d.id]);
   // 每个年代一个索引，只放年份离这个年代最近的名字和治所关系（一样近的几个年代都放）。
   // 同一档结果的先后按索引的打分排，打分要用到整个索引的词频；分开放，加一个年代就不会打乱别的年代原有结果的先后
   const indexes = new Map(
@@ -389,17 +397,22 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     };
 
     const isCjk = /[一-鿿]/.test(q);
+    const typed = q.toLowerCase();
     // 先查当前年代的索引，再按远近查别的年代的；一个名字放在几个索引里的，只算第一次
-    const seen = new Set<string>();
-    const raw = nearestFirst(periods, current)
-      .flatMap((p) => indexes.get(p)!.search(isCjk ? q : q.toLowerCase(), isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined))
-      .filter((r) => !seen.has(String(r.id)) && !!seen.add(String(r.id)));
+    const found = nearestFirst(periods, current)
+      .flatMap((p) => indexes.get(p)!.search(isCjk ? q : typed, isCjk ? { prefix: true, fuzzy: false, combineWith: "OR" } : undefined))
+      .map((r) => String(r.id));
+    if (!isCjk && !/[\s'’]/.test(typed)) {
+      // 连着打的拼音，名字打全了的（nanzhili）补进来；什么都没搜到，再看是不是打到一半（nanzhil）。别的词搜到什么都不变
+      found.push(...(joined.get(flat(typed)) ?? []));
+      if (!found.length) found.push(...docs.filter((d) => halfOf(d.pinyin, typed)).map((d) => d.id));
+    }
     // 同一个地方（同一条治所关系、同一个年代）只出一条。一个地方有几个名字都搜中时，留排序最靠前的那个名字，
     // 不是最先搜中的：搜「沛」时，小沛这个地方的别名「沛县」先搜中，但显示和排序要用和搜索词完全一样的主名「沛」
     const slot = new Map<string, number>();
     const hits: (SearchHit & { rank: number })[] = [];
-    for (const r of raw) {
-      const doc = docById.get(String(r.id))!;
+    for (const id of new Set(found)) {
+      const doc = docById.get(id)!;
       // 中文：要求整个查询串出现在名称里，避免「沛」把所有含一个字的都带出来又排序混乱
       if (isCjk && !(doc.name.includes(q) || doc.trad.includes(query.trim()))) continue;
       // 「某地治所」归治所关系的年份所在的年代（进索引的关系至少落在一个年代里）。
@@ -413,7 +426,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       const e = inPeriod(doc.entityId, p);
       // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后。
       // 完全一致：中文名、繁体，或者拼音（不分大小写、不管空格，如搜 changbanpo 对上「长坂坡」）
-      const exact = doc.name === q || doc.trad === query.trim() || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(q.toLowerCase()));
+      const exact = doc.name === q || doc.trad === query.trim() || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(typed));
       // 同一个名字在一条记录里可以写两次（沛县：东汉是别名，明代是正名；江陵反过来）。到这一年已经做过正名的，认这一年用的那一次；
       // 以后才做正名的（196 年的沛县、华山），认先写的那一次
       const same = doc.via ? [] : e.names.filter((x) => x.name === doc.name);
