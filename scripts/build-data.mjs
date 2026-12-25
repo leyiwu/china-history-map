@@ -73,9 +73,9 @@ for (const e of entities) {
   if (e.lineColor !== undefined && !LINE_COLORS.has(e.lineColor)) fail(w, `lineColor 不合法：${e.lineColor}`);
   if (e.color !== undefined && (!REGIME_COLORS.has(e.color) || e.kind !== "regime")) fail(w, `color 不合法：${e.color}（只用于政权）`);
   if (e.minorLabel !== undefined && (e.minorLabel !== true || !["site", "pass"].includes(e.kind))) fail(w, "minorLabel 只能写 true，而且只用于 site、pass");
-  // 山、岛、湖的主次（见 src/types.ts）：单座的山和岛一定要写，湖可以不写；河只能写 1；城只有成批补录的属州、县，和辽西几座挨得太近的所城、岛写 3、4；山脉、海和别的都不写
+  // 山、岛、湖的主次（见 src/types.ts）：单座的山和岛一定要写，湖可以不写；河只能写 1；城和关口只有晚一点才出现的写 3、4（成批补录的属州、县，挨得太近的城、岛，内地次要的关）；山脉、海和别的都不写
   const isRange = e.kind === "mountain" && e.states?.some((s) => s.geometry?.type === "LineString");
-  const levels = e.kind === "river" ? [undefined, 1] : e.kind === "site" ? [undefined, 3, 4] : e.kind === "lake" ? [undefined, 1, 2, 3, 4] : e.kind === "island" || (e.kind === "mountain" && !isRange) ? [1, 2, 3, 4] : [undefined];
+  const levels = e.kind === "river" ? [undefined, 1] : ["site", "pass"].includes(e.kind) ? [undefined, 3, 4] : e.kind === "lake" ? [undefined, 1, 2, 3, 4] : e.kind === "island" || (e.kind === "mountain" && !isRange) ? [1, 2, 3, 4] : [undefined];
   if (!levels.includes(e.prominence)) fail(w, `prominence 不合法：${e.prominence}`);
   e.states ??= []; // 位置待考的记录可以没有 states
   e.relations ??= [];

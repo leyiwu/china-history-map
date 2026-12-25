@@ -81,14 +81,14 @@ const isSquare = ["boolean", ["get", "square"], false];
 /** 每个等级一层，从下往上加：等级低的在下面 */
 const ranked = (ranks: number[]): Tier[] => ranks.map((r) => ({ key: `r${r}`, from: (s) => rankFrom(s)[r], filter: ["==", ["get", "rank"], r] }));
 const byRank = ranked([4, 3, 2, 1, 0]);
-/** 成批补录的属州、县，只有城有（关口、画方框的城没有） */
+/** 成批补录的属州、县，和内地次要的关（画方框的城没有） */
 const lesser = ranked([6, 5]);
 const LESSER = lesser.map((t) => t.key);
 const GROUPS: Record<string, { base: unknown; tiers: Tier[] }> = {
   "hist-site-approx": { base: ["all", ["==", ["get", "kind"], "site"], ["!=", ["get", "precision"], "exact"], ["!", isSquare]], tiers: [...lesser, ...byRank] },
   "hist-site-exact": { base: ["all", ["==", ["get", "kind"], "site"], ["==", ["get", "precision"], "exact"], ["!", isSquare]], tiers: [...lesser, ...byRank] },
   "hist-seat": { base: ["all", ["==", ["get", "kind"], "site"], isSquare], tiers: byRank },
-  "hist-pass": { base: ["==", ["get", "kind"], "pass"], tiers: byRank },
+  "hist-pass": { base: ["==", ["get", "kind"], "pass"], tiers: [...lesser, ...byRank] },
   // 次要的地名（数据里的 minorLabel）：点和同一档的地名一起出现，名字单独一层，再放大才写，挤的时候最后摆
   "hist-site-label": {
     base: ["all", isTown, ["!", isFarCapital]],
@@ -679,6 +679,19 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     source: "hist",
     layout: { "icon-image": "jun-square", "icon-size": ["interpolate", ["linear"], ["zoom"], 4.5, 0.55, 8, 0.95], "icon-allow-overlap": true },
   };
+  const pass = {
+    type: "circle",
+    source: "hist",
+    // 有争议的关隘（几个候选点）和有争议的城址画法一样
+    paint: {
+      "circle-radius": siteR(6.5),
+      "circle-color": ["case", isDisputed, PAPER, PASS],
+      "circle-stroke-color": ["case", isDisputed, DISPUTED, PAPER],
+      "circle-stroke-width": 2,
+    },
+  };
+  // 次要的关垫在城的下面：佛图关离重庆三公里多，画在上面会把重庆盖住
+  addGroup(map, seat, "hist-pass", pass, LESSER);
   // 方框先画，圆点画在上面：挨得近时（如汉阳和武昌）露出都城、省治的圆点
   addGroup(map, seat, "jun-point", square);
   addGroup(map, seat, "hist-seat", square);
@@ -697,17 +710,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
     source: "hist",
     paint: { "circle-radius": siteR(6.5), "circle-color": INK, "circle-stroke-color": PAPER, "circle-stroke-width": 2 },
   });
-  addGroup(map, seat, "hist-pass", {
-    type: "circle",
-    source: "hist",
-    // 有争议的关隘（几个候选点）和有争议的城址画法一样
-    paint: {
-      "circle-radius": siteR(6.5),
-      "circle-color": ["case", isDisputed, PAPER, PASS],
-      "circle-stroke-color": ["case", isDisputed, DISPUTED, PAPER],
-      "circle-stroke-width": 2,
-    },
-  });
+  addGroup(map, seat, "hist-pass", pass, [...byRank.map((t) => t.key), "sel"]);
   // 湖泽的名字和河名一起，放大才写；单独一层，才能从半级开始。写在符号的上下左右，不压符号
   map.addLayer({
     id: "lake-label",

@@ -142,10 +142,10 @@ function siteRanks(entities: Entity[], p: Period, byId: Map<string, Entity>): Ma
 /** 二级政区的治所，但辖区没有另立记录，从城的名称类别认出来的（见 periods.ts 的 secondSeatLevels） */
 const isSeatCity = (e: Entity, p: Period) => e.kind === "site" && !!p.admin.secondSeatLevels?.test(nameAt(e, p.year).level ?? "");
 
-/** 成批补录的属州、县，和几座挨得太近的城、岛（数据里 prominence 写 3、4，见 types.ts）：3、4，别的地点是 undefined */
-const lesserTown = (e: Entity, year: number) => (e.kind === "site" ? prominenceAt(e, year) : undefined);
+/** 成批补录的属州、县，几座挨得太近的城、岛，和内地次要的关（数据里 prominence 写 3、4，见 types.ts）：3、4，别的地点是 undefined */
+const lesserTown = (e: Entity, year: number) => (["site", "pass"].includes(e.kind) ? prominenceAt(e, year) : undefined);
 
-/** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4；数据里 prominence 写 3 的（属州等）是 5，写 4 的（县）是 6 */
+/** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4；数据里 prominence 写 3 的（属州、内地次要的关等）是 5，写 4 的（县）是 6 */
 const otherRank = (e: Entity, year: number) => {
   const lesser = lesserTown(e, year);
   if (lesser) return lesser + 2;
@@ -241,7 +241,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         // 画方框的城；都城、一级治所等级更高，照旧画圆点
         ...(rank === 2 && isSeatCity(e, p) ? { square: true } : {}),
         // 名字避开圆点的年代，同一档里关口的名字先摆：不然 5 级时山海关的名字会让给旁边的前屯卫
-        ...(p.namesAvoidDots && e.kind === "pass" ? { first: true } : {}),
+        ...(p.namesAvoidDots && e.kind === "pass" && !level ? { first: true } : {}),
         // 一打开就画旗子的年代，旗子的名字多备一处地方：旗子上面（见 MapView.tsx 的 flagSpots）
         ...(p.flagsShown && e.kind === "regime" ? { above: true } : {}),
         ...prominence,
