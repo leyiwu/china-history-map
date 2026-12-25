@@ -1,0 +1,72 @@
+{
+  "id": "nanyangzhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南阳镇",
+      "trad": "南陽鎮",
+      "pinyin": "Nanyangzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "南阳闸",
+      "trad": "南陽閘",
+      "pinyin": "Nanyang Zha",
+      "alias": true,
+      "note": "镇上的运河船闸",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "南阳新河",
+      "trad": "南陽新河",
+      "pinyin": "Nanyang Xinhe",
+      "alias": true,
+      "nearby": true,
+      "note": "1567 年修成的新运河，从这里到留城",
+      "begin": 1567,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6688,
+          35.0946
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-85"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省微山县南阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "zhwiki-nanyangzhen"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "运河上的闸镇，新旧两条运河在这里分开。黄河老是冲坏运道，朱衡主持另开新河，隆庆元年（1567）修成：新河从留城往北，经夏镇等七闸，「至南陽閘合舊河，凡百四十里有奇」（《明史·河渠志三》）。明代属兖州府鱼台县（中文维基百科）；今天镇子在南阳湖里的岛上。坐标取 Wikidata Q10909256（今南阳镇）。",
+  "sources": [
+    "wikidata",
+    "mingshi-85",
+    "zhwiki-nanyangzhen"
+  ]
+}

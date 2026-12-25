@@ -1,0 +1,54 @@
+{
+  "id": "yangcun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "杨村",
+      "trad": "楊村",
+      "pinyin": "Yangcun",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0697,
+          39.3802
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-11"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "天津市武清区杨村街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "天津到河西务之间的运河码头，设有巡检司（《明史·地理志一》）。建文三年（1401）「平安敗燕將李彬於楊村」（《明史·恭闵帝本纪》）。《读史方舆纪要》卷十一：「宣德初，駕徵高煦，駐於楊村」，后来管运河的通判也驻在这里。坐标取 Wikidata Q11101210（今杨村街道）。",
+  "sources": [
+    "wikidata",
+    "fyjy-11",
+    "mingshi-dili1",
+    "mingshi-4"
+  ]
+}

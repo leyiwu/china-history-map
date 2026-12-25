@@ -1,0 +1,80 @@
+{
+  "id": "zhangshuzhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "樟树镇",
+      "trad": "樟樹鎮",
+      "pinyin": "Zhangshuzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "樟树",
+      "trad": "樟樹",
+      "pinyin": "Zhangshu",
+      "alias": true,
+      "note": "简称，今市名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "清江镇",
+      "trad": "清江鎮",
+      "pinyin": "Qingjiang Zhen",
+      "alias": true,
+      "note": "本名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "鹿渚",
+      "trad": "鹿渚",
+      "pinyin": "Luzhu",
+      "alias": true,
+      "note": "别名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5375,
+          28.0667
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-87"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省樟树市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-87"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "赣江边上的药市。《读史方舆纪要》卷八十七：「府東北三十里」，「南北藥材皆集於此，本名清江鎮，袁、贛二江合流十里，遂遶鎮而北，鎮因以名」。正德十四年（1519）宁王反叛，王守仁听说南昌兵少，「趨樟樹鎮」，各府的兵在这里会齐，再去打南昌（《明史·王守仁传》）。坐标取 Wikidata Q197394（今樟树市）。",
+  "sources": [
+    "wikidata",
+    "fyjy-87",
+    "mingshi-195"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "pingwang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平望",
+      "trad": "平望",
+      "pinyin": "Pingwang",
+      "begin": 1367,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "平望镇",
+      "trad": "平望鎮",
+      "pinyin": "Pingwang Zhen",
+      "alias": true,
+      "note": "镇名的全称",
+      "begin": 1367,
+      "end": 1644
+    },
+    {
+      "name": "莺脰湖",
+      "trad": "鶯脰湖",
+      "pinyin": "Yingdou Hu",
+      "alias": true,
+      "nearby": true,
+      "note": "镇边的湖",
+      "begin": 1367,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1367,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6359,
+          30.9762
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-24"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省苏州市吴江区平望镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "太湖南面两条运河碰头的镇：嘉兴来的和湖州来的在这里合成一条，往北去苏州（《读史方舆纪要》卷二十四）。设有巡检司（《明史·地理志一》）。嘉靖三十四年（1555）俞大猷带兵走泖湖赶到平望，和别的几路一起在王江泾大败倭寇（《明史·张经传》）。坐标取 Wikidata Q11061018（今平望镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-24",
+    "mingshi-dili1",
+    "mingshi-205"
+  ]
+}

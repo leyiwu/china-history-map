@@ -1,0 +1,80 @@
+{
+  "id": "anhai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安海",
+      "trad": "安海",
+      "pinyin": "Anhai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "安平镇",
+      "trad": "安平鎮",
+      "pinyin": "Anping Zhen",
+      "alias": true,
+      "note": "安海的别名；《明史》里的安平镇是山东的张秋",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "湾海",
+      "trad": "彎海",
+      "pinyin": "Wanhai",
+      "alias": true,
+      "note": "古名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "石井镇",
+      "trad": "石井鎮",
+      "pinyin": "Shijing Zhen",
+      "alias": true,
+      "note": "宋代在这里设的镇",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4714,
+          24.7196
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-99"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省晋江市安海镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-99"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "泉州南面的海港，明末郑芝龙的家就在这里。《读史方舆纪要》卷九十九：「府南二十里。古名彎海」，宋代起就是海船停靠、收税的地方；「嘉靖三十七年以倭亂甃石拓城，周五里有奇」，「亦曰安平鎮。三十八年倭寇兩攻安平。四十三年復自仙游來攻，皆不能陷」。中文维基百科说郑芝龙 1630 年起在这里建府第，商船直接开到长崎。坐标取 Wikidata Q4764330（今安海镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-99",
+    "zhwiki-anhai"
+  ]
+}

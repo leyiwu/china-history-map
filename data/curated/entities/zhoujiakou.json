@@ -1,0 +1,61 @@
+{
+  "id": "zhoujiakou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "周家口",
+      "trad": "周家口",
+      "pinyin": "Zhoujiakou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "周口",
+      "trad": "周口",
+      "pinyin": "Zhoukou",
+      "alias": true,
+      "note": "今市名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6418,
+          33.625
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-zhoukou"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省周口市川汇区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "zhwiki-zhoukou"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "沙河、颍水和贾鲁河汇合的地方，属商水县，南北货船在这里交接。中文维基百科说，明初有一户姓周的人家在这里开了渡口，所以叫周家口；万历年间疏通贾鲁河以后才大兴旺，1598 年熊廷弼路过，写诗说它「万家灯火侔江浦」。《明史》和《读史方舆纪要》里没有找到它。坐标取 Wikidata Q198061（今周口市）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-zhoukou"
+  ]
+}

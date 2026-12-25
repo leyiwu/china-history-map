@@ -1,0 +1,73 @@
+{
+  "id": "shashi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沙市",
+      "trad": "沙市",
+      "pinyin": "Shashi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "沙头市",
+      "trad": "沙頭市",
+      "pinyin": "Shatou Shi",
+      "alias": true,
+      "note": "旧称，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "徐市",
+      "trad": "徐市",
+      "pinyin": "Xushi",
+      "alias": true,
+      "note": "荆州人给沙市起的别称，记的是知府徐学谟",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2499,
+          30.3136
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-78"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省荆州市沙市区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-78"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "荆州城外长江边的商埠。《读史方舆纪要》卷七十八：「府東南十五里，商賈輳集之處，相傳楚故城也」。嘉靖年间景王想占沙市的地，知府徐学谟顶着不给，丢了官，「荊州人德之，稱沙市為『徐市』」（《明史·邹元标传》附记）；万历年间税监陈奉来收税，「沙市人群起逐之」（《华钰传》）。1641 年督师杨嗣昌听说襄阳、洛阳都丢了，死在这里（《杨嗣昌传》）。坐标取 Wikidata Q1337497（今沙市区）。",
+  "sources": [
+    "wikidata",
+    "fyjy-78",
+    "mingshi-243",
+    "mingshi-237",
+    "mingshi-252"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "hekouzhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河口镇",
+      "trad": "河口鎮",
+      "pinyin": "Hekouzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "铅山河口",
+      "trad": "鉛山河口",
+      "pinyin": "Yanshan Hekou",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "河口",
+      "trad": "河口",
+      "pinyin": "Hekou",
+      "alias": true,
+      "note": "简称，铅山水流进信江的地方",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.7095,
+          28.3161
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-85"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省铅山县河口镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-85"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "信江边的货栈，福建来的货过了分水关，在这里装船。《读史方舆纪要》卷八十五：「鉛山河口，商旅畢集於此，稅廠、官倉在焉」。中文维基百科说这里出连史纸，和景德镇、樟树镇、吴城镇并称江西四大名镇。哪一年成镇没有查到，先从 1368 年算起。坐标取 Wikidata Q31855302（今河口镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-85",
+    "zhwiki-hekouzhen"
+  ]
+}

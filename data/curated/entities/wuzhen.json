@@ -1,0 +1,90 @@
+{
+  "id": "wuzhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乌镇",
+      "trad": "烏鎮",
+      "pinyin": "Wuzhen",
+      "begin": 1366,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "乌墩",
+      "trad": "烏墩",
+      "pinyin": "Wudun",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "青镇",
+      "trad": "青鎮",
+      "pinyin": "Qingzhen",
+      "alias": true,
+      "note": "河东的半个镇，属嘉兴府桐乡县",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "青墩",
+      "trad": "青墩",
+      "pinyin": "Qingdun",
+      "alias": true,
+      "note": "青镇的旧称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "乌青镇",
+      "trad": "烏青鎮",
+      "pinyin": "Wuqing Zhen",
+      "alias": true,
+      "note": "两镇合起来的叫法",
+      "begin": 1366,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.488,
+          30.7427
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省桐乡市乌镇镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-91"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "隔着一条河的两个镇：河西叫乌镇，属湖州；河东叫青镇，属嘉兴府桐乡县。《读史方舆纪要》卷九十一说乌镇在「浙、直之交」，桐乡的青墩镇「與湖州之烏鎮止隔一水」。1366 年常遇春「敗士誠兵於烏鎮」（《明史·太祖本纪一》）；嘉靖年间倭寇常来，官府派过同知驻镇。坐标取 Wikidata Q1371343（今乌镇镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-91",
+    "mingshi-1",
+    "zhwiki-wuzhen"
+  ]
+}

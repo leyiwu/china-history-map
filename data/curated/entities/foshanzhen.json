@@ -1,0 +1,80 @@
+{
+  "id": "foshanzhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "佛山镇",
+      "trad": "佛山鎮",
+      "pinyin": "Foshanzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "佛山",
+      "trad": "佛山",
+      "pinyin": "Foshan",
+      "alias": true,
+      "note": "简称，今市名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "忠义乡",
+      "trad": "忠義鄉",
+      "pinyin": "Zhongyi Xiang",
+      "alias": true,
+      "note": "1449 年以后朝廷赐的名字",
+      "begin": 1449,
+      "end": 1644
+    },
+    {
+      "name": "季华乡",
+      "trad": "季華鄉",
+      "pinyin": "Jihua Xiang",
+      "alias": true,
+      "note": "古称",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.1085,
+          23.0318
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省佛山市禅城区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "广州西面的手工业大镇，后来和汉口、景德镇、朱仙镇并称四大名镇。《明史·地理志六》南海县说五斗口巡检司「後遷磨刀口，又遷佛山鎮」。正统十四年（1449）黄萧养造反围广州，佛山的乡绅组织「忠义营」和他打，朝廷因此赐名忠义乡（中文维基百科）。坐标取 Wikidata Q3081382（佛山祖庙）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "zhwiki-foshan"
+  ]
+}

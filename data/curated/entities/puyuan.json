@@ -1,0 +1,70 @@
+{
+  "id": "puyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "濮院",
+      "trad": "濮院",
+      "pinyin": "Puyuan",
+      "begin": 1366,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "濮院镇",
+      "trad": "濮院鎮",
+      "pinyin": "Puyuan Zhen",
+      "alias": true,
+      "note": "镇名的全称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "梅泾",
+      "trad": "梅涇",
+      "pinyin": "Meijing",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1366,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6145,
+          30.6796
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-puyuan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省桐乡市濮院镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "zhwiki-puyuan"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "嘉兴西边织绸的镇，濮绸出在这里。南宋初年濮凤跟着宋高宗南渡，在这里安家，后代做了大官，赐的宅第叫「濮院」，地方就跟着叫这个名字（中文维基百科）。《明史》和《读史方舆纪要》里没有找到它。坐标取 Wikidata Q14092487（今濮院镇）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-puyuan"
+  ]
+}

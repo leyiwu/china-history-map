@@ -1,0 +1,63 @@
+{
+  "id": "shengze",
+  "kind": "site",
+  "names": [
+    {
+      "name": "盛泽",
+      "trad": "盛澤",
+      "pinyin": "Shengze",
+      "begin": 1522,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "盛泽市",
+      "trad": "盛澤市",
+      "pinyin": "Shengze Shi",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1522,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1522,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6658,
+          30.908
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-24"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省苏州市吴江区盛泽镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1522,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-24"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "靠丝绸兴起的镇：「在縣西南六十里，市出綿綾，商旅走集焉」（《读史方舆纪要》卷二十四）。中文维基百科说弘治年间还是五六十户的村子，嘉靖《吴江县志》才称它为市，这里从嘉靖元年（1522）算起。明末冯梦龙《醒世恒言》第十八卷施润泽的故事就发生在这里。坐标取 Wikidata Q13821942（今盛泽镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-24",
+    "zhwiki-shengze",
+    "xshy-18"
+  ]
+}

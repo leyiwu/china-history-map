@@ -1,0 +1,82 @@
+{
+  "id": "jingdezhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "景德镇",
+      "trad": "景德鎮",
+      "pinyin": "Jingdezhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "昌南镇",
+      "trad": "昌南鎮",
+      "pinyin": "Changnan Zhen",
+      "alias": true,
+      "note": "唐代的旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "新平镇",
+      "trad": "新平鎮",
+      "pinyin": "Xinping Zhen",
+      "alias": true,
+      "note": "更早的旧称",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "御器厂",
+      "trad": "御器廠",
+      "pinyin": "Yuqichang",
+      "alias": true,
+      "note": "宣德初年在镇上设的官窑",
+      "begin": 1426,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2024,
+          29.2999
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省景德镇市珠山区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "天下的瓷都，属浮梁县。《明史·地理志四》：「西南有景德鎮，宣德初，置御器廠於此」。《食货志六》说从成化年间起，宫里派太监到这里烧御用瓷器，「最多且久，費不貲」。万历年间税监潘相逼出民变，百姓烧了厂房，通判陈奇可出面才劝散，反被潘相诬告下狱（《宦官传二》）。坐标取 Wikidata Q198251（今珠山区）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "mingshi-82",
+    "mingshi-305",
+    "zhwiki-jingdezhen"
+  ]
+}

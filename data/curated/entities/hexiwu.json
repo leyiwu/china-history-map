@@ -1,0 +1,63 @@
+{
+  "id": "hexiwu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "河西务",
+      "trad": "河西務",
+      "pinyin": "Hexiwu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "河西驿",
+      "trad": "河西驛",
+      "pinyin": "Hexi Yi",
+      "alias": true,
+      "note": "设在这里的驿站",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.954,
+          39.6225
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-11"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "天津市武清区河西务镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "北京南边运河上的大码头，漕船和商船都停在这里。《读史方舆纪要》卷十一：「自元以來，皆爲漕運要途」，「今爲商民攢聚、舟航輻輳之地，設户部分司駐焉。隆慶六年築城環之」。收船税的漷县钞关，正统初年搬到这里（《明史·食货志五》：「移漷縣鈔關於河西務」）。坐标取 Wikidata Q5749042（今河西务镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-11",
+    "mingshi-dili1",
+    "mingshi-81"
+  ]
+}

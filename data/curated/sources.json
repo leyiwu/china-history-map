@@ -4590,16 +4590,52 @@
     "citation": "张廷玉等《明史》卷二百二十七，列传第一百十五。维基文库点校本。"
   },
   {
+    "id": "mingshi-237",
+    "title": "《明史·冯应京、华钰等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7237",
+    "citation": "张廷玉等《明史》卷二百三十七，列传第一百二十五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-243",
+    "title": "《明史·赵南星、邹元标等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7243",
+    "citation": "张廷玉等《明史》卷二百四十三，列传第一百三十一。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-252",
+    "title": "《明史·杨嗣昌、吴甡传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7252",
+    "citation": "张廷玉等《明史》卷二百五十二，列传第一百四十。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-305",
+    "title": "《明史·宦官传二》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7305",
+    "citation": "张廷玉等《明史》卷三百五，列传第一百九十三。维基文库点校本。"
+  },
+  {
     "id": "mingshi-311",
     "title": "《明史·四川土司一》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7311",
     "citation": "张廷玉等《明史》卷三百十一，列传第一百九十九。维基文库点校本。"
   },
   {
+    "id": "mingshi-82",
+    "title": "《明史·食货志六》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B782",
+    "citation": "张廷玉等《明史》卷八十二，志。维基文库点校本。"
+  },
+  {
     "id": "fyjy-36",
     "title": "《读史方舆纪要》卷三十六（莱州府、登州府）",
     "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%89%E5%8D%81%E5%85%AD",
     "citation": "顾祖禹《读史方舆纪要》卷三十六。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-87",
+    "title": "《读史方舆纪要》卷八十七（吉安府、临江府等）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E5%85%AB%E5%8D%81%E4%B8%83",
+    "citation": "顾祖禹《读史方舆纪要》卷八十七。清初成书。维基文库本。"
   },
   {
     "id": "fyjy-94",
@@ -4644,6 +4680,78 @@
     "citation": "维基百科中文版「叠溪镇」条目（2026-12 查阅）。二手资料。"
   },
   {
+    "id": "zhwiki-hankou",
+    "title": "维基百科「汉口」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B1%89%E5%8F%A3",
+    "citation": "维基百科中文版「汉口」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shengze",
+    "title": "维基百科「盛泽镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%9B%9B%E6%B3%BD%E9%95%87",
+    "citation": "维基百科中文版「盛泽镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-nanxun",
+    "title": "维基百科「南浔镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%B5%94%E9%95%87",
+    "citation": "维基百科中文版「南浔镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shuanglin",
+    "title": "维基百科「双林镇（湖州市）」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%8C%E6%9E%97%E9%95%87_(%E6%B9%96%E5%B7%9E%E5%B8%82)",
+    "citation": "维基百科中文版「双林镇（湖州市）」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wuzhen",
+    "title": "维基百科「乌镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%95%87",
+    "citation": "维基百科中文版「乌镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-puyuan",
+    "title": "维基百科「濮院镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BF%AE%E9%99%A2%E9%95%87",
+    "citation": "维基百科中文版「濮院镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-anhai",
+    "title": "维基百科「安海镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%B5%B7%E9%95%87",
+    "citation": "维基百科中文版「安海镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jingdezhen",
+    "title": "维基百科「景德镇市」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%99%AF%E5%BE%B7%E9%95%87%E5%B8%82",
+    "citation": "维基百科中文版「景德镇市」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-hekouzhen",
+    "title": "维基百科「河口镇（铅山县）」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8F%A3%E9%95%87_(%E9%93%85%E5%B1%B1%E5%8E%BF)",
+    "citation": "维基百科中文版「河口镇（铅山县）」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-foshan",
+    "title": "维基百科「佛山市」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%B1%B1%E5%B8%82",
+    "citation": "维基百科中文版「佛山市」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zhoukou",
+    "title": "维基百科「周口市」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%91%A8%E5%8F%A3%E5%B8%82",
+    "citation": "维基百科中文版「周口市」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-nanyangzhen",
+    "title": "维基百科「南阳镇（微山县）」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%98%B3%E9%95%87_(%E5%BE%AE%E5%B1%B1%E5%8E%BF)",
+    "citation": "维基百科中文版「南阳镇（微山县）」条目（2026-12 查阅）。二手资料。"
+  },
+  {
     "id": "baike-huailaicheng",
     "title": "百度百科「怀来城」",
     "url": "https://baike.baidu.com/item/%E6%80%80%E6%9D%A5%E5%9F%8E/3084164",
@@ -4672,5 +4780,11 @@
     "title": "云南旅游网站「胜境关」",
     "url": "https://www.yunnanexploration.com/?p=16346",
     "citation": "云南旅游网站介绍（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "xshy-18",
+    "title": "《醒世恒言》第十八卷",
+    "url": "https://zh.wikisource.org/zh/%E9%86%92%E4%B8%96%E6%81%86%E8%A8%80/%E7%AC%AC18%E5%8D%B7",
+    "citation": "冯梦龙《醒世恒言》第十八卷「施润泽滩阙遇友」。明末小说。维基文库本。"
   }
 ]

@@ -1,0 +1,71 @@
+{
+  "id": "hankou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汉口",
+      "trad": "漢口",
+      "pinyin": "Hankou",
+      "begin": 1465,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "汉口镇",
+      "trad": "漢口鎮",
+      "pinyin": "Hankou Zhen",
+      "alias": true,
+      "note": "镇名的全称",
+      "begin": 1465,
+      "end": 1644
+    },
+    {
+      "name": "汉口巡检司",
+      "trad": "漢口巡檢司",
+      "pinyin": "Hankou Xunjiansi",
+      "alias": true,
+      "note": "嘉靖年间设的巡检司，起初在汉水南岸",
+      "begin": 1522,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1465,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2726,
+          30.5812
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省武汉市江汉区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1465,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "汉水改道以后新长出来的商镇，后来湖广的漕粮和淮盐都在这里转运。《明史·地理志五》汉阳县说汉水原来从山南入江，「成化初，於縣西郭師口之上決，而東從山北注於大江，即今之漢口也，有漢口巡檢司」。「成化初」不知是哪一年，这里从 1465 年算起。中文维基百科说 1525 年镇上有房屋 1281 间，1545 年有 1395 户。坐标取 Wikidata Q1208250（汉口）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5",
+    "zhwiki-hankou"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "nanxun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南浔",
+      "trad": "南潯",
+      "pinyin": "Nanxun",
+      "begin": 1366,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "南浔镇",
+      "trad": "南潯鎮",
+      "pinyin": "Nanxun Zhen",
+      "alias": true,
+      "note": "镇名的全称",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "浔溪",
+      "trad": "潯溪",
+      "pinyin": "Xunxi",
+      "alias": true,
+      "note": "旧称，也是镇上的河名",
+      "begin": 1366,
+      "end": 1644
+    },
+    {
+      "name": "南林",
+      "trad": "南林",
+      "pinyin": "Nanlin",
+      "alias": true,
+      "note": "宋代的旧称",
+      "begin": 1366,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1366,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.42,
+          30.8694
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省湖州市南浔区南浔镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-91"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "湖州出生丝的大镇。《读史方舆纪要》卷九十一：「府東七十二里，以潯溪所經而名。元至正十三年張士誠築城於此。明初由湖州攻平江，自南潯至吳江，守將以城降。洪武二年城廢」。中文维基百科说万历以后最兴旺，七里村的「七里丝」最有名。坐标取 Wikidata Q6849907（今南浔镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-91",
+    "zhwiki-nanxun"
+  ]
+}

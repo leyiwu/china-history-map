@@ -1,0 +1,72 @@
+{
+  "id": "shuanglin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "双林",
+      "trad": "雙林",
+      "pinyin": "Shuanglin",
+      "begin": 1405,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "双林镇",
+      "trad": "雙林鎮",
+      "pinyin": "Shuanglin Zhen",
+      "alias": true,
+      "note": "镇名的全称",
+      "begin": 1405,
+      "end": 1644
+    },
+    {
+      "name": "东林",
+      "trad": "東林",
+      "pinyin": "Donglin",
+      "alias": true,
+      "note": "1405 年和西林合并以前的村名；和无锡的东林书院无关",
+      "begin": 1405,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1405,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.32,
+          30.7829
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-91"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省湖州市南浔区双林镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1405,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-91"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "湖州东南织绢的镇。《读史方舆纪要》卷九十一：「在府東南五十四里。嘉靖中倭賊嘗突犯此」，说的是 1555 年正月（《明史·日本传》）。中文维基百科说永乐三年（1405）东林、西林两村合成一镇，所以叫双林。坐标取 Wikidata Q6847891（今双林镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-91",
+    "mingshi-322",
+    "zhwiki-shuanglin"
+  ]
+}
