@@ -1,0 +1,65 @@
+{
+  "id": "zhangling-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "章陵郡",
+      "trad": "章陵郡",
+      "pinyin": "Zhangling",
+      "begin": 190,
+      "end": 220,
+      "level": "郡"
+    },
+    {
+      "name": "章陵",
+      "trad": "章陵",
+      "pinyin": "Zhangling",
+      "begin": 25,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "东汉皇室的祖坟所在"
+    }
+  ],
+  "states": [
+    {
+      "begin": 190,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.77,
+          31.9992
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "tjhz-65",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在湖北枣阳市南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhou-cishibu",
+      "begin": 190,
+      "end": 220,
+      "sourceIds": [
+        "tjhz-65"
+      ]
+    }
+  ],
+  "notes": "属**荆州**。《郡国志》里章陵只是南阳郡的一个县；汉末设了郡：胡三省说「四親園廟在章陵，時以為郡，置守」（《资治通鉴》卷六十五注）。蒯越帮刘表平定荆州以后，「詔書拜章陵太守」（《三国志·刘表传》裴注引《傅子》）；建安二年（197 年）「南陽、章陵諸縣復叛為繡」（《武帝纪》）。设郡在哪一年，史书没有明写，CHGIS 作 190 年。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 34533（章陵郡，190–221）。",
+  "sources": [
+    "tjhz-65",
+    "chgis-pref-pts",
+    "sgz-6",
+    "sgz-1",
+    "hhs-jgz4",
+    "zhwiki-zhangling-jun"
+  ]
+}

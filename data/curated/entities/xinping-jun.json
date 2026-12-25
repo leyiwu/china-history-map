@@ -1,0 +1,64 @@
+{
+  "id": "xinping-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "新平郡",
+      "trad": "新平郡",
+      "pinyin": "Xinping",
+      "begin": 194,
+      "end": 220,
+      "level": "郡"
+    },
+    {
+      "name": "漆",
+      "trad": "漆",
+      "pinyin": "Qi",
+      "begin": 194,
+      "end": 220,
+      "level": "县",
+      "seat": true,
+      "note": "原属右扶风"
+    }
+  ],
+  "states": [
+    {
+      "begin": 194,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.0782,
+          35.0396
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-9",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在陕西彬州市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sili-xiaoweibu",
+      "begin": 194,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "notes": "《郡国志》没有这个郡：兴平元年（194 年）十二月「分安定、扶風為新平郡」（《后汉书·孝献帝纪》）。胡三省引袁山松《后汉书》，说是分「安定之鶉觚、右扶風之漆」两县设的（《资治通鉴》卷八十二注）。新郡属哪个州，史书没写；治所漆县原来属右扶风，本站先归在**司隶**，待考。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211738（新平郡，194–582）。",
+  "sources": [
+    "hhs-9",
+    "chgis-pref-pts",
+    "hhs-jgz1",
+    "tjhz-82",
+    "zhwiki-xinping-jun"
+  ]
+}

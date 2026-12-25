@@ -1,0 +1,54 @@
+{
+  "id": "yongyang-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "永阳郡",
+      "trad": "永陽郡",
+      "pinyin": "Yongyang",
+      "begin": 193,
+      "end": 213,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 193,
+      "end": 213,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2153,
+          35.2156
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "tjhz-66",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所一说在甘肃庄浪县韩店镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "liangzhou-cishibu",
+      "begin": 193,
+      "end": 213,
+      "sourceIds": [
+        "tjhz-66"
+      ]
+    }
+  ],
+  "notes": "属**凉州**。《郡国志》没有这个郡：《献帝起居注》说初平四年（193 年）「分漢陽、上郡為永陽」（《资治通鉴》卷六十六胡三省注引）；上郡离汉阳很远，校勘的人认为是「上邽」之误。建安十九年（214 年）曹操「省安東、永陽郡」（《三国志·武帝纪》）。治所在哪个县，史书没写，**待考**。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211781（永阳郡，193–213），原注在今庄浪县韩店镇。",
+  "sources": [
+    "tjhz-66",
+    "hhs-jgz5",
+    "chgis-pref-pts",
+    "sgz-1",
+    "zhwiki-yongyang-jun"
+  ]
+}

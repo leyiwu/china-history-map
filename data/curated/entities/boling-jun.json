@@ -1,0 +1,63 @@
+{
+  "id": "boling-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "博陵郡",
+      "trad": "博陵郡",
+      "pinyin": "Boling",
+      "begin": 158,
+      "end": 212,
+      "level": "郡"
+    },
+    {
+      "name": "博陵",
+      "trad": "博陵",
+      "pinyin": "Boling",
+      "begin": 158,
+      "end": 212,
+      "level": "县",
+      "seat": true,
+      "note": "CHGIS 记的治所；李贤注说「後徙安平」，哪一年待考"
+    }
+  ],
+  "states": [
+    {
+      "begin": 158,
+      "end": 212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.5912,
+          38.4424
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-7",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在河北蠡县南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jizhou-cishibu",
+      "begin": 158,
+      "end": 212,
+      "sourceIds": [
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "notes": "属**冀州**。《郡国志》没有这个郡：延熹元年（158 年）六月，桓帝「分中山置博陵郡，以奉孝崇皇園陵」（《后汉书·孝桓帝纪》）。李贤注「後徙安平」，没说哪一年，所以 196 年治所在博陵还是安平，待考。建安末年撤销（维基百科）。诸葛亮的朋友「博陵崔州平」就是这里人（《三国志·诸葛亮传》）。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 87620（博陵郡，158–212）。",
+  "sources": [
+    "hhs-7",
+    "chgis-pref-pts",
+    "sgz-35",
+    "zhwiki-boling-jun"
+  ]
+}

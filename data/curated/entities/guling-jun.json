@@ -1,0 +1,64 @@
+{
+  "id": "guling-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "固陵郡",
+      "trad": "固陵郡",
+      "pinyin": "Guling",
+      "begin": 194,
+      "end": 200,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 194,
+      "end": 200,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5712,
+          31.0415
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hyz-1",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在重庆市奉节县东"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "baidicheng",
+      "begin": 194,
+      "end": 200,
+      "sourceIds": [
+        "hyz-1",
+        "chgis-pref-pts"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 194,
+      "end": 200,
+      "sourceIds": [
+        "hyz-1"
+      ]
+    }
+  ],
+  "notes": "属**益州**。196 年有没有这个郡，**说法不一**：《华阳国志·巴志》说刘璋分巴郡为三，「朐忍至魚復為固陵郡」，建安六年（201 年）「以固陵為巴東」；谯周《巴记》只说分出永宁一个郡，没有固陵（《宋书·州郡志》引）；《晋书·地理志》说建安二十一年（216 年）「劉備分巴郡立固陵郡」。本站已照《华阳国志》把 196 年的巴郡画在安汉，这里跟着用同一说。219 年孙权又「分宜都巫、秭歸二縣為固陵郡」（《三国志·潘璋传》），是另一个。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210974（固陵郡，194–220）。",
+  "sources": [
+    "hyz-1",
+    "chgis-pref-pts",
+    "songshu-37",
+    "jinshu-14",
+    "sgz-55"
+  ]
+}

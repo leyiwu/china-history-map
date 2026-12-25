@@ -1,0 +1,66 @@
+{
+  "id": "yongning-jun",
+  "kind": "admin",
+  "names": [
+    {
+      "name": "永宁郡",
+      "trad": "永寧郡",
+      "pinyin": "Yongning Jun",
+      "begin": 194,
+      "end": 200,
+      "level": "郡"
+    }
+  ],
+  "states": [
+    {
+      "begin": 194,
+      "end": 200,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.556,
+          29.5797
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hyz-1",
+        "sjz-33",
+        "chgis-pref-pts"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "治所在重庆市江北区"
+  },
+  "relations": [
+    {
+      "type": "seat_of",
+      "target": "jiangzhou",
+      "begin": 194,
+      "end": 200,
+      "sourceIds": [
+        "hyz-1",
+        "sjz-33",
+        "chgis-pref-pts"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "yizhou-cishibu",
+      "begin": 194,
+      "end": 200,
+      "sourceIds": [
+        "hyz-1"
+      ]
+    }
+  ],
+  "notes": "属**益州**。刘璋把巴郡分成三个郡，「以江州至臨江為永寧郡」；建安六年（201 年）「改永寧為巴郡」（《华阳国志·巴志》）。分郡在哪一年，《水经注》《晋书·地理志》都作初平元年（190 年），但那时益州牧还是刘焉，刘璋兴平元年（194 年）才接任，本站照 CHGIS 作 194 年。地图上的点是郡国治所，不是郡国范围。坐标取江州县的点；CHGIS 的郡级点（SYS_ID 211256，永宁郡，194–200）和它差 0.4 公里。",
+  "sources": [
+    "hyz-1",
+    "sjz-33",
+    "jinshu-14",
+    "chgis-pref-pts",
+    "zhwiki-ba-jun"
+  ]
+}
