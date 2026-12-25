@@ -18,7 +18,7 @@
   3. 河西也不设府县，用 CHGIS 的卫所点；陕西行都司算进陕西，四川行都司算进四川，万全都司算进北直隶（都按《明史·地理志》）
   4. 云南边外只算 CHGIS 1582 年有点的土司；孟养、木邦、缅甸、八百、老挝没有点，不在范围里；孟琏有点，可是 1582 年没有这个司，
      不算（build_ming_seeds.py 的 NOT_IN_1582）
-  5. 贴着边墙的堡（得胜堡、杀胡堡等）和沿海的港口、岛、镇（烈港、普陀山、王江泾等）不是治所，不算；山海关、古北口、倒马关驻着卫和守御千户所，CHGIS 没有它们的点，用本站的记录补，
+  5. 贴着边墙的堡（得胜堡、杀胡堡等，安边营例外）和沿海的港口、岛、镇（烈港、普陀山、王江泾等）不是治所，不算；山海关、古北口、倒马关驻着卫和守御千户所，CHGIS 没有它们的点，用本站的记录补，
      关口就在边上，只外扩一点（PASS_SEATS）；辽东东边的清河堡也这样。凤凰城以东到鸭绿江没有别的点，另补一座汤站堡，和卫城一样外扩（EXTRA_SEATS）
   6. 东北的外缘不光看外扩多少：建州、海西女真的城（萨尔浒、叶赫等，本站的记录）在对面也各占一格，界线落在两边的城中间；
      辽东和朝鲜以鸭绿江为界，江以南不算（KOREA）
@@ -50,13 +50,15 @@ REACH_DEG = 0.4
 REACH_BY_UNIT = {"yunnan-buzhengsi": 0.7}
 REACH_KM = {0.4: 45, 0.7: 75}  # 写在说明里的公里数（按南北方向折算；东西方向短一些）
 # 堡不当治所：得胜堡、杀胡堡这样外扩 0.4 度，范围会伸到边墙外面去，多出来的全在 CHGIS 的外缘以外。
-# 凤凰城照旧算，定辽右卫驻在那里，附近没有别的点
-FORT_SEATS = {"fenghuangcheng"}
+# 两座例外：凤凰城驻着定辽右卫，附近没有别的点；安边营在榆林和宁夏后卫之间，这两处相距 210 多公里，中间没有别的治所点，
+# 不算的话它落在外缘外面 13 公里（2026-12-25 用户定了把外缘往北挪，包住它）
+FORT_SEATS = {"fenghuangcheng", "anbianying"}
 # 沿海的港口、岛、镇、村也不是治所，南澳城驻的是副总兵，和堡一样不算；山寨（八寨、海龙囤）也不算。这里写的是主名的级别
 NOT_SEAT = {"堡城", "港", "岛", "镇", "地名", "城", "驿站", "寨"}
-# 2026-12 第三轮补的卫城和所城：各省范围先前已经定了，用户同意补点不改界线，所以不当治所
+# 2026-12 第三轮补的卫城和所城：各省范围先前已经定了，用户同意补点不改界线，所以不当治所。
+# 只有安东卫算：不算的话它落在南直隶里 4 公里（2026-12-25 用户同意，和安边营一起改的）
 LATER = {
-    "weihai-wei", "chengshan-wei", "jinghai-wei", "dasong-wei", "aoshan-wei", "lingshan-wei", "andong-wei",
+    "weihai-wei", "chengshan-wei", "jinghai-wei", "dasong-wei", "aoshan-wei", "lingshan-wei",
     "linshan-wei", "guanhai-wei", "changguo-wei", "songmen-wei", "panshi-wei", "jinxiang-wei",
     "zhendong-wei", "chongwu", "jinmen", "zhenhai-wei", "dapeng", "jieshi-wei", "guanghai-wei",
     "huailai", "datong-zuowei", "datong-youwei", "weiyuan-wei", "lingzhou", "weizhou-ningxia", "gaotai", "zhenyi",
@@ -219,6 +221,7 @@ ranges = voronoi_ranges.build(
         f"用 Natural Earth 海岸线和「治所外扩约 {REACH_KM[REACH_BY_UNIT.get(z, REACH_DEG)]} 公里」的范围裁剪；隔着海分到对岸、又和对岸别的一级政区相连的小块，并给对岸那个"
         + (f"；{'、'.join(names)}的位置也当治所用，只外扩约 {PASS_REACH_KM} 公里" if (names := [n for u, n in passes.values() if u == z]) else "")
         + ("；辽东东边，汤站堡（推定在今凤城市汤山城镇）也当治所用，建州、海西女真的城（萨尔浒、叶赫等）在对面各占一格，界线落在两边的城中间，鸭绿江以南不算" if z == top["liaodong-dusi"] else "")
+        + ("；榆林和宁夏后卫之间没有治所，安边营（营堡）也当治所用" if z == "shaanxi-buzhengsi" else "")
         + ("；被明和海围住、在外扩范围以外的空白，按最近的治所补上" if filled else "")
         + "。"),
     unit_border_changes="本站生成：两个一级政区约略范围的公共边，是推算的，不是史料记载的界线。",
