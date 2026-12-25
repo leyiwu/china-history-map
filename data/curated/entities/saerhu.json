@@ -93,6 +93,17 @@
       "begin": 1619,
       "end": 1644,
       "level": "地名"
+    },
+    {
+      "name": "稗子谷",
+      "trad": "稗子谷",
+      "pinyin": "Baizigu",
+      "alias": true,
+      "nearby": true,
+      "note": "1619 年马林兵败的地方，《神宗实录》这样写（见《明史》点校本的校勘记），《明史》作飞芬山",
+      "begin": 1619,
+      "end": 1644,
+      "level": "地名"
     }
   ],
   "states": [
