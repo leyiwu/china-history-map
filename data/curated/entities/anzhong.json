@@ -1,0 +1,59 @@
+{
+  "id": "anzhong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安众",
+      "trad": "安眾",
+      "pinyin": "Anzhong",
+      "begin": 25,
+      "end": 264,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 264,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.2823,
+          32.7903
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省邓州市东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "南阳郡的侯国。198 年曹操攻张绣退兵，刘表、张绣前后夹击，曹操给荀彧写信说「到安衆，破繡必矣」，夜里挖地道偷过辎重，用奇兵打败追兵（《三国志·武帝纪》）。 坐标依据：CHGIS SYS_ID 82687（安众侯国，26–264）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十八回曹操在安众用奇兵打败刘表、张绣。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-1",
+    "sgyy-18"
+  ]
+}

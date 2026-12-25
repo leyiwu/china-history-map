@@ -3,6 +3,24 @@
   "kind": "site",
   "names": [
     {
+      "name": "阆中",
+      "trad": "閬中",
+      "pinyin": "Langzhong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "巴西",
+      "trad": "巴西",
+      "pinyin": "Baxi",
+      "begin": 201,
+      "end": 280,
+      "level": "郡",
+      "alias": true,
+      "note": "巴西郡的治所；201 年才有这个郡"
+    },
+    {
       "name": "保宁",
       "trad": "保寧",
       "pinyin": "Baoning",
@@ -41,6 +59,21 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.967,
+          31.5832
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
       "begin": 1371,
       "end": 1644,
       "geometry": {
@@ -66,6 +99,15 @@
   "relations": [
     {
       "type": "part_of",
+      "target": "ba-jun",
+      "begin": 25,
+      "end": 200,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
+    {
+      "type": "part_of",
       "target": "sichuan-buzhengsi",
       "begin": 1376,
       "end": 1644,
@@ -74,10 +116,22 @@
       ]
     }
   ],
-  "notes": "保宁府城，属四川，在嘉陵江边。《明史·地理志四》：「保寧府元屬廣元路。洪武四年直隸行省」；附郭县是阆中，「舊治在縣東，明玉珍徙於此」。坐标取 CHGIS SYS_ID 211286（保宁府，1371–1911），原注「今四川省阆中县」。旧称照《明一统志》卷六十八「郡名」录：「巴西〈晉名〉閬中〈唐名〉」。",
+  "notes": "东汉：阆中县，属巴郡（《郡国志》）；201 年刘璋分巴郡，「閬中爲巴西郡」（《资治通鉴》卷六十四胡三省注引谯周《巴记》）。刘备得益州后张飞做巴西太守，221 年出兵伐吴以前，在这里被部将张达、范彊杀死（《三国志·张飞传》）。坐标取 CHGIS SYS_ID 44558（阆中县，-314–582）。 明代：保宁府城，属四川，在嘉陵江边。《明史·地理志四》：「保寧府元屬廣元路。洪武四年直隸行省」；附郭县是阆中，「舊治在縣東，明玉珍徙於此」。坐标取 CHGIS SYS_ID 211286（保宁府，1371–1911），原注「今四川省阆中县」。旧称照《明一统志》卷六十八「郡名」录：「巴西〈晉名〉閬中〈唐名〉」。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十回张飞在巴西挡住张郃；第八十一回张飞在阆中遇害。"
+    }
+  ],
   "sources": [
     "chgis-pref-pts",
     "mingshi-dili4",
-    "mytz-68"
+    "mytz-68",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-36",
+    "tjhz-64",
+    "sgyy-70",
+    "sgyy-81"
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "id": "nandun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "南顿",
+      "trad": "南頓",
+      "pinyin": "Nandun",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.8367,
+          33.4442
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省项城市南顿镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "汝南郡属县，光武帝刘秀的父亲做过南顿县令。255 年王基说「南頓有大邸閣，計足軍人四十日糧」，抢先占住，毌丘俭来争已经晚了（《三国志·王基传》）。 坐标依据：CHGIS SYS_ID 82040（南顿县，-202–555）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十回王基抢先占了南顿。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-27",
+    "hhs-1a",
+    "sgyy-110"
+  ]
+}

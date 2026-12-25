@@ -48,6 +48,8 @@ export type GeoState = {
    * 太湖只在 1582 年分主次（196 年的湖都不分），记录上就不写，写在明代这一段
    */
   prominence?: Entity["prominence"];
+  /** 只在这一段年份里是次要的地名（见下面 Entity 的 minorLabel）：盱眙在 1582 年分了主次（县写 4），记录上就不写，写在东汉这一段 */
+  minorLabel?: boolean;
   /** 几何是本站生成的（data/curated/generated/ 里的文件名，不带 .geojson）：只在把这个文件列进配置的年代画，见 periods.ts */
   generatedFile?: string;
 };

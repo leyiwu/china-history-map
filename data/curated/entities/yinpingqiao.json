@@ -1,0 +1,60 @@
+{
+  "id": "yinpingqiao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桥头",
+      "trad": "橋頭",
+      "pinyin": "Qiaotou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    },
+    {
+      "name": "阴平桥",
+      "trad": "陰平橋",
+      "pinyin": "Yinpingqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "桥",
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.027,
+          32.8281
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "sjz-32"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省文县东南，白龙江、白水江汇合处一带"
+  },
+  "notes": "阴平郡白水上的桥。263 年魏将诸葛绪「塞道屯橋頭」，断姜维的归路；姜维绕道孔函谷，诸葛绪退开三十里，姜维趁机「從橋頭過」，退守剑阁（《三国志·邓艾传》）。「羌水又東南流至橋頭合白水」（《水经注》卷三十二）：羌水是今白龙江，白水是今白水江，桥在两条江汇合处附近。点位取那一带的玉垒乡，只表示大致位置。 坐标依据：Wikidata Q13949308（玉垒乡）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十六回姜维被诸葛绪堵在阴平桥头，用计过了桥。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "sjz-32",
+    "sgz-28",
+    "zhwiki-baishuijiang",
+    "tjhz-78",
+    "sgyy-116",
+    "sgyy-117"
+  ]
+}

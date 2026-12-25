@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "泾",
+      "trad": "涇",
+      "pinyin": "Jing",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "泾县",
+      "trad": "涇縣",
+      "pinyin": "Jingxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "泾县",
       "trad": "涇縣",
       "pinyin": "Jing Xian",
@@ -12,6 +28,21 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4066,
+          30.6867
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +57,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "安徽省泾县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "ningguo",
@@ -43,10 +84,19 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "宁国府的县城，在府城西面（《明史·地理志一》：「徑府西」）。坐标取今天的泾县城（Wikidata Q1152195）。",
+  "notes": "东汉：泾县，属丹阳郡（《郡国志》）。刘繇败走以后，太史慈「進住涇縣，立屯府」，被孙策捉住，就此归顺（《三国志·太史慈传》）。坐标取 CHGIS SYS_ID 41313（泾县，-202–1911）。 明代：宁国府的县城，在府城西面（《明史·地理志一》：「徑府西」）。坐标取今天的泾县城（Wikidata Q1152195）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回孙策在泾县捉住太史慈。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-49",
+    "sgyy-15"
   ]
 }

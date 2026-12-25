@@ -1,0 +1,75 @@
+{
+  "id": "jiangyou-shu",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "江油",
+      "trad": "江油",
+      "pinyin": "Jiangyou",
+      "begin": 25,
+      "end": 280,
+      "level": "关"
+    },
+    {
+      "name": "江由",
+      "trad": "江由",
+      "pinyin": "Jiangyou",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "《三国志》的写法"
+    },
+    {
+      "name": "摩天岭",
+      "trad": "摩天嶺",
+      "pinyin": "Motianling",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；邓艾裹着毡子滚下去的山",
+      "nearby": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.8336,
+          32.203
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-jiangyouguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省平武县江油关镇",
+    "formerly": [
+      "四川省平武县南坝镇"
+    ]
+  },
+  "notes": "蜀汉守涪水的关城。263 年邓艾从阴平翻山，走七百里没有人的地方，「先登至江由，蜀守將馬邈降」，接着在绵竹打败诸葛瞻，蜀汉就亡了（《三国志·邓艾传》）。《水经注》叫江油戍（《资治通鉴》卷七十八胡三省注引）。今江油关镇就是古江油关所在（维基百科「江油关镇」），后来的江油县城也在这里（CHGIS SYS_ID 96001，553–1257）。明代的江油县在它南面，是另一处。 坐标依据：Wikidata Q10907186（江油关镇）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十七回「鄧士載偷度陰平」：邓艾从摩天岭裹毡滚下，直到江油，守将马邈投降。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "wikidata",
+    "zhwiki-jiangyouguan",
+    "chgis-cnty",
+    "sgz-28",
+    "tjhz-78",
+    "sgyy-117"
+  ]
+}

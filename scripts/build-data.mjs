@@ -118,6 +118,7 @@ for (const e of entities) {
     if (e.kind === "mountain" && s.geometry?.type === "LineString" && s.geometry.coordinates.length !== [...e.names[0].name].length) fail(w, `states[${i}] 是山脉，点数要和名字的字数一样`);
     if (e.kind === "lake" && s.geometry?.type !== "Point" && !s.labelPoint) fail(w, `states[${i}] 画了湖面，要有 labelPoint（名字写在哪里）`);
     if (s.prominence !== undefined && !levels.includes(s.prominence)) fail(w, `states[${i}].prominence 不合法：${s.prominence}`);
+    if (s.minorLabel !== undefined && (s.minorLabel !== true || !["site", "pass"].includes(e.kind))) fail(w, `states[${i}].minorLabel 只能写 true，而且只用于 site、pass`);
     if (s.haloKm !== undefined && !(e.kind === "lake" && s.geometry?.type === "Point" && s.haloKm > 0 && (s.prominence ?? e.prominence))) fail(w, `states[${i}].haloKm 只用于分了主次、没有画湖面的湖`);
   }
   for (const r of e.relations ?? []) {

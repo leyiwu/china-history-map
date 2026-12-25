@@ -6,6 +6,14 @@
       "name": "襄城",
       "trad": "襄城",
       "pinyin": "Xiangcheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "襄城",
+      "trad": "襄城",
+      "pinyin": "Xiangcheng",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4724,
+          33.8537
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "minorLabel": true
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省襄城县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yingchuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kaifeng",
@@ -52,10 +86,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "开封府许州的县城，在州城西南面（《明史·地理志三》：「襄城州西南」）。坐标取今天的襄城县城关镇（Wikidata Q10929529）。",
+  "notes": "东汉：襄城县，属颍川郡（《郡国志》）。邓艾少年时在这里种过屯田（《三国志·邓艾传》注引《世语》）。坐标取 CHGIS SYS_ID 83031（襄城县，23–1911），原注「今河南襄城」。 明代：开封府许州的县城，在州城西南面（《明史·地理志三》：「襄城州西南」）。坐标取今天的襄城县城关镇（Wikidata Q10929529）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十八、二十三回说张绣守襄城。《三国志》里张绣守的是穰（「繡還保穰」，《张绣传》），在南阳郡；小说的襄城是不是穰城写错了，**待考**。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-28",
+    "sgyy-18",
+    "sgyy-23",
+    "sgz-8"
   ]
 }

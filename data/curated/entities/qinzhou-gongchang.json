@@ -3,6 +3,25 @@
   "kind": "site",
   "names": [
     {
+      "name": "上邽",
+      "trad": "上邽",
+      "pinyin": "Shanggui",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "段谷",
+      "trad": "段谷",
+      "pinyin": "Duangu",
+      "begin": 25,
+      "end": 280,
+      "level": "山谷",
+      "alias": true,
+      "note": "256 年邓艾大败姜维的地方",
+      "nearby": true
+    },
+    {
       "name": "秦州",
       "trad": "秦州",
       "pinyin": "Qinzhou",
@@ -12,6 +31,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.7228,
+          34.5816
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-tianshui"
+      ]
+    },
     {
       "begin": 1369,
       "end": 1644,
@@ -26,13 +61,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "甘肃省天水市秦州区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "gongchang",
@@ -43,10 +88,23 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "巩昌府的州城，在府城东面，隔三百里（《明史·地理志三》：「西距府三百里」）。1369 年改属巩昌府。坐标取今天的大城街道（Wikidata Q10934559）。",
+  "notes": "东汉：上邽县，在今天水市，属汉阳郡（《郡国志》），天水「古称上邽」（维基百科「天水市」）。231 年诸葛亮攻祁山，魏军派兵「護麥」，守的就是上邽一带的麦子（《三国志·明帝纪》注引《魏书》）。256 年姜维「為魏大將鄧艾所破於段谷」（《三国志·姜维传》），「上邽之南有段溪水」（《资治通鉴》卷七十七胡三省注引《水经注》）。坐标和明代的秦州相同（Wikidata Q10934559），只表示大致位置。 明代：巩昌府的州城，在府城东面，隔三百里（《明史·地理志三》：「西距府三百里」）。1369 年改属巩昌府。坐标取今天的大城街道（Wikidata Q10934559）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十三回赵云攻上邽；第一百一回诸葛亮假扮天神吓退司马懿，抢割陇上的麦子；第一百十一回邓艾在段谷设伏，大败姜维。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "zhwiki-tianshui",
+    "hhs-jgz5",
+    "sgz-3",
+    "sgz-44",
+    "tjhz-77",
+    "sgyy-93",
+    "sgyy-101",
+    "sgyy-111"
   ]
 }

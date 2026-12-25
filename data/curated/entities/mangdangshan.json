@@ -1,0 +1,48 @@
+{
+  "id": "mangdangshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "芒砀山",
+      "trad": "芒碭山",
+      "pinyin": "Mangdangshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4967,
+          34.1925
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-mangdangshan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省永城市北部"
+  },
+  "notes": "在今河南永城市北部，由十几座小山头组成（维基百科「芒碭山」）。《三国志》里没有提到这座山，地图上画这个点，是给读小说的人看的。 坐标依据：Wikidata Q15910068。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二十四回刘备在徐州兵败，张飞逃到芒砀山；第二十八回张飞从山里出来，占了古城。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-mangdangshan",
+    "sgyy-24",
+    "sgyy-28"
+  ]
+}

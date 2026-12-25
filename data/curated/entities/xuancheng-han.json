@@ -1,0 +1,60 @@
+{
+  "id": "xuancheng-han",
+  "kind": "site",
+  "names": [
+    {
+      "name": "宣城",
+      "trad": "宣城",
+      "pinyin": "Xuancheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 147,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4851,
+          30.9123
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "tjhz-68"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省南陵县东弋江镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 147,
+      "end": 220,
+      "sourceIds": [
+        "tjhz-68"
+      ]
+    }
+  ],
+  "notes": "丹阳郡的县，《郡国志》没有列，CHGIS 说 147 年起又设。孙权小时候守在这里，山贼数千人突然杀来，周泰「投身衞權」，「身被十二創」，救了他一命（《三国志·周泰传》）。「故城在今宣州南陵縣東」（《资治通鉴》卷六十八胡三省注引李贤说）。今天的宣城市是当时的宛陵，不是这里。 坐标依据：CHGIS SYS_ID 41305（宣城县，147–588）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回周泰在宣城救孙权，「身被十二槍」，请华佗治好。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "tjhz-68",
+    "sgz-55",
+    "sgyy-15"
+  ]
+}

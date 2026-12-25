@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "长社",
+      "trad": "長社",
+      "pinyin": "Changshe",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "长葛",
       "trad": "長葛",
       "pinyin": "Changge",
@@ -22,6 +30,21 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8505,
+          34.2299
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +58,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省长葛市老城镇"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yingchuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kaifeng",
@@ -52,10 +85,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "开封府许州的县城，在州城北面（《明史·地理志三》写作「長葛州西北」）。坐标取今天的老城镇（Wikidata Q13826265）。",
+  "notes": "东汉：长社县，属颍川郡，「有長葛城」（《郡国志》）。184 年皇甫嵩退守这里，用火攻大破波才的黄巾军（《后汉书·皇甫嵩传》）；钟繇、钟会是这里人（《三国志·钟繇传》）。坐标取 CHGIS SYS_ID 83039（长社县，-230–548），原注「今河南长葛东北老城镇」。 明代：开封府许州的县城，在州城北面（《明史·地理志三》写作「長葛州西北」）。坐标取今天的老城镇（Wikidata Q13826265）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一回皇甫嵩、朱儁在长社用火攻，曹操截住张梁、张宝的退路。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "hhs-71",
+    "sgz-13",
+    "sgyy-1"
   ]
 }

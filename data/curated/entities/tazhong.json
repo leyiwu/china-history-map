@@ -1,0 +1,50 @@
+{
+  "id": "tazhong",
+  "kind": "site",
+  "names": [
+    {
+      "name": "沓中",
+      "trad": "沓中",
+      "pinyin": "Tazhong",
+      "begin": 25,
+      "end": 280,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2164,
+          34.0561
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-diebu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省迭部县一带"
+  },
+  "notes": "262 年姜维兵败，「還住沓中」，在这里种麦屯兵，也避开成都的黄皓；263 年魏军攻蜀，邓艾就是来沓中拖住他的（《三国志·姜维传》和注）。确切位置**待考**：胡三省只说「沓中在諸羌中，卽沙漒之地」（《资治通鉴》卷七十八注），维基百科说在今甘肃迭部县（「迭部县」），点位取迭部县的点。 坐标依据：Wikidata Q1365033（迭部县）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十五回姜维到沓中屯田避祸。"
+    }
+  ],
+  "sources": [
+    "wikidata",
+    "zhwiki-diebu",
+    "sgz-44",
+    "tjhz-78",
+    "sgyy-115",
+    "sgyy-116"
+  ]
+}

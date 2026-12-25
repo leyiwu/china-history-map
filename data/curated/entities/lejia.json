@@ -1,0 +1,48 @@
+{
+  "id": "lejia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乐嘉",
+      "trad": "樂嘉",
+      "pinyin": "Lejia",
+      "begin": 25,
+      "end": 280,
+      "level": "城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7322,
+          33.5785
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省商水县东北，颍河南岸"
+  },
+  "notes": "颍水边的旧县城，「在南頓縣北四十里」，西汉时叫博阳，王莽改名乐嘉（《资治通鉴》卷七十六胡三省注引《水经注》），《郡国志》里已经没有这个县。255 年邓艾驻在这里引文钦来攻，文钦见司马师的大军也到了，只好退走（《三国志·毌丘俭传》）。 坐标依据：CHGIS SYS_ID 82018（乐嘉侯国，14–22）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十回「文鴦單騎退雄兵」就在乐嘉城外。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "tjhz-76",
+    "sgz-28",
+    "sgyy-110"
+  ]
+}

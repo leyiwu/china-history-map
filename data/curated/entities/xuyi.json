@@ -6,6 +6,14 @@
       "name": "盱眙",
       "trad": "盱眙",
       "pinyin": "Xuyi",
+      "begin": 25,
+      "end": 212,
+      "level": "县"
+    },
+    {
+      "name": "盱眙",
+      "trad": "盱眙",
+      "pinyin": "Xuyi",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5605,
+          33.0963
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "minorLabel": true
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "江苏省盱眙县"
+    "name": "江苏省盱眙县",
+    "note": "东汉的盱眙县城在今县城东北约 11 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "xiapi-guo",
+      "begin": 25,
+      "end": 212,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "fengyang",
@@ -52,10 +87,19 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "凤阳府泗州的县城，在州城南面（《明史·地理志一》：「盱眙州南」）。坐标取今天的盱眙县城（Wikidata Q773125）。",
+  "notes": "东汉：盱眙县，属下邳国（《郡国志》写作盱台）。196 年袁术攻徐州，刘备「拒之於盱眙、淮陰」，吕布趁机占了下邳（《三国志·先主传》）。坐标取 CHGIS SYS_ID 43287（盱眙县，23–212），原注「安徽盱眙县管滩镇」，在今县城东北约 11 公里。 明代：凤阳府泗州的县城，在州城南面（《明史·地理志一》：「盱眙州南」）。坐标取今天的盱眙县城（Wikidata Q773125）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十四回刘备在盱眙和袁术的大将纪灵相持，张飞醉酒丢了徐州，跑来盱眙见他。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-32",
+    "sgyy-14"
   ]
 }

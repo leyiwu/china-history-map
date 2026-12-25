@@ -1,0 +1,71 @@
+{
+  "id": "xiaquyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "下曲阳",
+      "trad": "下曲陽",
+      "pinyin": "Xiaquyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "曲阳",
+      "trad": "曲陽",
+      "pinyin": "Quyang",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说里的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0024,
+          38.0321
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省晋州市西",
+    "formerly": [
+      "河北晋县晋州镇西"
+    ]
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "julu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "巨鹿郡属县。184 年皇甫嵩「攻角弟寶於下曲陽，又斬之」，黄巾主力就此失败（《后汉书·皇甫嵩传》）。中山国另有一个上曲阳县。 坐标依据：CHGIS SYS_ID 87178（下曲阳县，-221–316）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二回皇甫嵩在曲阳连胜七阵，斩了张梁。《后汉书》里死在下曲阳的是张宝，张梁死在广宗。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "hhs-71",
+    "sgyy-2"
+  ]
+}

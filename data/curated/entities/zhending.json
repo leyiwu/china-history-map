@@ -6,6 +6,14 @@
       "name": "真定",
       "trad": "真定",
       "pinyin": "Zhending",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "真定",
+      "trad": "真定",
+      "pinyin": "Zhending",
       "begin": 1368,
       "end": 1644,
       "level": "府城"
@@ -31,6 +39,21 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5308,
+          38.1012
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -48,9 +71,19 @@
     }
   ],
   "modern": {
-    "name": "河北省正定县"
+    "name": "河北省正定县",
+    "note": "东汉的真定县城在滹沱河南面，今石家庄市东北的东古城"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "changshan-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "bei-zhili",
@@ -61,10 +94,21 @@
       ]
     }
   ],
-  "notes": "真定府城，属北直隶，清代改叫正定。《明史·地理志一》：「真定府元真定路，直隸中書省。洪武元年十月爲府」；附郭县也叫真定，「滹沱河在城南」。坐标取 CHGIS SYS_ID 210352（真定府，1368–1722），原注「今河北正定县治正定镇」。旧称照《明一统志》卷三「郡名」录：「恒山〈漢名〉」。",
+  "notes": "东汉：真定县，属常山国（《郡国志》）。赵云「常山真定人也」（《三国志·赵云传》），张燕也是这里人（《三国志·张燕传》）。坐标取 CHGIS SYS_ID 88410（真定县，23–620），原注「今河北石家庄市东北东古城间」。 明代：真定府城，属北直隶，清代改叫正定。《明史·地理志一》：「真定府元真定路，直隸中書省。洪武元年十月爲府」；附郭县也叫真定，「滹沱河在城南」。坐标取 CHGIS SYS_ID 210352（真定府，1368–1722），原注「今河北正定县治正定镇」。旧称照《明一统志》卷三「郡名」录：「恒山〈漢名〉」。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七回赵云自称「常山真定人也」。"
+    }
+  ],
   "sources": [
     "chgis-pref-pts",
     "mingshi-dili1",
-    "mytz-3"
+    "mytz-3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-8",
+    "sgz-36",
+    "sgyy-7"
   ]
 }

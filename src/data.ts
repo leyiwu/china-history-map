@@ -236,7 +236,7 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         inferred: !!s.inferred,
         lineColor: e.lineColor ?? "",
         color: e.color ?? "",
-        minor: !!e.minorLabel,
+        minor: !!(s.minorLabel ?? e.minorLabel),
         rank,
         // 画方框的城；都城、一级治所等级更高，照旧画圆点
         ...(rank === 2 && isSeatCity(e, p) ? { square: true } : {}),

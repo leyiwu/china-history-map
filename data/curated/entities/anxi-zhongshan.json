@@ -1,0 +1,68 @@
+{
+  "id": "anxi-zhongshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安憙",
+      "trad": "安憙",
+      "pinyin": "Anxi",
+      "begin": 76,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "安喜",
+      "trad": "安喜",
+      "pinyin": "Anxi",
+      "begin": 76,
+      "end": 280,
+      "alias": true,
+      "note": "《三国志》和小说的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 76,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.1276,
+          38.4706
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省定州市东南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhongshan-guo",
+      "begin": 76,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "中山国属县，「本安險，章帝更名」（《郡国志》）。刘备讨黄巾有功，做了安喜尉；督邮来县里不肯见他，他把督邮捆起来「杖二百」，丢官走了（《三国志·先主传》）。 坐标依据：CHGIS SYS_ID 87548（安憙县，76–219）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二回「張翼德怒鞭督郵」就在安喜县。《三国志》里打督邮的是刘备自己。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-32",
+    "sgyy-2"
+  ]
+}

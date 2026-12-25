@@ -1,0 +1,68 @@
+{
+  "id": "xiangxian-runan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "项",
+      "trad": "項",
+      "pinyin": "Xiang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "项城",
+      "trad": "項城",
+      "pinyin": "Xiangcheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说里的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.0637,
+          33.3975
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省沈丘县槐店镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "汝南郡属县。251 年王凌被押回洛阳，走到这里服毒自尽；255 年毌丘俭、文钦起兵讨司马师，「渡淮，西至項」，毌丘俭守城，文钦在外接应，最后兵败（《三国志·毌丘俭传》《三国志·王凌传》，同在卷二十八）。明代的项城县在它西南面，是另一处。 坐标依据：CHGIS SYS_ID 82047（项县，-202–555）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十回毌丘俭守项城。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-28",
+    "sgyy-110"
+  ]
+}

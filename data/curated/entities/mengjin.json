@@ -6,6 +6,14 @@
       "name": "孟津",
       "trad": "孟津",
       "pinyin": "Mengjin",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口"
+    },
+    {
+      "name": "孟津",
+      "trad": "孟津",
+      "pinyin": "Mengjin",
       "begin": 1535,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6387,
+          34.8124
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "tjhz-58"
+      ]
+    },
+    {
       "begin": 1535,
       "end": 1644,
       "geometry": {
@@ -35,7 +59,8 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
@@ -52,10 +77,18 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "河南府的县城，在府城东北面（《明史·地理志三》：「孟津府東北」）。1535 年县城迁到这里。坐标取今天的会盟镇（Wikidata Q10885487）。",
+  "notes": "东汉：洛阳北面黄河上的渡口，「在河內河陽縣南」（《资治通鉴》卷五十八胡三省注），传说周武王伐纣在这里渡河。184 年为防黄巾在洛阳四周设八关，孟津是其中之一（《后汉书·孝灵帝纪》注）。渡口的确切位置**待考**，点位取今会盟镇，只表示大致位置。 明代：河南府的县城，在府城东北面（《明史·地理志三》：「孟津府東北」）。1535 年县城迁到这里。坐标取今天的会盟镇（Wikidata Q10885487）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六回曹操劝袁绍带河内的兵到孟津。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "tjhz-58",
+    "hhs-8",
+    "sgyy-6"
   ]
 }

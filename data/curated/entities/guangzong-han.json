@@ -1,0 +1,59 @@
+{
+  "id": "guangzong-han",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广宗",
+      "trad": "廣宗",
+      "pinyin": "Guangzong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 93,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3571,
+          36.9704
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省威县洺州镇东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "julu-jun",
+      "begin": 93,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "巨鹿郡属县。184 年张角退守这里，卢植、董卓先后没有打下，皇甫嵩「與角弟梁戰於廣宗」，斩了张梁；张角先已病死（《后汉书·皇甫嵩传》）。 坐标依据：CHGIS SYS_ID 87200（广宗县，93–316）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一回卢植在广宗围住张角，刘、关、张赶来投他。"
+    }
+  ],
+  "minorLabel": true,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "hhs-71",
+    "sgyy-1"
+  ]
+}
