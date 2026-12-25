@@ -1,0 +1,59 @@
+{
+  "id": "qinhuaihe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "秦淮河",
+      "trad": "秦淮河",
+      "pinyin": "Qinhuaihe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "秦淮水",
+      "trad": "秦淮水",
+      "pinyin": "Qinhuai Shui",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "淮水",
+      "trad": "淮水",
+      "pinyin": "Huaishui",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#qinhuaihe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今秦淮河",
+    "province": "江苏"
+  },
+  "notes": "穿过南京城的河。《明史·地理志一》上元县：「東南有秦淮水，北流入城，又西出，入大江」；源头有两支，一支出句容县华山，一支出溧水县东庐山。从通济门进城，从三山门（水西门）出城（《读史方舆纪要》卷二十）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "fyjy-20",
+    "osm-rivers"
+  ]
+}

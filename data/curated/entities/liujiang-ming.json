@@ -1,0 +1,88 @@
+{
+  "id": "liujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "柳江",
+      "trad": "柳江",
+      "pinyin": "Liujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "融江",
+      "trad": "融江",
+      "pinyin": "Rongjiang",
+      "alias": true,
+      "note": "柳城以上的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "福禄江",
+      "trad": "福祿江",
+      "pinyin": "Fulujiang",
+      "alias": true,
+      "note": "贵州境内的上游",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "象江",
+      "trad": "象江",
+      "pinyin": "Xiangjiang",
+      "alias": true,
+      "note": "象州一段的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "黔江",
+      "trad": "黔江",
+      "pinyin": "Qianjiang",
+      "alias": true,
+      "note": "武宣以下的叫法；《明史》说它「亦曰右江」",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "浔水",
+      "trad": "潯水",
+      "pinyin": "Xunshui",
+      "alias": true,
+      "note": "《明史》在马平县的另一个叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#liujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今融江、柳江、黔江",
+    "province": "广西"
+  },
+  "notes": "从贵州黎平流到浔州的大江，大藤峡在它下游。《明史·地理志六》怀远县：「福祿江自貴州永從縣流逕其中，至融縣爲融江，至柳城縣爲柳江」；马平县：「南有柳江」，「下流至桂平縣合於鬱江」。武宣以下穿过大藤峡。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

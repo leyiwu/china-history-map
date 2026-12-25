@@ -1,0 +1,79 @@
+{
+  "id": "wenshui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "汶水",
+      "trad": "汶水",
+      "pinyin": "Wenshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "汶河",
+      "trad": "汶河",
+      "pinyin": "Wenhe",
+      "alias": true,
+      "note": "《明史》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "大汶河",
+      "trad": "大汶河",
+      "pinyin": "Dawenhe",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "小汶河",
+      "trad": "小汶河",
+      "pinyin": "Xiaowenhe",
+      "alias": true,
+      "note": "戴村坝到南旺一段的今名；《明史》说的小汶河在新泰县，不是一条",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "戴村坝",
+      "trad": "戴村壩",
+      "pinyin": "Daicunba",
+      "alias": true,
+      "note": "1411 年在东平州戴村筑的坝，拦汶水去南旺",
+      "begin": 1411,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#wenshui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今大汶河，和戴村坝以下的小汶河",
+    "province": "山东"
+  },
+  "notes": "大运河的水源。原来往西流进大清河；永乐九年（1411）宋礼用汶上老人白英的办法，「築壩東平之戴村，遏汶使無入洸，而盡出南旺」（《明史·河渠志三》），水到了运河最高的地方，再分向南北。源头在泰山东边：《地理志二》泰安州「汶水出焉」，莱芜县「其山陽汶水別源出焉」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili2",
+    "mingshi-85",
+    "osm-rivers"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "dachonghe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "打冲河",
+      "trad": "打衝河",
+      "pinyin": "Dachonghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "雅砻江",
+      "trad": "雅礱江",
+      "pinyin": "Yalongjiang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "黑惠江",
+      "trad": "黑惠江",
+      "pinyin": "Heihuijiang",
+      "alias": true,
+      "note": "《明史》说的当地人叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "纳夷江",
+      "trad": "納夷江",
+      "pinyin": "Nayijiang",
+      "alias": true,
+      "note": "又名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#dachonghe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今雅砻江",
+    "province": "四川、青海"
+  },
+  "notes": "建昌西边的大江，江水很急，靠索桥过河。《明史·地理志四》：「西有打衝河，蠻名黑惠江，一名納夷江，源出吐蕃，下流入金沙江」；盐井卫「東北有打衝河，上有索橋」。洪武二十五年（1392）月鲁帖木儿反叛，瞿能「進至打沖河三里所」，大败他的人马（《四川土司一》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili4",
+    "mingshi-311",
+    "natural-earth-rivers"
+  ]
+}

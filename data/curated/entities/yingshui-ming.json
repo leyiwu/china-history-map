@@ -1,0 +1,82 @@
+{
+  "id": "yingshui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "颍水",
+      "trad": "潁水",
+      "pinyin": "Yingshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "颍河",
+      "trad": "潁河",
+      "pinyin": "Yinghe",
+      "alias": true,
+      "note": "《明史》也用，今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "沙河",
+      "trad": "沙河",
+      "pinyin": "Shahe",
+      "alias": true,
+      "note": "太和一带的叫法，今也叫沙颍河",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "渚水",
+      "trad": "渚水",
+      "pinyin": "Zhushui",
+      "alias": true,
+      "note": "襄城一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "颍口",
+      "trad": "潁口",
+      "pinyin": "Yingkou",
+      "alias": true,
+      "note": "颍水进淮河的地方，在正阳镇",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#yingshui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "natural-earth-rivers",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今颍河、沙颍河",
+    "province": "河南、安徽"
+  },
+  "notes": "从嵩山流到淮河，明朝前半期黄河常常借它的道入淮。《明史·地理志三》登封县说它出自少室山和阳乾山，「合流至南直壽州入淮」。洪武二十四年（1391）黄河在原武决口，水从陈州、项城、太和、颍州、颍上流下来，「東至壽州正陽鎮，全入於淮」（《河渠志一》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-dili1",
+    "mingshi-83",
+    "natural-earth-rivers",
+    "osm-rivers"
+  ]
+}

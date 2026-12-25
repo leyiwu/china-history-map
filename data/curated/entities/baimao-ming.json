@@ -1,0 +1,70 @@
+{
+  "id": "baimao-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "白茆港",
+      "trad": "白茆港",
+      "pinyin": "Baimaogang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "白茆",
+      "trad": "白茆",
+      "pinyin": "Baimao",
+      "alias": true,
+      "note": "简称",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "白茆浦",
+      "trad": "白茆浦",
+      "pinyin": "Baimaopu",
+      "alias": true,
+      "note": "《明史·地理志一》的写法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "白茆塘",
+      "trad": "白茆塘",
+      "pinyin": "Baimaotang",
+      "alias": true,
+      "note": "今名，《明史·河渠志六》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#baimao-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今白茆塘",
+    "province": "江苏"
+  },
+  "notes": "常熟东边的一条泄水河，太湖的水由它进长江。《明史·河渠志六》：「常熟白茆港徑入江，皆廣川急流」，淤了又挖、挖了又淤，明代疏浚过很多次。隆庆三年（1569）海瑞巡抚应天，「請浚吳淞、白茆，通流入海，民賴其利」（《海瑞传》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-88",
+    "mingshi-226",
+    "osm-rivers"
+  ]
+}

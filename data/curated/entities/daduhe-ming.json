@@ -1,0 +1,71 @@
+{
+  "id": "daduhe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "大渡河",
+      "trad": "大渡河",
+      "pinyin": "Daduhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "阳江",
+      "trad": "陽江",
+      "pinyin": "Yangjiang",
+      "alias": true,
+      "note": "嘉定一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "沫水",
+      "trad": "沫水",
+      "pinyin": "Moshui",
+      "alias": true,
+      "note": "古名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "若水",
+      "trad": "若水",
+      "pinyin": "Ruoshui",
+      "alias": true,
+      "note": "《明史》说它就是古代的若水",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#daduhe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今大渡河",
+    "province": "四川、青海"
+  },
+  "notes": "川西的天险，「自昔設險於此以御蠻夷」（《读史方舆纪要》卷六十六）。《明史·地理志四》黎州：「南有大渡河，即古若水。洪武十五年六月置大渡河守禦千戶所」；嘉定州说它「自峨眉縣流入，經城東烏尤山下，合於大江」。宋太祖拿玉斧在地图上划河为界，说「外此，吾不有也」（《四川土司一》）。《明史》说它就是若水，今天一般认为若水是雅砻江，也就是打冲河（中文维基百科）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili4",
+    "mingshi-311",
+    "fyjy-66",
+    "zhwiki-yalongjiang",
+    "natural-earth-rivers"
+  ]
+}

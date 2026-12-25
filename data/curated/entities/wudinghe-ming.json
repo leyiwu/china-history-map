@@ -1,0 +1,49 @@
+{
+  "id": "wudinghe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "无定河",
+      "trad": "無定河",
+      "pinyin": "Wudinghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "奢延水",
+      "trad": "奢延水",
+      "pinyin": "Sheyan Shui",
+      "alias": true,
+      "note": "古名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#wudinghe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今无定河",
+    "province": "陕西"
+  },
+  "notes": "从河套边上的沙地流进黄河，榆林镇的边墙横在它上游。《明史·地理志三》绥德州：「城東有無定河，一名奢延水」；又过米脂县西、青涧县东北，流进黄河。《读史方舆纪要》卷五十七说它「以潰沙急流，深淺不定，因名無定河」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "fyjy-57",
+    "osm-rivers"
+  ]
+}

@@ -95,7 +95,8 @@ HUANGHE_WHY = (
 
 # line：从上游到下游，一段一段接起来；sides：要挪的地方（城、《明史》说河在城的哪一边）；why：自己连的部分，写进详情卡；
 # keep：离河很近也不绕的城。back：线从下游往上游存。放大以后河名写在线的左手边，倒过来存就写到河的另一边；
-# names：大河的名字写在哪几处（经度、纬度，-1 写在河的上边、1 写在下边），挑的是旁边没有城名、省名的地方。第一处是打开全国图时写的
+# names：大河的名字写在哪几处（经度、纬度，-1 写在河的上边、1 写在下边），挑的是旁边没有城名、省名的地方。第一处是打开全国图时写的。
+# 写成空的，就放大到 6 级才写名字：睢水、颍水离黄河、淮河太近，缩小看两个名字会叠在一起。more：不相连的另一段，写法一样
 RIVERS = {
     "dajiang-ming": {
         "line": [by("xuzhou-sichuan", "东", 1.7), ne([1159113509], (104.75, 28.80), (113.13, 29.46)), ne([1159113707], (113.13, 29.46), (119.61, 32.20)),
@@ -110,7 +111,7 @@ RIVERS = {
         "line": [ne([1159110835], (103.53, 33.07), (103.62, 31.00)),
                  (103.66, 30.86), (103.76, 30.66), by("pengshan", "东北"), by("meizhou", "东", 2), (103.865, 29.835),
                  ne([1159118115], (103.78, 29.48), (104.56, 28.83)), by("xuzhou-sichuan", "北"), by("xuzhou-sichuan", "东", 1.7)],
-        "sides": [("songpan", "西"), ("weizhou", "北"), ("xinjin", "南"), ("jiading", "东")],
+        "sides": [("songpan", "西"), ("diexi", "西"), ("weizhou", "北"), ("xinjin", "南"), ("jiading", "东")],
         "why": "灌县到嘉定，今天的数据缺一截，照《明史》说的方位用几个点连：新津「南枕大江」，彭山「東北濱大江」，眉州「東有玻璃江，即大江也」，青神「東有大江」，嘉定「大江在城東」",
     },
     "jinshajiang-ming": {
@@ -126,7 +127,7 @@ RIVERS = {
                  # 府谷、保德隔河相对，只差 1.2 公里：河从两城正中间过，不再绕城
                  ne([1159124959], (108.68, 40.64), (111.089, 39.042)), (111.0737, 39.0228), ne([1159124959], (111.022, 39.019), (110.27, 34.64)),
                  ne([1159128895], (110.27, 34.64), (113.2139, 34.8666))],
-        "keep": ["fugu", "baode"],
+        "keep": ["fugu", "baode"], "sides": [("hengcheng", "西", "《读史方舆纪要》")],
         "exact": HUANGHE_LOWER,
         "names": [(109.0, 40.7, 1), (115.25, 34.8, -1)],
         "why": HUANGHE_WHY,
@@ -211,12 +212,111 @@ RIVERS = {
     "wusongjiang-ming": {"line": [ne([1159123017], (120.63, 31.13), (121.51, 31.39))]},
     "luquhe-ming": {"line": [ne([1159110651], (109.13, 48.68), (117.06, 48.76))]},
     "lijiang-ming": {"line": [osm("桂江", (110.446, 25.891), (111.31, 23.468))]},
+
+    # —— 2026-12 第三轮补的支流 ——
+    # 滹沱河：晋州以下改过好几次道，照《明史》各县的方位连 1582 年的走法
+    "hutuohe-ming": {
+        "line": [osm("滹沱河", (113.368, 39.201), (115.02, 38.05)), by("jinzhou-zhending", "南"), (115.25, 38.06), by("anping-zhending", "南", 4), by("shenzhou", "东北", 6),
+                 by("wuqiang", "南", 2), by("wuqiang", "东南", 2.5), (116.00, 38.10), by("xian-xian", "西南", 3), by("xian-xian", "南", 2), by("xian-xian", "东南", 3), by("jiaohe", "北", 5), (116.60, 38.33), (116.838, 38.55)],
+        "why": "晋州以下照 1582 年的走法用几个点连：晋州「南有滹沱河」；安平「滹沱河舊在縣南，萬曆二十三年自束鹿縣南行，始不經縣境」；深州「在東北」；武强「南有滹沱河，舊合於漳，萬曆二十六年北出饒陽縣境」；献县「經縣南，至青縣合衛河」（《明史·地理志一》）。今天的河从饶阳到献县，再往东北流进子牙河",
+    },
+    # 漳河：临漳以下 1582 年走北边，和滏阳河合在一起。依据见 why
+    "zhanghe-ming": {
+        "line": [(112.66, 36.10), by("zhangzi", "南", 2), (113.00, 36.15), (113.05, 36.32), by("xiangyuan", "南", 3), (113.10, 36.56), ne([1159128429], (113.15, 36.62), (114.45, 36.25)),
+                 by("linzhang", "西", 6), by("cheng-an", "南", 2), (114.74, 36.47), by("feixiang", "西北", 2), by("quzhou-guangping", "西南", 2), by("jize", "东"),
+                 by("pingxiang-shunde", "西南", 2), by("ren-xian", "东", 3), by("longping", "东", 4), by("longping", "东北", 5), by("ningjin-zhending", "东南", 4), by("xinhe", "北", 3),
+                 by("jizhou-zhending", "西北", 2), by("hengshui", "西"), by("wuyi-zhending", "西北"), by("wuqiang", "东南", 2.5)],
+        "why": "源头一段今天的数据没有，照《明史》用几个点连：长子「西南有發鳩山」「濁漳水發源於此」，襄垣「南有濁漳水」。临漳以下今天往东流进卫河，1582 年不是这样：《明史·河渠志五》说正德以后「漳、滏匯流，而入衛之道漸堙矣」，《读史方舆纪要》卷十说「萬曆初，漳河嘗北徙，由魏縣入曲周縣之滏陽河」，所以照《地理志》各县的方位连：成安南、肥乡西北、曲周西南、鸡泽东、平乡西南、宁晋东南、冀州西北、衡水西、武邑西北，到武强东边合滹沱河",
+    },
+    "chaohe-ming": {
+        "line": [osm("潮河", (116.664, 41.438), (117.138, 40.584)), (117.07, 40.53), osm("潮河", (117.001, 40.468), (116.728, 40.103)), (116.72, 40.02), (116.6588, 39.9059)],
+        "why": "密云水库里的一段用一个点连；顺义到通州，明代走通州城东（「白河」），今天的潮白河改到东边去了，也用几个点连",
+    },
+    "yishui-baoding": {"line": [osm("易水", (115.149, 39.252), (115.987, 39.108))]},
+    "wudinghe-ming": {"line": [osm("无定河", (108.948, 38.002), (110.429, 37.043))], "sides": [("mizhi", "西"), ("suide", "东")]},
+    "huangshui-ming": {"line": [osm("湟水", (100.868, 36.984), (103.365, 36.12))]},
+    "taohe-ming": {"line": [osm("洮河", (101.765, 34.378), (103.347, 35.924))]},
+    # 汶水：1411 年起在戴村筑坝，水全往南送到南旺，接济运河；今天的主流往西进了东平湖
+    "wenshui-ming": {
+        "line": [osm("大汶河", (117.919, 36.027), (116.553, 35.905)), osm("小汶河", (116.553, 35.893), (116.328, 35.585)), (116.3616, 35.5849)],
+        "why": "戴村坝以下照明代的走法画小汶河：「永樂中，開會通河，堰汶水西南流，悉入南旺湖」（《明史·地理志二》汶上县）；今天的主流往西流进东平湖",
+    },
+    "guhe-ming": {"line": [osm("大沽河", (120.301, 37.115), (120.113, 36.189))]},
+    "luoshui-ming": {"line": [osm("洛河", (109.786, 34.199), (113.063, 34.841)), (113.196, 34.875)], "why": "河口照《明史》连到汜水县西：「洛水自西，東至滿家溝合汜水入焉」"},
+    "yihe-ming": {"line": [osm("伊河", (111.447, 33.828), (112.805, 34.686))]},
+    # 汝水：元末把上游截断，引进颍河，从此上下游是两条河，分两段画
+    "rushui-ming": {
+        "line": [by("xiping", "北"), by("shangcai", "西", 3), (114.27, 33.10), by("runing", "北", 1.8), by("runing", "东", 2.2), osm("汝河", (114.406, 32.90), (115.059, 32.713)),
+                 osm("大洪河", (115.06, 32.71), (115.548, 32.409)), (115.604, 32.413)],
+        "more": [{"line": [osm("汝河", (112.288, 34.08), (113.594, 33.691))]}],
+        "why": "分两段画：上游从嵩县经汝州、襄城流进颍河；下游从西平起，经上蔡、汝宁、新蔡入淮河。《明史·地理志三》舞阳县：「元末於渦河堨斷其流，使東歸潁，而西平之水始別爲汝源」。西平到汝宁照《明史》说的方位连：西平「北有汝水」，上蔡「西有汝水」，汝阳「北有汝水」；今天的河在汝宁城西南边",
+    },
+    "yingshui-ming": {
+        "line": [(113.03, 34.42), osm("沙颍河", (113.251, 34.339), (114.28, 33.76)), by("xihua", "西北", 3), by("xihua", "北", 2.5), by("xihua", "东", 3), osm("沙颍河", (114.62, 33.63), (115.56, 33.2)), ne([1159111837], (115.56, 33.2), (116.52, 32.5))],
+        "sides": [("yingshang", "东")],
+        "names": [],
+        "why": "登封到禹州、西华一段用几个点连：《明史》登封「西有少室山，潁水中源出焉」，西华「北有潁水」",
+    },
+    "guohe-ming": {"line": [osm("涡河", (114.444, 34.395), (117.214, 32.939))]},
+    "suishui-ming": {
+        "line": [by("chenliu", "东北"), by("qi-xian-kaifeng", "北"), by("suizhou-guide", "东北"), by("ningling", "南"), by("guide", "南"), by("xiayi", "东南"), by("yongcheng", "南"),
+                 osm("濉河", (116.782, 33.873), (116.982, 33.735)), by("lingbi", "北", 25), by("suining-huaian", "西北", 3), by("suining-huaian", "北", 1.7), by("suining-huaian", "东北", 3), by("suqian", "东南"), (118.318, 33.927)],
+        "names": [],
+        "why": "这条河今天大半已经断流，只有宿州北边一小段照今天的河道，别处照史书说的方位连：陈留「東北有睢水」，杞县「北有睢水」，睢州「東北」，宁陵「南有睢水」，夏邑「東南」，永城「在縣南」，宿迁「東南有睢水，入大河，曰睢口」（《明史·地理志》）；归德「在府城南」，睢宁「在縣治北」（《读史方舆纪要》）",
+    },
+    "qinhuaihe-ming": {
+        "line": [osm("句容河", (119.179, 31.949), (118.897, 31.792)), osm("秦淮河", (118.86, 31.867), (118.793, 32.025)), osm("秦淮河", (118.763, 32.031), (118.724, 32.078)), (118.708, 32.091)],
+        "why": "只画从句容来的一支，溧水来的那支没有画",
+    },
+    "loujiang-ming": {
+        "line": [osm("娄江", (120.636, 31.326), (120.842, 31.366)), by("kunshan", "南", 2), by("taicang", "南"), osm("娄江", (121.303, 31.52), (121.4, 31.515))],
+        "why": "昆山、太仓一段用两个点连：太仓「南有劉河，其入海處曰劉河口」",
+    },
+    "baimao-ming": {"line": [osm("白茆塘", (120.746, 31.638), (121.081, 31.765))]},
+    "caoejiang-ming": {
+        "line": [(120.70, 29.55), by("sheng-xian", "西南", 2), by("sheng-xian", "南"), by("sheng-xian", "东", 1.6), osm("曹娥江", (120.833, 29.615), (120.737, 30.229))],
+        "why": "嵊县城南的剡溪用几个点连：「南有剡溪，源出天台諸山，下流爲曹娥江」",
+    },
+    "oujiang-ming": {
+        "line": [ne([1159128375], (119.04, 27.79), (120.57, 28.11)), by("wenzhou", "北"), (120.80, 27.98), (120.95, 27.95)], "sides": [("qingtian", "南")],
+        "why": "温州以下是宽的江口，今天的数据没有线，用几个点连",
+    },
+    # 上杭三面是水，河绕得很紧，只画东边一面；大埔，《明史》说河在南、《读史方舆纪要》说「在縣治北」，今天的河在北，不挪
+    "hanjiang-ming": {
+        "line": [osm("韩江", (116.459, 25.97), (116.383, 25.089)), (116.432, 25.068), by("shanghang", "东", 1.6), (116.436, 25.035), osm("韩江", (116.443, 25.017), (116.706, 23.462))],
+        "sides": [("tingzhou", "东")],
+    },
+    # 《明史》说「上饒江……經城北」，《读史方舆纪要》说「在府城南」，今天的河也在城南，不挪
+    "xinjiang-ming": {"line": [osm("信江", (118.265, 28.815), (116.441, 28.696))]},
+    "leishui-ming": {"line": [osm("耒水", (113.487, 25.676), (113.309, 25.874)), osm("耒水", (113.108, 25.929), (112.638, 26.929))], "why": "东江水库里的一段直接连起来"},
+    "zishui-ming": {"line": [osm("资水", (111.256, 27.007), (112.664, 28.829))], "sides": [("yiyang", "南", "《读史方舆纪要》")]},
+    "lishui-ming": {"line": [osm("澧水", (110.088, 29.469), (112.325, 29.049))]},
+    "fujiang-ming": {"line": [osm("涪江", (103.80, 32.90), (106.273, 29.988))], "sides": [("long-an", "东"), ("shehong", "东")]},
+    "tuojiang-ming": {
+        "line": [ne([1159110835], (103.62, 31.00), (104.79, 29.85)), by("zi-xian", "西", 1.6), by("zi-xian", "南", 1.5), by("zi-xian", "东南", 2.2), ne([1159110835], (104.92, 29.77), (105.45, 28.89))],
+        "sides": [("jianzhou-chengdu", "东"), ("neijiang", "西"), ("fushun", "东")],
+        "why": "资县一段用几个点连：「南有珠江，即雒江也」",
+    },
+    "daduhe-ming": {"line": [ne([1159116839], (100.07, 33.01), (103.72, 29.56)), (103.773, 29.551)]},
+    "dachonghe-ming": {"line": [ne([1159122343], (97.62, 34.06), (101.80, 26.61))]},
+    "panjiang-ming": {"line": [ne([1159112165], (103.92, 25.88), (106.13, 24.97))]},
+    # 田州、奉议隔河相对，只差 2 公里：河从两城正中间过，不再绕城
+    "youjiang-ming": {
+        "line": [ne([1159122459], (105.26, 24.45), (106.83, 23.76)), (106.872, 23.745), (106.9004, 23.7282), (106.925, 23.71), ne([1159122459], (106.94, 23.69), (108.09, 22.84))],
+        "keep": ["tianzhou", "fengyi"], "sides": [("shanglin-sien", "北"), ("guohua", "西")],
+        "why": "田州「東南有南盤江」，奉议「北濱南盤江」，河从两城中间过",
+    },
+    "liujiang-ming": {
+        "line": [ne([1159128701], (109.46, 25.65), (109.49, 24.42)), ne([1159128695], (109.49, 24.42), (109.53, 23.80)), ne([1159112477], (109.53, 23.80), (110.09, 23.40))],
+        "sides": [("liuzhou", "南"), ("wuxuan", "西")],
+    },
+    "songhuajiang-ming": {"line": [ne([1159124271, 1159124255, 1159128931, 1159118095], (127.15, 43.0), (132.52, 47.71))]},
 }
 
 
 def load_rivers():
     """今天的河道，编号 → 一段或几段坐标"""
-    want = {i for r in RIVERS.values() for p in r["line"] if isinstance(p, dict) and "ids" in p for i in p["ids"]}
+    want = {i for r in RIVERS.values() for part in (r, *r.get("more", [])) for p in part["line"] if isinstance(p, dict) and "ids" in p for i in p["ids"]}
     from_osm = {i for i in want if isinstance(i, str)}
     want -= from_osm
     with zipfile.ZipFile(RAW / f"{NAME}.zip") as z:
@@ -233,7 +333,7 @@ def load_rivers():
         f = RAW_OSM / f"{i[4:]}.json"
         if not f.exists():
             raise SystemExit(f"缺少 {f.relative_to(ROOT)}：怎么下载见 data/raw/osm/README.md")
-        out[i] = [[(round(v["lon"], 5), round(v["lat"], 5)) for v in w["geometry"]] for w in json.loads(f.read_text(encoding="utf-8"))["elements"]]
+        out[i] = [[(round(v["lon"], 5), round(v["lat"], 5)) for v in w["geometry"]] for w in json.loads(f.read_text(encoding="utf-8"))["elements"] if w.get("geometry")]
     return out
 
 
@@ -281,7 +381,7 @@ def walk(today, ids, start, end):
     points = [(v, k) for k, p in enumerate(parts) for v in p]
     for k, p in enumerate(parts):
         for e in (p[0], p[-1]):
-            d, v = min(((apart(e, v), v) for v, kk in points if kk != k), default=(9, None))
+            d, v = min(((apart(e, v), v) for v, kk in points if kk != k and abs(v[1] - e[1]) < JOIN_DEG), default=(9, None))
             if 0 < d < JOIN_DEG:
                 link(e, v, d * 5)
     a, b = (min(links, key=lambda v: apart(v, q)) for q in (start, end))
@@ -371,61 +471,71 @@ def name_spots(line, spots):
     return out
 
 
+def draw(rid, r, today, towns, wrong):
+    """画一段：返回线、最多差多少公里、用了哪些今天的河道、按史书挪过的城、河在各城的哪一边"""
+    line, raw, fixed, moved = [], [], set(), []
+    for p in r["line"]:
+        if isinstance(p, tuple):
+            seg = [p]
+        elif "town" in p:
+            seg = [beside(towns[p["town"]][1], BEARING[p["way"]], p["km"])]
+            moved.append(towns[p["town"]][1])
+        else:
+            seg = walk(today, p["ids"], p["start"], p["end"])
+            raw.append(seg)
+        if len(seg) == 1:
+            fixed.add(seg[0])
+        if line and apart(line[-1], seg[0]) > JUMP_DEG:
+            raise SystemExit(f"{rid}：{line[-1]} 到 {seg[0]} 隔得太远，多半是城的 id 或者起点写错了")
+        line += [v for v in seg if not line or v != line[-1]]
+    asked = {s[0]: s[1] for s in r.get("sides", [])}
+    for t, (_, at) in towns.items():
+        s = LineString(line)
+        q = s.interpolate(s.project(Point(at)))
+        x, y = km_xy(at, (q.x, q.y))
+        if t not in r.get("keep", []) and (t in asked or math.hypot(x, y) < CLOSE_KM):
+            line, arc = around(line, at, BEARING[asked[t]] if t in asked else math.degrees(math.atan2(x, y)))
+            fixed.update(arc)
+            moved.append(at)
+    line = smooth(line, fixed, towns) + r.get("exact", [])
+    worst = math.ceil(off_by(raw, line, moved))
+    # 核对：城在河的哪一边
+    s, rows = LineString(line), []
+    for t, (name, at) in towns.items():
+        q = s.interpolate(s.project(Point(at)))
+        x, y = km_xy(at, (q.x, q.y))
+        km, a = math.hypot(x, y), math.degrees(math.atan2(x, y)) % 360
+        if t in asked:  # 从城往《明史》说的方向走，3 公里以内要碰到河；往反方向走，不能碰到
+            ahead, back = (s.intersects(LineString([at, beside(at, BEARING[asked[t]] + turn, 3)])) for turn in (0, 180))
+            if not ahead or back:
+                wrong.append(f"{rid}：河应该在{name}城{asked[t]}，没有画对")
+        if km < 6:
+            rows.append(f"{name}{asked.get(t) or ['北', '东北', '东', '东南', '南', '西南', '西', '西北'][int((a + 22.5) % 360 // 45)]} {km:.1f}")
+    ids = [i for p in r["line"] if isinstance(p, dict) for i in p.get("ids", [])]
+    print(f"{rid:20s}{sum(map(len, raw)):5d} 点 → {len(line):3d} 点，最多差 {worst} 公里；河在城的哪一边、几公里：{'，'.join(rows) or '附近没有城'}")
+    return line, worst, ids, r.get("sides", [])
+
+
 def main():
     today, towns, features, features_osm, wrong = load_rivers(), load_towns(), [], [], []
     for rid, r in RIVERS.items():
-        line, raw, fixed, moved = [], [], set(), []
-        for p in r["line"]:
-            if isinstance(p, tuple):
-                seg = [p]
-            elif "town" in p:
-                seg = [beside(towns[p["town"]][1], BEARING[p["way"]], p["km"])]
-                moved.append(towns[p["town"]][1])
-            else:
-                seg = walk(today, p["ids"], p["start"], p["end"])
-                raw.append(seg)
-            if len(seg) == 1:
-                fixed.add(seg[0])
-            if line and apart(line[-1], seg[0]) > JUMP_DEG:
-                raise SystemExit(f"{rid}：{line[-1]} 到 {seg[0]} 隔得太远，多半是城的 id 或者起点写错了")
-            line += [v for v in seg if not line or v != line[-1]]
-        asked = dict(r.get("sides", []))
-        for t, (_, at) in towns.items():
-            s = LineString(line)
-            q = s.interpolate(s.project(Point(at)))
-            x, y = km_xy(at, (q.x, q.y))
-            if t not in r.get("keep", []) and (t in asked or math.hypot(x, y) < CLOSE_KM):
-                line, arc = around(line, at, BEARING[asked[t]] if t in asked else math.degrees(math.atan2(x, y)))
-                fixed.update(arc)
-                moved.append(at)
-        line = smooth(line, fixed, towns) + r.get("exact", [])
-        worst = math.ceil(off_by(raw, line, moved))
-        ids = [i for p in r["line"] if isinstance(p, dict) for i in p.get("ids", [])]
+        parts = [draw(rid, p, today, towns, wrong) for p in (r, *r.get("more", []))]
+        line, worst = parts[0][0], max(p[1] for p in parts)
+        ids, asked = [i for p in parts for i in p[2]], [s for p in parts for s in p[3]]
         uses_osm, uses_ne = any(isinstance(i, str) for i in ids), any(not isinstance(i, str) for i in ids)
         data = "、".join(["Natural Earth 1:10m，公有领域"] * uses_ne + ["© OpenStreetMap contributors，ODbL"] * uses_osm)
         said = [f"照今天的河道画（{data}），小弯抹平了，和今天的河道最多差约 {worst} 公里"]
-        if asked:
-            said.append("今天的数据太粗、画到城的另一边去的，照《明史·地理志》说的方位挪过来：" + "、".join(f"{towns[t][0]}城{w}" for t, w in asked.items()))
+        for book in dict.fromkeys(s[2] if len(s) > 2 else "《明史·地理志》" for s in asked):
+            why = "今天的数据太粗、" if not uses_osm else "城的位置只准到一两公里，"
+            said.append(f"{why}画到城的另一边去的，照{book}说的方位挪过来：" + "、".join(f"{towns[s[0]][0]}城{s[1]}" for s in asked if (s[2] if len(s) > 2 else "《明史·地理志》") == book))
         if r.get("why"):
             said.append(r["why"].rstrip("。"))
+        lines = [[list(v) for v in (p[0][::-1] if r.get("back") else p[0])] for p in parts]
         (features_osm if uses_osm else features).append({
             "type": "Feature", "id": rid,
             "properties": {"changes": "。".join(said) + "。", **({"nameSpots": name_spots(line, r["names"])} if "names" in r else {})},
-            "geometry": {"type": "LineString", "coordinates": [list(p) for p in (line[::-1] if r.get("back") else line)]},
+            "geometry": {"type": "LineString", "coordinates": lines[0]} if len(lines) == 1 else {"type": "MultiLineString", "coordinates": lines},
         })
-        # 核对：城在河的哪一边
-        s, rows = LineString(line), []
-        for t, (name, at) in towns.items():
-            q = s.interpolate(s.project(Point(at)))
-            x, y = km_xy(at, (q.x, q.y))
-            km, a = math.hypot(x, y), math.degrees(math.atan2(x, y)) % 360
-            if t in asked:  # 从城往《明史》说的方向走，3 公里以内要碰到河；往反方向走，不能碰到
-                ahead, back = (s.intersects(LineString([at, beside(at, BEARING[asked[t]] + turn, 3)])) for turn in (0, 180))
-                if not ahead or back:
-                    wrong.append(f"{rid}：河应该在{name}城{asked[t]}，没有画对")
-            if km < 6:
-                rows.append(f"{name}{asked.get(t) or ['北', '东北', '东', '东南', '南', '西南', '西', '西北'][int((a + 22.5) % 360 // 45)]} {km:.1f}")
-        print(f"{rid:20s}{sum(map(len, raw)):5d} 点 → {len(line):3d} 点，最多差 {worst} 公里；河在城的哪一边、几公里：{'，'.join(rows) or '附近没有城'}")
     if wrong:
         raise SystemExit("画错了边：\n  " + "\n  ".join(wrong))
     for out, fs in ((OUT, features), (OUT_OSM, features_osm)):

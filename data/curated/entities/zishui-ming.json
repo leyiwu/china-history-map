@@ -1,0 +1,59 @@
+{
+  "id": "zishui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "资水",
+      "trad": "澬水",
+      "pinyin": "Zishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "资江",
+      "trad": "資江",
+      "pinyin": "Zijiang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "邵江",
+      "trad": "邵江",
+      "pinyin": "Shaojiang",
+      "alias": true,
+      "note": "宝庆以下的别名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#zishui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今资水",
+    "province": "湖南"
+  },
+  "notes": "宝庆府的大江，滩多水急。《明史·地理志五》邵阳县：「又北有澬水，邵水自東流合焉，有五十三灘，又有四十八灘，皆澬水所經」；往北经新化、安化、益阳，流进洞庭湖。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "fyjy-75",
+    "osm-rivers"
+  ]
+}

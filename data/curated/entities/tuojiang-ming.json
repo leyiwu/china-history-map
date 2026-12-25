@@ -1,0 +1,98 @@
+{
+  "id": "tuojiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "雒江",
+      "trad": "雒江",
+      "pinyin": "Luojiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "沱江",
+      "trad": "沱江",
+      "pinyin": "Tuojiang",
+      "alias": true,
+      "note": "今名；《明史》里只指灌县到新繁一段",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "雒水",
+      "trad": "雒水",
+      "pinyin": "Luoshui",
+      "alias": true,
+      "note": "上游在什邡、汉州的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "中江",
+      "trad": "中江",
+      "pinyin": "Zhongjiang",
+      "alias": true,
+      "note": "内江、泸州一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "资江",
+      "trad": "資江",
+      "pinyin": "Zijiang",
+      "alias": true,
+      "note": "资县以下的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "珠江",
+      "trad": "珠江",
+      "pinyin": "Zhujiang",
+      "alias": true,
+      "note": "资县城南的叫法；不是广东的珠江",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "金堂河",
+      "trad": "金堂河",
+      "pinyin": "Jintanghe",
+      "alias": true,
+      "note": "过金堂峡一段的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#tuojiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今沱江",
+    "province": "四川"
+  },
+  "notes": "川中的河，一段一个名字，到泸州进大江。《明史·地理志四》新都县：「東有雒水，自什邡縣流經此，下流至瀘州入大江，亦曰中水」；资县：「南有珠江，即雒江也，東流爲資江」；内江县：「西有中江，即雒之異名」。灌县分出来的沱江从西边来，和它合成一条，今天整条河都叫沱江。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili4",
+    "natural-earth-rivers"
+  ]
+}

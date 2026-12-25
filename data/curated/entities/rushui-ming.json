@@ -1,0 +1,69 @@
+{
+  "id": "rushui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "汝水",
+      "trad": "汝水",
+      "pinyin": "Rushui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "汝河",
+      "trad": "汝河",
+      "pinyin": "Ruhe",
+      "alias": true,
+      "note": "《明史》也用，今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "北汝河",
+      "trad": "北汝河",
+      "pinyin": "Bei Ruhe",
+      "alias": true,
+      "note": "上游的今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "溵水",
+      "trad": "溵水",
+      "pinyin": "Yinshui",
+      "alias": true,
+      "note": "下游到郾城一段的旧名，见《明史》「亦曰大溵水」",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#rushui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今北汝河（上游），汝河、洪河（下游）",
+    "province": "河南、安徽"
+  },
+  "notes": "汝州、汝宁两府的名字都从它来，元末被截成了两条河。《明史·地理志三》舞阳县：「舊入西平縣界，元末於渦河堨斷其流，使東歸潁，而西平之水始別爲汝源」。从此上游经汝州、襄城流进颍河，下游从西平起，过上蔡西、汝宁城北、新蔡南，到朱皋镇进淮河。图上照这样画成两段。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-dili1",
+    "osm-rivers"
+  ]
+}

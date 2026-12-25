@@ -1,0 +1,50 @@
+{
+  "id": "caoejiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "曹娥江",
+      "trad": "曹娥江",
+      "pinyin": "Cao'ejiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "剡溪",
+      "trad": "剡溪",
+      "pinyin": "Shanxi",
+      "alias": true,
+      "note": "上游在嵊县的一段",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#caoejiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今曹娥江",
+    "province": "浙江"
+  },
+  "notes": "绍兴府东边的江，流过曹娥庙，所以叫曹娥江（《读史方舆纪要》卷八十九）。《明史·地理志五》会稽县：「東有曹娥江」；嵊县：「南有剡溪，源出天台諸山，下流爲曹娥江」。嘉靖年间会稽典史吴成器「破賊曹娥江」，打的是倭寇（《明史·曹邦辅传》附记）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "fyjy-89",
+    "mingshi-205",
+    "osm-rivers"
+  ]
+}

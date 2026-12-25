@@ -1,0 +1,58 @@
+{
+  "id": "fujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "涪江",
+      "trad": "涪江",
+      "pinyin": "Fujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "涪水",
+      "trad": "涪水",
+      "pinyin": "Fushui",
+      "alias": true,
+      "note": "《明史》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "绵江",
+      "trad": "綿江",
+      "pinyin": "Mianjiang",
+      "alias": true,
+      "note": "绵州一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#fujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今涪江",
+    "province": "四川、重庆"
+  },
+  "notes": "川中的大河，从松潘的雪山流到合州。《明史·地理志四》绵州：「西有涪水，源出松潘衛，泫經此，亦曰綿江，下流至合州，合於嘉陵江」。龙安、绵州、潼川、遂宁都在它边上。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili4",
+    "osm-rivers"
+  ]
+}

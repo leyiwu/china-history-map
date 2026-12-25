@@ -1,0 +1,58 @@
+{
+  "id": "yihe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "伊水",
+      "trad": "伊水",
+      "pinyin": "Yishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "伊河",
+      "trad": "伊河",
+      "pinyin": "Yihe",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "伊阙",
+      "trad": "伊闕",
+      "pinyin": "Yique",
+      "alias": true,
+      "note": "洛阳城南伊水穿过的山口，即龙门",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#yihe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今伊河",
+    "province": "河南"
+  },
+  "notes": "从熊耳山里出来，过龙门石窟前面，到偃师流进洛水。《明史·地理志三》洛阳县：「又東有伊水，自盧氏縣東北流至偃師縣而入洛」；嵩县「南有伊水」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "osm-rivers"
+  ]
+}

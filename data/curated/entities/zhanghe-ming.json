@@ -1,0 +1,81 @@
+{
+  "id": "zhanghe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "漳河",
+      "trad": "漳河",
+      "pinyin": "Zhanghe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "漳水",
+      "trad": "漳水",
+      "pinyin": "Zhang Shui",
+      "alias": true,
+      "note": "《明史》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "浊漳水",
+      "trad": "濁漳水",
+      "pinyin": "Zhuozhang Shui",
+      "alias": true,
+      "note": "上游的正源，出山西长子县",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "清漳水",
+      "trad": "清漳水",
+      "pinyin": "Qingzhang Shui",
+      "alias": true,
+      "note": "另一源，出山西乐平县，图上没有画",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "胡卢河",
+      "trad": "胡盧河",
+      "pinyin": "Huluhe",
+      "alias": true,
+      "note": "下游的叫法，见《明史·地理志一》",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#zhanghe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今浊漳河、漳河；曲周以下的老河道已经没有了",
+    "province": "山西、河北、河南"
+  },
+  "notes": "从太行山出来的浑水河，在平原上改过很多次道。《明史·河渠志五》：「出山西長子曰濁漳，樂平曰清漳，俱東經河南臨漳縣，由畿南真定、河間趨天津入海」；另有一支在馆陶流进卫河，给运河添水。《读史方舆纪要》卷十：「萬曆初，漳河嘗北徙，由魏縣入曲周縣之滏陽河，而館陶之流幾絕」，所以 1582 年的主流在北边，和滏阳河合在一起，经冀州、衡水，到武强东边合滹沱河；今天的漳河又回到馆陶流进卫河。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-dili2",
+    "mingshi-87",
+    "fyjy-10",
+    "natural-earth-rivers"
+  ]
+}

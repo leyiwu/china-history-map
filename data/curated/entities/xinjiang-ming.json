@@ -1,0 +1,59 @@
+{
+  "id": "xinjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "上饶江",
+      "trad": "上饒江",
+      "pinyin": "Shangraojiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "信江",
+      "trad": "信江",
+      "pinyin": "Xinjiang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "弋阳江",
+      "trad": "弋陽江",
+      "pinyin": "Yiyangjiang",
+      "alias": true,
+      "note": "弋阳一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#xinjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今信江",
+    "province": "江西"
+  },
+  "notes": "江西去浙江、福建的水路，铅山河口就在它边上。《明史·地理志四》玉山县说它从怀玉山来，上饶县：「北有上饒江，自玉山縣流入，經城北，下流至鄱陽縣合於鄱江」。《读史方舆纪要》卷八十五说它「在府城南」，今天的河也在城南，图上照这个画。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili4",
+    "fyjy-85",
+    "osm-rivers"
+  ]
+}

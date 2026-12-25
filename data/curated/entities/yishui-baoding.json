@@ -1,0 +1,70 @@
+{
+  "id": "yishui-baoding",
+  "kind": "river",
+  "names": [
+    {
+      "name": "易水",
+      "trad": "易水",
+      "pinyin": "Yishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "北易水",
+      "trad": "北易水",
+      "pinyin": "Bei Yishui",
+      "alias": true,
+      "note": "《明史》里易州流到定兴的这一条",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "南易水",
+      "trad": "南易水",
+      "pinyin": "Nan Yishui",
+      "alias": true,
+      "note": "《明史》说的另一条，又名雹水、鲍河，图上没有画",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "中易水",
+      "trad": "中易水",
+      "pinyin": "Zhong Yishui",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#yishui-baoding"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今中易水、南拒马河",
+    "province": "河北"
+  },
+  "notes": "荆轲去刺秦王时唱「風蕭蕭兮易水寒」的那条河（《史记·刺客列传》）。《明史·地理志一》易州：「南有易水，出州境之西山，與濡水並東流，而爲白溝河，所謂北易水也」；流到定兴县合进白沟河。1400 年朱棣大败李景隆的白沟河就在它下游（《恭闵帝本纪》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "shiji-86",
+    "mingshi-4",
+    "osm-rivers"
+  ]
+}

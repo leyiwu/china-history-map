@@ -1,0 +1,89 @@
+{
+  "id": "hanjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "韩江",
+      "trad": "韓江",
+      "pinyin": "Hanjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "鳄溪",
+      "trad": "鱷溪",
+      "pinyin": "Exi",
+      "alias": true,
+      "note": "又名，韩愈驱鳄鱼的地方",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "恶溪",
+      "trad": "惡溪",
+      "pinyin": "Exi",
+      "alias": true,
+      "note": "又名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "意溪",
+      "trad": "意溪",
+      "pinyin": "Yixi",
+      "alias": true,
+      "note": "又名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "鄞江",
+      "trad": "鄞江",
+      "pinyin": "Yinjiang",
+      "alias": true,
+      "note": "上游在汀州的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "汀水",
+      "trad": "汀水",
+      "pinyin": "Tingshui",
+      "alias": true,
+      "note": "上游，今汀江",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#hanjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今汀江、韩江",
+    "province": "福建、广东"
+  },
+  "notes": "从汀州流到潮州入海，闽西的货顺着它出海。《明史·地理志六》海阳县（潮州）：「東有鱷溪，一名惡溪，亦名韓江，又名意溪，東入於海」；长汀县：「東有鄞江」，「中有五百灘，亦謂之汀水」。《读史方舆纪要》卷一百三说唐代溪里有鳄鱼，「刺史韓愈作文驅之」，鳄溪、韩江两个名字都从这里来。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili6",
+    "fyjy-103",
+    "osm-rivers"
+  ]
+}

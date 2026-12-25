@@ -1,0 +1,58 @@
+{
+  "id": "luoshui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "洛水",
+      "trad": "洛水",
+      "pinyin": "Luoshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "洛河",
+      "trad": "洛河",
+      "pinyin": "Luohe",
+      "alias": true,
+      "note": "《明史》也用，今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "洛口",
+      "trad": "洛口",
+      "pinyin": "Luokou",
+      "alias": true,
+      "note": "洛水进黄河的地方",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#luoshui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今洛河",
+    "province": "陕西、河南"
+  },
+  "notes": "洛阳城南的河。《明史·地理志三》洛阳县：「又有洛水，源自洛南冢嶺山，東經盧氏、永寧諸縣，至洛陽、偃師、鞏縣入於河」；汜水县说它「自西，東至滿家溝合汜水入焉」，进黄河的地方比从前往东挪了。陕西北边另有一条洛水，流进渭河，不是一条。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "osm-rivers"
+  ]
+}

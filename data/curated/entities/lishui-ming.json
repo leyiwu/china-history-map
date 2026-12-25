@@ -1,0 +1,69 @@
+{
+  "id": "lishui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "澧水",
+      "trad": "澧水",
+      "pinyin": "Lishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "兰江",
+      "trad": "蘭江",
+      "pinyin": "Lanjiang",
+      "alias": true,
+      "note": "澧州一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "绣水",
+      "trad": "繡水",
+      "pinyin": "Xiushui",
+      "alias": true,
+      "note": "又名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "庸水",
+      "trad": "庸水",
+      "pinyin": "Yongshui",
+      "alias": true,
+      "note": "永定卫一带的叫法，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#lishui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今澧水",
+    "province": "湖南"
+  },
+  "notes": "洞庭湖西北边的大河，永定、九溪两卫守着它的上游。《明史·地理志五》慈利县：「又有歷山，澧水出焉，下流至華容縣入於洞庭湖」；澧州：「南有澧水，一名蘭江，亦曰繡水」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "fyjy-77",
+    "osm-rivers"
+  ]
+}

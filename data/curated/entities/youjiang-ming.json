@@ -1,0 +1,48 @@
+{
+  "id": "youjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "右江",
+      "trad": "右江",
+      "pinyin": "Youjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "盘江",
+      "trad": "盤江",
+      "pinyin": "Panjiang",
+      "alias": true,
+      "note": "《明史》把它当作南盘江的下游",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#youjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今右江",
+    "province": "云南、广西"
+  },
+  "notes": "田州等土司地方的水路，到南宁西边和左江合成郁江。《明史·地理志六》隆安县：「城北有盤江，亦曰右江」；奉议州「北濱南盤江」，田州「東南有南盤江」，把它当成了南盘江的下游。桂平县又说北边的黔江「亦曰右江」，两处说的不是一条。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

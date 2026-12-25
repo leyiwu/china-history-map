@@ -1,0 +1,41 @@
+{
+  "id": "hutuohe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "滹沱河",
+      "trad": "滹沱河",
+      "pinyin": "Hutuohe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#hutuohe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今滹沱河",
+    "province": "山西、河北"
+  },
+  "notes": "从五台山北边出来，横穿北直隶平原的大河，常常改道。《明史·地理志二》繁峙县：「東北有秦戲山，滹沱河所出也，迴環千三百七十里，至北直靜海縣入海」。《河渠志五》说它「河身不甚深，而水勢洪大」，一涨水就淹真定、深州、献县一带。1582 年它过真定、晋州、安平城南，到武强县南和漳河合流，再过献县南，到青县进运河。1595 年改走束鹿县南，1598 年又改走饶阳县北（《地理志一》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-dili2",
+    "mingshi-87",
+    "fyjy-10",
+    "osm-rivers"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "guhe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "沽河",
+      "trad": "沽河",
+      "pinyin": "Guhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "大沽河",
+      "trad": "大沽河",
+      "pinyin": "Daguhe",
+      "alias": true,
+      "note": "东边的正源，今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "小沽河",
+      "trad": "小沽河",
+      "pinyin": "Xiaoguhe",
+      "alias": true,
+      "note": "西边的一支",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#guhe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今大沽河",
+    "province": "山东"
+  },
+  "notes": "山东半岛中间往南流的大河。《明史·地理志二》平度州：「東有大沽河，源自黃縣蹲犬山，流經州，與小沽河合，通名爲沽河，至即墨縣入海」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili2",
+    "osm-rivers"
+  ]
+}

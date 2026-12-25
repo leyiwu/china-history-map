@@ -1,0 +1,80 @@
+{
+  "id": "loujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "娄江",
+      "trad": "婁江",
+      "pinyin": "Loujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "刘河",
+      "trad": "劉河",
+      "pinyin": "Liuhe",
+      "alias": true,
+      "note": "太仓以下的叫法，今写作浏河",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "浏河",
+      "trad": "瀏河",
+      "pinyin": "Liuhe",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "刘家港",
+      "trad": "劉家港",
+      "pinyin": "Liujiagang",
+      "alias": true,
+      "note": "太仓的海口",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "刘家河",
+      "trad": "劉家河",
+      "pinyin": "Liujiahe",
+      "alias": true,
+      "note": "《明史·郑和传》的写法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#loujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今娄江、浏河",
+    "province": "江苏"
+  },
+  "notes": "太湖水入海的一条路，郑和下西洋的船从它的海口出发：永乐三年（1405）「自蘇州劉家河泛海至福建」（《明史·郑和传》）。《地理志一》长洲县：「東有婁江，源出太湖」；太仓州：「南有劉河，其入海處曰劉河口，有劉家港巡檢司」。永乐初年夏原吉治水，引太湖的水从刘家港、白茆港入海（《河渠志六》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-304",
+    "mingshi-88",
+    "osm-rivers"
+  ]
+}

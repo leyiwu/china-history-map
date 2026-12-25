@@ -1,0 +1,69 @@
+{
+  "id": "panjiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "南盘江",
+      "trad": "南盤江",
+      "pinyin": "Nanpanjiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "盘江",
+      "trad": "盤江",
+      "pinyin": "Panjiang",
+      "alias": true,
+      "note": "《明史》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "巴盘江",
+      "trad": "巴盤江",
+      "pinyin": "Bapanjiang",
+      "alias": true,
+      "note": "宜良、路南一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "大池江",
+      "trad": "大池江",
+      "pinyin": "Dachijiang",
+      "alias": true,
+      "note": "宜良一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#panjiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今南盘江",
+    "province": "云南、贵州、广西"
+  },
+  "notes": "云南东边绕了一个大弯的江。《明史·地理志七》南宁县（曲靖）说它「下流環雲南、澂江、廣西三府之境，至羅平州入貴州界」，在贵州慕役司和北盘江合流。明代的人以为它再往下就是广西的右江；其实它流进红水河，图上只画到和北盘江合流的地方。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili7",
+    "mingshi-dili6",
+    "natural-earth-rivers"
+  ]
+}

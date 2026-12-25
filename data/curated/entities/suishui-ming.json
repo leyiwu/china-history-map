@@ -1,0 +1,71 @@
+{
+  "id": "suishui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "睢水",
+      "trad": "睢水",
+      "pinyin": "Suishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "小河",
+      "trad": "小河",
+      "pinyin": "Xiaohe",
+      "alias": true,
+      "note": "宿迁一带的俗名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "睢口",
+      "trad": "睢口",
+      "pinyin": "Suikou",
+      "alias": true,
+      "note": "睢水进黄河的地方，又叫小河口",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "濉河",
+      "trad": "濉河",
+      "pinyin": "Suihe",
+      "alias": true,
+      "note": "今名，只剩宿州、泗县一段",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#suishui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "大半已经没有了，今濉河是其中一段",
+    "province": "河南、安徽、江苏"
+  },
+  "notes": "从陈留流到宿迁进黄河的老河，后来被黄河的泥沙填平了大半。《明史·地理志一》宿迁县：「又東南有睢水，入大河，曰睢口，亦曰小河口」。建文四年（1402）四月「何福、平安敗燕兵於小河」（《恭闵帝本纪》），接着就是齐眉山、灵璧两仗。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-dili3",
+    "mingshi-4",
+    "fyjy-22",
+    "osm-rivers"
+  ]
+}

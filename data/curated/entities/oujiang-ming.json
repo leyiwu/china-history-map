@@ -1,0 +1,78 @@
+{
+  "id": "oujiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "瓯江",
+      "trad": "甌江",
+      "pinyin": "Oujiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "永宁江",
+      "trad": "永寧江",
+      "pinyin": "Yongningjiang",
+      "alias": true,
+      "note": "《明史》在温州的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "永嘉江",
+      "trad": "永嘉江",
+      "pinyin": "Yongjiajiang",
+      "alias": true,
+      "note": "又名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "大溪",
+      "trad": "大溪",
+      "pinyin": "Daxi",
+      "alias": true,
+      "note": "丽水以上的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "青溪",
+      "trad": "青溪",
+      "pinyin": "Qingxi",
+      "alias": true,
+      "note": "青田一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#oujiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今瓯江",
+    "province": "浙江"
+  },
+  "notes": "处州、温州两府的大江。《明史·地理志五》丽水县：「大溪在城南，一名洄溪，自龍泉縣流經此，下流至永嘉縣，入於海」；永嘉县：「永寧江在城北，一名甌江，一名永嘉江，自蒼括諸溪匯流入府界，又東注於海」。江口北岸的磐石卫就是守这条水路的。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "natural-earth-rivers"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "leishui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "耒水",
+      "trad": "耒水",
+      "pinyin": "Leishui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "耒口",
+      "trad": "耒口",
+      "pinyin": "Leikou",
+      "alias": true,
+      "note": "耒水进湘江的地方",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#leishui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili5",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今耒水",
+    "province": "湖南"
+  },
+  "notes": "湘江东南边的大支流，从郴州的山里流到衡州。《明史·地理志五》桂阳县：「南有耒山，耒水所出，西北會於郴水」；衡阳县：「又東北有耒水，注湘，謂之耒口」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili5",
+    "osm-rivers"
+  ]
+}

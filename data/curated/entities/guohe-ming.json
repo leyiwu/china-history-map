@@ -1,0 +1,60 @@
+{
+  "id": "guohe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "涡河",
+      "trad": "渦河",
+      "pinyin": "Guohe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "涡水",
+      "trad": "渦水",
+      "pinyin": "Guoshui",
+      "alias": true,
+      "note": "《明史》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "涡口",
+      "trad": "渦口",
+      "pinyin": "Guokou",
+      "alias": true,
+      "note": "涡河进淮河的地方，在怀远",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#guohe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今涡河",
+    "province": "河南、安徽"
+  },
+  "notes": "从开封南边流到怀远，也常被黄河借道。《明史·地理志三》太康县：「北有渦水，自通許縣流入，下流至南直懷遠縣入淮」；《地理志一》亳州「西有渦河」，怀远县「北有渦水亦入淮，謂之渦口」。洪武十四年以后的一百多年里，黄河几次决口都有一支「由渦河入於淮」（《河渠志一》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-dili3",
+    "mingshi-83",
+    "osm-rivers"
+  ]
+}

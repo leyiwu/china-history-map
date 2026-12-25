@@ -1,0 +1,59 @@
+{
+  "id": "taohe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "洮河",
+      "trad": "洮河",
+      "pinyin": "Taohe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "洮水",
+      "trad": "洮水",
+      "pinyin": "Tao Shui",
+      "alias": true,
+      "note": "《明史》也用",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "漒川",
+      "trad": "漒川",
+      "pinyin": "Qiangchuan",
+      "alias": true,
+      "note": "上游的古名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#taohe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今洮河",
+    "province": "青海、甘肃"
+  },
+  "notes": "西边和番地交界的河，洮州、岷州、临洮三座城都在它边上。《明史·地理志三》洮州卫说西傾山是它的源头，岷州卫「北有岷山，洮河經其下」，临洮府「西南有洮河，自洮州衛流入」，再到兰州西边流进黄河。明初「設茶馬司於秦、洮、河、雅渚州」，拿茶叶和番人换马（《食货志四》）。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-80",
+    "osm-rivers"
+  ]
+}

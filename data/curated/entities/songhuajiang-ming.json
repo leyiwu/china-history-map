@@ -1,0 +1,49 @@
+{
+  "id": "songhuajiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "松花江",
+      "trad": "松花江",
+      "pinyin": "Songhuajiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "混同江",
+      "trad": "混同江",
+      "pinyin": "Huntongjiang",
+      "alias": true,
+      "note": "别名，有时也指下游的黑龙江",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#songhuajiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili2",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今第二松花江、松花江",
+    "province": "吉林、黑龙江"
+  },
+  "notes": "女真各部住的地方，1582 年乌拉、辉发和哈达几部都在它和它的支流边上。《明史·地理志二》只在三万卫下提到一句：「又北有金水河，北流入塞外之松花江」。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili2",
+    "zhwiki-huntongjiang",
+    "natural-earth-rivers"
+  ]
+}

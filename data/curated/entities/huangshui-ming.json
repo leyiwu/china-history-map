@@ -1,0 +1,58 @@
+{
+  "id": "huangshui-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "湟水",
+      "trad": "湟水",
+      "pinyin": "Huangshui",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "苏木连河",
+      "trad": "蘇木連河",
+      "pinyin": "Sumulianhe",
+      "alias": true,
+      "note": "《明史》说的蒙古语名字",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "西宁河",
+      "trad": "西寧河",
+      "pinyin": "Xininghe",
+      "alias": true,
+      "note": "《明史》说在西宁城北，流进黄河",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#huangshui-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今湟水",
+    "province": "青海、甘肃"
+  },
+  "notes": "西宁卫城下的河。《明史·地理志三》西宁卫：「又北有湟水，即蘇木連河也，東入大河」；在兰州西边流进黄河。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili3",
+    "osm-rivers"
+  ]
+}

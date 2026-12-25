@@ -1,0 +1,80 @@
+{
+  "id": "chaohe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "潮河",
+      "trad": "潮河",
+      "pinyin": "Chaohe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "潮河川",
+      "trad": "潮河川",
+      "pinyin": "Chaohechuan",
+      "alias": true,
+      "note": "《明史·河渠志四》的写法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "白河",
+      "trad": "白河",
+      "pinyin": "Baihe",
+      "alias": true,
+      "note": "密云以下叫白河，到通州接运河",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "潞河",
+      "trad": "潞河",
+      "pinyin": "Luhe",
+      "alias": true,
+      "note": "通州一带的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "潮白河",
+      "trad": "潮白河",
+      "pinyin": "Chaobaihe",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#chaohe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今潮河、潮白河",
+    "province": "河北、北京"
+  },
+  "notes": "从古北口进长城，经密云、顺义到通州，运河的水有一半靠它。《明史·河渠志四》：「源出塞地，經密雲縣霧靈山，為潮河川」，汇了几条水以后「名曰白河。南流經通州」，「亦名潞河」。古北口关外的潮河川是蒙古骑兵来京城的一条路，1550 年俺答就是从古北口进来的。 **推定示意**：线照今天的河道画，小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili1",
+    "mingshi-86",
+    "mingshi-18",
+    "osm-rivers"
+  ]
+}
