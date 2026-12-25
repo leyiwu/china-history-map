@@ -1,0 +1,84 @@
+{
+  "id": "laowo",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "老挝",
+      "trad": "老撾",
+      "pinyin": "Laowo",
+      "begin": 1404,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "老挝军民宣慰使司",
+      "trad": "老撾軍民宣慰使司",
+      "pinyin": "Laowo Junmin Xuanweishi Si",
+      "alias": true,
+      "note": "明朝给的官名",
+      "begin": 1404,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "澜沧王国",
+      "trad": "瀾滄王國",
+      "pinyin": "Lancang Wangguo",
+      "alias": true,
+      "note": "它自己的国名",
+      "begin": 1404,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "南掌",
+      "trad": "南掌",
+      "pinyin": "Nanzhang",
+      "alias": true,
+      "note": "又译，清代书里的写法",
+      "begin": 1404,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "万象",
+      "trad": "萬象",
+      "pinyin": "Wanxiang",
+      "alias": true,
+      "note": "都城",
+      "begin": 1560,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1560,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.63,
+          17.98
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-lancang"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "老挝万象",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城万象，不画边界。1560 年为了躲缅甸，国王从琅勃拉邦迁到这里（据维基百科「澜沧王国」；「万象」条作 1563 年）。永乐二年（1404）明朝给了宣慰使的官名和印，算在云南名下，其实是一个国。1582 年前后它也归了缅甸：《明史·云南土司三》：「時緬勢方張，剪除諸部，老撾亦折而入緬，符印俱失」；到万历二十六年（1598），「緬敗，老撾來歸」。标点取万象（Wikidata Q9326）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-lancang",
+    "mingshi-315",
+    "mingshi-dili7",
+    "zhwiki-wanxiang"
+  ]
+}

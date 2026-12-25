@@ -1,0 +1,62 @@
+{
+  "id": "halie",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "哈烈",
+      "trad": "哈烈",
+      "pinyin": "Halie",
+      "begin": 1392,
+      "end": 1507,
+      "level": "国"
+    },
+    {
+      "name": "黑鲁",
+      "trad": "黑魯",
+      "pinyin": "Heilu",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1392,
+      "end": 1507,
+      "level": "国"
+    },
+    {
+      "name": "赫拉特",
+      "trad": "赫拉特",
+      "pinyin": "Helate",
+      "alias": true,
+      "note": "今名",
+      "begin": 1392,
+      "end": 1507,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1507,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.2031,
+          34.3419
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-332"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "阿富汗赫拉特",
+    "note": "红圈标的是都城"
+  },
+  "notes": "帖木儿的儿子沙哈鲁的国，1507 年被乌兹别克人攻下（据维基百科「布哈拉汗国」），所以地图上不画。《明史·西域传四》：「哈烈，一名黑魯，在撒馬兒罕西南三千里，去嘉峪關萬二千餘里，西域大國也」。洪武年间几次派使者去，有一批被撒马儿罕扣下，永乐五年（1407）才回来；那以后才有来往。坐标取赫拉特（Wikidata Q45313）。",
+  "sources": [
+    "wikidata",
+    "mingshi-332",
+    "zhwiki-buhala-hanguo"
+  ]
+}

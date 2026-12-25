@@ -1,0 +1,82 @@
+{
+  "id": "mengmi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟密",
+      "trad": "孟密",
+      "pinyin": "Mengmi",
+      "begin": 1484,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "孟密安抚司",
+      "trad": "孟密安撫司",
+      "pinyin": "Mengmi Anfusi",
+      "alias": true,
+      "note": "司名，万历十三年（1585）升为宣抚司",
+      "begin": 1484,
+      "end": 1585
+    },
+    {
+      "name": "猛密",
+      "trad": "猛密",
+      "pinyin": "Mengmi",
+      "alias": true,
+      "note": "《明史·云南土司二》的写法",
+      "begin": 1484,
+      "end": 1644
+    },
+    {
+      "name": "宝井",
+      "trad": "寶井",
+      "pinyin": "Baojing",
+      "alias": true,
+      "nearby": true,
+      "note": "出宝石的矿井，在孟密境内，今缅甸抹谷一带",
+      "begin": 1484,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1484,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.6833,
+          23.1167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7",
+        "zhwiki-mengmi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "缅甸掸邦孟密"
+  },
+  "relations": [
+    {
+      "type": "controlled_by",
+      "target": "miandian",
+      "begin": 1579,
+      "end": 1584,
+      "sourceIds": [
+        "mingshi-315"
+      ]
+    }
+  ],
+  "notes": "云南边外的土司，靠出宝石的「寶井」发家。原来是木邦的一部分，成化二十年（1484）「析木邦地」设安抚司（《明史·地理志七》）。朝廷常派太监来采宝石，《明史·云南土司三》说「全滇之禍，皆自開采啟之」。嘉靖年间弟兄争位，缅甸替他们立了思忠，「忠遂以其地附緬」；1582 年还在缅甸一边，万历七年（1579）明朝派去买象的千户就是被他抓了送给缅甸的。万历十二年（1584）他来投明朝，不久又投了回去。坐标取今天的孟密（Wikidata Q3319734）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-mengmi",
+    "mingshi-315"
+  ]
+}

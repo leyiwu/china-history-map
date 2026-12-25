@@ -1,0 +1,63 @@
+{
+  "id": "shazhou-wei",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "沙州卫",
+      "trad": "沙州衛",
+      "pinyin": "Shazhou Wei",
+      "begin": 1404,
+      "end": 1446,
+      "level": "卫"
+    },
+    {
+      "name": "罕东左卫",
+      "trad": "罕東左衛",
+      "pinyin": "Handong Zuowei",
+      "alias": true,
+      "note": "1479 年在沙州旧城另设的卫，1528 年全部内迁",
+      "begin": 1479,
+      "end": 1528,
+      "level": "卫"
+    },
+    {
+      "name": "敦煌",
+      "trad": "敦煌",
+      "pinyin": "Dunhuang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1404,
+      "end": 1644,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1404,
+      "end": 1446,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.6639,
+          40.1411
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-shazhouwei"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省敦煌市",
+    "note": "红圈标的是今天的敦煌"
+  },
+  "notes": "嘉峪关外的羁縻卫：明朝给当地首领封官、发印，不派兵，也不直接管。永乐二年（1404）设，正统十一年（1446）全部迁进关内，「居之甘州，凡二百餘戶，千二百三十餘人，沙州遂空」（《明史·西域传二》）。后来罕东卫的一支住进来，成化十五年（1479）「即於沙州故城置罕東左衛」；嘉靖七年（1528）他们也迁走了，「沙州遂為土魯番所有」。所以 1582 年敦煌已经不在明朝手里，城也空了。坐标取敦煌市（Wikidata Q319114）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-shazhouwei",
+    "mingshi-330",
+    "zhwiki-handongzuowei"
+  ]
+}

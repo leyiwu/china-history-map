@@ -1,0 +1,73 @@
+{
+  "id": "sumendala",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "苏门答剌",
+      "trad": "蘇門答剌",
+      "pinyin": "Sumendala",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "哑齐",
+      "trad": "啞齊",
+      "pinyin": "Yaqi",
+      "alias": true,
+      "note": "《明史》说后来改叫的国名，今译亚齐",
+      "begin": 1524,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "亚齐",
+      "trad": "亞齊",
+      "pinyin": "Yaqi",
+      "alias": true,
+      "note": "1582 年的国名，今译",
+      "begin": 1524,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "苏门答腊",
+      "trad": "蘇門答臘",
+      "pinyin": "Sumendala",
+      "alias": true,
+      "note": "今天是整个大岛的名字",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1524,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.3175,
+          5.55
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yaqi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "印度尼西亚班达亚齐",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在 1582 年的都城，不画边界。《明史·苏门答剌传》：「西洋要會也」，「四方商賈輻輳」。郑和三次到这里，永乐十三年（1415）还打败了和国王争位、又来攻郑和的「蘇干剌」。那时的国在岛的北部，16 世纪被亚齐并掉（据维基百科「苏木都剌国」），《明史》记作「易國名曰啞齊」。它常和占了马六甲的葡萄牙人打仗。标点取班达亚齐（Wikidata Q5779）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-yaqi",
+    "mingshi-325",
+    "zhwiki-sumudula"
+  ]
+}

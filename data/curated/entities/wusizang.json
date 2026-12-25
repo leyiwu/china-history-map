@@ -1,0 +1,88 @@
+{
+  "id": "wusizang",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "乌斯藏",
+      "trad": "烏斯藏",
+      "pinyin": "Wusizang",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "乌思藏",
+      "trad": "烏思藏",
+      "pinyin": "Wusizang",
+      "alias": true,
+      "note": "又写作",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "乌斯藏行都指挥使司",
+      "trad": "烏斯藏行都指揮使司",
+      "pinyin": "Wusizang Xing Duzhihuishi Si",
+      "alias": true,
+      "note": "明朝在这里设的官署名，官由当地首领、僧人担任",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
+      "name": "西藏",
+      "trad": "西藏",
+      "pinyin": "Xizang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "吐蕃",
+      "trad": "吐蕃",
+      "pinyin": "Tubo",
+      "alias": true,
+      "note": "唐代的叫法",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "怕木竹巴",
+      "trad": "怕木竹巴",
+      "pinyin": "Pamuzhuba",
+      "alias": true,
+      "note": "这里的一个大族，首领受封阐化王，今译帕木竹巴",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.1408,
+          29.6458
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-331"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "西藏自治区拉萨市一带",
+    "note": "标点只是示意"
+  },
+  "notes": "旗子插在拉萨，只是示意，不画边界。《明史·西域传三》：「烏斯藏，在雲南西徼外，去雲南麗江府千餘里，四川馬湖府千五百餘里，陝西西寧衛五千餘里」，「其地多僧」。洪武年间，明朝在这里设行都指挥使司，给当地的首领和僧人官职、封号，他们按期来进贡，「迄神宗朝不絕」：万历七年（1579）阐化王的长子「乞嗣職，如其請」，1582 年也来过（《神宗本纪》）。1565 年起，后藏的辛厦巴一家兴起，后来叫藏巴汗（据维基百科「藏巴汗」）。这时名声最大的僧人是锁南坚错，《明史》说他「能知已往未來事，稱活佛，順義王俺答亦崇信之」，就是第三世达赖喇嘛，1578 年在青海会见过俺答（据维基百科「第三世达赖喇嘛」）。标点取拉萨（Wikidata Q5869）。",
+  "sources": [
+    "wikidata",
+    "mingshi-331",
+    "mingshi-20",
+    "zhwiki-zangbahan",
+    "zhwiki-suonanjiacuo"
+  ]
+}

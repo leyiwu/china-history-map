@@ -1,0 +1,63 @@
+{
+  "id": "guli",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "古里",
+      "trad": "古里",
+      "pinyin": "Guli",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "科泽科德",
+      "trad": "科澤科德",
+      "pinyin": "Kezekede",
+      "alias": true,
+      "note": "今名",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "卡利卡特",
+      "trad": "卡利卡特",
+      "pinyin": "Kalikate",
+      "alias": true,
+      "note": "今名的旧译",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7803,
+          11.2478
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-kezekede"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "印度喀拉拉邦科泽科德",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城，不画边界。印度西南海边的大港，《明史·古里传》叫它「西洋大國」「諸蕃要會」。郑和多次到这里；永乐年间各国使者一起来朝见，「以古裡大國，序其使者於首」。正统以后「不復至」。1582 年还是当地国王的地方，后来的书叫他扎莫林，这个王室一直到 18 世纪（据维基百科「科泽科德扎莫林」）。标点取科泽科德（Wikidata Q28729）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-kezekede",
+    "mingshi-326",
+    "zhwiki-zhamolin"
+  ]
+}

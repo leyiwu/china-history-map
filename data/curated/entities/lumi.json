@@ -1,0 +1,73 @@
+{
+  "id": "lumi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "鲁迷",
+      "trad": "魯迷",
+      "pinyin": "Lumi",
+      "begin": 1524,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "奥斯曼帝国",
+      "trad": "奧斯曼帝國",
+      "pinyin": "Aosiman Diguo",
+      "alias": true,
+      "note": "今天的叫法",
+      "begin": 1524,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "土耳其",
+      "trad": "土耳其",
+      "pinyin": "Tuerqi",
+      "alias": true,
+      "note": "今名",
+      "begin": 1524,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "君士坦丁堡",
+      "trad": "君士坦丁堡",
+      "pinyin": "Junshitandingbao",
+      "alias": true,
+      "note": "都城，今伊斯坦布尔",
+      "begin": 1524,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1524,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9603,
+          41.01
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-aosiman"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "土耳其伊斯坦布尔",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城，不画边界。鲁迷就是奥斯曼帝国，1582 年正是它的盛期，都城在君士坦丁堡，今天的伊斯坦布尔（据维基百科「奥斯曼帝国」）。《明史·西域传四》：「魯迷，去中國絕遠。嘉靖三年遣使貢獅子、西牛」；使者说「長途跋涉，費至二萬二千餘金」，请朝廷多给赏赐。嘉靖二十三年（1544）他们回到甘州，正碰上蒙古兵来犯，总兵杨信派九十多个使者去打仗，「死者九人」。万历九年（1581）还来过一次（《神宗本纪》）。标点取伊斯坦布尔（Wikidata Q406）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-aosiman",
+    "mingshi-332",
+    "mingshi-20"
+  ]
+}

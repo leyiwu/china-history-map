@@ -1,0 +1,72 @@
+{
+  "id": "manlajia",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "满剌加",
+      "trad": "滿剌加",
+      "pinyin": "Manlajia",
+      "begin": 1403,
+      "end": 1511,
+      "level": "国"
+    },
+    {
+      "name": "马六甲",
+      "trad": "馬六甲",
+      "pinyin": "Maliujia",
+      "alias": true,
+      "note": "今名",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "麻六甲",
+      "trad": "麻六甲",
+      "pinyin": "Maliujia",
+      "alias": true,
+      "note": "《明史》说被佛郎机占了以后改的名",
+      "begin": 1511,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "佛郎机",
+      "trad": "佛郎機",
+      "pinyin": "Folangji",
+      "alias": true,
+      "note": "明朝人对葡萄牙人、西班牙人的叫法；1582 年占着这里的是葡萄牙人",
+      "begin": 1511,
+      "end": 1641,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1511,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.3844,
+          2.1889
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-maliujia"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "马来西亚马六甲",
+    "note": "红圈标的是它的都城"
+  },
+  "notes": "马六甲海峡边的国，郑和船队的中转站，1511 年被葡萄牙人攻灭，所以地图上不画。《明史·满剌加传》：「佛郎機強，舉兵侵奪其地」，国王派人来告急，朝廷叫暹罗等国去救，「迄無應者，滿剌加竟為所滅」，「後改名麻六甲」。1582 年这里是葡萄牙人的据点，商船「必取道其國，率被邀劫」，很多改走苏门答剌。坐标取 Wikidata Q46652。",
+  "sources": [
+    "wikidata",
+    "zhwiki-maliujia",
+    "mingshi-325"
+  ]
+}

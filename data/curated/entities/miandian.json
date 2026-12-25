@@ -1,0 +1,104 @@
+{
+  "id": "miandian",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "缅甸",
+      "trad": "緬甸",
+      "pinyin": "Miandian",
+      "begin": 1394,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "缅甸军民宣慰使司",
+      "trad": "緬甸軍民宣慰使司",
+      "pinyin": "Miandian Junmin Xuanweishi Si",
+      "alias": true,
+      "note": "明朝给的官名",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "东吁",
+      "trad": "東吁",
+      "pinyin": "Dongxu",
+      "alias": true,
+      "note": "1582 年的王朝",
+      "begin": 1531,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "东蛮牛",
+      "trad": "東蠻牛",
+      "pinyin": "Dong Manniu",
+      "alias": true,
+      "note": "《明史·暹罗传》对东吁的叫法",
+      "begin": 1531,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "摆古",
+      "trad": "擺古",
+      "pinyin": "Baigu",
+      "alias": true,
+      "note": "1582 年的都城，《明史》的写法，今勃固",
+      "begin": 1539,
+      "end": 1599,
+      "level": "国"
+    },
+    {
+      "name": "勃固",
+      "trad": "勃固",
+      "pinyin": "Bogu",
+      "alias": true,
+      "note": "都城的今名",
+      "begin": 1539,
+      "end": 1599,
+      "level": "国"
+    },
+    {
+      "name": "阿瓦",
+      "trad": "阿瓦",
+      "pinyin": "Awa",
+      "alias": true,
+      "note": "北边的旧都，在今曼德勒省；刘𬘩 1583 年打到过那里",
+      "begin": 1394,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1539,
+      "end": 1599,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.4981,
+          17.3433
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-dongxu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "缅甸勃固",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城摆古（今勃固），不画边界。1582 年是它最强的时候：暹罗、老挝、八百，还有云南边外的木邦、孟养、孟密、蛮莫，都听它的；陇川、干崖也倒向了它。边境这一年正在打仗。《明史·云南土司三》：万历「十年，嶽鳳導緬兵襲破幹崖」，「十一年焚掠施甸，寇順寧」；刘𬘩、邓子龙带兵反攻，「自十年十月至十一年四月，斬首萬餘」，一直打到阿瓦。国王「應裏」刚刚接位；他父亲的死，《明史》写在万历十年，维基百科「勃印曩」作 1581 年 10 月。标点取勃固（Wikidata Q800122）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-dongxu",
+    "mingshi-315",
+    "mingshi-324",
+    "zhwiki-boyinnang"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "huozhou-xiyu",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "火州",
+      "trad": "火州",
+      "pinyin": "Huozhou",
+      "begin": 1406,
+      "end": 1448,
+      "level": "国"
+    },
+    {
+      "name": "哈剌",
+      "trad": "哈剌",
+      "pinyin": "Hala",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1406,
+      "end": 1448,
+      "level": "国"
+    },
+    {
+      "name": "柳城",
+      "trad": "柳城",
+      "pinyin": "Liucheng",
+      "alias": true,
+      "nearby": true,
+      "note": "火州东边七十里的另一个小国，又名鲁陈，在今鄯善县鲁克沁",
+      "begin": 1406,
+      "end": 1448,
+      "level": "国"
+    },
+    {
+      "name": "鲁陈",
+      "trad": "魯陳",
+      "pinyin": "Luchen",
+      "alias": true,
+      "nearby": true,
+      "note": "柳城的又名",
+      "begin": 1406,
+      "end": 1448,
+      "level": "国"
+    },
+    {
+      "name": "高昌",
+      "trad": "高昌",
+      "pinyin": "Gaochang",
+      "alias": true,
+      "note": "古名；高昌国的旧都就在城东",
+      "begin": 1406,
+      "end": 1448,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1448,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.5206,
+          42.8468
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-329"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆吐鲁番市高昌区三堡乡一带",
+    "note": "红圈标的是高昌故城"
+  },
+  "notes": "土鲁番东边的小国，后来和更东边的柳城一起被土鲁番并掉，所以地图上不画。《明史·西域传一》：「其地多山，青紅若火，故名火州」，「國小，不能自立，後爲土魯番所幷」。哪一年被并没有写，这里只算到它最后一次来进贡的正统十三年（1448）。它离土鲁番多远，《明史》自己就有两个数：火州条作「三十里」，土鲁番条作「百里」；高昌故城在今吐鲁番市东边约 40 公里。坐标取高昌故城（Wikidata Q16078256），明代的城在它西边不远，确切位置待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-329",
+    "zhwiki-gaochang"
+  ]
+}

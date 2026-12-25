@@ -1,0 +1,52 @@
+{
+  "id": "sulu",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "苏禄",
+      "trad": "蘇祿",
+      "pinyin": "Sulu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "和乐",
+      "trad": "和樂",
+      "pinyin": "Hele",
+      "alias": true,
+      "note": "都城，又译霍洛",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1417,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0019,
+          6.0519
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-huoluo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "菲律宾苏禄省霍洛",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城和乐，不画边界。《明史·苏禄传》：永乐十五年（1417），这里的东王、西王、峒王带着三百四十多人坐船来朝见，东王回去的路上「次德州，卒於館」，就葬在德州，留下妃妾和十个随从守墓。那以后来过几次，永乐二十二年起「不復至」。1582 年前后，占了吕宋的西班牙人常来攻打：「萬曆時，佛郎機屢攻之，城據山險，迄不能下」。标点取 Wikidata Q422065（苏禄苏丹国）；和乐是它的都城，据维基百科「霍洛」。",
+  "sources": [
+    "wikidata",
+    "zhwiki-huoluo",
+    "mingshi-325"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "duogan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "朵甘",
+      "trad": "朵甘",
+      "pinyin": "Duogan",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "朵甘思",
+      "trad": "朵甘思",
+      "pinyin": "Duogansi",
+      "alias": true,
+      "note": "又名，《明史》里也是宣慰司、招讨司的名字",
+      "begin": 1373,
+      "end": 1644
+    },
+    {
+      "name": "朵甘行都指挥使司",
+      "trad": "朵甘行都指揮使司",
+      "pinyin": "Duogan Xing Duzhihuishi Si",
+      "alias": true,
+      "note": "明朝在这里设的官署名，官由当地首领担任",
+      "begin": 1374,
+      "end": 1644
+    },
+    {
+      "name": "康区",
+      "trad": "康區",
+      "pinyin": "Kangqu",
+      "alias": true,
+      "note": "今天的叫法，大致就是这一带",
+      "begin": 1373,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1373,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5805,
+          31.8089
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-331",
+        "zhwiki-duogan-dusi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "西藏昌都、青海玉树东部、四川甘孜一带",
+    "note": "标点在四川德格县，只是示意"
+  },
+  "notes": "旗子插在今天的德格，只是示意，不画边界。《明史·西域传三》：「朵甘，在四川徼外，南與烏斯藏鄰，唐吐蕃地」。洪武六年（1373）设指挥使司，第二年升行都指挥使司，下面分成宣慰司、招讨司、万户府、千户所好多个，都由当地首领做，按期来进贡、换茶叶。《明史》说「西番地廣，人獷悍，欲分其勢而殺其力，使不為邊患，故來者輒授官」。大致的范围照维基百科「朵甘行都指挥使司」。标点取德格县（Wikidata Q1208513）：15 世纪中叶起，当地的一家首领住在那里（据维基百科「德格王」）。",
+  "sources": [
+    "wikidata",
+    "mingshi-331",
+    "zhwiki-duogan-dusi",
+    "zhwiki-degewang"
+  ]
+}

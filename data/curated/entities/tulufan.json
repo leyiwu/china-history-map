@@ -1,0 +1,62 @@
+{
+  "id": "tulufan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "土鲁番",
+      "trad": "土魯番",
+      "pinyin": "Tulufan",
+      "begin": 1406,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "吐鲁番",
+      "trad": "吐魯番",
+      "pinyin": "Tulufan",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1406,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "吐鲁番汗国",
+      "trad": "吐魯番汗國",
+      "pinyin": "Tulufan Hanguo",
+      "alias": true,
+      "note": "今天的叫法",
+      "begin": 1406,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.1822,
+          42.95
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-329"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆吐鲁番市",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城，不画边界。《明史·西域传一》：「去哈密千餘里，嘉峪關二千六百里」。成化年间强起来，几次攻占哈密，正德、嘉靖年间打到过肃州、甘州。1582 年谁在管，两种说法：《明史》说马黑麻隆庆四年（1570）接位，「迄萬曆朝，奉貢不絕」；维基百科「吐鲁番汗国」说它 1570 年就被叶尔羌灭了，以后由叶尔羌派人来管，1575—1583 年是阿力仆把都儿。使者照旧以土鲁番的名义来进贡，所以这里还插着旗。标点取吐鲁番市（Wikidata Q868527）。",
+  "sources": [
+    "wikidata",
+    "mingshi-329",
+    "zhwiki-tulufan-hanguo"
+  ]
+}

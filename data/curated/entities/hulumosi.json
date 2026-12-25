@@ -1,0 +1,52 @@
+{
+  "id": "hulumosi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "忽鲁谟斯",
+      "trad": "忽魯謨斯",
+      "pinyin": "Hulumosi",
+      "begin": 1412,
+      "end": 1622,
+      "level": "国"
+    },
+    {
+      "name": "霍尔木兹",
+      "trad": "霍爾木茲",
+      "pinyin": "Huoermuzi",
+      "alias": true,
+      "note": "今名",
+      "begin": 1412,
+      "end": 1622,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1412,
+      "end": 1622,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.46,
+          27.0675
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-hulimozi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "伊朗霍尔木兹岛",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在它所在的小岛，不画边界。波斯湾口上的国，郑和的船队到过好几次。《明史·忽鲁谟斯传》：「西洋大國也。自古裡西北行，二十五日可至」，「大西洋商舶、西域賈人，皆來貿易，故寶物填溢」。送来过狮子、麒麟（长颈鹿）、驼鸡（鸵鸟），正统元年（1436）以后「遂絕」。1515 年葡萄牙人占了这里筑炮台，国王还在，听他们的；1622 年被波斯夺走（据维基百科「忽里模子」）。标点取霍尔木兹岛（Wikidata Q695265）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-hulimozi",
+    "mingshi-326"
+  ]
+}

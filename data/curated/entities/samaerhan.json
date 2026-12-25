@@ -1,0 +1,82 @@
+{
+  "id": "samaerhan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "撒马儿罕",
+      "trad": "撒馬兒罕",
+      "pinyin": "Samaerhan",
+      "begin": 1387,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "撒马尔罕",
+      "trad": "撒馬爾罕",
+      "pinyin": "Samaerhan",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1387,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "帖木儿帝国",
+      "trad": "帖木兒帝國",
+      "pinyin": "Tiemuer Diguo",
+      "alias": true,
+      "note": "明初统治这里的国家，今天的叫法",
+      "begin": 1387,
+      "end": 1507,
+      "level": "国"
+    },
+    {
+      "name": "布哈拉汗国",
+      "trad": "布哈拉汗國",
+      "pinyin": "Buhala Hanguo",
+      "alias": true,
+      "note": "1582 年统治这里的国家，都城在布哈拉",
+      "begin": 1561,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "卜花儿",
+      "trad": "卜花兒",
+      "pinyin": "Buhuaer",
+      "alias": true,
+      "note": "《明史》里布哈拉的写法",
+      "begin": 1387,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.9758,
+          39.6547
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-332"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "乌兹别克斯坦撒马尔罕",
+    "note": "旗子标的是这座城"
+  },
+  "notes": "旗子插在这座城，不画边界。《明史·西域传四》：「去嘉峪關九千六百里。元末為之王者，駙馬帖木兒也」；1387 年帖木儿第一次派人来，以后常常送马。1582 年这里换了主人：乌兹别克人 1500 年占了城，1561 年迁都到西边的布哈拉，叫布哈拉汗国（据维基百科「布哈拉汗国」）。来进贡的照旧用撒马儿罕的名义，「迄萬曆中不絕」；《明史》说其实是来做买卖：「蓋番人善賈，貪中華互市，既入境，則一切飲食、道途之資，皆取之有司」。标点取撒马尔罕（Wikidata Q5753）。",
+  "sources": [
+    "wikidata",
+    "mingshi-332",
+    "zhwiki-buhala-hanguo"
+  ]
+}

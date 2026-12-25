@@ -1,0 +1,83 @@
+{
+  "id": "xianluo",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "暹罗",
+      "trad": "暹羅",
+      "pinyin": "Xianluo",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "泰国",
+      "trad": "泰國",
+      "pinyin": "Taiguo",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "阿瑜陀耶",
+      "trad": "阿瑜陀耶",
+      "pinyin": "Ayutuoye",
+      "alias": true,
+      "note": "都城，今大城；这个王朝也叫这个名字",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "大城",
+      "trad": "大城",
+      "pinyin": "Dacheng",
+      "alias": true,
+      "note": "都城今天的中文名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "罗斛",
+      "trad": "羅斛",
+      "pinyin": "Luohu",
+      "alias": true,
+      "note": "《明史》说暹被罗斛并了，改称暹罗斛国",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.5594,
+          14.3494
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-ayutuoye"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "泰国大城",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城阿瑜陀耶（今大城），不画边界。1582 年它正受缅甸摆布：《明史·暹罗传》说隆庆年间「其鄰國東蠻牛求婚不得，慚怒，大發兵攻破其國」，「自是為東蠻牛所制」，东蛮牛就是缅甸的东吁。都城是 1569 年被攻破的，此后的国王由缅甸扶立；1584 年王子纳黎萱打败缅军，才摆脱出来（据维基百科「纳黎萱」）。万历六年（1578）还「遣使入貢」，万历二十年日本打朝鲜时，「暹羅請潛師直搗日本」，朝廷没有答应。《明史》还说「其國有三寶廟，祀中官鄭和」。标点取大城（Wikidata Q476222）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-ayutuoye",
+    "mingshi-324",
+    "zhwiki-nalixuan"
+  ]
+}

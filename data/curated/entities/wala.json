@@ -1,0 +1,73 @@
+{
+  "id": "wala",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "瓦剌",
+      "trad": "瓦剌",
+      "pinyin": "Wala",
+      "begin": 1368,
+      "end": 1644,
+      "level": "部族"
+    },
+    {
+      "name": "卫拉特",
+      "trad": "衛拉特",
+      "pinyin": "Weilate",
+      "alias": true,
+      "note": "今天的译名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "部族"
+    },
+    {
+      "name": "厄鲁特",
+      "trad": "厄魯特",
+      "pinyin": "Elute",
+      "alias": true,
+      "note": "清代的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "部族"
+    },
+    {
+      "name": "西蒙古",
+      "trad": "西蒙古",
+      "pinyin": "Xi Menggu",
+      "alias": true,
+      "note": "今天的叫法",
+      "begin": 1368,
+      "end": 1644,
+      "level": "部族"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1550,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.2155,
+          47.4145
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wala"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆北部、额尔齐斯河上游一带",
+    "note": "标点只是示意"
+  },
+  "notes": "只标大致活动中心，不画边界。《明史·瓦剌传》：「瓦剌，蒙古部落也，在韃靼西」。正统十四年（1449）它的首领也先打到土木，捉走了英宗；也先死后就衰落了。16 世纪俺答等人不断打它，它丢了漠北，退到西边的额尔齐斯河一带（据维基百科「瓦剌」）。1582 年前后还在和俺答打：「俺答西掠瓦剌，聲言迎佛」，出兵受挫（《明史·吴兑传》）。清代的准噶尔就是其中一部。旗子插在额尔齐斯河上游（坐标取 Wikidata Q128102），确切的驻地待考。",
+  "sources": [
+    "wikidata",
+    "zhwiki-wala",
+    "mingshi-328",
+    "mingshi-222"
+  ]
+}

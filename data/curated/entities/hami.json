@@ -1,0 +1,63 @@
+{
+  "id": "hami",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "哈密",
+      "trad": "哈密",
+      "pinyin": "Hami",
+      "begin": 1404,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "哈密卫",
+      "trad": "哈密衛",
+      "pinyin": "Hami Wei",
+      "alias": true,
+      "note": "永乐四年（1406）设的卫，嘉靖八年（1529）前后不再管",
+      "begin": 1406,
+      "end": 1529,
+      "level": "国"
+    },
+    {
+      "name": "哈密国",
+      "trad": "哈密國",
+      "pinyin": "Hami Guo",
+      "alias": true,
+      "note": "今天的叫法",
+      "begin": 1404,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1404,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.5156,
+          42.8322
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-hamiguo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆哈密市",
+    "note": "旗子标的是它的城"
+  },
+  "notes": "旗子插在它的城，不画边界。出嘉峪关往西的第一站：《明史·西域传一》：「哈密，東去嘉峪關一千六百里」。永乐二年（1404）封这里的首领为忠顺王，后来设哈密卫，让它看着西边。成化以后几次被土鲁番攻占，朝廷争了几十年，嘉靖八年（1529）前后决定不管了：「自是置哈密不問」。1582 年它「服屬土魯番」，可是仍照旧来进贡，「迄隆慶、萬曆朝猶入貢不絶，然非忠順王苗裔矣」；《神宗本纪》这一年就记着哈密来过。标点取哈密国（Wikidata Q9643578）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-hamiguo",
+    "mingshi-329",
+    "mingshi-20"
+  ]
+}

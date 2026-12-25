@@ -1,0 +1,113 @@
+{
+  "id": "zhaowa",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "爪哇",
+      "trad": "爪哇",
+      "pinyin": "Zhaowa",
+      "begin": 1369,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "下港",
+      "trad": "下港",
+      "pinyin": "Xiagang",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1369,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "顺塔",
+      "trad": "順塔",
+      "pinyin": "Shunta",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1369,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "莆家龙",
+      "trad": "莆家龍",
+      "pinyin": "Pujialong",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1369,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "万丹",
+      "trad": "萬丹",
+      "pinyin": "Wandan",
+      "alias": true,
+      "note": "1582 年岛西头最大的港口，旗子插在这里",
+      "begin": 1568,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "满者伯夷",
+      "trad": "滿者伯夷",
+      "pinyin": "Manzheboyi",
+      "alias": true,
+      "note": "明初统治这里的王朝，今天的译名",
+      "begin": 1369,
+      "end": 1527,
+      "level": "国"
+    },
+    {
+      "name": "印度尼西亚",
+      "trad": "印度尼西亞",
+      "pinyin": "Yindunixiya",
+      "alias": true,
+      "note": "今名",
+      "begin": 1369,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "印尼",
+      "trad": "印尼",
+      "pinyin": "Yinni",
+      "alias": true,
+      "note": "今名的简称",
+      "begin": 1369,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1568,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.1548,
+          -6.0362
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wandan-sudanguo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "印度尼西亚万丹",
+    "note": "旗子标的是当时最大的港口"
+  },
+  "notes": "旗子插在岛西头的万丹，不画边界。明初的爪哇是满者伯夷王朝，在 1527 年前后灭亡（据维基百科「满者伯夷」）；1582 年岛上分成几个国，对外做买卖最盛的是万丹，1568 年立国，取代了被葡萄牙人占去的马六甲（据维基百科「万丹苏丹国」）。《明史·爪哇传》：「其國一名莆家龍，又曰下港，曰順塔」；「中國商旅亦往來不絕」，后来荷兰人也在这里盖货栈。书里说岛上的人分三种，其中「華人流寓者，服食鮮華」。标点取万丹大清真寺（Wikidata Q3384157）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-wandan-sudanguo",
+    "mingshi-324",
+    "zhwiki-manzheboyi"
+  ]
+}

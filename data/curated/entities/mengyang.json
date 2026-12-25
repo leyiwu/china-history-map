@@ -1,0 +1,81 @@
+{
+  "id": "mengyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟养",
+      "trad": "孟養",
+      "pinyin": "Mengyang",
+      "begin": 1384,
+      "end": 1604,
+      "level": "土司治所"
+    },
+    {
+      "name": "孟养军民宣慰使司",
+      "trad": "孟養軍民宣慰使司",
+      "pinyin": "Mengyang Junmin Xuanweishi Si",
+      "alias": true,
+      "note": "司名，正统十三年（1448）裁掉；万历十三年（1585）改设长官司",
+      "begin": 1404,
+      "end": 1448
+    },
+    {
+      "name": "迤水",
+      "trad": "迤水",
+      "pinyin": "Yishui",
+      "alias": true,
+      "note": "当地的叫法，见《明史》",
+      "begin": 1384,
+      "end": 1604
+    },
+    {
+      "name": "迤西",
+      "trad": "迤西",
+      "pinyin": "Yixi",
+      "alias": true,
+      "note": "明朝人常这样叫孟养一带",
+      "begin": 1384,
+      "end": 1604
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1604,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          96.3667,
+          24.7833
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7",
+        "zhwiki-mengyang"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "缅甸克钦邦莫宁"
+  },
+  "relations": [
+    {
+      "type": "controlled_by",
+      "target": "miandian",
+      "begin": 1579,
+      "end": 1583,
+      "sourceIds": [
+        "mingshi-315"
+      ]
+    }
+  ],
+  "notes": "云南边外的土司，在大金沙江（今伊洛瓦底江）西边。《明史·云南土司三》：「孟養，蠻名迤水，有香柏城」。它和缅甸是世仇，别的土司都投过去的时候，「獨孟養未下」：首领思个约明军夹攻，差点捉住缅王，因为云南巡抚中途撤了援兵才没有成。万历七年（1579）缅甸再来，思个被部下绑了送去杀掉，「盡並孟養地」。1582 年由缅军占着；第二年刘𬘩打来，「孟養思威亦殺緬使降於綎」，万历三十二年（1604）又丢给了缅甸。坐标取今天的莫宁（Wikidata Q3053133，据维基百科「孟养」），司城的确切位置待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-mengyang",
+    "mingshi-315"
+  ]
+}

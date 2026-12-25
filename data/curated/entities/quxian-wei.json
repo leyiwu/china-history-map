@@ -1,0 +1,53 @@
+{
+  "id": "quxian-wei",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "曲先卫",
+      "trad": "曲先衛",
+      "pinyin": "Quxian Wei",
+      "begin": 1374,
+      "end": 1512,
+      "level": "卫"
+    },
+    {
+      "name": "阿端卫",
+      "trad": "阿端衛",
+      "pinyin": "Aduan Wei",
+      "alias": true,
+      "nearby": true,
+      "note": "附近的另一个卫，洪熙以后和曲先住在一起；正统以后「不知所終」",
+      "begin": 1375,
+      "end": 1449,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1512,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.6,
+          37.9833
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-quxianwei"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "青海省茫崖市一带",
+    "note": "红圈只是示意"
+  },
+  "notes": "嘉峪关外的羁縻卫：明朝给当地首领封官、发印，不派兵，也不直接管。洪武年间设，一度并进安定卫，永乐四年（1406）重新设。《明史·西域传二》：「東接安定，在肅州西南」。永乐二十二年（1424）首领散即思抢了朝廷派往乌斯藏的使者，被明军追打。正德七年（1512）从东边来的蒙古人占了青海，「曲先為所蹂躪，部族竄徙，其衛遂亡」。那时的卫治《明史》写作「藥王淮」，维基百科「曲先卫」说在今茫崖市东边；坐标取茫崖市（Wikidata Q1201941），只是示意。",
+  "sources": [
+    "wikidata",
+    "zhwiki-quxianwei",
+    "mingshi-330"
+  ]
+}

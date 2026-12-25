@@ -1,0 +1,114 @@
+{
+  "id": "annan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "安南",
+      "trad": "安南",
+      "pinyin": "Annan",
+      "begin": 1428,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "安南都统使司",
+      "trad": "安南都統使司",
+      "pinyin": "Annan Dutongshi Si",
+      "alias": true,
+      "note": "1540 年起明朝给的名义：不再封国王，降成都统使司",
+      "begin": 1540,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "莫朝",
+      "trad": "莫朝",
+      "pinyin": "Mo Chao",
+      "alias": true,
+      "note": "1582 年占着都城的王朝",
+      "begin": 1527,
+      "end": 1592,
+      "level": "国"
+    },
+    {
+      "name": "大越",
+      "trad": "大越",
+      "pinyin": "Da Yue",
+      "alias": true,
+      "note": "它自己用的国号",
+      "begin": 1428,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "交趾",
+      "trad": "交趾",
+      "pinyin": "Jiaozhi",
+      "alias": true,
+      "note": "古名",
+      "begin": 1428,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "交阯",
+      "trad": "交阯",
+      "pinyin": "Jiaozhi",
+      "alias": true,
+      "note": "1407—1427 年明朝在这里设的布政司叫交阯",
+      "begin": 1428,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "升龙",
+      "trad": "昇龍",
+      "pinyin": "Shenglong",
+      "alias": true,
+      "note": "都城，今河内",
+      "begin": 1428,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "越南",
+      "trad": "越南",
+      "pinyin": "Yuenan",
+      "alias": true,
+      "note": "今名",
+      "begin": 1428,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1428,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8397,
+          21.0325
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-shenglong-huangcheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "越南河内",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城升龙（今河内），不画边界。《明史·安南传》：「安南都會在交州，即唐都護治所」。1407 年明朝打下这里，设交阯布政司，二十年后放弃；1428 年黎利重新立国（据维基百科「后黎朝」）。1582 年安南分成两半：莫氏占着都城，明朝承认的是莫茂洽，「萬曆元年授都統使」；南边的黎氏「世居清華，自為一國」。明朝原来封的是安南国王，嘉靖十九年（1540）「命削安南國為安南都統使司」，降了一级。1592 年莫茂洽兵败被杀，黎氏拿回都城，莫氏的后人退到北边的高平，「然迄明之世，二姓分據，終不能歸一云」。标点取升龙皇城（Wikidata Q206219）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-shenglong-huangcheng",
+    "mingshi-321",
+    "zhwiki-hou-lichao",
+    "zhwiki-mochao"
+  ]
+}

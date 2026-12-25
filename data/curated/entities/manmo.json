@@ -1,0 +1,81 @@
+{
+  "id": "manmo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蛮莫",
+      "trad": "蠻莫",
+      "pinyin": "Manmo",
+      "begin": 1484,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "蛮莫安抚司",
+      "trad": "蠻莫安撫司",
+      "pinyin": "Manmo Anfusi",
+      "alias": true,
+      "note": "司名，万历十三年（1585）从孟密分出来设",
+      "begin": 1585,
+      "end": 1644
+    },
+    {
+      "name": "八莫",
+      "trad": "八莫",
+      "pinyin": "Bamo",
+      "alias": true,
+      "note": "今名",
+      "begin": 1484,
+      "end": 1644
+    },
+    {
+      "name": "新街",
+      "trad": "新街",
+      "pinyin": "Xinjie",
+      "alias": true,
+      "note": "今天当地华人的叫法",
+      "begin": 1484,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1484,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.2336,
+          24.2526
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7",
+        "zhwiki-bamo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "缅甸克钦邦八莫"
+  },
+  "relations": [
+    {
+      "type": "controlled_by",
+      "target": "miandian",
+      "begin": 1573,
+      "end": 1583,
+      "sourceIds": [
+        "mingshi-315"
+      ]
+    }
+  ],
+  "notes": "大金沙江（今伊洛瓦底江）边的码头，从云南腾越往缅甸，走到这里换船。《明史·云南土司三》引弘治年间的奏疏：「蠻莫等處，乃水陸會通之地，蠻方器用鹹自此出」。1582 年还没有单独设司，是孟密的地方，头目思哲带着它归附了缅甸；万历十三年（1585）才「析孟密地」设安抚司（《地理志七》）。后来明军和缅军在这一带反复争夺。坐标取今天的八莫（Wikidata Q854791），明代的司城在哪里待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-bamo",
+    "mingshi-315"
+  ]
+}

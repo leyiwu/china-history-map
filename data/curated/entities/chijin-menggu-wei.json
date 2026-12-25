@@ -1,0 +1,62 @@
+{
+  "id": "chijin-menggu-wei",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "赤斤蒙古卫",
+      "trad": "赤斤蒙古衛",
+      "pinyin": "Chijin Menggu Wei",
+      "begin": 1404,
+      "end": 1516,
+      "level": "卫"
+    },
+    {
+      "name": "赤斤",
+      "trad": "赤斤",
+      "pinyin": "Chijin",
+      "alias": true,
+      "note": "简称",
+      "begin": 1404,
+      "end": 1516,
+      "level": "卫"
+    },
+    {
+      "name": "赤金",
+      "trad": "赤金",
+      "pinyin": "Chijin",
+      "alias": true,
+      "note": "今天的写法",
+      "begin": 1404,
+      "end": 1516,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1404,
+      "end": 1516,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.4269,
+          40.0134
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-chijin"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省玉门市赤金镇",
+    "note": "红圈标的是今天的赤金镇"
+  },
+  "notes": "嘉峪关外的羁縻卫：明朝给当地首领封官、发印，不派兵，也不直接管。离嘉峪关最近的一个：《明史·西域传二》从嘉峪关往西数，大草滩、黑山儿、回回墓、骟马城，再「西八十里即赤斤蒙古」。永乐二年（1404）来归，设千户所，后来升卫（维基百科「赤斤蒙古卫」作 1410 年）。正德年间土鲁番几次来抢，部众「盡內徙肅州之南山，其城遂空」；那是土鲁番打肃州（1516）以后的事，哪一年没有写，这里算到 1516 年。坐标取赤金镇（Wikidata Q13924748）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-chijin",
+    "mingshi-330"
+  ]
+}

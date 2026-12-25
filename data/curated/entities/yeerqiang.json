@@ -1,0 +1,104 @@
+{
+  "id": "yeerqiang",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "叶尔羌",
+      "trad": "葉爾羌",
+      "pinyin": "Yeerqiang",
+      "begin": 1514,
+      "end": 1680,
+      "level": "国"
+    },
+    {
+      "name": "叶尔羌汗国",
+      "trad": "葉爾羌汗國",
+      "pinyin": "Yeerqiang Hanguo",
+      "alias": true,
+      "note": "全称，今天的叫法",
+      "begin": 1514,
+      "end": 1680,
+      "level": "国"
+    },
+    {
+      "name": "亦力把里",
+      "trad": "亦力把里",
+      "pinyin": "Yilibali",
+      "alias": true,
+      "note": "它的前身，《明史》有传：永乐十六年（1418）西迁，改叫这个名字",
+      "begin": 1418,
+      "end": 1514,
+      "level": "国"
+    },
+    {
+      "name": "别失八里",
+      "trad": "別失八里",
+      "pinyin": "Bieshibali",
+      "alias": true,
+      "note": "亦力把里原来的名字，见《明史》",
+      "begin": 1391,
+      "end": 1418,
+      "level": "国"
+    },
+    {
+      "name": "于阗",
+      "trad": "于闐",
+      "pinyin": "Yutian",
+      "alias": true,
+      "nearby": true,
+      "note": "今和田，《明史》说万历年间还单独来进贡",
+      "begin": 1406,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "哈实哈儿",
+      "trad": "哈實哈兒",
+      "pinyin": "Hashihaer",
+      "alias": true,
+      "nearby": true,
+      "note": "今喀什，《明史》的写法",
+      "begin": 1408,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "莎车",
+      "trad": "莎車",
+      "pinyin": "Shache",
+      "alias": true,
+      "note": "都城的今名",
+      "begin": 1514,
+      "end": 1680,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1514,
+      "end": 1680,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.255,
+          38.4156
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yeerqiang"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "新疆莎车县",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城叶尔羌（今莎车），不画边界。《明史》没有给它立传；据维基百科「叶尔羌汗国」，1514 年在蒙古察合台汗国的旧地上建国，1582 年在位的是阿不都克木（1560—1592）。《明史·西域传四》写的是它的前身别失八里：永乐十六年，新王「徙其部落西去，更國號曰亦力把里」，成化以后很少来了。同一卷还有于阗（今和田）、哈实哈儿（今喀什）两条，于阗「迄萬曆朝，于闐亦間入貢」。标点取 Wikidata Q1188459。",
+  "sources": [
+    "wikidata",
+    "zhwiki-yeerqiang",
+    "mingshi-332"
+  ]
+}

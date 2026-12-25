@@ -1,0 +1,104 @@
+{
+  "id": "eerduosi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "鄂尔多斯",
+      "trad": "鄂爾多斯",
+      "pinyin": "Eerduosi",
+      "begin": 1510,
+      "end": 1635,
+      "level": "部族"
+    },
+    {
+      "name": "套部",
+      "trad": "套部",
+      "pinyin": "Taobu",
+      "alias": true,
+      "note": "明朝人的叫法：住在河套里的部落",
+      "begin": 1510,
+      "end": 1635,
+      "level": "部族"
+    },
+    {
+      "name": "我儿都司",
+      "trad": "我兒都司",
+      "pinyin": "Woerdusi",
+      "alias": true,
+      "note": "《明史·王崇古传》的写法",
+      "begin": 1510,
+      "end": 1635,
+      "level": "部族"
+    },
+    {
+      "name": "阿尔秃厮",
+      "trad": "阿爾禿厮",
+      "pinyin": "Aertusi",
+      "alias": true,
+      "note": "《明史·鞑靼传》的写法",
+      "begin": 1510,
+      "end": 1635,
+      "level": "部族"
+    },
+    {
+      "name": "吉囊",
+      "trad": "吉囊",
+      "pinyin": "Jinang",
+      "alias": true,
+      "note": "首领的称号，今译济农；《明史》里多指俺答的哥哥",
+      "begin": 1532,
+      "end": 1635,
+      "level": "部族"
+    },
+    {
+      "name": "卜失兔",
+      "trad": "卜失兔",
+      "pinyin": "Bushitu",
+      "alias": true,
+      "note": "1582 年的首领，今译博硕克图",
+      "begin": 1577,
+      "end": 1626,
+      "level": "部族"
+    },
+    {
+      "name": "河套",
+      "trad": "河套",
+      "pinyin": "Hetao",
+      "alias": true,
+      "note": "黄河拐弯围起来的那一片，1582 年是他们的牧地",
+      "begin": 1510,
+      "end": 1635,
+      "level": "部族"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1510,
+      "end": 1635,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.9975,
+          39.815
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-eerduosi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "内蒙古自治区鄂尔多斯市一带",
+    "note": "标点只是示意"
+  },
+  "notes": "只标大致活动中心，不画边界。黄河河套里的蒙古部落，明朝人叫「套部」，和东边的土默特是一家：《明史·鞑靼传》说吉囊、俺答「據河套，雄黠喜兵，為諸部長，相率躪諸邊」，吉囊的子孙就留在河套里。隆庆五年（1571）和俺答一起同明朝讲和，在「紅山墩暨清水營」开市。1582 年的首领是卜失兔，1577 年接位（据维基百科「博硕克图」）；下面「套部分四十二枝，各相雄長，卜失兔徒建空名於上」。后来又常和延绥、宁夏的明军打仗。旗子插在今天的鄂尔多斯市（Wikidata Q570937），只是示意，1582 年的驻地待考。",
+  "sources": [
+    "wikidata",
+    "zhwiki-eerduosi",
+    "mingshi-327",
+    "mingshi-222",
+    "zhwiki-boshuoketu"
+  ]
+}

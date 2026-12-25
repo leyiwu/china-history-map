@@ -1,0 +1,52 @@
+{
+  "id": "kezhi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "柯枝",
+      "trad": "柯枝",
+      "pinyin": "Kezhi",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "科钦",
+      "trad": "科欽",
+      "pinyin": "Keqin",
+      "alias": true,
+      "note": "今名，又译戈奇",
+      "begin": 1403,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3386,
+          9.9528
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-kezhi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "印度喀拉拉邦科钦",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在都城，不画边界。印度西南海边的国，在古里南边，几百年都是香料买卖的中心。永乐十年（1412）郑和带着印去封它的国王，还替皇帝在那里的山上立了碑（《明史·柯枝传》）。正统以后没有再来的记载。1582 年国王还在，可是受葡萄牙人控制：他们 1503 年就在这里设了商站，一直到 1663 年（据维基百科「科契」）。标点取科钦王国（Wikidata Q150056）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-kezhi",
+    "mingshi-326"
+  ]
+}

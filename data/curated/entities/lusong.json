@@ -1,0 +1,72 @@
+{
+  "id": "lusong",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "吕宋",
+      "trad": "呂宋",
+      "pinyin": "Lüsong",
+      "begin": 1372,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "菲律宾",
+      "trad": "菲律賓",
+      "pinyin": "Feilübin",
+      "alias": true,
+      "note": "今名；吕宋是其中最大的岛",
+      "begin": 1372,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "马尼拉",
+      "trad": "馬尼拉",
+      "pinyin": "Manila",
+      "alias": true,
+      "note": "城名",
+      "begin": 1571,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "佛郎机",
+      "trad": "佛郎機",
+      "pinyin": "Folangji",
+      "alias": true,
+      "note": "明朝人对葡萄牙人、西班牙人的叫法；1582 年占着这里的是西班牙人",
+      "begin": 1571,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1571,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9772,
+          14.5958
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-manila"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "菲律宾马尼拉",
+    "note": "旗子标的是 1571 年以后的首府"
+  },
+  "notes": "旗子插在马尼拉，不画边界。1582 年已经是西班牙人的地方：他们 1571 年占了马尼拉，作为首府（据维基百科「马尼拉」）。《明史·吕宋传》把西班牙人也叫佛郎机，说他们先向国王要一块「牛皮大」的地盖房，得手后「襲殺其王，逐其人民，而據其國，名仍呂宋，實佛郎機也」。这里离福建近，「去漳州甚近」，福建人来做买卖的「至數萬人」，往往住下不走。万历四年（1576）官军追海盗林道乾到这里，当地人帮忙，又恢复了进贡。万历三十一年（1603）西班牙人杀害住在这里的华人，「先後死者二萬五千人」。标点取马尼拉（Wikidata Q1461）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-manila",
+    "mingshi-323"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "boni",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "浡泥",
+      "trad": "浡泥",
+      "pinyin": "Boni",
+      "begin": 1370,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "渤泥",
+      "trad": "渤泥",
+      "pinyin": "Boni",
+      "alias": true,
+      "note": "又写作",
+      "begin": 1370,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "文莱",
+      "trad": "文萊",
+      "pinyin": "Wenlai",
+      "alias": true,
+      "note": "今名，《明史》里已经有：「婆羅，又名文萊」",
+      "begin": 1370,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "婆罗",
+      "trad": "婆羅",
+      "pinyin": "Poluo",
+      "alias": true,
+      "note": "《明史》另立了一条，说的也是文莱",
+      "begin": 1370,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "大泥",
+      "trad": "大泥",
+      "pinyin": "Dani",
+      "alias": true,
+      "note": "《明史》说浡泥后来改叫大泥；维基百科说大泥是北大年，在今泰国南部，不是同一个地方",
+      "begin": 1370,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9422,
+          4.8903
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-wenlai-diguo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "文莱斯里巴加湾市",
+    "note": "标的是今天的都城"
+  },
+  "notes": "旗子插在今天文莱的都城，不画边界；那里 17 世纪才成为都城（据维基百科「斯里巴加湾市」），1582 年的都城在哪里待考。永乐六年（1408）国王麻那惹加那带着妻子、弟妹来朝见，病死在南京，「葬之安德門外石子岡」（《明史·浡泥传》）。《明史》把它写成两国：浡泥「在舊港之西」，「初屬爪哇，後屬暹羅，改名大泥」；另有婆罗，「又名文萊，東洋盡處，西洋所自起也」。今天一般认为浡泥就是文莱（据维基百科「文莱帝国」），而大泥是另一个国，在今泰国南部的北大年（据维基百科「北大年苏丹国」），《明史》把两处混在了一起。婆罗也受过西班牙人攻打：「佛郎機橫，舉兵來擊」，国王退进山里，后来又拿了回来。标点取斯里巴加湾市（Wikidata Q9279）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-wenlai-diguo",
+    "mingshi-325",
+    "mingshi-323",
+    "zhwiki-beidanian",
+    "zhwiki-silibajiawan"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "menggen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孟艮",
+      "trad": "孟艮",
+      "pinyin": "Menggen",
+      "begin": 1405,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "孟艮御夷府",
+      "trad": "孟艮禦夷府",
+      "pinyin": "Menggen Yuyi Fu",
+      "alias": true,
+      "note": "明朝给的官名",
+      "begin": 1405,
+      "end": 1644
+    },
+    {
+      "name": "孟掯",
+      "trad": "孟掯",
+      "pinyin": "Mengken",
+      "alias": true,
+      "note": "当地的叫法，见《明史》",
+      "begin": 1405,
+      "end": 1644
+    },
+    {
+      "name": "景栋",
+      "trad": "景棟",
+      "pinyin": "Jingdong",
+      "alias": true,
+      "note": "今名",
+      "begin": 1405,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1405,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.6039,
+          21.2914
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7",
+        "zhwiki-menggen"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "缅甸掸邦景栋"
+  },
+  "notes": "云南边外的土司，在车里西南。永乐三年（1405）设府，名义上属云南，其实离得很远：「在姚關東南二千里外，沃野千里，最殷富」（《明史·云南土司一》）。景泰年间还来进贡过。1582 年归谁，《明史》没有写，待考；到万历二十三年（1595），它已经听缅甸的：「應裏屬孟璉、孟艮二土司求朝貢」（《云南土司三》）。坐标取今天的景栋（Wikidata Q1027111）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-menggen",
+    "mingshi-313",
+    "mingshi-315"
+  ]
+}

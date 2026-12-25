@@ -1,0 +1,72 @@
+{
+  "id": "tianfang",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "天方",
+      "trad": "天方",
+      "pinyin": "Tianfang",
+      "begin": 1430,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "麦加",
+      "trad": "麥加",
+      "pinyin": "Maijia",
+      "alias": true,
+      "note": "今名",
+      "begin": 1430,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "默伽",
+      "trad": "默伽",
+      "pinyin": "Mojia",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1430,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "天堂",
+      "trad": "天堂",
+      "pinyin": "Tiantang",
+      "alias": true,
+      "note": "《明史》里的又名",
+      "begin": 1430,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1430,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.8261,
+          21.4225
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-332"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "沙特阿拉伯麦加",
+    "note": "旗子标的是这座城"
+  },
+  "notes": "旗子插在麦加，不画边界。《明史·西域传四》：「天方，古筠沖地，一名天堂，又曰默伽」，从古里坐船往西南「三月始至」，可是「其貢使多從陸道入嘉峪關」。宣德五年（1430）郑和的船队在古里听说有人去天方，派人搭船跟去，带回「麒麟、獅子、駝雞」。1517 年起，这里的首领承认奥斯曼（鲁迷）为主，自己仍管当地的事（据维基百科「麦加」）。后来五六年来进贡一次，「迄萬曆中不絕」。标点取麦加（Wikidata Q5806）。",
+  "sources": [
+    "wikidata",
+    "mingshi-332",
+    "zhwiki-maijia"
+  ]
+}

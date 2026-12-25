@@ -1,0 +1,83 @@
+{
+  "id": "babai-dadian",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "八百大甸",
+      "trad": "八百大甸",
+      "pinyin": "Babai Dadian",
+      "begin": 1391,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "八百媳妇",
+      "trad": "八百媳婦",
+      "pinyin": "Babai Xifu",
+      "alias": true,
+      "note": "元朝的叫法，《明史》：「世傳部長有妻八百，各領一寨」",
+      "begin": 1391,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "小八百",
+      "trad": "小八百",
+      "pinyin": "Xiao Babai",
+      "alias": true,
+      "note": "都城被缅甸占了以后，首领退到景线，叫小八百",
+      "begin": 1558,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "兰纳",
+      "trad": "蘭納",
+      "pinyin": "Lanna",
+      "alias": true,
+      "note": "它自己的国名",
+      "begin": 1391,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "景迈",
+      "trad": "景邁",
+      "pinyin": "Jingmai",
+      "alias": true,
+      "note": "都城，《明史》的写法，今清迈",
+      "begin": 1391,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1391,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.9833,
+          18.7889
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-lanna"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "泰国清迈",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在它的都城景迈（今清迈），不画边界。《明史·云南土司三》：「世傳部長有妻八百，各領一寨，因名八百媳婦」。洪武二十四年（1391）设宣慰司，算在云南名下，其实是一个国。1582 年在缅甸手里：「嘉靖間，為緬所並，其酋避居景線，名小八百」，「緬酋應裏以弟應龍居景邁城」。据维基百科「兰纳」，清迈 1558 年被缅甸攻下，1579 年起由缅王的儿子在这里当王。万历十五年（1587）八百大甸「上書請恢復，不報」。标点取清迈（Wikidata Q52028）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-lanna",
+    "mingshi-315",
+    "mingshi-dili7"
+  ]
+}

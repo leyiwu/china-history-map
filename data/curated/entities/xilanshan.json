@@ -1,0 +1,73 @@
+{
+  "id": "xilanshan",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "锡兰山",
+      "trad": "錫蘭山",
+      "pinyin": "Xilanshan",
+      "begin": 1405,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "斯里兰卡",
+      "trad": "斯里蘭卡",
+      "pinyin": "Sililanka",
+      "alias": true,
+      "note": "今名",
+      "begin": 1405,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "锡兰",
+      "trad": "錫蘭",
+      "pinyin": "Xilan",
+      "alias": true,
+      "note": "旧称",
+      "begin": 1405,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "狮子国",
+      "trad": "獅子國",
+      "pinyin": "Shizi Guo",
+      "alias": true,
+      "note": "更早的叫法",
+      "begin": 1405,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1415,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9164,
+          6.9
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-keti"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "斯里兰卡科特，在科伦坡旁边",
+    "note": "旗子标的是郑和时候以后的都城"
+  },
+  "notes": "旗子插在旧都科特，不画边界。《明史·锡兰山传》：郑和到这里，国王亚烈苦奈儿「誘和至國中，發兵五萬劫和」；郑和带两千人抄小路，「乘虛攻拔其城，生擒亞烈苦奈兒及妻子、頭目，獻俘於朝」，皇帝把人放了，另立新王。1582 年岛上分成几国：1521 年王国一分为三；科特的国王靠葡萄牙人保护，1565 年丢下科特，迁到旁边的科伦坡（据维基百科「科提王国」）。标点取科特（Wikidata Q41963）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-keti",
+    "mingshi-326",
+    "zhwiki-sililanka-lishi"
+  ]
+}

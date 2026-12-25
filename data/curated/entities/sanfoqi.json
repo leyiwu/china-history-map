@@ -1,0 +1,72 @@
+{
+  "id": "sanfoqi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "三佛齐",
+      "trad": "三佛齊",
+      "pinyin": "Sanfoqi",
+      "begin": 1368,
+      "end": 1397,
+      "level": "国"
+    },
+    {
+      "name": "旧港",
+      "trad": "舊港",
+      "pinyin": "Jiugang",
+      "alias": true,
+      "note": "爪哇灭了三佛齐以后改的名，1582 年这里就叫旧港",
+      "begin": 1397,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "旧港宣慰司",
+      "trad": "舊港宣慰司",
+      "pinyin": "Jiugang Xuanweisi",
+      "alias": true,
+      "note": "郑和请设的官，给了当地华人的头领施进卿",
+      "begin": 1407,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "巨港",
+      "trad": "巨港",
+      "pinyin": "Jugang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1397,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1397,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7644,
+          -2.9833
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-324"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "印度尼西亚巨港",
+    "note": "红圈标的是今天的巨港"
+  },
+  "notes": "苏门答腊岛上的古国，洪武末年被爪哇灭掉，所以地图上不画。《明史·三佛齐传》：「爪哇已破三佛齊，據其國，改其名曰舊港」，此后「華人流寓者往往起而據之」。永乐五年（1407）郑和在这里捉了海盗头子陈祖义，又设旧港宣慰司，让施进卿来管。到 1577 年，还有商人在旧港碰见逃出来的广东大盗张琏，「列肆為蕃舶長，漳、泉人多附之」。坐标取巨港（Wikidata Q8131）。",
+  "sources": [
+    "wikidata",
+    "mingshi-324",
+    "zhwiki-jiugang"
+  ]
+}

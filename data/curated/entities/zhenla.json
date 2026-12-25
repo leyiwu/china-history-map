@@ -1,0 +1,93 @@
+{
+  "id": "zhenla",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "真腊",
+      "trad": "真臘",
+      "pinyin": "Zhenla",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "柬埔寨",
+      "trad": "柬埔寨",
+      "pinyin": "Jianpuzhai",
+      "alias": true,
+      "note": "今名；《明史》说「萬曆後又改為柬埔寨」",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "甘孛智",
+      "trad": "甘孛智",
+      "pinyin": "Ganbozhi",
+      "alias": true,
+      "note": "它的自称，见《明史》",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "占腊",
+      "trad": "占臘",
+      "pinyin": "Zhanla",
+      "alias": true,
+      "note": "《明史》说宋代灭了占城以后改的国名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "洛韦",
+      "trad": "洛韋",
+      "pinyin": "Luowei",
+      "alias": true,
+      "note": "1582 年的都城",
+      "begin": 1553,
+      "end": 1593,
+      "level": "国"
+    },
+    {
+      "name": "吴哥",
+      "trad": "吳哥",
+      "pinyin": "Wuge",
+      "alias": true,
+      "note": "更早的都城，在洞里萨湖北边，1582 年不在那里",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1553,
+      "end": 1593,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7539,
+          11.8647
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-luowei"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "柬埔寨金边西北的洛韦",
+    "note": "旗子标的是都城"
+  },
+  "notes": "旗子插在当时的都城洛韦，不画边界。1553 年国王安赞一世在这里建了宫殿，1593 年被暹罗攻破（据维基百科「洛韦」；「柬埔寨历史」作 1594 年）。《明史·真腊传》：「真臘，在占城南，順風三晝夜可至」，「其國自稱甘孛智，後訛為甘破蔗，萬曆後又改為柬埔寨」。明初常来进贡，15 世纪中叶以后「不常至」。标点取洛韦（Wikidata Q2101387）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-luowei",
+    "mingshi-324",
+    "zhwiki-jianpuzhai-lishi"
+  ]
+}

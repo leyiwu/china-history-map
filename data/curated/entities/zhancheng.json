@@ -1,0 +1,82 @@
+{
+  "id": "zhancheng",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "占城",
+      "trad": "占城",
+      "pinyin": "Zhancheng",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "占婆",
+      "trad": "占婆",
+      "pinyin": "Zhanpo",
+      "alias": true,
+      "note": "又名，《明史》说唐代「或稱占婆」",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "林邑",
+      "trad": "林邑",
+      "pinyin": "Linyi",
+      "alias": true,
+      "note": "古名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "宾童龙",
+      "trad": "賓童龍",
+      "pinyin": "Bintonglong",
+      "alias": true,
+      "note": "1582 年它只剩下的这一块地方的名字",
+      "begin": 1471,
+      "end": 1644,
+      "level": "国"
+    },
+    {
+      "name": "邦都郎",
+      "trad": "邦都郎",
+      "pinyin": "Bangdulang",
+      "alias": true,
+      "note": "《明史》里宾童龙的另一种写法",
+      "begin": 1471,
+      "end": 1644,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1471,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9886,
+          11.5643
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-zhanpo"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "越南藩朗一带",
+    "note": "旗子标的是 1471 年以后的中心"
+  },
+  "notes": "旗子插在它 1582 年还剩的一小块地方，不画边界。占城原来占着今天越南的中部，1471 年安南攻来，「破其國」，占了大部分地方，只留下「國南邊地」（《明史·占城传》），就是宾童龙，今天的藩朗一带（据维基百科「占婆」）；《明史》写作「赤崁邦都郎」。它一向和明朝来往很密，从海南岛坐船「順風一晝夜可至」；嘉靖二十二年（1543）最后一次来进贡，「訴數為安南侵擾，道阻難歸」。标点取藩朗-塔占市（Wikidata Q19013）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-zhanpo",
+    "mingshi-324"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "anding-wei",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "安定卫",
+      "trad": "安定衛",
+      "pinyin": "Anding Wei",
+      "begin": 1375,
+      "end": 1512,
+      "level": "卫"
+    },
+    {
+      "name": "撒里畏兀儿",
+      "trad": "撒里畏兀兒",
+      "pinyin": "Sali Weiwuer",
+      "alias": true,
+      "note": "这一带原来的名字，见《明史》",
+      "begin": 1375,
+      "end": 1512,
+      "level": "卫"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1512,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.9,
+          38.85
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-andingwei"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "苏干湖一带，在甘肃、青海交界",
+    "note": "红圈只是示意"
+  },
+  "notes": "嘉峪关外的羁縻卫：明朝给当地首领封官、发印，不派兵，也不直接管。洪武八年（1375）设。《明史·西域传二》：「距甘州西南一千五百里」，「居無城郭，以氈帳為廬舍」。正德年间从东边来的蒙古人占了青海，「安定遂殘破，部眾散亡」（维基百科「安定卫」同；曲先卫亡在 1512 年，这里也算到那一年）。维基百科说它 1406 年起在苏干湖附近；坐标取苏干湖（Wikidata Q18658271），只是示意。",
+  "sources": [
+    "wikidata",
+    "zhwiki-andingwei",
+    "mingshi-330",
+    "zhwiki-quxianwei"
+  ]
+}

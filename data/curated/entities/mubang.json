@@ -1,0 +1,72 @@
+{
+  "id": "mubang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "木邦",
+      "trad": "木邦",
+      "pinyin": "Mubang",
+      "begin": 1404,
+      "end": 1606,
+      "level": "土司治所"
+    },
+    {
+      "name": "木邦军民宣慰使司",
+      "trad": "木邦軍民宣慰使司",
+      "pinyin": "Mubang Junmin Xuanweishi Si",
+      "alias": true,
+      "note": "司名",
+      "begin": 1404,
+      "end": 1606
+    },
+    {
+      "name": "孟邦",
+      "trad": "孟邦",
+      "pinyin": "Mengbang",
+      "alias": true,
+      "note": "又名，见维基百科",
+      "begin": 1404,
+      "end": 1606
+    }
+  ],
+  "states": [
+    {
+      "begin": 1404,
+      "end": 1606,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.9661,
+          23.3035
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7",
+        "zhwiki-mubang"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "缅甸掸邦兴威"
+  },
+  "relations": [
+    {
+      "type": "controlled_by",
+      "target": "miandian",
+      "begin": 1568,
+      "end": 1583,
+      "sourceIds": [
+        "mingshi-315"
+      ]
+    }
+  ],
+  "notes": "云南边外的土司，永乐二年（1404）设宣慰司，名义上属云南，1582 年听缅甸的。《明史·云南土司三》：隆庆二年（1568）罕拔求明朝让他接位，「有司索賂不為請」，他一怒断了商路，自己也没盐吃，缅甸送来「五千籯」，从此倒向缅甸，和缅王「約為父子」。万历十一年（1583）他被新缅王骗去杀掉，儿子投奔明朝；三十四年（1606）缅甸「以三十萬眾圍其城」，「請救於內地，不至，城陷」，「木邦遂亡」。坐标取今天的兴威（木邦镇，Wikidata Q678343），明代的司城是不是就在镇上，待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "zhwiki-mubang",
+    "mingshi-315"
+  ]
+}

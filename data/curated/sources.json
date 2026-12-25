@@ -1711,7 +1711,7 @@
   },
   {
     "id": "mingshi-222",
-    "title": "《明史·张学颜传》",
+    "title": "《明史·张学颜传、吴兑传等》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7222",
     "citation": "张廷玉等《明史》卷二百二十二，列传第一百一十。维基文库点校本。"
   },
@@ -1795,7 +1795,7 @@
   },
   {
     "id": "mingshi-323",
-    "title": "《明史·外国四·琉球、鸡笼》",
+    "title": "《明史·外国四·琉球、吕宋、鸡笼、婆罗》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7323",
     "citation": "张廷玉等《明史》卷三百二十三，列传第二百十一，外国四。维基文库点校本。"
   },
@@ -2929,7 +2929,7 @@
   },
   {
     "id": "mingshi-325",
-    "title": "《明史·外国六·佛郎机》",
+    "title": "《明史·外国六·浡泥、满剌加、苏门答剌、苏禄、佛郎机》",
     "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7325",
     "citation": "张廷玉等《明史》卷三百二十五，列传第二百十三，外国六。维基文库点校本。"
   },
@@ -3544,5 +3544,389 @@
     "title": "《清史稿·地理志三》（吉林）",
     "url": "https://zh.wikisource.org/zh/%E6%B8%85%E5%8F%B2%E7%A8%BF/%E5%8D%B756",
     "citation": "赵尔巽等《清史稿》卷五十六，志三十一，地理三。维基文库。"
+  },
+  {
+    "id": "mingshi-313",
+    "title": "《明史·云南土司一》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7313",
+    "citation": "张廷玉等《明史》卷三百十三，列传第二百一，云南土司一。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-321",
+    "title": "《明史·外国二·安南传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7321",
+    "citation": "张廷玉等《明史》卷三百二十一，列传第二百九，外国二。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-324",
+    "title": "《明史·外国五·占城、真腊、暹罗、爪哇、三佛齐》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7324",
+    "citation": "张廷玉等《明史》卷三百二十四，列传第二百十二，外国五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-326",
+    "title": "《明史·外国七·古里、柯枝、锡兰山、榜葛剌、忽鲁谟斯等》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7326",
+    "citation": "张廷玉等《明史》卷三百二十六，列传第二百十四，外国七。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-329",
+    "title": "《明史·西域一·哈密卫、火州、土鲁番》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7329",
+    "citation": "张廷玉等《明史》卷三百二十九，列传第二百十七，西域一。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-330",
+    "title": "《明史·西域二·西番诸卫》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7330",
+    "citation": "张廷玉等《明史》卷三百三十，列传第二百十八，西域二。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-331",
+    "title": "《明史·西域三·乌斯藏、朵甘等》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7331",
+    "citation": "张廷玉等《明史》卷三百三十一，列传第二百十九，西域三。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-332",
+    "title": "《明史·西域四·撒马儿罕、哈烈、于阗、天方、鲁迷等》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7332",
+    "citation": "张廷玉等《明史》卷三百三十二，列传第二百二十，西域四。维基文库点校本。"
+  },
+  {
+    "id": "zhwiki-shenglong-huangcheng",
+    "title": "维基百科「升龙皇城」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%98%87%E9%BE%8D%E7%9A%87%E5%9F%8E",
+    "citation": "维基百科中文版「升龙皇城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-hou-lichao",
+    "title": "维基百科「后黎朝」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BE%8C%E9%BB%8E%E6%9C%9D",
+    "citation": "维基百科中文版「后黎朝」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-mochao",
+    "title": "维基百科「莫朝」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%9C%9D",
+    "citation": "维基百科中文版「莫朝」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zhanpo",
+    "title": "维基百科「占婆」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%A0%E5%A9%86",
+    "citation": "维基百科中文版「占婆」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-luowei",
+    "title": "维基百科「洛韦」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E9%9F%A6",
+    "citation": "维基百科中文版「洛韦」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jianpuzhai-lishi",
+    "title": "维基百科「柬埔寨历史」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9F%AC%E5%9F%94%E5%AF%A8%E5%8E%86%E5%8F%B2",
+    "citation": "维基百科中文版「柬埔寨历史」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-ayutuoye",
+    "title": "维基百科「阿瑜陀耶王国」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%91%9C%E9%99%80%E8%80%B6%E7%8E%8B%E5%9B%BD",
+    "citation": "维基百科中文版「阿瑜陀耶王国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-nalixuan",
+    "title": "维基百科「纳黎萱」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E9%BB%8E%E8%90%B1",
+    "citation": "维基百科中文版「纳黎萱」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-lancang",
+    "title": "维基百科「澜沧王国」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BE%9C%E6%B2%A7%E7%8E%8B%E5%9B%BD",
+    "citation": "维基百科中文版「澜沧王国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wanxiang",
+    "title": "维基百科「万象」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E7%8F%8D",
+    "citation": "维基百科中文版「万象」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-lanna",
+    "title": "维基百科「兰纳」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%98%AD%E7%B4%8D",
+    "citation": "维基百科中文版「兰纳」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-dongxu",
+    "title": "维基百科「东吁王朝」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%90%81%E7%8E%8B%E6%9C%9D",
+    "citation": "维基百科中文版「东吁王朝」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-boyinnang",
+    "title": "维基百科「勃印曩」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8B%83%E5%8D%B0%E6%9B%A9",
+    "citation": "维基百科中文版「勃印曩」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zangbahan",
+    "title": "维基百科「藏巴汗」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%97%8F%E5%B7%B4%E6%B1%97",
+    "citation": "维基百科中文版「藏巴汗」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-suonanjiacuo",
+    "title": "维基百科「第三世达赖喇嘛」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%89%E4%B8%96%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B",
+    "citation": "维基百科中文版「第三世达赖喇嘛」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-duogan-dusi",
+    "title": "维基百科「朵甘行都指挥使司」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9C%B5%E7%94%98%E8%A1%8C%E9%83%BD%E6%8C%87%E6%8C%A5%E4%BD%BF%E5%8F%B8",
+    "citation": "维基百科中文版「朵甘行都指挥使司」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-degewang",
+    "title": "维基百科「德格王」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%A0%BC%E7%8E%8B",
+    "citation": "维基百科中文版「德格王」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-hamiguo",
+    "title": "维基百科「哈密国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%AF%86%E5%9C%8B",
+    "citation": "维基百科中文版「哈密国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-tulufan-hanguo",
+    "title": "维基百科「吐鲁番汗国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%90%90%E9%B2%81%E7%95%AA%E6%B1%97%E5%9B%BD",
+    "citation": "维基百科中文版「吐鲁番汗国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-yeerqiang",
+    "title": "维基百科「叶尔羌汗国」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%91%89%E7%88%BE%E7%BE%8C%E6%B1%97%E5%9C%8B",
+    "citation": "维基百科中文版「叶尔羌汗国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-buhala-hanguo",
+    "title": "维基百科「布哈拉汗国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%93%88%E6%8B%89%E6%B1%97%E5%9B%BD",
+    "citation": "维基百科中文版「布哈拉汗国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-maijia",
+    "title": "维基百科「麦加」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%BA%A5%E5%8A%A0",
+    "citation": "维基百科中文版「麦加」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-aosiman",
+    "title": "维基百科「奥斯曼帝国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+    "citation": "维基百科中文版「奥斯曼帝国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wala",
+    "title": "维基百科「瓦剌」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%89%8C",
+    "citation": "维基百科中文版「瓦剌」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-eerduosi",
+    "title": "维基百科「鄂尔多斯部」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%84%82%E5%B0%94%E5%A4%9A%E6%96%AF%E9%83%A8",
+    "citation": "维基百科中文版「鄂尔多斯部」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-boshuoketu",
+    "title": "维基百科「博硕克图」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E7%A1%95%E5%85%8B%E5%9B%BE",
+    "citation": "维基百科中文版「博硕克图」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-manila",
+    "title": "维基百科「马尼拉」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%B0%BC%E6%8B%89",
+    "citation": "维基百科中文版「马尼拉」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-huoluo",
+    "title": "维基百科「霍洛」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E6%B4%9B",
+    "citation": "维基百科中文版「霍洛」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wenlai-diguo",
+    "title": "维基百科「文莱帝国」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E8%90%8A%E5%B8%9D%E5%9C%8B",
+    "citation": "维基百科中文版「文莱帝国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-beidanian",
+    "title": "维基百科「北大年苏丹国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%A4%A7%E5%B9%B4%E8%8B%8F%E4%B8%B9%E5%9B%BD",
+    "citation": "维基百科中文版「北大年苏丹国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-wandan-sudanguo",
+    "title": "维基百科「万丹苏丹国」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%90%AC%E4%B8%B9%E8%98%87%E4%B8%B9%E5%9C%8B",
+    "citation": "维基百科中文版「万丹苏丹国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-manzheboyi",
+    "title": "维基百科「满者伯夷」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%BB%A1%E8%80%85%E4%BC%AF%E5%A4%B7",
+    "citation": "维基百科中文版「满者伯夷」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-yaqi",
+    "title": "维基百科「亚齐苏丹国」",
+    "url": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E9%BD%8A%E8%98%87%E4%B8%B9%E5%9C%8B",
+    "citation": "维基百科中文版「亚齐苏丹国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-sumudula",
+    "title": "维基百科「苏木都剌国」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%9C%A8%E9%83%BD%E5%89%8C%E5%9B%BD",
+    "citation": "维基百科中文版「苏木都剌国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-kezekede",
+    "title": "维基百科「科泽科德」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7",
+    "citation": "维基百科中文版「科泽科德」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-zhamolin",
+    "title": "维基百科「科泽科德扎莫林」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%BE%A4%E7%A7%91%E5%BE%B7%E6%89%8E%E8%8E%AB%E6%9E%97",
+    "citation": "维基百科中文版「科泽科德扎莫林」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-kezhi",
+    "title": "维基百科「科契」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%A5%91",
+    "citation": "维基百科中文版「科契」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-keti",
+    "title": "维基百科「科提王国」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%8F%90%E7%8E%8B%E5%9C%8B",
+    "citation": "维基百科中文版「科提王国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-sililanka-lishi",
+    "title": "维基百科「斯里兰卡历史」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E9%87%8C%E8%98%AD%E5%8D%A1%E6%AD%B7%E5%8F%B2",
+    "citation": "维基百科中文版「斯里兰卡历史」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-hulimozi",
+    "title": "维基百科「忽里模子」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%BF%BD%E9%87%8C%E6%A8%A1%E5%AD%90",
+    "citation": "维基百科中文版「忽里模子」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-mubang",
+    "title": "维基百科「木邦」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E9%82%A6",
+    "citation": "维基百科中文版「木邦」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-mengyang",
+    "title": "维基百科「孟养」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%85%BB",
+    "citation": "维基百科中文版「孟养」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-mengmi",
+    "title": "维基百科「孟密土司」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AF%86%E5%9C%9F%E5%8F%B8",
+    "citation": "维基百科中文版「孟密土司」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-bamo",
+    "title": "维基百科「八莫」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%85%AB%E8%8E%AB",
+    "citation": "维基百科中文版「八莫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-menggen",
+    "title": "维基百科「孟艮」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E8%89%AE",
+    "citation": "维基百科中文版「孟艮」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-maliujia",
+    "title": "维基百科「马六甲苏丹国」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%AD%E7%94%B2%E8%8B%8F%E4%B8%B9%E5%9B%BD",
+    "citation": "维基百科中文版「马六甲苏丹国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jiugang",
+    "title": "维基百科「旧港宣慰司」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%88%8A%E6%B8%AF%E5%AE%A3%E6%85%B0%E5%8F%B8",
+    "citation": "维基百科中文版「旧港宣慰司」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-mengjiala",
+    "title": "维基百科「孟加拉苏丹国」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%98%87%E4%B8%B9%E5%9C%8B",
+    "citation": "维基百科中文版「孟加拉苏丹国」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-gaochang",
+    "title": "维基百科「高昌故城」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%98%8C%E6%95%85%E5%9F%8E",
+    "citation": "维基百科中文版「高昌故城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-shazhouwei",
+    "title": "维基百科「沙州卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%B2%99%E5%B7%9E%E5%8D%AB",
+    "citation": "维基百科中文版「沙州卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-handongzuowei",
+    "title": "维基百科「罕东左卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BD%95%E4%B8%9C%E5%B7%A6%E5%8D%AB",
+    "citation": "维基百科中文版「罕东左卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-chijin",
+    "title": "维基百科「赤斤蒙古卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E8%B5%A4%E6%96%A4%E8%92%99%E5%8F%A4%E5%8D%AB",
+    "citation": "维基百科中文版「赤斤蒙古卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-handongwei",
+    "title": "维基百科「罕东卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E7%BD%95%E4%B8%9C%E5%8D%AB",
+    "citation": "维基百科中文版「罕东卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-quxianwei",
+    "title": "维基百科「曲先卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%9B%B2%E5%85%88%E5%8D%AB",
+    "citation": "维基百科中文版「曲先卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-andingwei",
+    "title": "维基百科「安定卫」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E5%AE%9A%E5%8D%AB",
+    "citation": "维基百科中文版「安定卫」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-silibajiawan",
+    "title": "维基百科「斯里巴加湾市」",
+    "url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E9%87%8C%E5%B7%B4%E5%8A%A0%E6%B9%BE%E5%B8%82",
+    "citation": "维基百科中文版「斯里巴加湾市」条目（2026-12 查阅）。二手资料。"
   }
 ]

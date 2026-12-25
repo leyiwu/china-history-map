@@ -1,0 +1,52 @@
+{
+  "id": "banggela",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "榜葛剌",
+      "trad": "榜葛剌",
+      "pinyin": "Banggela",
+      "begin": 1408,
+      "end": 1576,
+      "level": "国"
+    },
+    {
+      "name": "孟加拉",
+      "trad": "孟加拉",
+      "pinyin": "Mengjiala",
+      "alias": true,
+      "note": "今名",
+      "begin": 1408,
+      "end": 1576,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1408,
+      "end": 1576,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.1333,
+          24.8667
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-mengjiala"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "印度西孟加拉邦和孟加拉国一带",
+    "note": "红圈标的是大致的中心"
+  },
+  "notes": "印度东边、恒河口上的国，1576 年被莫卧儿帝国并掉（据维基百科「孟加拉苏丹国」），所以地图上不画。《明史·榜葛剌传》：「自蘇門答剌順風二十晝夜可至」，永乐六年（1408）第一次来；十二年（1414）送来一头「麒麟」，就是长颈鹿，礼官请百官上表道贺，皇帝没有答应。坐标取 Wikidata Q4083686。",
+  "sources": [
+    "wikidata",
+    "zhwiki-mengjiala",
+    "mingshi-326"
+  ]
+}
