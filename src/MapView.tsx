@@ -173,6 +173,14 @@ const junSpots = (ringed: boolean) => {
   const r = ringed ? RING.name / JUN_NAME.size : 0.7, s = r * Math.SQRT1_2;
   return ["top", [0, below], "left", [r, 0], "right", [-r, 0], "bottom", [0, -r], "bottom-right", [-s, -s], "bottom-left", [s, -s], "top-right", [-s, s], "top-left", [s, s]];
 };
+/**
+ * 旗子的名字写在哪里：先试旗杆脚下，再试斜下方两边、旗杆左边（旗子自己占着上方和右边）。
+ * above：多备一处，写到旗子上面，离旗杆脚下这么远。都以字号为单位
+ */
+const flagSpots = (r: number, above?: number) => {
+  const s = r * Math.SQRT1_2;
+  return ["top", [0, r], "top-left", [s, s], "top-right", [-s, s], "right", [-r, 0], ...(above ? ["bottom", [0, -above]] : [])];
+};
 /** 红圈和写在它下面的名字，从圆点中心往下占多少像素：不能被手机上的详情卡盖住 */
 const BELOW = 38;
 
@@ -737,10 +745,7 @@ function addHistoricalLayers(map: MLMap, data: FeatureCollection<Geometry>, seat
       "text-font": font,
       "text-size": ["interpolate", ["linear"], ["zoom"], 3, 14, 7, 20],
       "text-letter-spacing": 0.25,
-      // 名字默认在旗杆脚下；和州名或别的旗帜重叠时，换到斜下方或旗杆左边
-      // （自己的旗帜占着上方和右边，所以不放那里）
-      "text-variable-anchor": ["top", "top-left", "top-right", "right"],
-      "text-radial-offset": 0.6,
+      // 写在哪里见 applySelection
     },
     paint: { "text-color": FRONTIER, "text-halo-color": PAPER, "text-halo-width": 2.5 },
   });
@@ -942,10 +947,13 @@ function applySelection(map: MLMap, id: string | null) {
   // 和都城、州治同在一处的郡国：选中的是那座城时，郡名也让到红圈外面
   map.setLayoutProperty("jun-label-shared", "text-variable-anchor-offset", ["case", ["==", ["get", "seat"], id ?? ""], ["literal", junSpots(true)], ["literal", junSpots(false)]] as never);
   // 湖泽、旗帜没有单独画选中的那一层：选中时，名字从平时的地方让到红圈外面
-  for (const [layer, usual, small, big] of [["lake-label", 1, 11, 14], ["frontier-label", 0.6, 14, 20]] as const) {
-    const offset = (size: number) => ["case", ["==", ["get", "id"], id ?? ""], RING.name / size, usual];
-    map.setLayoutProperty(layer, "text-radial-offset", ["interpolate", ["linear"], ["zoom"], 3, offset(small), 7, offset(big)] as never);
-  }
+  const either = (ringed: unknown, usual: unknown) => ["case", ["==", ["get", "id"], id ?? ""], ringed, usual];
+  map.setLayoutProperty("lake-label", "text-radial-offset", ["interpolate", ["linear"], ["zoom"], 3, either(RING.name / 11, 1), 7, either(RING.name / 14, 1)] as never);
+  const flagName = (size: number, above: number) => {
+    const at = (over?: number) => either(["literal", flagSpots(RING.name / size, over)], ["literal", flagSpots(0.6, over)]);
+    return ["case", ["has", "above"], at(above), at()];
+  };
+  map.setLayoutProperty("frontier-label", "text-variable-anchor-offset", ["interpolate", ["linear"], ["zoom"], 3, flagName(14, 2), 7, flagName(20, 1.85)] as never);
 }
 
 function updateMeasure(map: MLMap, pts: [number, number][]) {

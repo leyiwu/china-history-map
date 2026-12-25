@@ -37,8 +37,9 @@ function writeUrl(sel: string | null, v: ViewState | null, year: number) {
   history.replaceState(null, "", `?${q.toString().replace(/%2C/g, ",")}`);
 }
 
-// 周边政权与民族默认关着（地图上字太多），在「图层」里打开
-const DEFAULT_VIS: LayerVisibility = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histWall: true, histFrontier: false };
+// 周边政权与民族一打开画不画，看年代（periods.ts 的 flagsShown）；在「图层」里点过以后，换年代也照点过的来
+type Layers = Omit<LayerVisibility, "histFrontier"> & { histFrontier?: boolean };
+const DEFAULT_LAYERS: Layers = { modernBase: false, modernWater: false, histSites: true, histZhou: true, histJun: true, histRivers: true, histWall: true };
 /** 手机，竖着拿、横着拿都算：图例先收着，选中一个地方就收起图层、图例，不挡着它 */
 const NARROW = window.innerWidth < 720 || matchMedia("(max-height: 480px) and (pointer: coarse)").matches;
 
@@ -70,7 +71,8 @@ export default function App() {
   const year = period.year;
   const { parts, failed, load, data } = useEraData(period);
   const [selectedId, setSelectedId] = useState<string | null>(initial.sel);
-  const [visibility, setVisibility] = useState(DEFAULT_VIS);
+  const [layers, setLayers] = useState(DEFAULT_LAYERS);
+  const visibility = useMemo<LayerVisibility>(() => ({ histFrontier: !!period.flagsShown, ...layers }), [layers, period]);
   const [exaggeration, setExaggeration] = useState(1.5);
   const [theme, setTheme] = useState(themeId);
   const { ground, regime } = THEMES[theme];
@@ -373,7 +375,7 @@ export default function App() {
     );
 
   const km = measurePoints.length === 2 ? distance(measurePoints[0], measurePoints[1], { units: "kilometers" }) : null;
-  const toggleVis = (k: keyof LayerVisibility) => setVisibility((v) => ({ ...v, [k]: !v[k] }));
+  const toggleVis = (k: keyof LayerVisibility) => setLayers((v) => ({ ...v, [k]: !visibility[k] }));
   const toggleMeasure = () => {
     setMeasuring((m) => !m);
     setCardSize("strip");

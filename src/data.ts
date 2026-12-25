@@ -242,6 +242,8 @@ export function snapshotFeatures(entities: Entity[], p: Period, borders: Border[
         ...(rank === 2 && isSeatCity(e, p) ? { square: true } : {}),
         // 名字避开圆点的年代，同一档里关口的名字先摆：不然 5 级时山海关的名字会让给旁边的前屯卫
         ...(p.namesAvoidDots && e.kind === "pass" ? { first: true } : {}),
+        // 一打开就画旗子的年代，旗子的名字多备一处地方：旗子上面（见 MapView.tsx 的 flagSpots）
+        ...(p.flagsShown && e.kind === "regime" ? { above: true } : {}),
         ...prominence,
         ...(s.haloKm && { haloKm: s.haloKm }),
         ...(e.kind === "mountain" && nameAt(e, year).level === MAJOR_MOUNTAINS && { major: true }),
