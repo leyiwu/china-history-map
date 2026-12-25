@@ -385,6 +385,8 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     ]),
   );
   for (const d of docs) for (const p of periodsNearSpan((d.seat ?? d.span)!, periods)) indexes.get(p)!.add(d);
+  /** 城分了大小的年代（录了县城的，如 1582 年） */
+  const tiered = new Set(periods.filter((p) => entities.some((e) => existsAt(e, p.year) && lesserTown(e, p.year))));
 
   return (query: string, current: Period): SearchHit[] => {
     const raw = query.trim();
@@ -470,6 +472,8 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       } else hits[at] = hit;
     }
     // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。属州、县照旧排在别的后面（搜「西安市」，先出西安，再出高陵）。
+    // 今天的市、县和古城同名的，不让城外的卫所、市镇抢先：打「余姚市」「浙江省余姚市」，先出余姚，再出余姚市里的临山卫。省也一样：打「福建省」，先出福建
+    const bare = q.match(/([^省市县区旗]+)[市县区旗]$/)?.[1];
     if (isCjk && q.length >= 2) {
       for (const e0 of entities) {
         const m = e0.modern?.name;
@@ -484,8 +488,9 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
         const e = inPeriod(e0.id, p);
         const n = nameAt(e, p.year);
         const s = placeAt(e, p.year);
+        const itself = tiered.has(p) && (e.kind === "admin" ? m === q : e.names.some((x) => within(x, p.year) && x.name === bare));
         hits.push({
-          rank: 6 + Math.min(...scores) + (lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
+          rank: 6 + Math.min(...scores) + (itself ? -0.1 : lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
           entityId: e.id,
           label: n.name,
           sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, timeHint(e, p.year), s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),
