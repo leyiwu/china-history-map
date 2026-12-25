@@ -18,6 +18,16 @@
       "note": "县名",
       "begin": 1368,
       "end": 1644
+    },
+    {
+      "name": "少林寺",
+      "trad": "少林寺",
+      "pinyin": "Shaolinsi",
+      "alias": true,
+      "nearby": true,
+      "note": "在县城西北、少室山北面",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -53,9 +63,11 @@
     }
   ],
   "prominence": 4,
-  "notes": "河南府的县城，在府城东南面（《明史·地理志三》：「登封府東南」）。坐标取今天的登封市区（Wikidata Q877609）。",
+  "notes": "河南府的县城，在府城东南面（《明史·地理志三》：「登封府東南」）。坐标取今天的登封市区（Wikidata Q877609）。 少林寺在少室山北，嘉靖年间寺里的僧兵去东南打过倭寇（《明史·兵志三》）。",
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "fyjy-48",
+    "mingshi-91"
   ]
 }

@@ -46,6 +46,26 @@
       "note": "雅称",
       "begin": 1362,
       "end": 1644
+    },
+    {
+      "name": "白鹿洞",
+      "trad": "白鹿洞",
+      "pinyin": "Bailudong",
+      "alias": true,
+      "nearby": true,
+      "note": "庐山五老峰下的白鹿洞书院",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "白鹿洞书院",
+      "trad": "白鹿洞書院",
+      "pinyin": "Bailudong Shuyuan",
+      "alias": true,
+      "nearby": true,
+      "note": "朱熹讲过学的书院，在庐山五老峰下",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -87,6 +107,7 @@
   "sources": [
     "chgis-pref-pts",
     "mingshi-dili4",
-    "mytz-52"
+    "mytz-52",
+    "zhwiki-bailudong"
   ]
 }
