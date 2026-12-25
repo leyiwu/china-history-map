@@ -1,0 +1,43 @@
+{
+  "id": "wusun",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "乌孙",
+      "trad": "烏孫",
+      "pinyin": "Wusun",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.25,
+          42.4167
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hanshu-96b",
+        "zhwiki-wusun",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "吉尔吉斯斯坦东部伊塞克湖一带"
+  },
+  "notes": "只标大致位置，不画边界。天山北面的游牧大国，「大昆彌治赤谷城，去長安八千九百里」（《汉书·西域传》）。《三国志·东夷传》序说魏时西域「其大國龜茲、于寘、康居、烏孫、疏勒、月氏、鄯善、車師之屬，無歲不奉朝貢」。《魏略·西戎传》说「烏孫、康居，本國無增損也」。据维基百科「乌孙」，赤谷城离今伊塞克湖南岸不远，确切位置待考；标点取伊塞克湖（Wikidata Q42191）。",
+  "sources": [
+    "hanshu-96b",
+    "sgz-30",
+    "zhwiki-wusun",
+    "wikidata"
+  ]
+}

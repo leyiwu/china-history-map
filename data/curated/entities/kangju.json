@@ -1,0 +1,44 @@
+{
+  "id": "kangju",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "康居",
+      "trad": "康居",
+      "pinyin": "Kangju",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6,
+          42.3
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hanshu-96a",
+        "zhwiki-kangju",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "哈萨克斯坦南部、乌兹别克斯坦一带"
+  },
+  "notes": "只标大致位置，不画边界。游牧的大国，「王冬治樂越匿地」，都城卑阗城（《汉书·西域传》）。班超攻疏勒时，康居曾经派兵来救（《后汉书·班超传》）。《三国志·东夷传》序说魏时西域「其大國龜茲、于寘、康居、烏孫、疏勒、月氏、鄯善、車師之屬，無歲不奉朝貢」。《魏略·西戎传》说「烏孫、康居，本國無增損也」。卑阗城在哪里说法不一，维基百科「康居」作今泽拉夫尚河附近或锡尔河北岸；标点取锡尔河北面的今希姆肯特（Wikidata Q485496）。",
+  "sources": [
+    "hanshu-96a",
+    "hhs-47",
+    "sgz-30",
+    "zhwiki-kangju",
+    "wikidata"
+  ]
+}

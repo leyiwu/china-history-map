@@ -1,0 +1,64 @@
+{
+  "id": "dayuezhi",
+  "kind": "regime",
+  "names": [
+    {
+      "name": "大月氏",
+      "trad": "大月氏",
+      "pinyin": "Dayuezhi",
+      "begin": 25,
+      "end": 280,
+      "level": "国"
+    },
+    {
+      "name": "贵霜",
+      "trad": "貴霜",
+      "pinyin": "Guishuang",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "自己的国号；汉朝照旧叫大月氏"
+    },
+    {
+      "name": "月氏",
+      "trad": "月氏",
+      "pinyin": "Yuezhi",
+      "begin": 25,
+      "end": 280,
+      "level": "国",
+      "alias": true,
+      "note": "简称"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.8989,
+          36.7581
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "hhs-88",
+        "zhwiki-guishuang",
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "阿富汗北部巴尔赫一带（一说）"
+  },
+  "notes": "只标大致位置，不画边界。就是贵霜：月氏五部之一的贵霜「自立為王，國號貴霜」，「諸國稱之，皆曰貴霜王。漢本其故號，言大月氏云」；「居藍氏城」，离洛阳一万六千多里（《后汉书·西域传》）。太和三年（229 年）「大月氏王波調遣使奉獻，以調為親魏大月氏王」（《三国志·明帝纪》）。《三国志·东夷传》序说魏时西域「其大國龜茲、于寘、康居、烏孫、疏勒、月氏、鄯善、車師之屬，無歲不奉朝貢」。蓝氏城在哪里没有定论，一说就是大夏的旧都，今巴尔赫（维基百科「贵霜帝国」）；标点取巴尔赫（Wikidata Q182159）。",
+  "sources": [
+    "hhs-88",
+    "sgz-3",
+    "sgz-30",
+    "zhwiki-guishuang",
+    "wikidata"
+  ]
+}
