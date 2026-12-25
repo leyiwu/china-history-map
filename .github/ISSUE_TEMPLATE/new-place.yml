@@ -1,31 +1,58 @@
 name: 新增地名
-description: 小说或史书里出现、地图上还没有的地方
+description: 地图上还没有的地方：说说是哪里、为什么该加
 title: "[新增] "
 labels: ["新增地名"]
 body:
+  - type: markdown
+    attributes:
+      value: 小说里提到过一次就可以提。不用会考证，也不用数次数，写清楚为什么该加就行；位置和出处我们来查。
   - type: input
     id: name
     attributes:
       label: 地名
-      placeholder: 例：博望坡
+      placeholder: 例：阳都
+    validations:
+      required: true
+  - type: dropdown
+    id: period
+    attributes:
+      label: 加在哪个年代的图上
+      options:
+        - 196 年（东汉末、三国）
+        - 1582 年（明）
+        - 别的年代（写在下面的理由里）
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: 为什么该加
+      description: 有一条就行，可以多选
+      multiple: true
+      options:
+        - 小说里有情节发生在这里
+        - 小说里提到过，读的时候想知道在哪
+        - 史书里常常出现（《三国志》《后汉书》《明史》等）
+        - 历史上有名的事发生在这里，小说没写
+        - 重要人物的老家、封地或葬地
+        - 其他
     validations:
       required: true
   - type: textarea
-    id: context
+    id: detail
     attributes:
-      label: 在哪里读到的
-      description: 小说第几回，或史书哪一卷
+      label: 具体说说
+      description: 哪本书、第几回或哪一卷，发生了什么事，对故事或历史有什么要紧。次数说个大概就行。
+      placeholder: 例：诸葛亮的老家。《三国演义》第三十六回说他是「瑯琊陽都人」。
     validations:
       required: true
   - type: textarea
     id: location
     attributes:
       label: 它在哪
-      description: 古代属于哪个郡县、今天在哪里，有争议的话列出几种说法
+      description: 知道就写：古代属于哪个郡县，今天在哪里。不知道可以空着。
   - type: textarea
     id: source
     attributes:
-      label: 依据
-      description: 书名、卷次、原文、链接
-    validations:
-      required: true
+      label: 原文或链接
+      description: 手边有就贴上，比如维基文库的链接。

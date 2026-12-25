@@ -6,6 +6,7 @@ import { formatYear } from "./years";
  *
  * 加一个年代：在 PERIODS 里加一项。它的约略范围和界线（data/curated/generated/ 里本站生成的文件）写进 generated，
  * 别的年代不画这些文件里的东西；地名记录本身按各自的年份出现，见 data.ts。
+ * 「新增地名」表单（.github/ISSUE_TEMPLATE/new-place.yml）里可选的年代，也要加上这一项。
  */
 export type Period = {
   /** 断面年份：整数，公元前用负数 */
