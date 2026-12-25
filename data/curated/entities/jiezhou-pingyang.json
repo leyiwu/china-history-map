@@ -5,10 +5,19 @@
     {
       "name": "解州",
       "trad": "解州",
-      "pinyin": "Jiezhou",
+      "pinyin": "Xiezhou",
       "begin": 1368,
       "end": 1644,
       "level": "州城"
+    },
+    {
+      "name": "解州",
+      "trad": "解州",
+      "pinyin": "Haizhou",
+      "alias": true,
+      "note": "当地读 hài zhōu",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -44,9 +53,11 @@
     }
   ],
   "prominence": 3,
-  "notes": "平阳府的州城，在府城西南面，隔三百四十里（《明史·地理志二》：「東北距府三百四十里」）。坐标取今天的解州镇（Wikidata Q1698817）。",
+  "notes": "平阳府的州城，在府城西南面，隔三百四十里（《明史·地理志二》：「東北距府三百四十里」）。坐标取今天的解州镇（Wikidata Q1698817）。 读音：解读 xiè，胡三省注「解，戶買翻」（《资治通鉴》卷二百九十一）；当地人读 hài（维基百科「解州」）。",
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "tjhz-291",
+    "zhwiki-xiezhou"
   ]
 }
