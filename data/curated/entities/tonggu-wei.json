@@ -1,0 +1,81 @@
+{
+  "id": "tonggu-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "铜鼓卫",
+      "trad": "銅鼓衛",
+      "pinyin": "Tonggu Wei",
+      "begin": 1402,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "铜鼓",
+      "trad": "銅鼓",
+      "pinyin": "Tonggu",
+      "alias": true,
+      "note": "卫名的简称，今镇名",
+      "begin": 1402,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1402,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3112,
+          26.5737
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-82"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省锦屏县铜鼓镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1402,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1601,
+      "end": 1602,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1603,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "湖广都司设在贵州东边苗族、侗族地方的卫城。《明史·地理志七》湖耳蛮夷长官司：「西有銅鼓衛，本銅鼓守禦千戶所，洪武二十一年九月置，屬五開衛，三十年改所爲衛，屬湖廣都司，後二年廢，三十五年十一月復置，屬湖廣都司」；图上从 1402 年重设算起。洪武三十年（1397）古州蛮反叛，朱元璋叫楚王朱桢去打，「命城銅鼓衛而還」（《明史·诸王传一》）；天顺二年（1458）方瑛又打到铜鼓一带（《英宗后纪》）。《读史方舆纪要》卷八十二说它「在州東一百里」，今天的铜鼓镇却在靖州西面约 40 公里，「東」应是「西」之误，待考。坐标取 Wikidata Q14173540（今铜鼓镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-82",
+    "mingshi-dili7",
+    "mingshi-116",
+    "mingshi-12"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "qinglang-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "清浪卫",
+      "trad": "清浪衛",
+      "pinyin": "Qinglang Wei",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "清浪",
+      "trad": "清浪",
+      "pinyin": "Qinglang",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1390,
+      "end": 1644
+    },
+    {
+      "name": "青溪",
+      "trad": "青溪",
+      "pinyin": "Qingxi",
+      "alias": true,
+      "note": "今镇名",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.7385,
+          27.1266
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-122"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省镇远县青溪镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1390,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1601,
+      "end": 1602,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1603,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "湖广进贵州的驿路上的卫城，在镇远和平溪卫中间。《明史·地理志七》镇远府：「又有清浪關，清浪衛治於此」；《读史方舆纪要》卷一百二十二：「府東七十五里。洪武二十三年置，隸湖廣都司」，「衛當往來之衝，控扼苗蠻，亦爲要地」。景泰四年（1453）「五開、清浪諸苗復叛」（《明史·景帝本纪》）。1601 年改属贵州，1603 年还给湖广。坐标取 Wikidata Q14172622（今青溪镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-122",
+    "mingshi-dili7",
+    "mingshi-11"
+  ]
+}

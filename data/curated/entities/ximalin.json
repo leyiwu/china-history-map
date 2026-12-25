@@ -1,0 +1,64 @@
+{
+  "id": "ximalin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "洗马林",
+      "trad": "洗馬林",
+      "pinyin": "Ximalin",
+      "begin": 1435,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "洗马林堡",
+      "trad": "洗馬林堡",
+      "pinyin": "Ximalin Bao",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1435,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1435,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4606,
+          40.8156
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-18"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省张家口市万全区洗马林镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wanquan-dusi",
+      "begin": 1435,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "宣府镇西北边上的堡。明宣宗 1430、1434 年两次巡边都到过这里，第二年筑城：《读史方舆纪要》卷十八：「衛西北七十里，西南至柴溝堡四十里。宣德九年北巡至洗馬林。十年築城置戍」；《明史·宣宗本纪》：「至洗馬林，遍閱城堡兵備」。嘉靖年间翁万达修的边墙从这里过（《明史·翁万达传》）。坐标取 Wikidata Q11145855（今洗马林镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-18",
+    "mingshi-dili1",
+    "mingshi-9",
+    "mingshi-198"
+  ]
+}

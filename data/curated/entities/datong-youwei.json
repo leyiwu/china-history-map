@@ -1,0 +1,93 @@
+{
+  "id": "datong-youwei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大同右卫",
+      "trad": "大同右衛",
+      "pinyin": "Datong Youwei",
+      "begin": 1409,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "右卫",
+      "trad": "右衛",
+      "pinyin": "Youwei",
+      "alias": true,
+      "note": "大同右卫的简称",
+      "begin": 1409,
+      "end": 1644
+    },
+    {
+      "name": "玉林卫",
+      "trad": "玉林衛",
+      "pinyin": "Yulin Wei",
+      "alias": true,
+      "note": "1449 年搬来同城的卫",
+      "begin": 1449,
+      "end": 1644
+    },
+    {
+      "name": "定边卫",
+      "trad": "定邊衛",
+      "pinyin": "Dingbian Wei",
+      "alias": true,
+      "note": "这座城原来是定边卫的；和陕西的定边营不是一处",
+      "begin": 1409,
+      "end": 1644
+    },
+    {
+      "name": "右玉林卫",
+      "trad": "右玉林衛",
+      "pinyin": "You Yulin Wei",
+      "alias": true,
+      "note": "CHGIS 的写法，两个卫合在一起说",
+      "begin": 1449,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1409,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3436,
+          40.1604
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省右玉县右卫镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1409,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "大同最西北的卫城，出了城就是边墙和杀胡堡。《明史·地理志二》说永乐七年（1409）「徙治定邊衛城」，正统十四年（1449）玉林卫也搬来同住。《读史方舆纪要》卷四十四：「府西二百里」，「城周九里有奇」，「本城孤懸西北，向來寇騎突犯，輒當其衝」。嘉靖三十六年（1557）冬天起被俺答的儿子辛爱围了六个月，「城中芻粟且盡，士死守無二心」，第二年援军到了才解围（《明史·杨博传》《鞑靼传》）。名将麻贵是这里人。坐标取 CHGIS SYS_ID 95555 的点（原注「今山西右玉县右卫镇」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-44",
+    "mingshi-dili2",
+    "mingshi-214",
+    "mingshi-327",
+    "mingshi-18",
+    "mingshi-238"
+  ]
+}

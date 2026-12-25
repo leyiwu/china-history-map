@@ -1,0 +1,81 @@
+{
+  "id": "changguo-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "昌国卫",
+      "trad": "昌國衛",
+      "pinyin": "Changguo Wei",
+      "begin": 1394,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "昌国",
+      "trad": "昌國",
+      "pinyin": "Changguo",
+      "alias": true,
+      "note": "卫名的简称；明初的昌国县在舟山",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "后门山",
+      "trad": "後門山",
+      "pinyin": "Houmen Shan",
+      "alias": true,
+      "note": "卫城所在的山",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "石浦所",
+      "trad": "石浦所",
+      "pinyin": "Shipu Suo",
+      "alias": true,
+      "nearby": true,
+      "note": "卫城南面石浦港的两个千户所，1387 年设",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.9407,
+          29.2502
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省象山县石浦镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "象山半岛南头的卫城，搬过两次才到这里。《明史·地理志五》象山县：「本昌國守禦千戶所，洪武十二年十月置於舟山，十七年九月改爲衛。二十年來徙縣南天門山，二十七年遷縣西南後門山」；《读史方舆纪要》卷九十二说 1387 年搬到的是东门山，「二十七年以東門懸海，薪水艱阻，徙後門山，跨山爲城，周七里」。图上画的是 1394 年起的位置。正统四年（1439）倭船四十艘来犯，「又陷昌國衛，大肆殺掠」（《明史·日本传》）。坐标取 OpenStreetMap 上今石浦镇昌国的老城南门。",
+  "sources": [
+    "osm",
+    "fyjy-92",
+    "mingshi-dili5",
+    "mingshi-322"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "dingbianying",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定边营",
+      "trad": "定邊營",
+      "pinyin": "Dingbianying",
+      "begin": 1437,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "定边",
+      "trad": "定邊",
+      "pinyin": "Dingbian",
+      "alias": true,
+      "note": "简称，今县名；和云南楚雄府的定边县不是一处",
+      "begin": 1437,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1437,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.5918,
+          37.5927
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-61"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省定边县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1437,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "延绥镇最西的营，再往西六十里就是宁夏的花马池。《明史·地理志三》说成化九年（1473）修的边墙「東起清水營，接山西偏頭關界，西抵定邊營，接寧夏花馬池界」；《读史方舆纪要》卷六十一：「在鎮西六百六十里。又西六十里即花馬池，爲西路之衝要」。嘉靖年间总制刘天和在附近加筑过新墙，堵蒙古骑兵深入的路。建营的年份照中文维基百科，作 1437 年，《明史》和《纪要》没有写。坐标取 CHGIS SYS_ID 70382 的点（清代的定边县，原注「今陕西定边县城」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-61",
+    "mingshi-dili3",
+    "zhwiki-anbian"
+  ]
+}

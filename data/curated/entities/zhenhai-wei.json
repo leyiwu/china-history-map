@@ -1,0 +1,72 @@
+{
+  "id": "zhenhai-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇海卫",
+      "trad": "鎮海衛",
+      "pinyin": "Zhenhai Wei",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "镇海",
+      "trad": "鎮海",
+      "pinyin": "Zhenhai",
+      "alias": true,
+      "note": "卫名的简称；今宁波的镇海明代叫定海",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "岐岛",
+      "trad": "岐島",
+      "pinyin": "Qi Dao",
+      "alias": true,
+      "note": "建卫以前的地名，见《读史方舆纪要》",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.0907,
+          24.2573
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-99"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省漳州市龙海区隆教畲族乡镇海村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "漳州海边的卫城，城墙今天还在。《明史·地理志六》漳浦县：「東北又有鎮海衛」，没有写哪一年；《读史方舆纪要》卷九十九：「在漳浦縣東北九十五里。本名岐島，有城壘，洪武二十年置衛，并築城以備倭，城周四里有奇」。嘉靖年间陈九川、万历年间李材都充军到这里（《明史》二人本传）。太仓州另有一座镇海卫，不是一处。坐标取 OpenStreetMap 上今天的镇海村。",
+  "sources": [
+    "osm",
+    "fyjy-99",
+    "mingshi-dili6",
+    "mingshi-189",
+    "mingshi-227"
+  ]
+}

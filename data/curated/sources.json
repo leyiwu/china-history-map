@@ -4486,5 +4486,191 @@
     "title": "OpenStreetMap：今天的河道",
     "url": "https://www.openstreetmap.org/copyright",
     "citation": "© OpenStreetMap contributors，ODbL 1.0 许可。Natural Earth 没有的河（如漓江）照它画（2026-12 取），小弯抹平了；改编以后的文件 rivers-osm-1582.geojson 也用 ODbL。"
+  },
+  {
+    "id": "mingshi-12",
+    "title": "《明史·英宗后纪》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B712",
+    "citation": "张廷玉等《明史》卷十二，本纪第十二。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-15",
+    "title": "《明史·孝宗本纪》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B715",
+    "citation": "张廷玉等《明史》卷十五，本纪第十五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-19",
+    "title": "《明史·穆宗本纪》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B719",
+    "citation": "张廷玉等《明史》卷十九，本纪第十九。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-116",
+    "title": "《明史·诸王传一》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7116",
+    "citation": "张廷玉等《明史》卷一百十六，列传第四。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-117",
+    "title": "《明史·诸王传二》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7117",
+    "citation": "张廷玉等《明史》卷一百十七，列传第五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-131",
+    "title": "《明史·顾时、叶升等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7131",
+    "citation": "张廷玉等《明史》卷一百三十一，列传第十九。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-155",
+    "title": "《明史·陈怀、蒋贵等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7155",
+    "citation": "张廷玉等《明史》卷一百五十五，列传第四十三。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-166",
+    "title": "《明史·方瑛等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7166",
+    "citation": "张廷玉等《明史》卷一百六十六，列传第五十四。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-167",
+    "title": "《明史·袁彬、谢泽等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7167",
+    "citation": "张廷玉等《明史》卷一百六十七，列传第五十五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-173",
+    "title": "《明史·石亨、石彪等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7173",
+    "citation": "张廷玉等《明史》卷一百七十三，列传第六十一。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-175",
+    "title": "《明史·卫青等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7175",
+    "citation": "张廷玉等《明史》卷一百七十五，列传第六十三。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-187",
+    "title": "《明史·陈金等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7187",
+    "citation": "张廷玉等《明史》卷一百八十七，列传第七十五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-189",
+    "title": "《明史·夏良胜、陈九川等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7189",
+    "citation": "张廷玉等《明史》卷一百八十九，列传第七十七。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-198",
+    "title": "《明史·杨一清、翁万达等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7198",
+    "citation": "张廷玉等《明史》卷一百九十八，列传第八十六。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-214",
+    "title": "《明史·杨博等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7214",
+    "citation": "张廷玉等《明史》卷二百十四，列传第一百二。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-220",
+    "title": "《明史·温纯等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7220",
+    "citation": "张廷玉等《明史》卷二百二十，列传第一百八。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-227",
+    "title": "《明史·李材等传》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7227",
+    "citation": "张廷玉等《明史》卷二百二十七，列传第一百十五。维基文库点校本。"
+  },
+  {
+    "id": "mingshi-311",
+    "title": "《明史·四川土司一》",
+    "url": "https://zh.wikisource.org/zh/%E6%98%8E%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7311",
+    "citation": "张廷玉等《明史》卷三百十一，列传第一百九十九。维基文库点校本。"
+  },
+  {
+    "id": "fyjy-36",
+    "title": "《读史方舆纪要》卷三十六（莱州府、登州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B8%89%E5%8D%81%E5%85%AD",
+    "citation": "顾祖禹《读史方舆纪要》卷三十六。清初成书。维基文库本。"
+  },
+  {
+    "id": "fyjy-94",
+    "title": "《读史方舆纪要》卷九十四（温州府、处州府）",
+    "url": "https://zh.wikisource.org/zh/%E8%AE%80%E5%8F%B2%E6%96%B9%E8%BC%BF%E7%B4%80%E8%A6%81/%E5%8D%B7%E4%B9%9D%E5%8D%81%E5%9B%9B",
+    "citation": "顾祖禹《读史方舆纪要》卷九十四。清初成书。维基文库本。"
+  },
+  {
+    "id": "zhwiki-andongwei",
+    "title": "维基百科「安东卫城」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%8D%AB%E5%9F%8E",
+    "citation": "维基百科中文版「安东卫城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-chongwu",
+    "title": "维基百科「崇武古城」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%B4%87%E6%AD%A6%E5%8F%A4%E5%9F%8E",
+    "citation": "维基百科中文版「崇武古城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-jinmensuo",
+    "title": "维基百科「金门守御千户所城」",
+    "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E9%96%80%E5%AE%88%E7%A6%A6%E5%8D%83%E6%88%B6%E6%89%80%E5%9F%8E",
+    "citation": "维基百科中文版「金门守御千户所城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-dapeng",
+    "title": "维基百科「大鹏所城」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%B9%8F%E6%89%80%E5%9F%8E",
+    "citation": "维基百科中文版「大鹏所城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-anbian",
+    "title": "维基百科「安边镇（定边县）」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E8%BE%B9%E9%95%87_(%E5%AE%9A%E8%BE%B9%E5%8E%BF)",
+    "citation": "维基百科中文版「安边镇（定边县）」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "zhwiki-diexi",
+    "title": "维基百科「叠溪镇」",
+    "url": "https://zh.wikipedia.org/wiki/%E5%8F%A0%E6%BA%AA%E9%95%87",
+    "citation": "维基百科中文版「叠溪镇」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "baike-huailaicheng",
+    "title": "百度百科「怀来城」",
+    "url": "https://baike.baidu.com/item/%E6%80%80%E6%9D%A5%E5%9F%8E/3084164",
+    "citation": "百度百科「怀来城」条目（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "changcheng-ningxia",
+    "title": "《宁夏回族自治区长城认定表》",
+    "url": "https://zh.wikisource.org/zh/%E5%AE%81%E5%A4%8F%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E9%95%BF%E5%9F%8E%E8%AE%A4%E5%AE%9A%E8%A1%A8",
+    "citation": "国家文物局认定的长城遗存名单，宁夏部分。维基文库本。"
+  },
+  {
+    "id": "zhangye-zhenyixia",
+    "title": "张掖市史志办公室《沧海桑田镇夷峡》",
+    "url": "https://www.zhangye.gov.cn/szb/dzdt/gjzy/202206/t20220602_856733.html",
+    "citation": "张掖市史志办公室网站，2022 年 6 月 2 日。二手资料。"
+  },
+  {
+    "id": "hunan-jiuxiwei",
+    "title": "湖南省财政厅网站：九溪卫",
+    "url": "https://css.hunan.gov.cn/css/tslm/hxws/wssy/201502/hxwhyj_4/201609/t20160905_3253211.html",
+    "citation": "湖南省政府网站文章（2026-12 查阅）。二手资料。"
+  },
+  {
+    "id": "yunnan-shengjingguan",
+    "title": "云南旅游网站「胜境关」",
+    "url": "https://www.yunnanexploration.com/?p=16346",
+    "citation": "云南旅游网站介绍（2026-12 查阅）。二手资料。"
   }
 ]

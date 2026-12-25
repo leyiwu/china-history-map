@@ -1,0 +1,71 @@
+{
+  "id": "laoyingbao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "老营堡",
+      "trad": "老營堡",
+      "pinyin": "Laoyingbao",
+      "begin": 1449,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "老营",
+      "trad": "老營",
+      "pinyin": "Laoying",
+      "alias": true,
+      "note": "简称，今镇名",
+      "begin": 1449,
+      "end": 1644
+    },
+    {
+      "name": "老营堡所",
+      "trad": "老營堡所",
+      "pinyin": "Laoyingbao Suo",
+      "alias": true,
+      "note": "1538 年设在堡里的千户所",
+      "begin": 1538,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1449,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8461,
+          39.5249
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-40"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省偏关县老营镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1449,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-40"
+      ]
+    }
+  ],
+  "notes": "偏头关东北面的边堡，是外三关西头最要紧的一座：「偏頭為西路，莫要於老營堡」（《明史·兵志三》）。《读史方舆纪要》卷四十：「在偏關東北八十里。正統末置」，「周四里有奇」；又引《边防考》：「本堡設在極邊，與大同接攘，山坡平漫，寇騎易逞」。「正統末」不知是哪一年，这里从 1449 年算起。嘉靖十七年（1538）添设千户所（《明史·兵志二》）。坐标取 Wikidata Q14117273（今老营镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-40",
+    "mingshi-91",
+    "mingshi-90"
+  ]
+}

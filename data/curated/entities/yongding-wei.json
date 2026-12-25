@@ -1,0 +1,71 @@
+{
+  "id": "yongding-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "永定卫",
+      "trad": "永定衛",
+      "pinyin": "Yongding Wei",
+      "begin": 1390,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "永定",
+      "trad": "永定",
+      "pinyin": "Yongding",
+      "alias": true,
+      "note": "卫名的简称，今区名；和福建汀州府的永定县不是一处",
+      "begin": 1390,
+      "end": 1644
+    },
+    {
+      "name": "大庸",
+      "trad": "大庸",
+      "pinyin": "Dayong",
+      "alias": true,
+      "note": "建文以前的名字，见《读史方舆纪要》；后来的大庸县，今天的张家界市",
+      "begin": 1390,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1390,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.4847,
+          29.128
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-77"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省张家界市永定区"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1390,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "澧水上游的卫城，今天的张家界。《明史·地理志五》慈利县：「西南有永定衛，洪武中置，二十三年八月徙於永順宣慰司之芋岸坪」。《读史方舆纪要》卷七十七说它原来在羊峰，叫羊山卫，因为运粮太难才搬来，「臨庸水之陽，名曰大庸。建文初，更名曰永定」，「城周九里」。叶昇平定夏得忠以后「立永定、九溪二衛」（《明史·叶升传》），说的就是它和北面的九溪卫。坐标取 CHGIS SYS_ID 41946 的点（清代的永定县，原注「湖南省大庸县」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-77",
+    "mingshi-dili5",
+    "mingshi-131"
+  ]
+}

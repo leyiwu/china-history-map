@@ -1,0 +1,72 @@
+{
+  "id": "panshi-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "磐石卫",
+      "trad": "磐石衛",
+      "pinyin": "Panshi Wei",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "磐石",
+      "trad": "磐石",
+      "pinyin": "Panshi",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "盘石卫",
+      "trad": "盤石衛",
+      "pinyin": "Panshi Wei",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8276,
+          27.9997
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-94"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省乐清市磐石镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "瓯江口北岸的卫城，把着进温州的水路。《明史·地理志五》乐清县：「又西有盤石衛，洪武二十年二月置」；《读史方舆纪要》卷九十四：「樂清縣西南五十里。又西南至府城五十里」，「築城周九里」。永乐九年（1411）「倭寇盤石」（《明史·日本传》）。坐标取 Wikidata Q31853013（今磐石镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-94",
+    "mingshi-dili5",
+    "mingshi-322"
+  ]
+}

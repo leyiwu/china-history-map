@@ -1,0 +1,82 @@
+{
+  "id": "zhenyi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇夷",
+      "trad": "鎮夷",
+      "pinyin": "Zhenyi",
+      "begin": 1464,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "镇夷所",
+      "trad": "鎮夷所",
+      "pinyin": "Zhenyi Suo",
+      "alias": true,
+      "note": "驻这里的镇夷守御千户所",
+      "begin": 1464,
+      "end": 1644
+    },
+    {
+      "name": "天城",
+      "trad": "天城",
+      "pinyin": "Tiancheng",
+      "alias": true,
+      "note": "今村名，老城墙还剩一段",
+      "begin": 1464,
+      "end": 1644
+    },
+    {
+      "name": "正义峡",
+      "trad": "正義峽",
+      "pinyin": "Zhengyi Xia",
+      "alias": true,
+      "nearby": true,
+      "note": "黑河穿过的峡口，原名镇夷峡，1949 年以后改名",
+      "begin": 1464,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1464,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.4718,
+          39.7934
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-63"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省高台县罗城镇天城村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1464,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "黑河出山口的所城，从这里往北可以直到居延海。《明史·地理志三》：「洪武三十年以甘州衛地置。建文二年罷。永樂元年復置所，舊在西北，天順八年移於今治」；《读史方舆纪要》卷六十三说洪武二十九年设，「於黑河之北。後爲河水沖決」，才搬到这里，「城周四里有奇」。图上画的是 1464 年起的位置，旧城在哪里待考。正统三年（1438）蒋贵带两千五百骑兵「出鎮夷，間道兼行」，三天三夜追上阿台朵儿只伯，大胜（《明史·王骥传》）。坐标取 OpenStreetMap 上今天的天城村，镇夷城就在这里（张掖市史志办公室）。",
+  "sources": [
+    "osm",
+    "fyjy-63",
+    "mingshi-dili3",
+    "mingshi-171",
+    "zhangye-zhenyixia"
+  ]
+}

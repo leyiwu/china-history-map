@@ -1,0 +1,80 @@
+{
+  "id": "dapeng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大鹏",
+      "trad": "大鵬",
+      "pinyin": "Dapeng",
+      "begin": 1381,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "大鹏所",
+      "trad": "大鵬所",
+      "pinyin": "Dapeng Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归南海卫管",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "大鹏所城",
+      "trad": "大鵬所城",
+      "pinyin": "Dapeng Suocheng",
+      "alias": true,
+      "note": "今天的叫法，城还在",
+      "begin": 1381,
+      "end": 1644
+    },
+    {
+      "name": "鹏城",
+      "trad": "鵬城",
+      "pinyin": "Peng Cheng",
+      "alias": true,
+      "note": "今天深圳的别称，据说从这座城来",
+      "begin": 1381,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.5089,
+          22.597
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-101"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省深圳市龙岗区大鹏街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1381,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "新安县海边的所城，今天深圳还留着这座老城。哪一年设的，有两说：《明史·地理志六》新安县：「有大鵬守禦千戶所，亦洪武十四年八月置」（1381）；《读史方舆纪要》卷一百一作洪武二十七年（1394），中文维基百科也说这一年筑成。这里照《明史》，待考。《纪要》：「在東莞縣東三百五十里，以相近有大鵬嶺而名」，「有城，周二里有奇，環城爲池」。坐标取 Wikidata Q1022212（大鹏所城）。",
+  "sources": [
+    "wikidata",
+    "fyjy-101",
+    "mingshi-dili6",
+    "zhwiki-dapeng"
+  ]
+}

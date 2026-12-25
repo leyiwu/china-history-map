@@ -1,0 +1,61 @@
+{
+  "id": "lingshan-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵山卫",
+      "trad": "靈山衛",
+      "pinyin": "Lingshan Wei",
+      "begin": 1398,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "灵山",
+      "trad": "靈山",
+      "pinyin": "Lingshan",
+      "alias": true,
+      "note": "卫名的简称；和广东廉州府的灵山县不是一处",
+      "begin": 1398,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1398,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.135,
+          35.9297
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-36"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省青岛市黄岛区灵山卫街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "胶州湾口西边的卫城。哪一年设的，有两说：《明史·地理志二》胶州：「又東南海口有靈山衛」，说是洪武三十一年（1398）五月设的；《读史方舆纪要》卷三十六和 CHGIS 都作洪武二十一年（1388）。这里照《明史》，待考。《纪要》：「膠州東南九十里」，「三十五年築城，周三里，依山環海，最爲險固」。元朝想在它附近的岛西边凿一条马家濠，让海船避开礁石。坐标取 CHGIS SYS_ID 85520 的点（原注「今山东胶南市东北灵山卫」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-36",
+    "mingshi-dili2"
+  ]
+}

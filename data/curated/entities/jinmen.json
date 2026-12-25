@@ -1,0 +1,82 @@
+{
+  "id": "jinmen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金门",
+      "trad": "金門",
+      "pinyin": "Jinmen",
+      "begin": 1388,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "金门所",
+      "trad": "金門所",
+      "pinyin": "Jinmen Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归永宁卫管",
+      "begin": 1388,
+      "end": 1644
+    },
+    {
+      "name": "浯洲屿",
+      "trad": "浯洲嶼",
+      "pinyin": "Wuzhou Yu",
+      "alias": true,
+      "note": "岛的旧名，建城以后才改叫金门",
+      "begin": 1388,
+      "end": 1644
+    },
+    {
+      "name": "浯州屿",
+      "trad": "浯州嶼",
+      "pinyin": "Wuzhou Yu",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3065,
+          24.4013
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-99"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省金门县金城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1388,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "金门岛西南角的所城，后来整个岛都跟着它叫金门。《明史·地理志六》同安县：「西南有守禦金門千戶所，西有守禦高浦千戶所，俱洪武二十一年二月置」；《读史方舆纪要》卷九十九：「在同安縣東南五十里。本浯州嶼，洪武二十年置。築城周三里有奇」，早一年，这里照《明史》。俞大猷中武举后先在这里当千户（《明史·俞大猷传》）。明亡以后，鲁王朱以海也住过金门（《明史·诸王传一》）。坐标取 OpenStreetMap 上今天的金门城。",
+  "sources": [
+    "osm",
+    "fyjy-99",
+    "mingshi-dili6",
+    "mingshi-212",
+    "mingshi-116",
+    "zhwiki-jinmensuo"
+  ]
+}

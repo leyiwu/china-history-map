@@ -1,0 +1,62 @@
+{
+  "id": "andong-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安东卫",
+      "trad": "安東衛",
+      "pinyin": "Andong Wei",
+      "begin": 1398,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "安东",
+      "trad": "安東",
+      "pinyin": "Andong",
+      "alias": true,
+      "note": "卫名的简称；和淮安府的安东县不是一处",
+      "begin": 1398,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1398,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.2772,
+          35.1295
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-35"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省日照市岚山区安东卫街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "山东海边最南的卫城，再往南就是南直隶的海州。哪一年设的，说法不一：《明史·地理志二》胶州：「又東南海口有靈山衛，又有安東縣，俱洪武三十一年五月置」，「縣」应是「衛」字之误；《读史方舆纪要》卷三十五说「弘治三年置」（1490）；中文维基百科说洪武十七年（1384）。这里照《明史》，待考。《纪要》：「在日照縣南九十里。南去江南海州七十里。衛城周五里」。坐标取 Wikidata Q10946299（今安东卫街道）。",
+  "sources": [
+    "wikidata",
+    "fyjy-35",
+    "mingshi-dili2",
+    "zhwiki-andongwei"
+  ]
+}

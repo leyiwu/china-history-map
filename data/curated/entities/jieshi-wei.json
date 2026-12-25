@@ -1,0 +1,63 @@
+{
+  "id": "jieshi-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "碣石卫",
+      "trad": "碣石衛",
+      "pinyin": "Jieshi Wei",
+      "begin": 1394,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "碣石",
+      "trad": "碣石",
+      "pinyin": "Jieshi",
+      "alias": true,
+      "note": "卫名的简称；和北直隶昌黎的碣石山不是一处",
+      "begin": 1394,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8259,
+          22.8199
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-103"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省陆丰市碣石镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "广东东边海上的卫城，惠州府海边的几座所城都归它管。《明史·地理志六》海丰县：「又東南有碣石衛，東有甲子門守禦千戶所，俱洪武二十七年十月置」；《读史方舆纪要》卷一百三：「在海豐縣東南百二十里濱海。洪武二十三年建」，早四年，这里照《明史》。隆庆三年（1569）三月「曾一本陷碣石衛」（《明史·穆宗本纪》）；曾一本是海盗吴平的同党（《俞大猷传》）。坐标取 Wikidata Q6192219（今碣石镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-103",
+    "mingshi-dili6",
+    "mingshi-19",
+    "mingshi-212"
+  ]
+}

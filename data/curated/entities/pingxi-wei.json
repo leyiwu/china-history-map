@@ -1,0 +1,81 @@
+{
+  "id": "pingxi-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平溪卫",
+      "trad": "平溪衛",
+      "pinyin": "Pingxi Wei",
+      "begin": 1389,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "平溪",
+      "trad": "平溪",
+      "pinyin": "Pingxi",
+      "alias": true,
+      "note": "卫名的简称，今街道名",
+      "begin": 1389,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1389,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.9115,
+          27.2359
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-122"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省玉屏侗族自治县平溪街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1389,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1601,
+      "end": 1602,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    },
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1603,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "湖广进贵州的第一座卫城。《明史·地理志七》思州府：「東北有平溪，上有關，洪武二十二年三月置平溪衛於此，屬湖廣都司，萬曆二十九年十一月改屬貴州，三十一年四月還屬湖廣」；思州府城隆庆四年（1570）也搬进来过，不久搬回。《读史方舆纪要》卷一百二十二：「府東北三十里」，「衛當黔、楚之衝」。景泰七年（1456）苗人首领蒙能来攻，「中火槍死」（《明史·方瑛传》）。坐标取 CHGIS SYS_ID 99304 的点（元代的平溪等处长官司，原注「今贵州省玉屏县城平溪镇」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-122",
+    "mingshi-dili7",
+    "mingshi-166"
+  ]
+}

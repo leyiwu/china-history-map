@@ -1,0 +1,81 @@
+{
+  "id": "lingzhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "灵州",
+      "trad": "靈州",
+      "pinyin": "Lingzhou",
+      "begin": 1428,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "灵州所",
+      "trad": "靈州所",
+      "pinyin": "Lingzhou Suo",
+      "alias": true,
+      "note": "驻这里的灵州守御千户所",
+      "begin": 1428,
+      "end": 1644
+    },
+    {
+      "name": "灵武",
+      "trad": "靈武",
+      "pinyin": "Lingwu",
+      "alias": true,
+      "note": "唐代的郡名，今县级市名；唐肃宗在灵武即位",
+      "begin": 1428,
+      "end": 1644
+    },
+    {
+      "name": "灵洲",
+      "trad": "靈洲",
+      "pinyin": "Lingzhou",
+      "alias": true,
+      "note": "汉代的县名",
+      "begin": 1428,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1428,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.3281,
+          38.0889
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-62"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "宁夏回族自治区灵武市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1428,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "黄河东岸的老城，宁夏镇的粮道。《明史·地理志三》：「洪武十六年十月置，治在河口。宣德三年二月徙於城東。弘治十三年九月復置靈州於所城」。也就是说，1383 年设千户所，1428 年搬到今天的位置，1500 年又在所城里设了灵州。《大明会典》里没有这个州，所以图上照千户所画，设州一说写在这里，待考。《读史方舆纪要》卷六十二：「鎮南九十里」。弘治十八年（1505）「小王子諸部圍靈州」（《明史·孝宗本纪》）；1592 年哱拜在宁夏反叛，约蒙古人来打灵州、断粮道，被麻贵等人挡了回去（《麻贵传》）。坐标取 CHGIS SYS_ID 70559 的点（原注「今宁夏灵武县」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-62",
+    "mingshi-dili3",
+    "mingshi-15",
+    "mingshi-238"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "jinxiang-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "金乡卫",
+      "trad": "金鄉衛",
+      "pinyin": "Jinxiang Wei",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "金乡",
+      "trad": "金鄉",
+      "pinyin": "Jinxiang",
+      "alias": true,
+      "note": "卫名的简称；和山东兖州府的金乡县不是一处",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6095,
+          27.433
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-94"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省苍南县金乡镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "浙江最南的卫城，再往南就是福建。《明史·地理志五》平阳县：「又南有金鄉衛，有蒲門守禦千戶所，東北有壯士守禦千戶所，皆洪武二十年二月置」；《读史方舆纪要》卷九十四：「平陽縣南七十里」，「築城周七里有奇」。永乐十五年（1417）六月「敗倭寇於金鄉衛」（《明史·成祖本纪三》）。坐标取 Wikidata Q14051435（今金乡镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-94",
+    "mingshi-dili5",
+    "mingshi-7"
+  ]
+}

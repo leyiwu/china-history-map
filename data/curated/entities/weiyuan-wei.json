@@ -1,0 +1,81 @@
+{
+  "id": "weiyuan-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "威远卫",
+      "trad": "威遠衛",
+      "pinyin": "Weiyuan Wei",
+      "begin": 1438,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "威远",
+      "trad": "威遠",
+      "pinyin": "Weiyuan",
+      "alias": true,
+      "note": "卫名的简称；和四川的威远县、云南的威远州不是一处",
+      "begin": 1438,
+      "end": 1644
+    },
+    {
+      "name": "威远堡",
+      "trad": "威遠堡",
+      "pinyin": "Weiyuan Bao",
+      "alias": true,
+      "note": "《明史·方逢时传》的写法",
+      "begin": 1438,
+      "end": 1644
+    },
+    {
+      "name": "净水坪",
+      "trad": "淨水坪",
+      "pinyin": "Jingshuiping",
+      "alias": true,
+      "note": "建卫以前的地名",
+      "begin": 1438,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1438,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3481,
+          39.9478
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省右玉县威远镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1438,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "大同西路的卫城。《明史·地理志二》：「正統三年三月以淨水坪置」，「東距行都司一百八十里」；《读史方舆纪要》卷四十四：「城周五里有奇」，「本城地勢平漫，寇入最易」。弘治十三年（1500）四月「火篩寇大同，遊擊將軍王杲敗績於威遠衛」（《明史·孝宗本纪》）；隆庆四年（1570）俺答也从这里打进来过。坐标取 CHGIS SYS_ID 95558 的点（原注「今山西右玉县威远镇」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-44",
+    "mingshi-dili2",
+    "mingshi-15",
+    "mingshi-222"
+  ]
+}

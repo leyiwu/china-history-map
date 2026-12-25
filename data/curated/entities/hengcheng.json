@@ -1,0 +1,74 @@
+{
+  "id": "hengcheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "横城",
+      "trad": "橫城",
+      "pinyin": "Hengcheng",
+      "begin": 1506,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "横城堡",
+      "trad": "橫城堡",
+      "pinyin": "Hengcheng Bao",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1506,
+      "end": 1644
+    },
+    {
+      "name": "镇远关",
+      "trad": "鎮遠關",
+      "pinyin": "Zhenyuan Guan",
+      "alias": true,
+      "nearby": true,
+      "note": "堡西黄河渡口的关",
+      "begin": 1506,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1506,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4338,
+          38.3668
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-62"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "宁夏回族自治区银川市兴庆区掌政镇横城村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1506,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-62"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "宁夏镇城对岸、黄河东边的堡，河东的边墙到这里为止，渡过河就是宁夏。《读史方舆纪要》卷六十二：「在清水營西北八十里黃河東岸」，「堡西三里，即黃河渡。渡河處有關，亦曰鎮遠關。又西北四十里，即寧夏鎮也」。正德初年杨一清请修边墙，说的就是「安邊營石澇池至橫城三百里」（《明史·杨一清传》）；堡哪一年筑的没有查到，先从这时（1506）算起，待考。万历二十三年（1595）「著力兔犯平虜、橫城」，被总兵李如柏打退（《李如柏传》）。坐标取 OpenStreetMap 上的横城堡，在今横城村西边、黄河岸上（《宁夏回族自治区长城认定表》）。",
+  "sources": [
+    "osm",
+    "fyjy-62",
+    "mingshi-198",
+    "mingshi-238",
+    "changcheng-ningxia"
+  ]
+}

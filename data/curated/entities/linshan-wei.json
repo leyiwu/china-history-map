@@ -1,0 +1,70 @@
+{
+  "id": "linshan-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "临山卫",
+      "trad": "臨山衛",
+      "pinyin": "Linshan Wei",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "临山",
+      "trad": "臨山",
+      "pinyin": "Linshan",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1387,
+      "end": 1644
+    },
+    {
+      "name": "庙山",
+      "trad": "廟山",
+      "pinyin": "Miao Shan",
+      "alias": true,
+      "note": "建卫的地方，见《读史方舆纪要》",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.9845,
+          30.1563
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省余姚市临山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "杭州湾南岸的卫城，汤和为防倭寇筑的。《明史·地理志五》余姚县：「又西北有臨山衛，洪武二十年二月置」。《读史方舆纪要》卷九十二：「在餘姚縣西北五十里。洪武二十年湯和奏置衛於廟山上」，永乐年间增修，「周五里有奇」；嘉靖三十二年（1553）「倭賊突陷衛城，尋引却」。坐标取 Wikidata Q10877057（今临山镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5"
+  ]
+}

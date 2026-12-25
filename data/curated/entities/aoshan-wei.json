@@ -1,0 +1,62 @@
+{
+  "id": "aoshan-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鳌山卫",
+      "trad": "鰲山衛",
+      "pinyin": "Aoshan Wei",
+      "begin": 1388,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "鳌山",
+      "trad": "鰲山",
+      "pinyin": "Aoshan",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6698,
+          36.3662
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-36"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省青岛市即墨区鳌山卫街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1388,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "崂山北面海边的卫城。《明史·地理志二》即墨县：「東有鰲山衛，洪武二十一年五月置」；《读史方舆纪要》卷三十六：「在即墨縣東四十里」，「築城周五里」。永乐十八年（1420）唐赛儿起事，卫里的指挥王真「以兵百五十人殲賊諸城」（《明史·卫青传》）。坐标取 CHGIS SYS_ID 85521 的点（原注「今山东即墨市东鳌山卫」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-36",
+    "mingshi-dili2",
+    "mingshi-175"
+  ]
+}

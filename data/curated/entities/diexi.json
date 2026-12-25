@@ -1,0 +1,73 @@
+{
+  "id": "diexi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "叠溪",
+      "trad": "疊溪",
+      "pinyin": "Diexi",
+      "begin": 1378,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "叠溪所",
+      "trad": "疊溪所",
+      "pinyin": "Diexi Suo",
+      "alias": true,
+      "note": "驻这里的千户所，1392 年起叫叠溪守御军民千户所",
+      "begin": 1378,
+      "end": 1644
+    },
+    {
+      "name": "翼州",
+      "trad": "翼州",
+      "pinyin": "Yizhou",
+      "alias": true,
+      "note": "唐代的州名",
+      "begin": 1378,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1378,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.6892,
+          32.027
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-73"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省茂县叠溪镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1378,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "岷江边上、茂州到松潘路上的所城，1933 年被地震毁掉的那座叠溪城。《明史·地理志四》：「本疊溪右千戶所，洪武十一年以古翼州置，屬茂州衛。二十五年改置。直隸都司」；《读史方舆纪要》卷七十三：「北瞰松潘，西控維州，制禦生番，良爲要地」。宣德二年（1427）附近的番人起事，「陷松潘、疊溪，圍威、茂諸州」（《明史·陈怀传》）。1933 年大地震，城毁了，山崩堵住岷江，积成今天的叠溪海子。坐标取 OpenStreetMap 上的叠溪古城遗址。",
+  "sources": [
+    "osm",
+    "fyjy-73",
+    "mingshi-dili4",
+    "mingshi-155",
+    "mingshi-311",
+    "zhwiki-diexi"
+  ]
+}

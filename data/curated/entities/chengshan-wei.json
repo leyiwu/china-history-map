@@ -1,0 +1,62 @@
+{
+  "id": "chengshan-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "成山卫",
+      "trad": "成山衛",
+      "pinyin": "Chengshan Wei",
+      "begin": 1398,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "成山",
+      "trad": "成山",
+      "pinyin": "Chengshan",
+      "alias": true,
+      "note": "卫名的简称；成山角在它东面",
+      "begin": 1398,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1398,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.5508,
+          37.3637
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-36"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省荣成市成山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "山东半岛最东头的卫城，和威海、靖海两卫同时设。《读史方舆纪要》卷三十六：「文登縣東百二十里。洪武三十一年置」，「衛城周六里有奇」。东面的成山角，海运的船都要从那里绕过去；隆庆六年（1572）定的航路里，成山卫是一站（《明史·河渠志四》）。清代的荣成县设在这座城里。坐标取 CHGIS SYS_ID 85414 的点（原注「今山东荣成市东北旧荣成」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-36",
+    "mingshi-dili2",
+    "mingshi-86"
+  ]
+}

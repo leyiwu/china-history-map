@@ -1,0 +1,83 @@
+{
+  "id": "baiyangkou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "白羊口",
+      "trad": "白羊口",
+      "pinyin": "Baiyangkou",
+      "begin": 1368,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "白杨口",
+      "trad": "白楊口",
+      "pinyin": "Baiyangkou",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "白阳所",
+      "trad": "白陽所",
+      "pinyin": "Baiyang Suo",
+      "alias": true,
+      "note": "正德年间设在这里的白阳守御千户所，见《明史·地理志一》",
+      "begin": 1506,
+      "end": 1644
+    },
+    {
+      "name": "白羊城",
+      "trad": "白羊城",
+      "pinyin": "Baiyangcheng",
+      "alias": true,
+      "note": "今村名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0234,
+          40.1885
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-11"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市昌平区流村镇白羊城村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-11"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "居庸关西南面的山口，口上有城。《读史方舆纪要》卷十一：「州西北四十里。距居庸南口二十里，亦曰白羊。元置白羊千户所於此。今有城，調官軍戍守」；《明史·地理志一》昌平州：「又有白陽守禦千戶所，亦正德中置」。明代哪一年筑城没有查到，待考，先从 1368 年算起。正统十四年（1449）也先攻北京，通政使谢泽守在这里，「按劍厲聲叱賊，遂被殺」（《明史·谢泽传》）；《纪要》把这件事写成正统九年，应是十四年。正德、嘉靖年间小王子、俺答也从这里进出过，1550 年仇鸾「敗績於白羊口」（《明史·世宗本纪二》）。坐标取 OpenStreetMap 上今天的白羊城村。",
+  "sources": [
+    "osm",
+    "fyjy-11",
+    "mingshi-dili1",
+    "mingshi-167",
+    "mingshi-16",
+    "mingshi-18"
+  ]
+}

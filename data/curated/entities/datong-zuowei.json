@@ -1,0 +1,89 @@
+{
+  "id": "datong-zuowei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大同左卫",
+      "trad": "大同左衛",
+      "pinyin": "Datong Zuowei",
+      "begin": 1409,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "左卫",
+      "trad": "左衛",
+      "pinyin": "Zuowei",
+      "alias": true,
+      "note": "大同左卫的简称",
+      "begin": 1409,
+      "end": 1644
+    },
+    {
+      "name": "云川卫",
+      "trad": "雲川衛",
+      "pinyin": "Yunchuan Wei",
+      "alias": true,
+      "note": "1449 年搬来同城的卫",
+      "begin": 1449,
+      "end": 1644
+    },
+    {
+      "name": "镇朔卫",
+      "trad": "鎮朔衛",
+      "pinyin": "Zhenshuo Wei",
+      "alias": true,
+      "note": "这座城原来是镇朔卫的",
+      "begin": 1409,
+      "end": 1644
+    },
+    {
+      "name": "左云川卫",
+      "trad": "左雲川衛",
+      "pinyin": "Zuo Yunchuan Wei",
+      "alias": true,
+      "note": "CHGIS 的写法，两个卫合在一起说",
+      "begin": 1449,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1409,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.6936,
+          40.0081
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-44"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西省左云县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1409,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "大同西面的卫城，边墙从它北边过。《明史·地理志二》：「洪武二十五年八月置，與行都司同城」，永乐「七年徙治鎮朔衛城」（1409），也就是今天的左云；正统十四年（1449）云川卫也搬进来同住。《读史方舆纪要》卷四十四：「府西南百二十里」，「城周十一里有奇」。弘治十三年（1500）火筛「大舉入寇大同左衛，遊擊將軍張俊禦卻之」（《明史·孝宗本纪》）。坐标取 CHGIS SYS_ID 95563 的点（原注「今山西左云县城」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-44",
+    "mingshi-dili2",
+    "mingshi-15"
+  ]
+}

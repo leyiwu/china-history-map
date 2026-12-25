@@ -54,6 +54,14 @@ REACH_KM = {0.4: 45, 0.7: 75}  # 写在说明里的公里数（按南北方向�
 FORT_SEATS = {"fenghuangcheng"}
 # 沿海的港口、岛、镇、村也不是治所，南澳城驻的是副总兵，和堡一样不算；山寨（八寨、海龙囤）也不算。这里写的是主名的级别
 NOT_SEAT = {"堡城", "港", "岛", "镇", "地名", "城", "驿站", "寨"}
+# 2026-12 第三轮补的卫城和所城：各省范围先前已经定了，用户同意补点不改界线，所以不当治所
+LATER = {
+    "weihai-wei", "chengshan-wei", "jinghai-wei", "dasong-wei", "aoshan-wei", "lingshan-wei", "andong-wei",
+    "linshan-wei", "guanhai-wei", "changguo-wei", "songmen-wei", "panshi-wei", "jinxiang-wei",
+    "zhendong-wei", "chongwu", "jinmen", "zhenhai-wei", "dapeng", "jieshi-wei", "guanghai-wei",
+    "huailai", "datong-zuowei", "datong-youwei", "weiyuan-wei", "lingzhou", "weizhou-ningxia", "gaotai", "zhenyi",
+    "diexi", "jiuxi-wei", "yongding-wei", "tonggu-wei", "pianqiao-wei", "qinglang-wei", "pingxi-wei", "pingyi-wei", "yuezhou-wei",
+}
 # 关口本来不当治所。这三座驻着山海卫、密云后卫、倒马关守御千户所，CHGIS 没有点，不补的话关口会落在邻省或者外缘外面。
 # 清河堡也一样：它是辽阳东边最靠外的堡，再往东出鸦鹘关就是建州女真（《读史方舆纪要》卷三十七），不补的话会落在外缘外面
 PASS_SEATS = {"shanhaiguan", "gubeikou", "daomaguan", "qinghebao"}
@@ -118,7 +126,7 @@ for i, e in admins.items():
         if i in units:
             label_seats[i] = p
 for i, e in entities.items():
-    other = main_name(e).get("level") in NOT_SEAT and i not in FORT_SEATS
+    other = i in LATER or (main_name(e).get("level") in NOT_SEAT and i not in FORT_SEATS)
     if (i in PASS_SEATS or (e["kind"] == "site" and not other)) and (p := point_at(e)):
         for t in rel_at(e, "part_of"):
             if t in top:

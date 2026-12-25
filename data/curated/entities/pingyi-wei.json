@@ -1,0 +1,73 @@
+{
+  "id": "pingyi-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平夷卫",
+      "trad": "平夷衛",
+      "pinyin": "Pingyi Wei",
+      "begin": 1494,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "平夷",
+      "trad": "平夷",
+      "pinyin": "Pingyi",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1494,
+      "end": 1644
+    },
+    {
+      "name": "胜境关",
+      "trad": "勝境關",
+      "pinyin": "Shengjing Guan",
+      "alias": true,
+      "nearby": true,
+      "note": "卫城东面云南、贵州交界的关",
+      "begin": 1494,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1494,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.2535,
+          25.6716
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-114"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省富源县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1494,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "从贵州进云南的头一座卫城：「衛當貴州西入之衝」（《明史·地理志七》）。这里先设千户所，洪武二十三年（1390）改为卫，后来裁掉，永乐元年（1403）重设。《读史方舆纪要》卷一百十四：「在霑益州南一百二十里」，「弘治七年改築衛城，周二里有奇」，「舊城在衛東厄勒舖，弘治以前衛皆治此」；图上画的是 1494 年起的新城。弘治末年，普安的米鲁起兵，「米魯退攻平夷衛及大河、扼勒諸堡」，被云南兵打败（《明史·陈金传》）。坐标取 Wikidata Q1200581（今富源县城）。",
+  "sources": [
+    "wikidata",
+    "fyjy-114",
+    "mingshi-dili7",
+    "mingshi-187",
+    "yunnan-shengjingguan"
+  ]
+}

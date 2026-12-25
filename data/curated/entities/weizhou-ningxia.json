@@ -1,0 +1,63 @@
+{
+  "id": "weizhou-ningxia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "韦州",
+      "trad": "韋州",
+      "pinyin": "Weizhou",
+      "begin": 1497,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "韦州所",
+      "trad": "韋州所",
+      "pinyin": "Weizhou Suo",
+      "alias": true,
+      "note": "驻这里的韦州守御千户所",
+      "begin": 1497,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1497,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.4759,
+          37.2911
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-62"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "宁夏回族自治区同心县韦州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1497,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "宁夏南边山里的所城，庆王一家的旧居。《明史·地理志三》：「弘治十年以故韋州置。西有大蠡山」；《读史方舆纪要》卷六十二：「鎮東南二百六十里。西夏置韋州於此」，「所城周二里有奇」。洪武二十六年（1393）庆王朱㮵到宁夏，先「駐慶陽北古韋州城」，后来每年来这里过夏天（《明史·诸王传二》）。弘治末年，火筛、小王子几次抢掠韦州（《孝宗本纪》）。坐标取 Wikidata Q14059599（今韦州镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-62",
+    "mingshi-dili3",
+    "mingshi-117",
+    "mingshi-15"
+  ]
+}

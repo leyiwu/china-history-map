@@ -1,0 +1,70 @@
+{
+  "id": "gaotai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高台",
+      "trad": "高臺",
+      "pinyin": "Gaotai",
+      "begin": 1456,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "高台所",
+      "trad": "高臺所",
+      "pinyin": "Gaotai Suo",
+      "alias": true,
+      "note": "驻这里的高台守御千户所",
+      "begin": 1456,
+      "end": 1644
+    },
+    {
+      "name": "高台站",
+      "trad": "高臺站",
+      "pinyin": "Gaotai Zhan",
+      "alias": true,
+      "note": "设所以前的驿站名",
+      "begin": 1456,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1456,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.8121,
+          39.375
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-63"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "甘肃省高台县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-xingdusi",
+      "begin": 1456,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "甘州到肃州路上的所城。《明史·地理志三》：「景泰七年以甘州衛之高臺站置。弱水在北」；《读史方舆纪要》卷六十三说「明正統中始置」，早几年，这里照《明史》。《纪要》：「鎮西北百六十里」，「以其地稍高，控扼戎番之要衝也。所城周四里，惟南面一門」。坐标取 Wikidata Q1201527（今高台县城）。",
+  "sources": [
+    "wikidata",
+    "fyjy-63",
+    "mingshi-dili3"
+  ]
+}

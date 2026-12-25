@@ -1,0 +1,71 @@
+{
+  "id": "chongwu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "崇武",
+      "trad": "崇武",
+      "pinyin": "Chongwu",
+      "begin": 1388,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "崇武所",
+      "trad": "崇武所",
+      "pinyin": "Chongwu Suo",
+      "alias": true,
+      "note": "驻这里的千户所，归永宁卫管",
+      "begin": 1388,
+      "end": 1644
+    },
+    {
+      "name": "崇武城",
+      "trad": "崇武城",
+      "pinyin": "Chongwu Cheng",
+      "alias": true,
+      "note": "城还在，今称崇武古城",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.9306,
+          24.8792
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-99"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省惠安县崇武镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1388,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "惠安海边的所城，石头城墙今天还在。《明史·地理志六》惠安县说它「洪武二十一年二月置，嘉靖中移於縣東北」；《读史方舆纪要》卷九十九说洪武二十年（1387）周德兴筑，「在惠安縣南七十里」，「城周四里有奇」，没有说搬过，今天的古城也在县东南，搬没搬待考。嘉靖三十七年（1558）倭寇来攻，《纪要》说「官軍禦之，賊不能陷」，中文维基百科说攻了六昼夜，城破了；又说 1560 年再次失守，被占了 42 天。坐标取 Wikidata Q17498509（崇武古城）。",
+  "sources": [
+    "wikidata",
+    "fyjy-99",
+    "mingshi-dili6",
+    "zhwiki-chongwu"
+  ]
+}

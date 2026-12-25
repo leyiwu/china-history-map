@@ -1,0 +1,72 @@
+{
+  "id": "huanghuazhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黄花镇",
+      "trad": "黃花鎮",
+      "pinyin": "Huanghuazhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "黄花城",
+      "trad": "黃花城",
+      "pinyin": "Huanghuacheng",
+      "alias": true,
+      "note": "今村名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "渤海所",
+      "trad": "渤海所",
+      "pinyin": "Bohai Suo",
+      "alias": true,
+      "note": "弘治年间设在这里的渤海守御千户所，1573 年搬到慕田峪，1576 年搬回",
+      "begin": 1488,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.35,
+          40.4167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-11"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市怀柔区九渡河镇黄花城村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "十三陵背后的城，守着皇陵的北门。《读史方舆纪要》卷十一：「州北八十里有城，元置千户所於此。當居庸、古北二關之中，北連四海治，擁護陵寢，爲京師後户」。《明史·地理志一》昌平州：「東北有黃花鎮。弘治中，置渤海守禦千戶所於此，萬曆元年移於慕田峪，四年復故」。土木堡之变第二年（1450），朝廷「益黃花鎮戍兵衛陵寢」（《明史·景帝本纪》）。明代从哪一年起驻兵没有查到，先从 1368 年算起。坐标取 Wikidata Q5925938（今黄花城村）。",
+  "sources": [
+    "wikidata",
+    "fyjy-11",
+    "mingshi-dili1",
+    "mingshi-11"
+  ]
+}

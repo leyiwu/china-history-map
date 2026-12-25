@@ -1,0 +1,61 @@
+{
+  "id": "guanhai-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "观海卫",
+      "trad": "觀海衛",
+      "pinyin": "Guanhai Wei",
+      "begin": 1386,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "观海",
+      "trad": "觀海",
+      "pinyin": "Guanhai",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1386,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1386,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4057,
+          30.1702
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省慈溪市观海卫镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1386,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "杭州湾南岸的卫城，和临山卫一东一西。《明史·地理志五》慈溪县：「又觀海衛亦在西北，洪武十九年一月置」；《读史方舆纪要》卷九十二说洪武二十年（1387）汤和设，差一年，这里照《明史》。《纪要》：「在慈谿縣西北七十里」，「築城周三里有奇，永樂十六年增修」。坐标取 Wikidata Q14024719（今观海卫镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5"
+  ]
+}

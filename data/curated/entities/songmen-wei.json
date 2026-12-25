@@ -1,0 +1,62 @@
+{
+  "id": "songmen-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "松门卫",
+      "trad": "松門衛",
+      "pinyin": "Songmen Wei",
+      "begin": 1387,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "松门",
+      "trad": "松門",
+      "pinyin": "Songmen",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1387,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1387,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.5968,
+          28.3436
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-92"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省温岭市松门镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1387,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "台州海边最南的卫城。《明史·地理志五》太平县说它原来是千户所，洪武十九年十二月设，「二十年六月升爲衛」。《读史方舆纪要》卷九十二：「太平縣東五十里」，「築城周九里有奇」，出了松门港往东就是外海，「直抵日本」。永乐十六年（1418）正月「倭陷松門衛，按察司僉事石魯坐誅」（《明史·成祖本纪三》）。坐标取 Wikidata Q11104910（今松门镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-92",
+    "mingshi-dili5",
+    "mingshi-7"
+  ]
+}

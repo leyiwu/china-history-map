@@ -1,0 +1,72 @@
+{
+  "id": "guanghai-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广海卫",
+      "trad": "廣海衛",
+      "pinyin": "Guanghai Wei",
+      "begin": 1394,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "广海",
+      "trad": "廣海",
+      "pinyin": "Guanghai",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1394,
+      "end": 1644
+    },
+    {
+      "name": "褥洲",
+      "trad": "褥洲",
+      "pinyin": "Ruzhou",
+      "alias": true,
+      "note": "建卫以前的地名，设过巡检司",
+      "begin": 1394,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1394,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7956,
+          21.9626
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-101"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省台山市广海镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1394,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "珠江口西面海边的卫城。《明史·地理志六》新宁县：「又南有廣海衛，洪武二十七年九月置」；《读史方舆纪要》卷一百一：「在新會縣南一百五十里。舊爲褥洲巡司」，「三十年甃以磚石，周五里有奇」。隆庆四年（1570）正月「倭入廣海衛城」（《明史·穆宗本纪》），「大殺掠而去」（《温纯传》）。坐标取 Wikidata Q5613663（今广海镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-101",
+    "mingshi-dili6",
+    "mingshi-19",
+    "mingshi-220"
+  ]
+}

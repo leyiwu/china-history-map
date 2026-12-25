@@ -1,0 +1,72 @@
+{
+  "id": "yuezhou-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "越州卫",
+      "trad": "越州衛",
+      "pinyin": "Yuezhou Wei",
+      "begin": 1403,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "越州",
+      "trad": "越州",
+      "pinyin": "Yuezhou",
+      "alias": true,
+      "note": "1395 年废掉的州，今镇名",
+      "begin": 1403,
+      "end": 1644
+    },
+    {
+      "name": "苦麻部",
+      "trad": "苦麻部",
+      "pinyin": "Kumabu",
+      "alias": true,
+      "note": "当地人对越州的叫法，见《明史·云南土司一》",
+      "begin": 1403,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1403,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8755,
+          25.3012
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-114"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省曲靖市麒麟区越州镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "曲靖南面的卫城，原来是越州土官的地盘。《明史·地理志七》：「洪武二十三年七月置，二十四年十二月徙於陸涼州，二十八年與州同廢，永樂元年九月復置」；图上从 1403 年重设算起。越州土官阿资 1388 年起几次反叛，1395 年「西平侯沐春擒斬阿資，越州平」（《明史·太祖本纪三》），《读史方舆纪要》卷一百十四说平定以后「遂廢越州，置越州衛於此」。坐标取 Wikidata Q14183003（今越州镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-114",
+    "mingshi-dili7",
+    "mingshi-3",
+    "mingshi-313"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "jinghai-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "靖海卫",
+      "trad": "靖海衛",
+      "pinyin": "Jinghai Wei",
+      "begin": 1398,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "靖海",
+      "trad": "靖海",
+      "pinyin": "Jinghai",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1398,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1398,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.1941,
+          36.8575
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "fyjy-36"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省荣成市人和镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1398,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "山东半岛东南角的卫城，和威海、成山两卫同时设。《读史方舆纪要》卷三十六：「文登縣南百二十里。洪武三十一年置」，「城周六里有奇」。隆庆六年（1572）定的海运航路里，靖海卫也是一站（《明史·河渠志四》）。坐标取 CHGIS SYS_ID 85412 的点（原注「今山东荣成市西南靖海卫」）。",
+  "sources": [
+    "chgis-cnty",
+    "fyjy-36",
+    "mingshi-dili2",
+    "mingshi-86"
+  ]
+}

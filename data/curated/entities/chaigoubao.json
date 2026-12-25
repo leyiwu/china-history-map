@@ -1,0 +1,62 @@
+{
+  "id": "chaigoubao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "柴沟堡",
+      "trad": "柴溝堡",
+      "pinyin": "Chaigoubao",
+      "begin": 1437,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "柴沟",
+      "trad": "柴溝",
+      "pinyin": "Chaigou",
+      "alias": true,
+      "note": "《明史·地理志一》的写法",
+      "begin": 1437,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1437,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4157,
+          40.6687
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-18"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省怀安县柴沟堡镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wanquan-dusi",
+      "begin": 1437,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "宣府镇西路的大堡，挡着大同那边来的路。《读史方舆纪要》卷十八：「衛西北四十里，南去懷安衛五十里。正統二年築」，「周七里有奇，北去邊二十里」；嘉靖初年添设一员参将，「駐札柴溝」，守下西路一百多里边墙。隆庆二年（1568）二月「寇犯柴溝堡，守備韓尚忠戰死」（《明史·穆宗本纪》）。坐标取 Wikidata Q11110165（今柴沟堡镇，怀安县城）。",
+  "sources": [
+    "wikidata",
+    "fyjy-18",
+    "mingshi-dili1",
+    "mingshi-19"
+  ]
+}

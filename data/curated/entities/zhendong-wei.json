@@ -1,0 +1,61 @@
+{
+  "id": "zhendong-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "镇东卫",
+      "trad": "鎮東衛",
+      "pinyin": "Zhendong Wei",
+      "begin": 1388,
+      "end": 1644,
+      "level": "卫城"
+    },
+    {
+      "name": "镇东",
+      "trad": "鎮東",
+      "pinyin": "Zhendong",
+      "alias": true,
+      "note": "卫名的简称",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1388,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4607,
+          25.6997
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-96"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建省福清市海口镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1388,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "福清海边的卫城，福州东南面的门户。《明史·地理志六》福清县：「又東有鎮東衛，東南有守禦萬安千戶所，俱洪武二十一年二月置」；《读史方舆纪要》卷九十六作洪武二十年（1387），早一年，这里照《明史》。《纪要》：「在福清縣之海口鎮城東」，「周不及四里，爲控扼要地」。坐标取 Wikidata Q5639130（今海口镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-96",
+    "mingshi-dili6"
+  ]
+}

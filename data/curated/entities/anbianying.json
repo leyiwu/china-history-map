@@ -1,0 +1,84 @@
+{
+  "id": "anbianying",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安边营",
+      "trad": "安邊營",
+      "pinyin": "Anbianying",
+      "begin": 1437,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "旧安边营",
+      "trad": "舊安邊營",
+      "pinyin": "Jiu Anbianying",
+      "alias": true,
+      "note": "主营南迁以后对这里的叫法",
+      "begin": 1475,
+      "end": 1644
+    },
+    {
+      "name": "深井",
+      "trad": "深井",
+      "pinyin": "Shenjing",
+      "alias": true,
+      "note": "建营以前的地名",
+      "begin": 1437,
+      "end": 1644
+    },
+    {
+      "name": "新安边营",
+      "trad": "新安邊營",
+      "pinyin": "Xin Anbianying",
+      "alias": true,
+      "nearby": true,
+      "note": "1475 年前后向南搬出去的主营，在这里南面约 40 公里，今新安边镇",
+      "begin": 1475,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1437,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.0568,
+          37.5183
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-61"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省定边县安边镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1437,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "延绥镇西头的营堡，正统到成化年间打过好几仗。1459 年「石彪、彰武伯楊信敗孛來於安邊營」（《明史·英宗后纪》），石彪凭这一仗封侯；1472 年参将钱亮在这里打了败仗（《宪宗本纪一》）。《读史方舆纪要》卷六十一：「鎮西五百七十里，有二舊營，地名深井。成化中，移治迤南中山坡，曰新安邊營」，西路参将跟着搬去，旧营还有人守。中文维基百科说 1437 年建营、1475 年搬走；《明史·地理志三》说这一路的营堡「俱成化後置」，和前面两仗对不上。坐标取 Wikidata Q10947218（今安边镇），是旧营。",
+  "sources": [
+    "wikidata",
+    "fyjy-61",
+    "mingshi-dili3",
+    "mingshi-12",
+    "mingshi-13",
+    "mingshi-173",
+    "zhwiki-anbian"
+  ]
+}

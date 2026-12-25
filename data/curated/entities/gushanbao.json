@@ -1,0 +1,70 @@
+{
+  "id": "gushanbao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "孤山堡",
+      "trad": "孤山堡",
+      "pinyin": "Gushanbao",
+      "begin": 1369,
+      "end": 1644,
+      "level": "堡城"
+    },
+    {
+      "name": "孤山",
+      "trad": "孤山",
+      "pinyin": "Gushan",
+      "alias": true,
+      "note": "简称，今镇名",
+      "begin": 1369,
+      "end": 1644
+    },
+    {
+      "name": "孤山寨",
+      "trad": "孤山寨",
+      "pinyin": "Gushan Zhai",
+      "alias": true,
+      "note": "起初的名字，属绥德州",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.8991,
+          39.0768
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-61"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省府谷县孤山镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-61"
+      ]
+    }
+  ],
+  "notes": "延绥镇东路的边堡，套里的蒙古骑兵常从这里进来。《读史方舆纪要》卷六十一：「神木堡東八十里。舊爲孤山寨，屬綏德州。成化三年寇入榆林孤山，參將湯胤戰死」。这位参将是汤和的曾孙汤胤勣：「孤山最當寇沖，胤勣奏請築城聚糧，增兵戍守。未報，寇大至」，他带病上马，中了埋伏战死（《明史·汤和传》）。寨子哪一年设的没有查到，待考，先从 1369 年算起。坐标取 Wikidata Q10945340（今孤山镇）。",
+  "sources": [
+    "wikidata",
+    "fyjy-61",
+    "mingshi-126"
+  ]
+}
