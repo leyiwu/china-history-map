@@ -1,0 +1,64 @@
+{
+  "id": "wuguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "武关",
+      "trad": "武關",
+      "pinyin": "Wuguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "少习关",
+      "trad": "少習關",
+      "pinyin": "Shaoxiguan",
+      "alias": true,
+      "note": "春秋时的名字，据维基百科",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.617,
+          33.6
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西丹凤县武关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "从河南、湖广走商洛进关中的门户，古时和函谷关、大散关、萧关合称「四塞」。《明史·地理志三》商州：「東有武關、西有秦嶺二巡檢司」，设巡检司盘查行人；内乡县下也写着「又西有武關，路出陝西商州」。元末 1357 年红巾军李武、崔德「陷商州，遂破武關以圖關中」（《明史·韩林儿传》）；1639 年李自成从官军的包围圈里冲出来，「突武關，往依獻忠」（《明史·李自成传》）。坐标取 Wikidata Q3431367。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "fyjy-52",
+    "mingshi-122",
+    "mingshi-309",
+    "zhwiki-wuguan"
+  ]
+}

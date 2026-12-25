@@ -1,0 +1,55 @@
+{
+  "id": "yangpingguan-ming",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "阳平关",
+      "trad": "陽平關",
+      "pinyin": "Yangpingguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.0554,
+          32.9614
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西宁强县阳平关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "嘉陵江边的关口，汉中通四川的要道。《明史·地理志三》宁羌州：「北有陽平關巡檢司」。它和三国时曹操打张鲁、刘备争汉中的阳平关不是一处，那个在今勉县西边。1634 年起事军从四川折回陕西，「由陽平關奔鞏昌」（《明史·陈奇瑜传》）；明末四川巡抚陈士奇还想靠它「為吾捍衛」（《陈士奇传》）。坐标取今天的阳平关镇（Wikidata Q15931079）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "zhwiki-yangpingguan",
+    "mingshi-260",
+    "mingshi-263"
+  ]
+}

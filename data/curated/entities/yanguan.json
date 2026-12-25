@@ -1,0 +1,63 @@
+{
+  "id": "yanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "严关",
+      "trad": "嚴關",
+      "pinyin": "Yanguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "岩关",
+      "trad": "巖關",
+      "pinyin": "Yanguan",
+      "alias": true,
+      "note": "《明史·地理志》的写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.5747,
+          25.6266
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西兴安县严关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "从湖广进桂林的最后一道关。《读史方舆纪要》卷一百六：「在桂林府興安縣西南十七里」，「兩山壁立，中爲通道，置關其間」。《明史·地理志六》兴安县写作「巖關」。1650 年清军进了严关，南明的几个将领都跑了，留守桂林的瞿式耜、张同敞不肯走，被俘后遇害（《明史·瞿式耜传》）。坐标取今天的严关镇（Wikidata Q10871549）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "fyjy-106",
+    "mingshi-280"
+  ]
+}

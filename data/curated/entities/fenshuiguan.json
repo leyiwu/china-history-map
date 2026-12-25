@@ -1,0 +1,76 @@
+{
+  "id": "fenshuiguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "分水关",
+      "trad": "分水關",
+      "pinyin": "Fenshuiguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "大关",
+      "trad": "大關",
+      "pinyin": "Daguan",
+      "alias": true,
+      "note": "当地的俗名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "分水岭",
+      "trad": "分水嶺",
+      "pinyin": "Fenshui Ling",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的山，岭西的水流进江西，岭东的水流进福建",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8387,
+          27.9348
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建武夷山市和江西铅山县交界的分水关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "江西铅山翻武夷山到福建崇安的大路。《明史·地理志六》崇安县：「西北有分水嶺，上有分水關巡檢司」；《读史方舆纪要》卷九十七：「爲江、閩之襟要」。1367 年沐英从这里打进福建，「破分水關，略崇安」（《明史·沐英传》）。福建还有两处分水关：一处在福鼎，通浙江；一处在诏安，通广东。坐标取 OpenStreetMap。",
+  "sources": [
+    "osm",
+    "mingshi-dili4",
+    "mingshi-dili6",
+    "fyjy-97",
+    "mingshi-126",
+    "zhwiki-fenshuiguan"
+  ]
+}

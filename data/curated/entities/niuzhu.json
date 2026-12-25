@@ -28,6 +28,32 @@
       "level": "地名",
       "alias": true,
       "note": "后来的名字"
+    },
+    {
+      "name": "采石矶",
+      "trad": "采石磯",
+      "pinyin": "Caishiji",
+      "begin": 1368,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "采石",
+      "trad": "采石",
+      "pinyin": "Caishi",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "牛渚山",
+      "trad": "牛渚山",
+      "pinyin": "Niuzhu Shan",
+      "alias": true,
+      "note": "又名，见《明史·地理志》",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -46,12 +72,40 @@
         "wikidata",
         "zhwiki-caishiji"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.44,
+          31.7
+        ]
+      },
+      "precision": "approx",
+      "prominence": 3,
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
     }
   ],
   "modern": {
     "name": "安徽马鞍山市采石矶"
   },
-  "notes": "长江东岸伸入江中的石矶，重要渡口。兴平二年（195 年）孙策「渡江攻繇牛渚營，盡得邸閣糧穀、戰具」（《三国志·孙策传》裴松之注引《江表传》）。 坐标依据：Wikidata Q15943627（采石矶）。",
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "notes": "长江东岸伸入江中的石矶，重要渡口。兴平二年（195 年）孙策「渡江攻繇牛渚營，盡得邸閣糧穀、戰具」（《三国志·孙策传》裴松之注引《江表传》）。 坐标依据：Wikidata Q15943627（采石矶）。 明代：叫采石矶。《明史·地理志一》当涂县：「城北有采石山，一名牛渚山，臨大江」，设有采石巡检司。1355 年六月，朱元璋从江北的和州渡江，「乘風引帆，直達牛渚。常遇春先登，拔之」，接着就占了太平府，第二年打下集庆，就是后来的南京（《明史·太祖本纪一》）。",
   "novelNotes": [
     {
       "book": "三国演义",
@@ -63,6 +117,8 @@
     "zhwiki-caishiji",
     "sgz-46",
     "sjz-29",
-    "sgyy-15"
+    "sgyy-15",
+    "mingshi-dili1",
+    "mingshi-1"
   ]
 }

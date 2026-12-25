@@ -18,6 +18,23 @@
       "end": 280,
       "level": "关",
       "alias": true
+    },
+    {
+      "name": "大散关",
+      "trad": "大散關",
+      "pinyin": "Dasanguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "散关",
+      "trad": "散關",
+      "pinyin": "Sanguan",
+      "alias": true,
+      "note": "简称",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -36,17 +53,46 @@
         "wikidata",
         "zhwiki-dasanguan"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.01,
+          34.2717
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
     }
   ],
   "modern": {
     "name": "陕西宝鸡市西南约 17 公里"
   },
-  "notes": "关中通往汉中、武都的关口。建安二十年（215 年）曹操打张鲁，「自陳倉以出散關，至河池」（《三国志·武帝纪》）；228 年冬诸葛亮「復出散關，圍陳倉，糧盡退」（《后主传》）。《水经注》已经写作「大散關」。 坐标依据：Wikidata Q25112772（大散关）。",
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "关中通往汉中、武都的关口。建安二十年（215 年）曹操打张鲁，「自陳倉以出散關，至河池」（《三国志·武帝纪》）；228 年冬诸葛亮「復出散關，圍陳倉，糧盡退」（《后主传》）。《水经注》已经写作「大散關」。 坐标依据：Wikidata Q25112772（大散关）。 明代：从宝鸡翻秦岭去汉中、四川，先过这里。《明史·地理志三》宝鸡县：「西南有大散嶺，大散關在焉」；《读史方舆纪要》卷五十二说它「當山川之會，扼南北之交」。明初徐达平定关中，分兵「自鳳翔出散關，下興元」（同卷），兴元就是汉中。",
   "sources": [
     "wikidata",
     "zhwiki-dasanguan",
     "sgz-1",
     "sgz-33",
-    "sjz-17"
+    "sjz-17",
+    "mingshi-dili3",
+    "fyjy-52"
   ]
 }

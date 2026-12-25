@@ -1,0 +1,64 @@
+{
+  "id": "baigouhe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "白沟河",
+      "trad": "白溝河",
+      "pinyin": "Baigouhe",
+      "begin": 1400,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "白沟",
+      "trad": "白溝",
+      "pinyin": "Baigou",
+      "alias": true,
+      "note": "《明史》也这样写",
+      "begin": 1400,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1400,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0139,
+          39.1098
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省高碑店市白沟镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "北京南边的河，靖难之役里最大的一仗在河边打。1400 年四月，李景隆带几十万大军和燕王在这里连打两天。燕王换了三匹马，剑也砍断了，差点被抓住；第二天忽然起了旋风，把李景隆的大旗吹断，燕王趁风放火，「斬首數萬，溺死者十餘萬人」，李景隆逃回德州（《明史·成祖本纪一》）。北宋时这条河是宋和辽的界河。《明史·地理志一》新城县：「南有白溝河」。坐标取今天河边的白沟镇（Wikidata Q13876676），战场确切在哪里待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "mingshi-5",
+    "mingshi-4",
+    "zhwiki-baigouhe"
+  ]
+}

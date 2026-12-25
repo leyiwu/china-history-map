@@ -1,0 +1,82 @@
+{
+  "id": "zhangqiu-zhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "张秋",
+      "trad": "張秋",
+      "pinyin": "Zhangqiu",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    },
+    {
+      "name": "安平镇",
+      "trad": "安平鎮",
+      "pinyin": "Anping Zhen",
+      "alias": true,
+      "note": "弘治七年（1494）底堵住决口以后，皇帝赐的名字",
+      "begin": 1495,
+      "end": 1644
+    },
+    {
+      "name": "张秋镇",
+      "trad": "張秋鎮",
+      "pinyin": "Zhangqiu Zhen",
+      "alias": true,
+      "note": "镇名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "沙湾",
+      "trad": "沙灣",
+      "pinyin": "Shawan",
+      "alias": true,
+      "nearby": true,
+      "note": "张秋南边十二里的河段，1448 年起黄河在这里决口，1455 年徐有贞才堵上",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0067,
+          36.0705
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省阳谷县张秋镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "运河边的大镇，黄河一决口就冲断运河的地方。1489 年起黄河又冲到这里，决口「闊九十餘丈」；刘大夏在两岸筑台、沉船，弘治七年（1494）十二月堵上，皇帝派人送羊酒来慰劳，「改張秋名為安平鎮」（《明史·河渠志一》）。人们还是叫它张秋。《读史方舆纪要》卷三十三说它在东阿县「西南六十里運河所經」，和寿张、阳谷交界。坐标取今天的张秋镇（Wikidata Q11067522）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "mingshi-83",
+    "fyjy-33"
+  ]
+}

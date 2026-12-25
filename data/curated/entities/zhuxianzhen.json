@@ -1,0 +1,54 @@
+{
+  "id": "zhuxianzhen",
+  "kind": "site",
+  "names": [
+    {
+      "name": "朱仙镇",
+      "trad": "朱仙鎮",
+      "pinyin": "Zhuxianzhen",
+      "begin": 1368,
+      "end": 1644,
+      "level": "镇"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.2589,
+          34.611
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-47"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省开封市祥符区朱仙镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-47"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "开封南边的大镇，南来的船到这里换车马。《读史方舆纪要》卷四十七：「在城南四十五里」，「南舟北車，從此分岐」。相传南宋岳飞打到这里。崇祯十五年（1642）李自成围开封，左良玉等四镇兵来救，七月「潰於朱仙鎮」；九月黄河决口，开封城被淹（《明史·庄烈帝本纪二》）。坐标取 Wikidata Q8071253。",
+  "sources": [
+    "wikidata",
+    "fyjy-47",
+    "mingshi-24",
+    "zhwiki-zhuxianzhen"
+  ]
+}

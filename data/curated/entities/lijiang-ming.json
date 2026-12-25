@@ -1,0 +1,61 @@
+{
+  "id": "lijiang-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "漓江",
+      "trad": "灕江",
+      "pinyin": "Lijiang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "桂江",
+      "trad": "桂江",
+      "pinyin": "Guijiang",
+      "alias": true,
+      "note": "又名；《明史》：「又有桂江，亦曰灕江」",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "府江",
+      "trad": "府江",
+      "pinyin": "Fujiang",
+      "alias": true,
+      "note": "阳朔到梧州一段；《明史》：「桂林抵梧州驛道也」",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-osm-1582#lijiang-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "osm-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今漓江、桂江",
+    "province": "广西"
+  },
+  "notes": "桂林到梧州的水路。《明史·地理志六》桂林：「又有桂江，亦曰灕江，南有陽江來合焉，至蒼梧縣合於左、右江」。阳朔以下叫府江，「兩岸崇山深箐」，是桂林去梧州的必经之路，两岸的瑶人、壮人常常拦船，「道路梗塞，城門晝閉」。隆慶六年（1572）郭应聘、李锡调六万兵来打，「破賊巢數十，斬馘五千有奇」（《明史·李锡传》）。 **推定示意**：线照今天的河道画（OpenStreetMap），小弯抹平了；当时的河道和今天差多少，没有逐段查过。",
+  "sources": [
+    "mingshi-dili6",
+    "osm-rivers",
+    "mingshi-212",
+    "mingshi-221",
+    "mingshi-317"
+  ]
+}

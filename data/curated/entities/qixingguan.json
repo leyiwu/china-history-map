@@ -1,0 +1,63 @@
+{
+  "id": "qixingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "七星关",
+      "trad": "七星關",
+      "pinyin": "Qixingguan",
+      "begin": 1381,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "七星关后千户所",
+      "trad": "七星關後千戶所",
+      "pinyin": "Qixingguan Hou Qianhusuo",
+      "alias": true,
+      "note": "驻在关上的守御千户所，洪武二十一年（1388）设",
+      "begin": 1388,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.942,
+          27.154
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili7",
+        "fyjy-120"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州毕节市七星关区杨家湾镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "毕节往乌撒、云南去的关，架在七星河的峡谷上。《读史方舆纪要》卷一百二十：「其地有七星山，山有七峰，置關其上」。洪武十四年（1381）傅友德打下乌撒，「得七星關以通畢節」（《明史·傅友德传》）；《明史·地理志七》：「守禦七星關後千戶所衛西。洪武二十一年置，屬烏撒衛。永樂中來屬」，就是改属毕节卫。明朝人杨慎说，诸葛亮南征时在这里祭过旗。位置取毕节和赫章之间的河谷，确切地点待考。",
+  "sources": [
+    "mingshi-dili7",
+    "fyjy-120",
+    "mingshi-129"
+  ]
+}

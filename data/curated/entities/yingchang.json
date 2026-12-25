@@ -1,0 +1,61 @@
+{
+  "id": "yingchang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "应昌",
+      "trad": "應昌",
+      "pinyin": "Yingchang",
+      "begin": 1368,
+      "end": 1370,
+      "level": "城"
+    },
+    {
+      "name": "应昌路",
+      "trad": "應昌路",
+      "pinyin": "Yingchang Lu",
+      "alias": true,
+      "note": "元朝的路名",
+      "begin": 1368,
+      "end": 1370
+    },
+    {
+      "name": "鲁王城",
+      "trad": "魯王城",
+      "pinyin": "Luwang Cheng",
+      "alias": true,
+      "note": "又名，据维基百科",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1370,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4619,
+          43.2543
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-yingchangcheng"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "内蒙古克什克腾旗应昌路故城",
+    "note": "红圈标的是应昌路故城"
+  },
+  "notes": "元朝末代皇帝元顺帝死的地方。1368 年他从大都（北京）逃出来，先到上都，又退到这里，1370 年四月死在城里；五月李文忠赶到，「克應昌。元嗣君北走，獲其子買的里八剌，降五萬餘人」（《明史·太祖本纪二》）。1582 年早已荒废，地图上没有画。坐标取 Wikidata Q3497787。",
+  "sources": [
+    "wikidata",
+    "zhwiki-yingchangcheng",
+    "mingshi-2",
+    "mingshi-126"
+  ]
+}

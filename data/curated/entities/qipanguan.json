@@ -1,0 +1,54 @@
+{
+  "id": "qipanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "七盘关",
+      "trad": "七盤關",
+      "pinyin": "Qipanguan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.1253,
+          32.7298
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川广元市朝天区和陕西宁强县交界的七盘关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "从汉中走金牛道进四川，过了这里就是广元。《明史·地理志四》广元县：「又有七盤嶺，上有七盤關，爲陝西、四川分界處」。1637 年十月「自成自七盤關入西川」（《明史·庄烈帝本纪一》）。灌县的玉垒关也叫七盘关，不是这一处。坐标取 OpenStreetMap 上的七盘关村。",
+  "sources": [
+    "osm",
+    "mingshi-dili4",
+    "fyjy-56",
+    "mingshi-23"
+  ]
+}

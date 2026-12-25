@@ -39,6 +39,32 @@
       "level": "关",
       "alias": true,
       "note": "虎牢关又称汜水关；小说误作另一关"
+    },
+    {
+      "name": "虎牢关",
+      "trad": "虎牢關",
+      "pinyin": "Hulaoguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "古崤关",
+      "trad": "古崤關",
+      "pinyin": "Guxiaoguan",
+      "alias": true,
+      "note": "洪武四年（1371）改的正式名字，叫得开的还是虎牢关",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "汜水关",
+      "trad": "汜水關",
+      "pinyin": "Sishuiguan",
+      "alias": true,
+      "note": "又名，汜水县就在旁边",
+      "begin": 1368,
+      "end": 1644
     }
   ],
   "states": [
@@ -56,12 +82,39 @@
       "sourceIds": [
         "chgis-cnty"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.199,
+          34.847
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
     }
   ],
   "modern": {
     "name": "河南荥阳西北虎牢关"
   },
-  "notes": "成皋县，CHGIS 注其位置在今荥阳西北虎牢关。 坐标依据：CHGIS SYS_ID 82439（成皋县，-205–534）。",
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "成皋县，CHGIS 注其位置在今荥阳西北虎牢关。 坐标依据：CHGIS SYS_ID 82439（成皋县，-205–534）。 明代：《明史·地理志三》汜水县：「又西有虎牢關，洪武四年九月改曰古崤關，有巡檢司」。1368 年徐达「自虎牢關入洛陽」，在洛水北岸打跑了元军（《明史·徐达传》）。1582 年的点取 Wikidata Q841965。",
   "novelNotes": [
     {
       "book": "三国演义",
@@ -91,6 +144,9 @@
     "hhs-72",
     "hhs-73",
     "hhs-75",
-    "sgyy-5"
+    "sgyy-5",
+    "wikidata",
+    "mingshi-dili3",
+    "mingshi-125"
   ]
 }

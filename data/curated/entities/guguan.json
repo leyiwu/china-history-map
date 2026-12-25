@@ -1,0 +1,81 @@
+{
+  "id": "guguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "故关",
+      "trad": "故關",
+      "pinyin": "Guguan",
+      "begin": 1370,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "固关",
+      "trad": "固關",
+      "pinyin": "Guguan",
+      "alias": true,
+      "note": "今名，《明史》本纪也这样写",
+      "begin": 1370,
+      "end": 1644
+    },
+    {
+      "name": "新固关",
+      "trad": "新固關",
+      "pinyin": "Xinguguan",
+      "alias": true,
+      "note": "嘉靖二十三年（1544）新筑的关城，设守御千户所",
+      "begin": 1544,
+      "end": 1644
+    },
+    {
+      "name": "井陉关",
+      "trad": "井陘關",
+      "pinyin": "Jingxingguan",
+      "alias": true,
+      "note": "《明史》说故关「即井陘關也」；《读史方舆纪要》说井陉关是获鹿县的土门关",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9054,
+          37.8944
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西平定县新关村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "山西到真定的大路上的关，和娘子关一南一北。《明史·地理志二》平定州：「東南有新固關守禦千戶所。又東有故關，即井陘關也，洪武三年置故關巡檢司於此」。正统二年（1437）修关城，嘉靖二十三年（1544）「更營新城」（《读史方舆纪要》卷十四），新城在老关南边几里，图上画的是新城。1644 年二月李自成进攻北京，另一路「陷固關，犯畿南」（《明史·庄烈帝本纪二》）。坐标取 OpenStreetMap 上的新关村。",
+  "sources": [
+    "osm",
+    "mingshi-dili2",
+    "fyjy-14",
+    "mingshi-24"
+  ]
+}

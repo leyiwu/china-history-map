@@ -1,0 +1,55 @@
+{
+  "id": "baishijiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "白石江",
+      "trad": "白石江",
+      "pinyin": "Baishijiang",
+      "begin": 1381,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8045,
+          25.5276
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "云南省曲靖市麒麟区白石江街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "曲靖城北的小河，明军拿下云南的那一仗就在河边打的。元朝的梁王「遣平章達裏麻以兵十餘萬拒於曲靖」，沐英趁着大雾赶到江边，派一支兵从下游悄悄过江，绕到元军背后，前后夹攻，抓住了达里麻；明军长驱直入，梁王自杀（《明史·沐英传》）。《明史·太祖本纪二》记在洪武十四年十二月，换算成公历已经是 1382 年 1 月。《明史·地理志七》南宁县：「北有白石江，流合城南之瀟湘江」。坐标取今天的白石江街道（Wikidata Q14182850）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili7",
+    "mingshi-126",
+    "mingshi-2",
+    "fyjy-114"
+  ]
+}

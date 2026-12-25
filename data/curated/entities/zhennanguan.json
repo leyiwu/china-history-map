@@ -1,0 +1,81 @@
+{
+  "id": "zhennanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "镇南关",
+      "trad": "鎮南關",
+      "pinyin": "Zhennanguan",
+      "begin": 1506,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "大南关",
+      "trad": "大南關",
+      "pinyin": "Danan Guan",
+      "alias": true,
+      "note": "又名，见《明史》",
+      "begin": 1506,
+      "end": 1644
+    },
+    {
+      "name": "界首关",
+      "trad": "界首關",
+      "pinyin": "Jieshouguan",
+      "alias": true,
+      "note": "又名，见《明史》",
+      "begin": 1506,
+      "end": 1644
+    },
+    {
+      "name": "友谊关",
+      "trad": "友誼關",
+      "pinyin": "Youyiguan",
+      "alias": true,
+      "note": "今名",
+      "begin": 1506,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1506,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.7122,
+          21.9764
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西凭祥市友谊关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1506,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "notes": "中国和安南之间的大门，两国使臣走这里。这个名字据维基百科是正德初年才有的。《明史·地理志六》凭祥州：「又南有鎮南關，一名大南關，即界首關也」。嘉靖十九年（1540）十一月，篡了安南王位的莫登庸带着侄子和部下四十二人「入鎮南關，囚首徒跣，匍匐叩頭壇上，進降表」，明朝把安南改称都统使司，封他做都统使（《明史·安南传》）。《读史方舆纪要》卷一百十一把这件事记在嘉靖十六年，这里照《明史》。坐标取 Wikidata Q2227338。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "mingshi-321",
+    "fyjy-111",
+    "zhwiki-youyiguan"
+  ]
+}

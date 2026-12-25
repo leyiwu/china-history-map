@@ -1,0 +1,43 @@
+{
+  "id": "jiugongshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "九宫山",
+      "trad": "九宮山",
+      "pinyin": "Jiugongshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.613,
+          29.375
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省通山县和江西省武宁县交界"
+  },
+  "prominence": 3,
+  "notes": "李自成死的地方，照《明史》的说法。1645 年他从武昌败退下来，「至通城，竄於九宮山」，只带二十个骑兵上山找粮食，被村民围住打死（《明史·李自成传》）。他到底死在哪里历来争论不休：今天湖北通山、通城和湖南石门都有李自成墓（据维基百科）。《明史·地理志四》武宁县：「西北有九宮山」。坐标取 Wikidata Q10878777。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "mingshi-309",
+    "zhwiki-jiugongshan"
+  ]
+}

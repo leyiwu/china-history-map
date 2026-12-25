@@ -1,0 +1,50 @@
+{
+  "id": "buyuer-hai",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "捕鱼儿海",
+      "trad": "捕魚兒海",
+      "pinyin": "Buyuerhai",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "贝尔湖",
+      "trad": "貝爾湖",
+      "pinyin": "Bei'erhu",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "lakes-1582#buyuer-hai"
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "natural-earth-lakes",
+        "zhwiki-beierhu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今贝尔湖"
+  },
+  "prominence": 2,
+  "notes": "漠北的大湖，蓝玉在这里打垮了北元。洪武二十一年（1388）四月，他带十五万人越过沙漠，走到离湖四十里还不见敌人；元朝皇帝脱古思帖木儿以为明军缺水缺草，来不了这么远，没有防备。大风沙里明军突然杀到，皇帝只带着几十个骑兵逃走，「獲其次子地保奴、妃、公主以下百餘人」，男女七万七千多人（《明史·蓝玉传》）。湖在今天中国和蒙古国的边界上。",
+  "sources": [
+    "natural-earth-lakes",
+    "mingshi-3",
+    "mingshi-132",
+    "zhwiki-beierhu"
+  ]
+}

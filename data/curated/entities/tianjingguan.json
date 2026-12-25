@@ -1,0 +1,64 @@
+{
+  "id": "tianjingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "天井关",
+      "trad": "天井關",
+      "pinyin": "Tianjingguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "太行关",
+      "trad": "太行關",
+      "pinyin": "Taihangguan",
+      "alias": true,
+      "note": "又名，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8133,
+          35.3555
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西泽州县晋庙铺镇天井关村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "太行山顶上的关，山西泽州下到河南怀庆的大路。《明史·地理志二》泽州：「南有太行山，山頂有天井關，關南即羊腸阪」；《读史方舆纪要》卷三十九：「關南有天井泉三所，其深不可測，因名」。1633 年起事军进了济源山里，李卑「破之天井關」（《明史·李卑传》）。坐标取 OpenStreetMap 上的天井关村。",
+  "sources": [
+    "osm",
+    "mingshi-dili2",
+    "fyjy-39",
+    "mingshi-269",
+    "zhwiki-tianjingguan"
+  ]
+}

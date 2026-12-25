@@ -1,0 +1,55 @@
+{
+  "id": "byeokje",
+  "kind": "site",
+  "names": [
+    {
+      "name": "碧蹄馆",
+      "trad": "碧蹄館",
+      "pinyin": "Bitiguan",
+      "begin": 1392,
+      "end": 1644,
+      "level": "驿站"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9004,
+          37.7043
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-320"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "韩国京畿道高阳市德阳区碧蹄馆址"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaoxian-wangchao",
+      "begin": 1392,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-320"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "王京（今首尔）北边的驿馆。1593 年正月，李如松刚打下平壤，带少数骑兵追到这里，「距王京三十里，猝遇倭，圍數重」，苦战才冲出来，「官軍喪失甚多」，退回开城（《明史·李如松传》）。这以后两边都想讲和。坐标取碧蹄馆址（OpenStreetMap）。",
+  "sources": [
+    "osm",
+    "mingshi-320",
+    "mingshi-238",
+    "mingshi-20",
+    "zhwiki-bitiguan"
+  ]
+}

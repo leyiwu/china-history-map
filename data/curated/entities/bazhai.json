@@ -1,0 +1,83 @@
+{
+  "id": "bazhai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "八寨",
+      "trad": "八寨",
+      "pinyin": "Bazhai",
+      "begin": 1465,
+      "end": 1644,
+      "level": "寨"
+    },
+    {
+      "name": "八砦",
+      "trad": "八砦",
+      "pinyin": "Bazhai",
+      "alias": true,
+      "note": "《读史方舆纪要》的写法",
+      "begin": 1465,
+      "end": 1644
+    },
+    {
+      "name": "十寨",
+      "trad": "十寨",
+      "pinyin": "Shizhai",
+      "alias": true,
+      "note": "隆庆年间加上龙哈、咘咳两寨以后的叫法",
+      "begin": 1571,
+      "end": 1644
+    },
+    {
+      "name": "周安堡",
+      "trad": "周安堡",
+      "pinyin": "Zhouan Bao",
+      "alias": true,
+      "nearby": true,
+      "note": "八寨之一，在正中间",
+      "begin": 1465,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1465,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.5939,
+          23.8251
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-109"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西忻城县古蓬镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1465,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "山里瑶人、壮人的八座寨子连成一片，官府几十年管不住。《读史方舆纪要》卷一百九：「曰思吉，曰周安，曰古卯，曰古蓬，曰古缽，曰都者，曰羅墨，曰剝丁」。王守仁嘉靖年间打过；隆庆年间并进龙哈、咘咳，叫十寨；万历八年（1580）闰四月「廣西八寨賊平」（《明史·神宗本纪一》），分成三镇，筑城驻兵。1582 年刚平定两年。八寨从哪年开始有待考，这里从《纪要》说的成化初年算起。坐标取古蓬，八寨里的一座（Wikidata Q10913551）。",
+  "sources": [
+    "wikidata",
+    "fyjy-109",
+    "mingshi-dili6",
+    "mingshi-317",
+    "mingshi-20"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "helin",
+  "kind": "site",
+  "names": [
+    {
+      "name": "和林",
+      "trad": "和林",
+      "pinyin": "Helin",
+      "begin": 1368,
+      "end": 1402,
+      "level": "城"
+    },
+    {
+      "name": "哈拉和林",
+      "trad": "哈拉和林",
+      "pinyin": "Halahelin",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "哈剌和林",
+      "trad": "哈剌和林",
+      "pinyin": "Halahelin",
+      "alias": true,
+      "note": "元朝的写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1402,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8238,
+          47.1975
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-halahelin"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "蒙古国哈拉和林",
+    "note": "红圈标的是哈拉和林"
+  },
+  "notes": "元朝以前蒙古帝国的都城，元朝皇帝退回漠北以后又靠它立足。1370 年扩廓帖木儿在甘肃大败，「擴廓走和林」（《明史·太祖本纪二》）；1372 年徐达、李文忠等分三路北伐，目标就是这里，徐达那一路打败了。城从哪年起荒废待考，这里先写到鬼力赤改称鞑靼可汗的 1402 年。坐标取 Wikidata Q62677。",
+  "sources": [
+    "wikidata",
+    "zhwiki-halahelin",
+    "mingshi-2",
+    "mingshi-126"
+  ]
+}

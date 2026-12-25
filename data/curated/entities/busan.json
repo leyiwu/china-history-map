@@ -1,0 +1,61 @@
+{
+  "id": "busan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "釜山",
+      "trad": "釜山",
+      "pinyin": "Fushan",
+      "begin": 1392,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "釜山镇",
+      "trad": "釜山鎮",
+      "pinyin": "Fushan Zhen",
+      "alias": true,
+      "note": "《明史》的写法",
+      "begin": 1392,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.0756,
+          35.1794
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-320"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "韩国釜山广域市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaoxian-wangchao",
+      "begin": 1392,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-320"
+      ]
+    }
+  ],
+  "notes": "朝鲜东南角的港口，日本军队上岸的地方。万历二十年（1592）四月十三日，丰臣秀吉的军队在这里登陆，不到一个月就打下王京（今首尔），朝鲜向明朝求援。日军直到 1598 年才从这一带全部撤走。坐标取 Wikidata Q16520。",
+  "sources": [
+    "wikidata",
+    "mingshi-320",
+    "zhwiki-fushanzhen"
+  ]
+}

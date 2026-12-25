@@ -1,0 +1,33 @@
+{
+  "id": "shimenguan-yunnan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "石门关",
+      "trad": "石門關",
+      "pinyin": "Shimenguan",
+      "begin": 1382,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "modern": {
+    "name": "云南丽江、玉龙一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yunnan-buzhengsi",
+      "begin": 1382,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili7"
+      ]
+    }
+  ],
+  "notes": "云南丽江西边通吐蕃的关，《明史·地理志七》写在通安州下：「西有石門關巡檢司」；《明史·云南土司二》却说是巨津州的：1385 年「巨津土酋阿奴聰叛，劫石門關，千戶浦泉戰死」，又说「石門關，與西番接境」。两处离得不近，到底在哪里待考，地图上没有画。",
+  "sources": [
+    "mingshi-dili7",
+    "mingshi-314"
+  ]
+}

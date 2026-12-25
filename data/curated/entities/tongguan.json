@@ -9,6 +9,23 @@
       "begin": 196,
       "end": 280,
       "level": "关"
+    },
+    {
+      "name": "潼关",
+      "trad": "潼關",
+      "pinyin": "Tongguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "潼关卫",
+      "trad": "潼關衛",
+      "pinyin": "Tongguan Wei",
+      "alias": true,
+      "note": "驻在关城的卫，不归陕西管，直属京师的中军都督府",
+      "begin": 1376,
+      "end": 1644
     }
   ],
   "states": [
@@ -27,14 +44,45 @@
         "wikidata",
         "zhwiki-tongguan"
       ]
+    },
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.286,
+          34.606
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
     }
   ],
   "modern": {
     "name": "陕西潼关县秦东镇北"
   },
-  "notes": "据维基百科「潼关」条，始建于东汉建安元年（196 年）。建安十六年（211 年）马超、韩遂「屯潼關」，曹操西征（《三国志·武帝纪》）。 坐标依据：Wikidata Q6757995。",
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "notes": "据维基百科「潼关」条，始建于东汉建安元年（196 年）。建安十六年（211 年）马超、韩遂「屯潼關」，曹操西征（《三国志·武帝纪》）。 坐标依据：Wikidata Q6757995。 明代：从河南进陕西的大门，黄河在这里拐弯向东。《明史·地理志三》华阴县：「東有潼關。洪武七年置潼關守禦千戶所。九年十一月升爲衛」；《读史方舆纪要》卷五十四说洪武三年（1370）就设了卫，待考。1368 年四月冯胜打下潼关，明军才进得了陕西。1638 年十月洪承畴、曹变蛟「大破賊於潼關南原，李自成以數騎遁」；1643 年十月「李自成陷潼關，督師尚書孫傳庭死之」，西安跟着失守（《明史·庄烈帝本纪二》）。",
   "sources": [
     "wikidata",
-    "zhwiki-tongguan"
+    "zhwiki-tongguan",
+    "mingshi-dili3",
+    "fyjy-54",
+    "mingshi-2",
+    "mingshi-24"
   ]
 }

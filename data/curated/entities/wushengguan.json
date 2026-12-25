@@ -1,0 +1,91 @@
+{
+  "id": "wushengguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "武阳关",
+      "trad": "武陽關",
+      "pinyin": "Wuyangguan",
+      "begin": 1376,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "武胜关",
+      "trad": "武勝關",
+      "pinyin": "Wushengguan",
+      "alias": true,
+      "note": "今名；《明史》说「一名武勝關」",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "礼山关",
+      "trad": "禮山關",
+      "pinyin": "Lishanguan",
+      "alias": true,
+      "note": "又名，见《明史》",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "大隧",
+      "trad": "大隧",
+      "pinyin": "Dasui",
+      "alias": true,
+      "note": "春秋时的名字，见《读史方舆纪要》",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "义阳三关",
+      "trad": "義陽三關",
+      "pinyin": "Yiyang Sanguan",
+      "alias": true,
+      "nearby": true,
+      "note": "武阳、平靖、黄岘三座关的合称",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0211,
+          31.7886
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北广水市和河南信阳市交界的武胜关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "河南信阳到湖广应山之间的关，今天京广铁路从这里穿过。《明史·地理志五》应山县：「又東北有武陽關，一名武勝關，又名禮山關，亦義陽三關之一」。正德年间「流寇入境，三關皆爲要地」（《读史方舆纪要》卷七十七）。坐标取 Wikidata Q11124846。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5",
+    "fyjy-77",
+    "zhwiki-wushengguan"
+  ]
+}

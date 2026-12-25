@@ -1,0 +1,81 @@
+{
+  "id": "loushanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "娄山关",
+      "trad": "婁山關",
+      "pinyin": "Loushanguan",
+      "begin": 1372,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "娄关",
+      "trad": "婁關",
+      "pinyin": "Louguan",
+      "alias": true,
+      "note": "又名",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
+      "name": "太平关",
+      "trad": "太平關",
+      "pinyin": "Taipingguan",
+      "alias": true,
+      "note": "又名，见《读史方舆纪要》",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
+      "name": "楼山关",
+      "trad": "樓山關",
+      "pinyin": "Loushanguan",
+      "alias": true,
+      "note": "又一种写法，见《读史方舆纪要》",
+      "begin": 1372,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8508,
+          28.0279
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-247"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州遵义市汇川区和桐梓县交界的娄山关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-247"
+      ]
+    }
+  ],
+  "notes": "播州土司的北大门，在大娄山的山脊上。万历二十八年（1600）明军分八路打播州，杨应龙在这里「設木關十三座，排柵置深坑，百險俱備」；刘𬘩分兵抄到关后，自己从正面往上打，「奪其關」，接着直抵海龙囤（《明史·刘𬘩传》）。这里「萬峰插天，叢箐中一徑才數尺」。坐标取 OpenStreetMap 上的娄山关垭口。",
+  "sources": [
+    "osm",
+    "mingshi-247",
+    "mingshi-228",
+    "fyjy-70",
+    "zhwiki-loushanguan"
+  ]
+}

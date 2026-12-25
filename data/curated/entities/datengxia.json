@@ -1,0 +1,74 @@
+{
+  "id": "datengxia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "大藤峡",
+      "trad": "大藤峽",
+      "pinyin": "Datengxia",
+      "begin": 1368,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "断藤峡",
+      "trad": "斷藤峽",
+      "pinyin": "Duantengxia",
+      "alias": true,
+      "note": "成化元年（1465）韩雍打下以后改的名",
+      "begin": 1465,
+      "end": 1644
+    },
+    {
+      "name": "永通峡",
+      "trad": "永通峽",
+      "pinyin": "Yongtongxia",
+      "alias": true,
+      "note": "正德年间陈金改的名",
+      "begin": 1517,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.815,
+          23.485
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西桂平市和武宣县之间的黔江峡谷"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "黔江在这里穿过几百里的大山，两岸是瑶人的山寨。「峽中有大藤如鬥，延亙兩崖，勢如徒杠，蠻眾蟻渡，號大藤峽」（《明史·广西土司一》）。成化元年（1465）韩雍、赵辅大举进攻，打下三百多座寨子，砍断大藤，「改名峽曰「斷藤」」（《明史·宪宗本纪一》）。后来又乱过几次，正德、嘉靖年间陈金、王守仁先后来过。《明史·地理志六》武宣县：「東南有大藤峽，後名永通峽」。峡长几十公里，圆点标在中段的江边。",
+  "sources": [
+    "mingshi-dili6",
+    "natural-earth-rivers",
+    "mingshi-317",
+    "mingshi-13",
+    "fyjy-108"
+  ]
+}

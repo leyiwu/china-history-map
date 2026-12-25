@@ -1,0 +1,53 @@
+{
+  "id": "dusongguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "独松关",
+      "trad": "獨松關",
+      "pinyin": "Dusongguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.7068,
+          30.5711
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-89"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江安吉县独松关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-89"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "杭州西北的关，从安徽广德经安吉翻山到杭州走这里。《读史方舆纪要》卷八十九：「東南則直走臨安，西北則道安吉趨廣德，爲江、浙二境步騎爭逐之交」。1129 年金兵从这里过，见没有人守，兀术说：「南朝若以羸兵數百守關，吾豈得渡哉？」1275 年元军又破了独松关，临安震动。关门今天还在。坐标取 Wikidata Q17040081。",
+  "sources": [
+    "wikidata",
+    "fyjy-89",
+    "zhwiki-dusongguan"
+  ]
+}

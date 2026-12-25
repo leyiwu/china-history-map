@@ -1,0 +1,66 @@
+{
+  "id": "shanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "杉关",
+      "trad": "杉關",
+      "pinyin": "Shanguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "杉岭",
+      "trad": "杉嶺",
+      "pinyin": "Shan Ling",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的山",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.124,
+          27.4492
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "福建光泽县止马镇杉关村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "fujian-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "江西建昌翻山进福建的关口。《明史·地理志六》光泽县：「西北有杉嶺，杉關在其上，與江西南城縣接界」；《读史方舆纪要》卷八十六说它是「江、閩之通道，戰守之巨防也」。1367 年冬胡美、何文辉从江西打福建，「度杉關，入光澤，徇邵武、建陽，直趨建寧」（《明史·何文辉传》）。坐标取 OpenStreetMap 上的杉关山口。",
+  "sources": [
+    "osm",
+    "mingshi-dili6",
+    "fyjy-86",
+    "mingshi-129",
+    "mingshi-134",
+    "zhwiki-shanguan"
+  ]
+}

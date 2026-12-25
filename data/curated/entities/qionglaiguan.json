@@ -1,0 +1,62 @@
+{
+  "id": "qionglaiguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "邛崃关",
+      "trad": "邛崍關",
+      "pinyin": "Qionglaiguan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "大关",
+      "trad": "大關",
+      "pinyin": "Daguan",
+      "alias": true,
+      "note": "当时的俗名，见《读史方舆纪要》",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.68,
+          29.66
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili4",
+        "fyjy-72"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川荥经县西、大相岭一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "从雅州翻山去黎州、西昌的关口。《明史·地理志四》荣经县：「西有大關山，邛崍關在焉」；《读史方舆纪要》卷七十二：「縣西八十里。今曰大關，隋大業十年置，爲控扼番、戎之要隘」。位置是按县城往西的里数、沿着古道推的，待考。",
+  "sources": [
+    "mingshi-dili4",
+    "fyjy-72"
+  ]
+}

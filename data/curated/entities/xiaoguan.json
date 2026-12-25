@@ -1,0 +1,55 @@
+{
+  "id": "xiaoguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "萧关",
+      "trad": "蕭關",
+      "pinyin": "Xiaoguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.2975,
+          35.6933
+        ]
+      },
+      "precision": "disputed",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-xiaoguan"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "宁夏泾源县瓦亭一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "关中北边的古关，唐诗里常见，古时和武关、大散关、函谷关合称「四塞」。汉、唐、宋的萧关不在一处，都在今天固原境内（据维基百科）。《明史·地理志三》只在镇原县下提了一句「西北有蕭關」，《读史方舆纪要》卷五十二说在县西北一百四十里。洪武二年（1369）徐达打下兰州以后，「還出蕭關，下平涼」（《明史·徐达传》）。图上的点取固原东南的瓦亭（Wikidata Q10513914），只是几种说法里的一种，待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "zhwiki-xiaoguan",
+    "fyjy-52",
+    "mingshi-125"
+  ]
+}

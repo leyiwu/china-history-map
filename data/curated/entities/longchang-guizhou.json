@@ -1,0 +1,82 @@
+{
+  "id": "longchang-guizhou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "龙场",
+      "trad": "龍場",
+      "pinyin": "Longchang",
+      "begin": 1384,
+      "end": 1644,
+      "level": "驿站"
+    },
+    {
+      "name": "龙场驿",
+      "trad": "龍場驛",
+      "pinyin": "Longchang Yi",
+      "alias": true,
+      "note": "驿名",
+      "begin": 1384,
+      "end": 1644
+    },
+    {
+      "name": "阳明洞",
+      "trad": "陽明洞",
+      "pinyin": "Yangming Dong",
+      "alias": true,
+      "nearby": true,
+      "note": "王守仁住过的山洞，在龙场旁边的龙冈山",
+      "begin": 1508,
+      "end": 1644
+    },
+    {
+      "name": "修文",
+      "trad": "修文",
+      "pinyin": "Xiuwen",
+      "alias": true,
+      "note": "今名",
+      "begin": 1384,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1384,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.5938,
+          26.8426
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-121"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省修文县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-121"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "王守仁悟道的地方。1506 年他得罪了太监刘瑾，「謫貴州龍場驛丞。龍場萬山叢薄，苗、僚雜居」；在这里「忽悟格物致知，當自求諸心，不當求諸事物」（《明史·王守仁传》），后来叫龙场悟道。水西女土司奢香开的九个驿站，就叫龙场九驿。《读史方舆纪要》卷一百二十一：「龍場驛在府西北五十五里」。坐标取今天的修文县城（Wikidata Q1339828）。",
+  "sources": [
+    "wikidata",
+    "fyjy-121",
+    "mingshi-195",
+    "mingshi-316"
+  ]
+}

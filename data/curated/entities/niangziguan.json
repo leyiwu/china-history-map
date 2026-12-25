@@ -1,0 +1,72 @@
+{
+  "id": "niangziguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "娘子关",
+      "trad": "娘子關",
+      "pinyin": "Niangziguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "苇泽关",
+      "trad": "葦澤關",
+      "pinyin": "Weize Guan",
+      "alias": true,
+      "note": "《明史》里的名字",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "承天镇",
+      "trad": "承天鎮",
+      "pinyin": "Chengtian Zhen",
+      "alias": true,
+      "note": "明代驻兵用的名字，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.878,
+          37.967
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山西平定县娘子关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "notes": "太行山里的关口，山西通真定的一条路。《明史·地理志二》平定州叫它苇泽关：「葦澤、盤石二關在縣東北，俱接井陘縣界」；《读史方舆纪要》卷四十：「即唐之承天軍，俗曰娘子關，以妬女祠而名」。嘉靖二十一年（1542）「增置官兵」（卷十四）。今天常说这个名字来自唐朝平阳公主的娘子军，《纪要》不是这样讲的。坐标取 Wikidata Q1729497。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "fyjy-40",
+    "fyjy-14",
+    "zhwiki-niangziguan"
+  ]
+}

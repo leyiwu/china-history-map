@@ -1,0 +1,63 @@
+{
+  "id": "raofengguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "饶风关",
+      "trad": "饒風關",
+      "pinyin": "Raofengguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "饶风岭",
+      "trad": "饒風嶺",
+      "pinyin": "Raofeng Ling",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的山",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1587,
+          33.1685
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西石泉县饶峰镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "汉中东边的关口，从商洛、安康往汉中去的路从这里过。《明史·地理志三》西乡县：「東有饒風嶺，有關」；石泉县有饶风岭巡检司，「本治縣東遲河口，後遷下饒風鋪」。南宋绍兴三年（1133）金兵想从这里绕进四川，吴玠「自河池日夜馳三百里至饒風」来守，最后还是被人抄小路翻到了背后（《读史方舆纪要》卷五十六）。坐标取今天的饶峰镇（Wikidata Q13841566）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "fyjy-56"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "xueshanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "雪山关",
+      "trad": "雪山關",
+      "pinyin": "Xueshanguan",
+      "begin": 1381,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1381,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.585,
+          27.785
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "fyjy-123"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川叙永县南、赤水河北岸的山上"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-123"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "四川永宁到贵州的大路上的山口，下了山就是赤水卫。《读史方舆纪要》卷一百二十三赤水卫：「雪山關，在衛北雪山上」。《明史·地理志》没有写这一处，它说的雪山关在云南丽江的巨津州。位置取赤水卫和摩尼所之间的山，待考。",
+  "sources": [
+    "fyjy-123",
+    "mingshi-dili7"
+  ]
+}

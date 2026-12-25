@@ -1,0 +1,75 @@
+{
+  "id": "meiguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "梅关",
+      "trad": "梅關",
+      "pinyin": "Meiguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "横浦关",
+      "trad": "橫浦關",
+      "pinyin": "Hengpuguan",
+      "alias": true,
+      "note": "秦汉时的名字，见《读史方舆纪要》",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "梅岭",
+      "trad": "梅嶺",
+      "pinyin": "Meiling",
+      "alias": true,
+      "nearby": true,
+      "note": "大庾岭的别名，关在岭上",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3405,
+          25.3373
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西大余县和广东南雄市交界的梅关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "江西翻大庾岭进广东的关，南北客货走的大路。《明史·地理志四》大庾县：「西南有大庾嶺，五嶺之一，亦名梅嶺，上有關曰梅關」。岭上的石路相传是唐朝张九龄开的，「舊時嶺上多梅，故庾嶺亦曰梅嶺，關曰梅關。今梅廢而關名如故，有官軍戍守」（《读史方舆纪要》卷一百）。坐标取 Wikidata Q4739183。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "mingshi-dili6",
+    "fyjy-100",
+    "zhwiki-meiguan"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "qimeishan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "齐眉山",
+      "trad": "齊眉山",
+      "pinyin": "Qimeishan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.42,
+          33.43
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "fyjy-21"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省灵璧县西南一带"
+  },
+  "prominence": 4,
+  "notes": "靖难之役的战场。建文四年（1402）四月，徐辉祖、平安等「敗燕兵於齊眉山，斬其將李斌，燕兵懼，謀北歸」；这时朝廷误听燕兵已经退走，把徐辉祖调了回去，几天后剩下的军队就在灵璧大败（《明史·恭闵帝本纪》）。《读史方舆纪要》卷二十一：「在縣西南三十里。山開八字，如列眉然」。它把这一仗写在建文三年，和《明史》不合，这里照《明史》。位置是按里数推的。河北易县另有一座齐眉山，1401 年也打过仗，不是这里。",
+  "sources": [
+    "fyjy-21",
+    "mingshi-4",
+    "mingshi-144"
+  ]
+}

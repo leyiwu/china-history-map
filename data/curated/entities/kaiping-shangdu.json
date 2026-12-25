@@ -1,0 +1,62 @@
+{
+  "id": "kaiping-shangdu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "开平",
+      "trad": "開平",
+      "pinyin": "Kaiping",
+      "begin": 1369,
+      "end": 1430,
+      "level": "卫城"
+    },
+    {
+      "name": "上都",
+      "trad": "上都",
+      "pinyin": "Shangdu",
+      "alias": true,
+      "note": "元朝的夏都",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "元上都",
+      "trad": "元上都",
+      "pinyin": "Yuan Shangdu",
+      "alias": true,
+      "note": "今天遗址的名字",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1369,
+      "end": 1430,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1852,
+          42.358
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1",
+        "zhwiki-yuanshangdu"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "内蒙古正蓝旗元上都遗址",
+    "note": "红圈标的是元上都遗址"
+  },
+  "notes": "元朝皇帝夏天住的都城。洪武二年（1369）明军打下来，改叫开平，设卫驻兵，是北边最远的一座城。运粮太难，宣德五年（1430）把卫撤到独石堡（《明史·地理志一》：「宣德五年遷治獨石堡」），城就荒了。后来的开平卫见**独石**的详情卡。今天遗址还在，是世界遗产。坐标取 Wikidata Q471765。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "mingshi-91",
+    "zhwiki-yuanshangdu"
+  ]
+}

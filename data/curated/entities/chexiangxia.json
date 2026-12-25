@@ -1,0 +1,31 @@
+{
+  "id": "chexiangxia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "车箱峡",
+      "trad": "車箱峽",
+      "pinyin": "Chexiangxia",
+      "begin": 1369,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "车厢峡",
+      "trad": "車廂峽",
+      "pinyin": "Chexiangxia",
+      "alias": true,
+      "note": "今天常见的写法",
+      "begin": 1369,
+      "end": 1644
+    }
+  ],
+  "modern": {
+    "name": "陕西安康、汉中一带"
+  },
+  "notes": "崇祯七年（1634）陈奇瑜把李自成等人堵在这条山沟里，他们假装投降，出了山口又反了。《明史·庄烈帝本纪一》只写「興安之車箱峽」；今天有平利、汉滨、汉中几种说法，也有学者怀疑这件事本身。位置待考，地图上没有画。",
+  "sources": [
+    "mingshi-23",
+    "zhwiki-chexiangxia"
+  ]
+}

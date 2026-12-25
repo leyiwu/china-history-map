@@ -1,0 +1,53 @@
+{
+  "id": "pyongyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平壤",
+      "trad": "平壤",
+      "pinyin": "Pingrang",
+      "begin": 1392,
+      "end": 1644,
+      "level": "城"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.7475,
+          39.0167
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-320"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "朝鲜平壤市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaoxian-wangchao",
+      "begin": 1392,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-320"
+      ]
+    }
+  ],
+  "notes": "高句丽的旧都，援朝战争里明军打赢的头一座城。1592 年七月，辽东副总兵祖承训来攻，打败；第二年正月，李如松带大军攻城，「將士無不一當百，遂克之」，小西行长连夜渡过大同江逃走（《明史·李如松传》）。坐标取 Wikidata Q18808。",
+  "sources": [
+    "wikidata",
+    "mingshi-320",
+    "mingshi-238",
+    "mingshi-20"
+  ]
+}

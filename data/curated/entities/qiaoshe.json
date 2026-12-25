@@ -1,0 +1,63 @@
+{
+  "id": "qiaoshe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "樵舍",
+      "trad": "樵舍",
+      "pinyin": "Qiaoshe",
+      "begin": 1519,
+      "end": 1644,
+      "level": "驿站"
+    },
+    {
+      "name": "樵舍驿",
+      "trad": "樵舍驛",
+      "pinyin": "Qiaoshe Yi",
+      "alias": true,
+      "note": "驿名",
+      "begin": 1519,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1519,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9846,
+          28.8498
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "fyjy-84"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省南昌市新建区樵舍镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1519,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-84"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "赣江边的驿站，宁王朱宸濠在这里被活捉。1519 年他从南昌起兵，王守仁趁虚打下南昌；宁王退到这里，把船连成方阵，第二天王守仁「以小舟載薪，乘風縱火」，宁王换船逃跑时被抓，前后只有三十五天（《明史·王守仁传》）。《读史方舆纪要》卷八十四：「樵舍驛，府西北六十里」，设有巡检司。坐标取今天的樵舍镇（Wikidata Q11121756）。",
+  "sources": [
+    "wikidata",
+    "fyjy-84",
+    "mingshi-195",
+    "mingshi-16"
+  ]
+}

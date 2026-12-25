@@ -2,13 +2,16 @@
 
 输入：
   - data/raw/natural-earth/ne_10m_rivers_lake_centerlines.zip：今天的河道（公有领域，见该目录 README）
+  - data/raw/osm/rivers/*.json：上面没有的河，今天的河道取自 OpenStreetMap（ODbL，怎么下载见 data/raw/osm/README.md）
   - data/curated/entities/*.json：1582 年的城和关口在哪里。河经过城边的地方画得细一些；「从城的哪一边过」也从城的位置量
 输出：
   - data/curated/generated/rivers-1582.geojson：一条河一个要素，编号就是记录的 id；
     properties.changes 写明线是怎么画出来的，显示在详情卡里；大河另有 properties.nameSpots：打开全国图时名字写在哪几处
+  - data/curated/generated/rivers-osm-1582.geojson：用到 OpenStreetMap 的河，写法一样，单放一个文件（改编自 OpenStreetMap，也用 ODbL）
 
 做法（每条河用哪几段，写在 RIVERS 里）：
-  1. ne()：按编号取出今天的河道，从起点沿着线走到终点。河道在数据里是断开、分叉的，断开的接上，分叉的走最短的一条
+  1. ne()：按编号取出今天的河道，从起点沿着线走到终点。河道在数据里是断开、分叉的，断开的接上，分叉的走最短的一条；
+     osm()：一样，只是取自 OpenStreetMap，按文件名取
   2. 今天的数据缺一截的，或者明代走得明显不一样的，用几个点连；依据写在每条河的 why 和记录的说明里
   3. sides：《明史·地理志》写明河在城的哪一边，今天的河道数据太粗、画到了另一边的，改成从那一边绕过去；
      离城不到 1.1 公里的，也在原来的那一边绕开一点，免得线穿过城的圆点
@@ -32,7 +35,9 @@ from shapely.geometry import LineString, Point, shape
 ROOT = Path(__file__).resolve().parent.parent
 ENT = ROOT / "data/curated/entities"
 RAW = ROOT / "data/raw/natural-earth"
+RAW_OSM = ROOT / "data/raw/osm/rivers"
 OUT = ROOT / "data/curated/generated/rivers-1582.geojson"
+OUT_OSM = ROOT / "data/curated/generated/rivers-osm-1582.geojson"
 NAME = "ne_10m_rivers_lake_centerlines"
 YEAR = 1582
 
@@ -53,6 +58,11 @@ BEARING = {"北": 0, "东北": 45, "东": 90, "东南": 135, "南": 180, "西南
 def ne(ids, start, end):
     """今天的河道：编号、起点、终点"""
     return {"ids": ids, "start": start, "end": end}
+
+
+def osm(name, start, end):
+    """今天的河道，Natural Earth 没有的：data/raw/osm/rivers/ 里的文件名、起点、终点"""
+    return {"ids": [f"osm:{name}"], "start": start, "end": end}
 
 
 def by(town, way, km=PASS_KM):
@@ -199,12 +209,16 @@ RIVERS = {
     # 和澜沧江并排往南流：线倒过来存，名字就写在西边，不夹在两条河中间
     "lujiang-ming": {"line": [ne([1159112449], (98.72, 27.60), (98.72, 23.28))], "back": True},
     "wusongjiang-ming": {"line": [ne([1159123017], (120.63, 31.13), (121.51, 31.39))]},
+    "luquhe-ming": {"line": [ne([1159110651], (109.13, 48.68), (117.06, 48.76))]},
+    "lijiang-ming": {"line": [osm("桂江", (110.446, 25.891), (111.31, 23.468))]},
 }
 
 
 def load_rivers():
     """今天的河道，编号 → 一段或几段坐标"""
     want = {i for r in RIVERS.values() for p in r["line"] if isinstance(p, dict) and "ids" in p for i in p["ids"]}
+    from_osm = {i for i in want if isinstance(i, str)}
+    want -= from_osm
     with zipfile.ZipFile(RAW / f"{NAME}.zip") as z:
         z.extractall(RAW / "_unzipped")
     out = {}
@@ -215,6 +229,11 @@ def load_rivers():
             out[i] = [[(round(x, 5), round(y, 5)) for x, y in p.coords] for p in getattr(g, "geoms", [g])]
     if want - set(out):
         raise SystemExit(f"今天的河道数据里没有这些编号：{sorted(want - set(out))}")
+    for i in from_osm:
+        f = RAW_OSM / f"{i[4:]}.json"
+        if not f.exists():
+            raise SystemExit(f"缺少 {f.relative_to(ROOT)}：怎么下载见 data/raw/osm/README.md")
+        out[i] = [[(round(v["lon"], 5), round(v["lat"], 5)) for v in w["geometry"]] for w in json.loads(f.read_text(encoding="utf-8"))["elements"]]
     return out
 
 
@@ -353,7 +372,7 @@ def name_spots(line, spots):
 
 
 def main():
-    today, towns, features, wrong = load_rivers(), load_towns(), [], []
+    today, towns, features, features_osm, wrong = load_rivers(), load_towns(), [], [], []
     for rid, r in RIVERS.items():
         line, raw, fixed, moved = [], [], set(), []
         for p in r["line"]:
@@ -381,12 +400,15 @@ def main():
                 moved.append(at)
         line = smooth(line, fixed, towns) + r.get("exact", [])
         worst = math.ceil(off_by(raw, line, moved))
-        said = [f"照今天的河道画（Natural Earth 1:10m，公有领域），小弯抹平了，和今天的河道最多差约 {worst} 公里"]
+        ids = [i for p in r["line"] if isinstance(p, dict) for i in p.get("ids", [])]
+        uses_osm, uses_ne = any(isinstance(i, str) for i in ids), any(not isinstance(i, str) for i in ids)
+        data = "、".join(["Natural Earth 1:10m，公有领域"] * uses_ne + ["© OpenStreetMap contributors，ODbL"] * uses_osm)
+        said = [f"照今天的河道画（{data}），小弯抹平了，和今天的河道最多差约 {worst} 公里"]
         if asked:
             said.append("今天的数据太粗、画到城的另一边去的，照《明史·地理志》说的方位挪过来：" + "、".join(f"{towns[t][0]}城{w}" for t, w in asked.items()))
         if r.get("why"):
             said.append(r["why"].rstrip("。"))
-        features.append({
+        (features_osm if uses_osm else features).append({
             "type": "Feature", "id": rid,
             "properties": {"changes": "。".join(said) + "。", **({"nameSpots": name_spots(line, r["names"])} if "names" in r else {})},
             "geometry": {"type": "LineString", "coordinates": [list(p) for p in (line[::-1] if r.get("back") else line)]},
@@ -406,8 +428,9 @@ def main():
         print(f"{rid:20s}{sum(map(len, raw)):5d} 点 → {len(line):3d} 点，最多差 {worst} 公里；河在城的哪一边、几公里：{'，'.join(rows) or '附近没有城'}")
     if wrong:
         raise SystemExit("画错了边：\n  " + "\n  ".join(wrong))
-    OUT.write_text(json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False), encoding="utf-8")
-    print(f"{len(features)} 条河 → {OUT.relative_to(ROOT)}，{OUT.stat().st_size / 1000:.0f} KB")
+    for out, fs in ((OUT, features), (OUT_OSM, features_osm)):
+        out.write_text(json.dumps({"type": "FeatureCollection", "features": fs}, ensure_ascii=False), encoding="utf-8")
+        print(f"{len(fs)} 条河 → {out.relative_to(ROOT)}，{out.stat().st_size / 1000:.0f} KB")
 
 
 if __name__ == "__main__":

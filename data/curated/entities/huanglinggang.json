@@ -1,0 +1,65 @@
+{
+  "id": "huanglinggang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "黄陵冈",
+      "trad": "黃陵岡",
+      "pinyin": "Huanglinggang",
+      "begin": 1368,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "黄陵岗",
+      "trad": "黃陵崗",
+      "pinyin": "Huanglinggang",
+      "alias": true,
+      "note": "另一种写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.13,
+          34.9
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili3",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省兰考县和山东省曹县交界处"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "弘治、正德年间黄河几次决口的地方。从这里冲出去的水直奔张秋，切断运河；刘大夏先堵住张秋，弘治八年（1495）正月再堵这里的决口，「其廣九十餘丈」，黄河从此往南走徐州、入淮河（《明史·河渠志一》）。正德八年（1513）又决过一次。《明史·地理志三》仪封县：「東北有黃陵岡，大河舊經其下，入曹縣界」。位置照《读史方舆纪要》卷四十七说的「縣東北五十里」推的。",
+  "sources": [
+    "mingshi-dili3",
+    "mingshi-dili2",
+    "mingshi-83",
+    "fyjy-47",
+    "mingshi-16"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "mulingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "穆陵关",
+      "trad": "穆陵關",
+      "pinyin": "Mulingguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "大岘山",
+      "trad": "大峴山",
+      "pinyin": "Daxian Shan",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的山",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7088,
+          36.146
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东沂水县和临朐县交界的关顶村"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shandong-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili2"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "从青州翻山往南去沂州的关，春秋时就是齐国的南界，齐长城从这里过。《明史·地理志二》临朐县：「又有大峴山，上有穆陵關巡檢司」；《读史方舆纪要》卷三十说左右的山岭「峻狹僅容一軌，故爲齊南天險」。东晋末年刘裕北伐南燕，南燕没有守这里，他过了山「舉手指天，喜形於色」。坐标取 OpenStreetMap 上的关顶村。",
+  "sources": [
+    "osm",
+    "mingshi-dili2",
+    "fyjy-30"
+  ]
+}

@@ -18,6 +18,23 @@
       "end": 280,
       "alias": true,
       "showOnMap": false
+    },
+    {
+      "name": "剑门关",
+      "trad": "劍門關",
+      "pinyin": "Jianmenguan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "剑阁",
+      "trad": "劍閣",
+      "pinyin": "Jiange",
+      "alias": true,
+      "note": "山间的栈道，也用来叫这个关",
+      "begin": 1371,
+      "end": 1644
     }
   ],
   "states": [
@@ -36,14 +53,44 @@
         "wikidata",
         "zhwiki-jianmenguan"
       ]
+    },
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.5633,
+          32.215
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
     }
   ],
   "modern": {
     "name": "四川剑阁县剑门关镇"
   },
-  "notes": "据维基百科「剑门关」条，三国时诸葛亮在此依山设关。此处标的是地点，设关年代待考。景耀六年（263 年）姜维「退保劍閣以拒會」（《三国志·姜维传》）。 坐标依据：Wikidata Q6191827。",
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "notes": "据维基百科「剑门关」条，三国时诸葛亮在此依山设关。此处标的是地点，设关年代待考。景耀六年（263 年）姜维「退保劍閣以拒會」（《三国志·姜维传》）。 坐标依据：Wikidata Q6191827。 明代：四川北边的大门。《明史·地理志四》剑州说，大剑山「西北接小劍山，飛閣通衢，謂之劍閣，有大、小劍門關在其上」。洪武末年关撤掉了，正德十三年（1518）「復修關門，建公館」，嘉靖二十一年（1542）重新立关，派百户带兵守（《读史方舆纪要》卷六十八）。1637 年十月李自成入川，几天里连下昭化、剑州、梓潼（《明史·庄烈帝本纪一》）。",
   "sources": [
     "wikidata",
-    "zhwiki-jianmenguan"
+    "zhwiki-jianmenguan",
+    "mingshi-dili4",
+    "fyjy-68",
+    "mingshi-23"
   ]
 }

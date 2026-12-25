@@ -1,0 +1,54 @@
+{
+  "id": "kunlunguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "昆仑关",
+      "trad": "崑崙關",
+      "pinyin": "Kunlunguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.681,
+          23.0951
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广西南宁市兴宁区和宾阳县交界的昆仑关"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "从宾州到南宁的大路上的关。《明史·地理志六》宣化县：「東有崑崙山，上有崑崙關」。宋仁宗时侬智高占了南宁，狄青带兵到这里，「元夜於軍中會飲，引兵先度關，大敗賊兵」（《读史方舆纪要》卷一百十）；《纪要》又说关旁边小路很多，光守着关不够。坐标取 OpenStreetMap 上的昆仑关。",
+  "sources": [
+    "osm",
+    "mingshi-dili6",
+    "fyjy-110",
+    "zhwiki-kunlunguan"
+  ]
+}

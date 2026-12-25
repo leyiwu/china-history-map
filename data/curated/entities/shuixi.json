@@ -1,0 +1,82 @@
+{
+  "id": "shuixi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "水西",
+      "trad": "水西",
+      "pinyin": "Shuixi",
+      "begin": 1372,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "慕俄格",
+      "trad": "慕俄格",
+      "pinyin": "Mu'ege",
+      "alias": true,
+      "note": "彝语名字的音译，据维基百科",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
+      "name": "安氏土司",
+      "trad": "安氏土司",
+      "pinyin": "Anshi Tusi",
+      "alias": true,
+      "note": "水西的土司姓安",
+      "begin": 1372,
+      "end": 1644
+    },
+    {
+      "name": "大方",
+      "trad": "大方",
+      "pinyin": "Dafang",
+      "alias": true,
+      "note": "今名",
+      "begin": 1372,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1372,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.6054,
+          27.1467
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-shuixi"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省大方县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guizhou-buzhengsi",
+      "begin": 1413,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-316"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "贵州最大的土司安氏的老家。安氏世代做贵州宣慰使，衙门设在贵阳城里，「非有公事不得擅還水西」；另一家宋氏管水东（《明史·贵州土司》）。洪武年间女土司奢香开山修路，设了龙场等九个驿站。隆庆四年（1570）起安国亨争权动兵，闹到万历五年（1577）才了结，朝廷革了他的职，让他儿子接任。天启二年（1622）安邦彦在这里起兵反明，从二月起围贵阳，到年底才解围。《读史方舆纪要》卷一百二十三：「水西宣慰司。在貴陽府西北二百里。土酋安氏世守其地」。坐标取今天的大方县城（Wikidata Q1157124）。",
+  "sources": [
+    "wikidata",
+    "zhwiki-shuixi",
+    "mingshi-316",
+    "fyjy-123",
+    "mingshi-22"
+  ]
+}

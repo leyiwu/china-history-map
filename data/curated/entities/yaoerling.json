@@ -1,0 +1,55 @@
+{
+  "id": "yaoerling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "鹞儿岭",
+      "trad": "鷂兒嶺",
+      "pinyin": "Yaoerling",
+      "begin": 1449,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1449,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.04,
+          40.51
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-dili1",
+        "fyjy-17"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省张家口市下花园区一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1449,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "土木堡之变前一天的战场。1449 年八月，明英宗从宣府往回走，瓦剌兵从后面追上来，成国公朱勇、永顺伯薛绶去救，「至鷂兒嶺遇伏，全軍盡覆」（《明史·英宗前纪》），《朱勇传》说「所帥五萬騎皆沒」。第二天大军就在土木堡被围。《明史·地理志一》保安州：「西北有磨笄山，亦曰雞鳴山，又有鷂兒嶺」；《读史方舆纪要》卷十七：「州西北四十里」。位置照这个里数推的。",
+  "sources": [
+    "mingshi-dili1",
+    "fyjy-17",
+    "mingshi-10",
+    "mingshi-145"
+  ]
+}

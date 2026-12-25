@@ -1,0 +1,62 @@
+{
+  "id": "dongsheng-wei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东胜卫",
+      "trad": "東勝衛",
+      "pinyin": "Dongsheng Wei",
+      "begin": 1371,
+      "end": 1449,
+      "level": "卫城"
+    },
+    {
+      "name": "东胜",
+      "trad": "東勝",
+      "pinyin": "Dongsheng",
+      "alias": true,
+      "note": "元朝的东胜州，明初改卫",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "托克托",
+      "trad": "托克托",
+      "pinyin": "Tuoketuo",
+      "alias": true,
+      "note": "今名",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1449,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.191,
+          40.2745
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2",
+        "zhwiki-dongshengwei"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "内蒙古托克托县",
+    "note": "红圈标的是今天的托克托县城"
+  },
+  "notes": "黄河拐弯处的要塞，明初守河套的前哨。洪武四年（1371）废东胜州设卫，1392 年分成五个卫。《明史·兵志三》说成祖「以東勝孤遠難守，調左衛於永平，右衛於遵化，而墟其地」；《明史·地理志二》：「正統三年九月復置，後仍廢」。东胜一放弃，河套就空了出来，后来成了蒙古人的地方。哪一年最后废掉待考，这里先写到土木堡之变的 1449 年。坐标取今天的托克托县城（Wikidata Q661113），卫城确切在哪里待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "mingshi-91",
+    "zhwiki-dongshengwei"
+  ]
+}

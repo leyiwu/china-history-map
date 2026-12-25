@@ -1,0 +1,63 @@
+{
+  "id": "xianxiaguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "仙霞关",
+      "trad": "仙霞關",
+      "pinyin": "Xianxiaguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "仙霞岭",
+      "trad": "仙霞嶺",
+      "pinyin": "Xianxia Ling",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的山",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5089,
+          28.3678
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江江山市保安乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhejiang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "notes": "从浙江翻山进福建的咽喉。《明史·地理志五》江山县：「有仙霞嶺，仙霞關在其上」，东山巡检司就设在岭上。1646 年郑芝龙撤走守兵，「仙霞嶺空無一人」，清军由这里进了福建（《明史·唐王传》）。坐标取 Wikidata Q10884362。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5",
+    "mingshi-118",
+    "zhwiki-xianxiaguan"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "tonggang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桶冈",
+      "trad": "桶岡",
+      "pinyin": "Tonggang",
+      "begin": 1517,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1517,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1381,
+          25.8105
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省崇义县思顺乡一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxi-buzhengsi",
+      "begin": 1517,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南安府西边的深山，王守仁平南赣时最难打的一处。1517 年「謝志山據橫水、左溪、桶岡，池仲容據浰頭，皆稱王」；王守仁先破横水、左溪，再趁雨夺下桶冈，「凡破巢八十有四」，然后在横水设了崇义县（《明史·王守仁传》）。《读史方舆纪要》卷八十八：「桶岡，縣西二百餘里，接湖廣郴州界。山深谷廣」。坐标取今天的思顺乡（Wikidata Q11072662），确切地点待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "fyjy-88",
+    "mingshi-195"
+  ]
+}

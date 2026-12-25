@@ -1,0 +1,53 @@
+{
+  "id": "kanglangshan",
+  "kind": "mountain",
+  "names": [
+    {
+      "name": "康郎山",
+      "trad": "康郎山",
+      "pinyin": "Kanglangshan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "山"
+    },
+    {
+      "name": "康山",
+      "trad": "康山",
+      "pinyin": "Kangshan",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4327,
+          28.8825
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江西省余干县康山乡"
+  },
+  "prominence": 3,
+  "notes": "鄱阳湖南岸的小山，1363 年鄱阳湖大战就在这一带。那年七月，朱元璋的船队在这里碰上陈友谅：「友諒兵號六十萬，聯巨舟為陣，樓櫓高十餘丈，綿亙數十里」；朱元璋用火攻，「風烈火熾，烟焰漲天，湖水盡赤」。相持一个多月，陈友谅突围时中箭死了（《明史·太祖本纪一》）。第二年在山上建祠，祭祀战死的丁普郎等三十五人。《明史·地理志四》余干县：「西北有康郎山，濱鄱陽湖南涯」。坐标取今天的康山乡（Wikidata Q31853331）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "mingshi-1",
+    "mingshi-133",
+    "fyjy-85"
+  ]
+}

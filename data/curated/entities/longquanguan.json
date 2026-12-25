@@ -1,0 +1,54 @@
+{
+  "id": "longquanguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "龙泉关",
+      "trad": "龍泉關",
+      "pinyin": "Longquanguan",
+      "begin": 1437,
+      "end": 1644,
+      "level": "关"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1437,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8437,
+          38.9186
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北阜平县龙泉关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1437,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "五台山东边的关口，真定府通山西的一条路。《明史·地理志一》阜平县：「西有龍泉關」；《读史方舆纪要》卷十四：「有上下二關，相距二十里。下關，正統二年建」，景泰二年（1451）又在西北边筑了上关。1642 年十月山西巡抚蔡懋德奉命带兵「扼守龍泉、固關二關」（《明史·蔡懋德传》）。坐标取今天的龙泉关镇（Wikidata Q11181394）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "fyjy-14",
+    "mingshi-263"
+  ]
+}

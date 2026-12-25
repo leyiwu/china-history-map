@@ -1,0 +1,55 @@
+{
+  "id": "zhengcunba",
+  "kind": "site",
+  "names": [
+    {
+      "name": "郑村坝",
+      "trad": "鄭村壩",
+      "pinyin": "Zhengcunba",
+      "begin": 1399,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1399,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5503,
+          39.9626
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "fyjy-11"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "北京市朝阳区东坝一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "bei-zhili",
+      "begin": 1403,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-11"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "北京城东的村子，靖难之役的战场。1399 年李景隆趁燕王朱棣去了大宁，围攻北平，自己把大营扎在这里。十一月燕王赶回来，「以精騎先破其七營，諸將繼至，景隆大敗，奔還」（《明史·成祖本纪一》）。《读史方舆纪要》卷十一：「鄭村壩，在府東二十里」。位置照这个里数和方位，取今天的东坝（Wikidata Q10869823）。",
+  "sources": [
+    "wikidata",
+    "fyjy-11",
+    "mingshi-5",
+    "mingshi-4"
+  ]
+}

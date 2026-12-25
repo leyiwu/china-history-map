@@ -1,0 +1,72 @@
+{
+  "id": "jingziguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "荆子口关",
+      "trad": "荊子口關",
+      "pinyin": "Jingzikou Guan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "荆紫关",
+      "trad": "荊紫關",
+      "pinyin": "Jingziguan",
+      "alias": true,
+      "note": "今名，民国初年改的（据维基百科）",
+      "begin": 1368,
+      "end": 1644
+    },
+    {
+      "name": "荆子关",
+      "trad": "荊子關",
+      "pinyin": "Jingziguan",
+      "alias": true,
+      "note": "清代的写法",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.0166,
+          33.2497
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南淅川县荆紫关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "丹江边的关口，今天河南、湖北、陕西三省在这里交界。《明史·地理志三》淅川县提到「荊子口關」；《读史方舆纪要》卷五十一说它是进关中的小路，「間道通關中，有官兵戍守」。坐标取镇上的老街（Wikidata Q17031452，荆紫关古建筑群）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "fyjy-51",
+    "zhwiki-jingziguan"
+  ]
+}

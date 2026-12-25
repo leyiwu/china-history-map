@@ -17,7 +17,8 @@ International License (CC BY-NC 4.0).
 - 维基百科：CC BY-SA；Wikidata：CC0
 - 古籍原文（维基文库）：公有领域
 - Natural Earth（海岸线、今天的河道和湖面）：公有领域
-- OpenStreetMap（今天还在的长城遗迹，data/curated/generated/wall-remains.geojson）：
-  © OpenStreetMap contributors，ODbL 1.0。这个文件由 OpenStreetMap 的数据改编，同样按 ODbL 1.0 提供。
+- OpenStreetMap（今天还在的长城遗迹，data/curated/generated/wall-remains.geojson；
+  照今天的河道画的几条河，data/curated/generated/rivers-osm-1582.geojson）：
+  © OpenStreetMap contributors，ODbL 1.0。这两个文件由 OpenStreetMap 的数据改编，同样按 ODbL 1.0 提供。
   https://www.openstreetmap.org/copyright
   https://opendatacommons.org/licenses/odbl/1-0/

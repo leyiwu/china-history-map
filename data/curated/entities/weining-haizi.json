@@ -1,0 +1,68 @@
+{
+  "id": "weining-haizi",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "威宁海子",
+      "trad": "威寧海子",
+      "pinyin": "Weining Haizi",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "威宁海",
+      "trad": "威寧海",
+      "pinyin": "Weining Hai",
+      "alias": true,
+      "note": "《明史》有时这样简称",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    },
+    {
+      "name": "黄旗海",
+      "trad": "黃旗海",
+      "pinyin": "Huangqihai",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "湖泽"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2804,
+          40.838
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili2"
+      ],
+      "geometryChanges": "只标一个点：取今天湖面的位置（Wikidata Q48814988）；当时的湖面范围和岸线待考"
+    }
+  ],
+  "modern": {
+    "name": "今黄旗海",
+    "province": "内蒙古"
+  },
+  "prominence": 3,
+  "notes": "大同边墙外面的湖，蒙古人常在这里扎营。成化十六年（1480）二月，王越、汪直带两万骑兵冒着大风雪偷袭，「斬首四百三十餘級，獲馬駝牛羊六千」，王越因此封威宁伯（《明史·王越传》）。嘉靖二十九年（1550）春，俺答移驻到这里，秋天就打到了北京城下（《明史·鞑靼传》）。《明史·地理志二》大同县：「北有威寧海子」。只标一个点，取今天湖面的位置（Wikidata Q48814988）；当时的湖面范围待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili2",
+    "mingshi-171",
+    "mingshi-14",
+    "mingshi-327",
+    "zhwiki-huangqihai"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ulsan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "蔚山",
+      "trad": "蔚山",
+      "pinyin": "Weishan",
+      "begin": 1392,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "岛山",
+      "trad": "島山",
+      "pinyin": "Daoshan",
+      "alias": true,
+      "nearby": true,
+      "note": "加藤清正筑的山城，在蔚山旁边",
+      "begin": 1597,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1392,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.3167,
+          35.55
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-320"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "韩国蔚山广域市"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chaoxian-wangchao",
+      "begin": 1392,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-320"
+      ]
+    }
+  ],
+  "notes": "加藤清正守的城，明军两次没有打下来。万历二十五年（1597）十二月，杨镐、麻贵围攻蔚山和旁边的岛山，围了十天，日本援军赶到，「諸軍皆潰」，死了两万人（《明史·朝鲜传》）；第二年九月再攻，又没有打下。十一月日军自己撤走。坐标取今天的蔚山市（Wikidata Q41278）。",
+  "sources": [
+    "wikidata",
+    "mingshi-320",
+    "mingshi-21",
+    "zhwiki-yushancheng"
+  ]
+}

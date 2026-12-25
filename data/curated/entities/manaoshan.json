@@ -1,0 +1,23 @@
+{
+  "id": "manaoshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "玛瑙山",
+      "trad": "瑪瑙山",
+      "pinyin": "Manaoshan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "地名"
+    }
+  ],
+  "modern": {
+    "name": "四川省万源市一带"
+  },
+  "notes": "崇祯十三年（1640）二月，左良玉在这里大败张献忠，抓住了他的妻妾（《明史·左良玉传》）。《明史·庄烈帝本纪二》写作「太平縣之瑪瑙山」，太平县就是今天的万源；山在哪里待考，地图上没有画。",
+  "sources": [
+    "mingshi-24",
+    "mingshi-273",
+    "zhwiki-manaoshan"
+  ]
+}

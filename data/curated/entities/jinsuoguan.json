@@ -1,0 +1,64 @@
+{
+  "id": "jinsuoguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "金锁关",
+      "trad": "金鎖關",
+      "pinyin": "Jinsuoguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "神水峡",
+      "trad": "神水峽",
+      "pinyin": "Shenshui Xia",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的峡谷",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0519,
+          35.2099
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西铜川市印台区金锁关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shaanxi-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili3"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "从延安南下西安的要道，路夹在两边石崖中间。《明史·地理志三》同官县：「北有神水峽，峽內有金鎖關巡檢司」。嘉靖三十年（1551）陕西巡抚说，敌人从鄜州南下省城，「金鎖關至爲衝要，宜築城戍守，以防套寇突犯」，朝廷照准（《读史方舆纪要》卷五十四）。1631 年五月起事军「攻破金鎖關，殺都司王廉」（《明史·杨鹤传》）。坐标取今天的金锁关镇（Wikidata Q13688717）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili3",
+    "fyjy-54",
+    "mingshi-260"
+  ]
+}

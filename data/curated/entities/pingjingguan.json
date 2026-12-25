@@ -1,0 +1,92 @@
+{
+  "id": "pingjingguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "平靖关",
+      "trad": "平靖關",
+      "pinyin": "Pingjingguan",
+      "begin": 1376,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "杏遮关",
+      "trad": "杏遮關",
+      "pinyin": "Xingzheguan",
+      "alias": true,
+      "note": "巡检司的名字，《明史》说就是平靖关",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "冥阨",
+      "trad": "冥阨",
+      "pinyin": "Ming'e",
+      "alias": true,
+      "note": "先秦时的名字，也写作黾阨",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "黄岘关",
+      "trad": "黃峴關",
+      "pinyin": "Huangxianguan",
+      "alias": true,
+      "nearby": true,
+      "note": "「义阳三关」的另一座，又叫九里关、百雁关，在应山县北九十里",
+      "begin": 1376,
+      "end": 1644
+    },
+    {
+      "name": "九里关",
+      "trad": "九里關",
+      "pinyin": "Jiuliguan",
+      "alias": true,
+      "nearby": true,
+      "note": "就是黄岘关",
+      "begin": 1376,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1376,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.964,
+          31.892
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "osm",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北广水市和河南信阳市交界"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "河南信阳到湖广应山之间的关，「义阳三关」里靠西的一座。《明史·地理志五》应山县：「西北有杏遮關巡檢司，即平靖關，義陽三關之一」；嘉靖年间「增設官兵，置鎮於平靖關南」（《读史方舆纪要》卷七十七）。《纪要》说它在应山县北六十里，和《明史》的「西北」不大一样。位置取 OpenStreetMap 上以它命名的高速公路停车区，关址待考。",
+  "sources": [
+    "osm",
+    "mingshi-dili5",
+    "fyjy-77"
+  ]
+}

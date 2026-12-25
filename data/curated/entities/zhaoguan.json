@@ -1,0 +1,63 @@
+{
+  "id": "zhaoguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "昭关",
+      "trad": "昭關",
+      "pinyin": "Zhaoguan",
+      "begin": 1368,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "小岘山",
+      "trad": "小峴山",
+      "pinyin": "Xiaoxian Shan",
+      "alias": true,
+      "nearby": true,
+      "note": "关所在的山",
+      "begin": 1368,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1,
+          31.784
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "zhwiki-zhaoguan",
+        "fyjy-29"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽含山县城以北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1368,
+      "end": 1644,
+      "sourceIds": [
+        "fyjy-29"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "伍子胥过昭关的那个昭关，古时吴国和楚国的交界。《读史方舆纪要》卷二十九：「昭關縣北十里小峴山西。崎嶇險仄，拒守於此，可以當廬濠之衝」；另一处又说小岘山在县北二十里。《明史·地理志》没有提到它，明代有没有驻兵，待考。位置照维基百科说的「县城以北 7.5 公里」推的。",
+  "sources": [
+    "fyjy-29",
+    "zhwiki-zhaoguan"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "feixianguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "飞仙关",
+      "trad": "飛仙關",
+      "pinyin": "Feixianguan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "飞仙阁",
+      "trad": "飛仙閣",
+      "pinyin": "Feixian Ge",
+      "alias": true,
+      "note": "又名，见《读史方舆纪要》",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "漏阁",
+      "trad": "漏閣",
+      "pinyin": "Louge",
+      "alias": true,
+      "note": "更早的名字，见《读史方舆纪要》",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.8903,
+          30.033
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川芦山县飞仙关镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "雅州往芦山去的山口，路是架在江边石壁上的栈道。《明史·地理志四》芦山县：「又南有飛仙關」；《读史方舆纪要》卷七十二：「縣南五十里。亦曰飛仙閣，即古漏閣也」，这一带「山谷高深，沈晦多雨」，古人说是天漏。坐标取今天的飞仙关镇（Wikidata Q14040776）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "fyjy-72"
+  ]
+}

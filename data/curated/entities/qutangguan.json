@@ -1,0 +1,63 @@
+{
+  "id": "qutangguan",
+  "kind": "pass",
+  "names": [
+    {
+      "name": "瞿塘关",
+      "trad": "瞿塘關",
+      "pinyin": "Qutangguan",
+      "begin": 1371,
+      "end": 1644,
+      "level": "关"
+    },
+    {
+      "name": "瞿唐关",
+      "trad": "瞿唐關",
+      "pinyin": "Qutangguan",
+      "alias": true,
+      "note": "《明史·地理志》的写法",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.5705,
+          31.0435
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "重庆奉节县白帝城"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1376,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 4,
+  "notes": "长江三峡的西口，瞿塘峡边上的关。《明史·地理志四》奉节县：「又東有瞿唐關」；《读史方舆纪要》卷六十六：「在夔州府城東八里，以瞿唐峽而名」。洪武四年（1371）明军沿江打四川的夏国，在这里碰上「鐵鎖橋，橫據關口，舟不得進」；廖永忠派几百人抬着小船翻山，绕到上游去，前后夹攻，才打开了关（《明史·廖永忠传》）。坐标取白帝城（Wikidata Q803709）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "fyjy-66",
+    "mingshi-129"
+  ]
+}

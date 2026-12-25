@@ -1,0 +1,63 @@
+{
+  "id": "litou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浰头",
+      "trad": "浰頭",
+      "pinyin": "Litou",
+      "begin": 1517,
+      "end": 1644,
+      "level": "地名"
+    },
+    {
+      "name": "三浰",
+      "trad": "三浰",
+      "pinyin": "Sanli",
+      "alias": true,
+      "note": "上浰、中浰、下浰合起来的叫法",
+      "begin": 1517,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1517,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7659,
+          24.5664
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "广东省和平县浰源镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangdong-buzhengsi",
+      "begin": 1517,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili6"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "广东、江西交界的山里，池仲容的老巢。1518 年正月，王守仁把池仲容骗到赣州抓住，接着打下三浰，在下浰设了和平县（《明史·王守仁传》）。《明史·地理志六》和平县：「西北有浰頭山，三浰水出焉，亦名和平水，有浰頭巡檢司」。坐标取今天的浰源镇（Wikidata Q11149483）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili6",
+    "fyjy-103",
+    "mingshi-195"
+  ]
+}

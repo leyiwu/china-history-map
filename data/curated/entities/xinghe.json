@@ -1,0 +1,61 @@
+{
+  "id": "xinghe",
+  "kind": "site",
+  "names": [
+    {
+      "name": "兴和",
+      "trad": "興和",
+      "pinyin": "Xinghe",
+      "begin": 1370,
+      "end": 1422,
+      "level": "所城"
+    },
+    {
+      "name": "兴和守御千户所",
+      "trad": "興和守禦千戶所",
+      "pinyin": "Xinghe Shouyu Qianhusuo",
+      "alias": true,
+      "note": "驻在这里的千户所，1422 年搬进宣府城",
+      "begin": 1370,
+      "end": 1422
+    },
+    {
+      "name": "张北",
+      "trad": "張北",
+      "pinyin": "Zhangbei",
+      "alias": true,
+      "note": "今名",
+      "begin": 1370,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1370,
+      "end": 1422,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7135,
+          41.1569
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省张北县",
+    "note": "红圈标的是今天的张北县城"
+  },
+  "notes": "边墙外面的前哨，成祖几次北征都从这里过。永乐二十年（1422）三月，「阿魯台犯興和，都指揮王喚戰死」（《明史·成祖本纪三》），守兵撤回来，城就不要了；《明史·地理志一》：「永樂二十年自興和舊城徙宣府城內」。1582 年是蒙古人的地方，地图上没有画。坐标取今天的张北县城（Wikidata Q197366）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili1",
+    "mingshi-7",
+    "mingshi-91"
+  ]
+}

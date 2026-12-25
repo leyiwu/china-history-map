@@ -1,0 +1,72 @@
+{
+  "id": "hailongtun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "海龙囤",
+      "trad": "海龍囤",
+      "pinyin": "Hailongtun",
+      "begin": 1257,
+      "end": 1600,
+      "level": "寨"
+    },
+    {
+      "name": "海龙屯",
+      "trad": "海龍屯",
+      "pinyin": "Hailongtun",
+      "alias": true,
+      "note": "另一种写法",
+      "begin": 1257,
+      "end": 1644
+    },
+    {
+      "name": "龙岩囤",
+      "trad": "龍巖囤",
+      "pinyin": "Longyantun",
+      "alias": true,
+      "note": "更早的名字，囤在龙岩山上，据维基百科",
+      "begin": 1257,
+      "end": 1600
+    }
+  ],
+  "states": [
+    {
+      "begin": 1257,
+      "end": 1600,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.817,
+          27.8119
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-hailongtun"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "贵州省遵义市汇川区海龙屯"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1394,
+      "end": 1600,
+      "sourceIds": [
+        "mingshi-228"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "播州土司杨氏的山城，三面悬崖。万历二十八年（1600）明军分八路打播州，杨应龙退到这里死守；八路兵「皆會囤下，築長圍困之，更番叠攻」，六月城破，杨应龙自杀，杨氏在播州八百多年的统治就此结束（《明史·李化龙传》）。1582 年还是杨氏的地方。始建于 1257 年，今天还有遗址，是世界遗产。坐标取 Wikidata Q11151508。",
+  "sources": [
+    "wikidata",
+    "zhwiki-hailongtun",
+    "mingshi-228",
+    "mingshi-21"
+  ]
+}

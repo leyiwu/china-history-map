@@ -1,0 +1,73 @@
+{
+  "id": "puzikou",
+  "kind": "site",
+  "names": [
+    {
+      "name": "浦子口",
+      "trad": "浦子口",
+      "pinyin": "Puzikou",
+      "begin": 1371,
+      "end": 1644,
+      "level": "城"
+    },
+    {
+      "name": "浦子口城",
+      "trad": "浦子口城",
+      "pinyin": "Puzikou Cheng",
+      "alias": true,
+      "note": "城名，见《读史方舆纪要》",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "浦口",
+      "trad": "浦口",
+      "pinyin": "Pukou",
+      "alias": true,
+      "note": "后来的名字",
+      "begin": 1371,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1371,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.7026,
+          32.1418
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm",
+        "fyjy-20"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "南京市浦口区东门、泰山街道一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-zhili",
+      "begin": 1371,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili1"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "南京对岸的江防城，过江往北走都从这里上岸。《读史方舆纪要》卷二十：「明洪武四年立應天衛，命指揮丁德築城於此，周十四里有奇」，「爲南北津渡之要」；1376 年在城里设江浦县，1392 年县城搬走，城还留着。1402 年六月燕王打到这里，「盛庸帥舟師敗燕兵於浦子口，復戰不利」（《明史·恭闵帝本纪》）；燕王已经疲惫，高煦带骑兵赶到，才转败为胜（《明史·朱高煦传》）。过了江，南京就开了门。坐标取浦口老城东门大街（OpenStreetMap）。",
+  "sources": [
+    "osm",
+    "mingshi-dili1",
+    "fyjy-20",
+    "mingshi-4",
+    "mingshi-118"
+  ]
+}

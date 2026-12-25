@@ -1,0 +1,103 @@
+{
+  "id": "jianwu-suo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "建武",
+      "trad": "建武",
+      "pinyin": "Jianwu",
+      "begin": 1574,
+      "end": 1644,
+      "level": "所城"
+    },
+    {
+      "name": "建武所",
+      "trad": "建武所",
+      "pinyin": "Jianwu Suo",
+      "alias": true,
+      "note": "驻在这里的守御千户所",
+      "begin": 1574,
+      "end": 1644
+    },
+    {
+      "name": "武宁城",
+      "trad": "武寧城",
+      "pinyin": "Wuning Cheng",
+      "alias": true,
+      "note": "城名，见《明史·地理志》",
+      "begin": 1574,
+      "end": 1644
+    },
+    {
+      "name": "九丝城",
+      "trad": "九絲城",
+      "pinyin": "Jiusi Cheng",
+      "alias": true,
+      "nearby": true,
+      "note": "都掌蛮的山寨，在建武所城南边的山上，万历元年（1573）九月被攻破",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "九丝山",
+      "trad": "九絲山",
+      "pinyin": "Jiusi Shan",
+      "alias": true,
+      "nearby": true,
+      "note": "九丝城所在的山",
+      "begin": 1371,
+      "end": 1644
+    },
+    {
+      "name": "都掌蛮",
+      "trad": "都掌蠻",
+      "pinyin": "Duzhang Man",
+      "alias": true,
+      "nearby": true,
+      "note": "住在这一带的部族，也写作都掌、都蛮",
+      "begin": 1371,
+      "end": 1573
+    }
+  ],
+  "states": [
+    {
+      "begin": 1574,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.964,
+          28.1482
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省兴文县九丝城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "sichuan-buzhengsi",
+      "begin": 1574,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili4"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "平定都掌蛮以后新筑的城。都掌蛮以南边山上的九丝城为巢穴，这座山「修廣，而四隅峭仄」；万历元年（1573）刘显带十四万人来攻，「乘無備，夜半腰糹亙上，斬關入」，九丝城破（《明史·刘显传》）。第二年在这里筑城驻兵，戎县也改名兴文。《明史·地理志四》兴文县：「西有武寧城，萬曆二年二月築，置建武守禦千戶所於此。所南有九絲城」。坐标取今天的九丝城镇（Wikidata Q10878646）。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili4",
+    "mingshi-212",
+    "mingshi-20",
+    "fyjy-70"
+  ]
+}

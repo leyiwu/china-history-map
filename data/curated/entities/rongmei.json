@@ -1,0 +1,81 @@
+{
+  "id": "rongmei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "容美",
+      "trad": "容美",
+      "pinyin": "Rongmei",
+      "begin": 1406,
+      "end": 1644,
+      "level": "土司治所"
+    },
+    {
+      "name": "容美宣抚司",
+      "trad": "容美宣撫司",
+      "pinyin": "Rongmei Xuanfusi",
+      "alias": true,
+      "note": "司名",
+      "begin": 1406,
+      "end": 1644
+    },
+    {
+      "name": "容美土司",
+      "trad": "容美土司",
+      "pinyin": "Rongmei Tusi",
+      "alias": true,
+      "note": "今天常见的叫法",
+      "begin": 1406,
+      "end": 1644
+    },
+    {
+      "name": "鹤峰",
+      "trad": "鶴峰",
+      "pinyin": "Hefeng",
+      "alias": true,
+      "note": "今名",
+      "begin": 1406,
+      "end": 1644
+    }
+  ],
+  "states": [
+    {
+      "begin": 1406,
+      "end": 1644,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.0289,
+          29.8898
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省鹤峰县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "huguang-buzhengsi",
+      "begin": 1406,
+      "end": 1644,
+      "sourceIds": [
+        "mingshi-dili5"
+      ]
+    }
+  ],
+  "prominence": 3,
+  "notes": "田氏土司，属施州卫。嘉靖三十五年（1556），宣抚田九霄因为在浙江黄宗山打倭寇有功，皇帝赐了他一身红衣（《明史·湖广土司》）。《明史·地理志五》：「永樂四年復置宣撫司，屬施州衛」，「西北距衛二百十里」；下面还管着椒山玛瑙、五峰石宝等长官司。坐标取今天的鹤峰县城（Wikidata Q1199169），当时的司城在哪里待考。",
+  "sources": [
+    "wikidata",
+    "mingshi-dili5",
+    "mingshi-310",
+    "fyjy-82"
+  ]
+}

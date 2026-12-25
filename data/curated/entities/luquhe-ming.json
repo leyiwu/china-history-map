@@ -1,0 +1,59 @@
+{
+  "id": "luquhe-ming",
+  "kind": "river",
+  "names": [
+    {
+      "name": "胪朐河",
+      "trad": "臚朐河",
+      "pinyin": "Luquhe",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "饮马河",
+      "trad": "飲馬河",
+      "pinyin": "Yinmahe",
+      "alias": true,
+      "note": "永乐八年（1410）成祖改的名",
+      "begin": 1410,
+      "end": 1644,
+      "level": "河流"
+    },
+    {
+      "name": "克鲁伦河",
+      "trad": "克魯倫河",
+      "pinyin": "Kelulunhe",
+      "alias": true,
+      "note": "今名",
+      "begin": 1368,
+      "end": 1644,
+      "level": "河流"
+    }
+  ],
+  "states": [
+    {
+      "begin": 1368,
+      "end": 1644,
+      "geometry": {
+        "ref": "rivers-1582#luquhe-ming"
+      },
+      "precision": "approx",
+      "inferred": true,
+      "sourceIds": [
+        "mingshi-6",
+        "natural-earth-rivers"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "今克鲁伦河"
+  },
+  "notes": "漠北的大河。永乐七年（1409）八月，丘福带十万骑兵出塞，自己只领一千多人先赶到河边，听信俘虏的话过河去追，中了埋伏，「福及聰、真、忠、遠皆戰死」，几位侯爵和他一起战死。第二年成祖亲征，五月到了这里，「更名臚朐河曰飲馬」（《明史·成祖本纪二》）。 **推定示意**：线照今天的河道画，小弯抹平了。",
+  "sources": [
+    "mingshi-6",
+    "mingshi-145",
+    "natural-earth-rivers",
+    "zhwiki-kelulunhe"
+  ]
+}
