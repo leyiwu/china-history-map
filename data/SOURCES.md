@@ -195,15 +195,16 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 - https://www.naturalearthdata.com/ ，1:10m，公有领域（https://www.naturalearthdata.com/about/terms-of-use/ ）；下载地址在 `data/raw/natural-earth/README.md`
 - **陆地**：推算范围时裁掉海面，海岸线也用它
 - **河流中心线**：1582 年的河照它画示意线（`scripts/build_ming_rivers.py` → `data/curated/generated/rivers-1582.geojson`）。不是原样搬：抹平了小弯，明代走得不一样的几段按史书改
-- **湖泊**：1582 年的太湖、鄱阳湖、巢湖、西海照它画湖面（`scripts/build_ming_lakes.py` → `data/curated/generated/lakes-1582.geojson`）。洞庭湖、洪泽湖、滇池、洱海的大小和明代差得多，没有用它的湖面
+- **湖泊**：1582 年的太湖、鄱阳湖、巢湖、西海、捕鱼儿海照它画湖面（`scripts/build_ming_lakes.py` → `data/curated/generated/lakes-1582.geojson`）。洞庭湖、洪泽湖、滇池、洱海的大小和明代差得多，没有用它的湖面
 - 用的时候发现的：数据粗，有几处画到了城的另一边；有断开的；没有北江上游（南雄到韶州），广州城南的珠江归在西江里，黄埔以下没有。这几处怎么补的，写在脚本里
 
-## 11. OpenStreetMap 的地名点和长城
+## 11. OpenStreetMap 的地名点、长城和小河
 
 - https://www.openstreetmap.org/copyright ，ODbL 1.0：可以改、可以再分发，要写明 © OpenStreetMap contributors，改编出来的数据也得用 ODbL
-- **写进记录的坐标，全站不能到 100 处**：基金会的说明（https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline ，2026-12-24 看的）说，一次性取用、少于 100 个地物的，不算「大量」。算了大量，取出来的数据要用 ODbL，和本站的 CC BY-NC 合不到一起。到 2026-12-24 用了 37 处：州县 14 处，堡、港口、岛和战场 5 处，山、河、湖 18 处。只拿来比对、没有写进记录的不算
+- **写进记录的坐标，全站不能到 100 处**：基金会的说明（https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline ，2026-12-24 看的）说，一次性取用、少于 100 个地物的，不算「大量」。算了大量，取出来的数据要用 ODbL，和本站的 CC BY-NC 合不到一起。到 2026-12-25 用了 48 处：州县 14 处，堡、港口、岛和战场 5 处，山、河、湖 18 处，内地的关和打过大仗的地方 11 处。只拿来比对、没有写进记录的不算
 - 名字里有「长城」的线约 6,000 小段，2026-12-23 从 Overpass 接口取的；取法见 `data/raw/osm/README.md`
 - **长城遗迹**：接成一条线，放在单独的文件里（`scripts/build_wall_remains.py` → `data/curated/generated/wall-remains.geojson`）。大多没有写是哪一代修的，所以只当「今天还在的遗迹」画，不当 1582 年的走向
+- **Natural Earth 没有的河**：漓江照 OpenStreetMap 画（`scripts/build_ming_rivers.py` 里的 `osm()`），也单独放一个文件（`data/curated/generated/rivers-osm-1582.geojson`，用 ODbL），不和照 Natural Earth 画的混在一起；取法见 `data/raw/osm/README.md`
 
 ---
 
