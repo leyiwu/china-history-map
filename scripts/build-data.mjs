@@ -101,6 +101,7 @@ for (const e of entities) {
     if (!PRECISIONS.has(s.precision)) fail(w, `states[${i}].precision 不合法`);
     if (!s.sourceIds?.length) fail(w, `states[${i}] 没有来源`);
     for (const id of s.sourceIds ?? []) if (!sourceIds.has(id)) fail(w, `states[${i}] 未知来源 ${id}`);
+    for (const id of s.sourceIds ?? []) if (!e.sources?.includes(id)) fail(w, `states[${i}] 用了来源 ${id}，记录的 sources 里没有列（详情卡只列 sources）`);
     if (s.geometry?.ref) {
       refUsers.set(s.geometry.ref, [...(refUsers.get(s.geometry.ref) ?? []), { id: e.id, begin: s.begin, end: s.end, sourceIds: s.sourceIds ?? [] }]);
       const feat = extracts[s.geometry.ref];
@@ -127,6 +128,7 @@ for (const e of entities) {
     if (!RELATION_TYPES.has(r.type)) fail(w, `${label} 的 type 不合法：${r.type}`);
     if (!r.sourceIds?.length) fail(w, `${label} 没有来源`);
     for (const id of r.sourceIds ?? []) if (!sourceIds.has(id)) fail(w, `${label} 未知来源 ${id}`);
+    for (const id of r.sourceIds ?? []) if (!e.sources?.includes(id)) fail(w, `${label} 用了来源 ${id}，记录的 sources 里没有列`);
     if (r.type === "capital_of" && e.kind !== "site") fail(w, "capital_of（做过都城）只能写在城址记录上");
   }
 }
