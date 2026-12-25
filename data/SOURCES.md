@@ -201,10 +201,10 @@ EULA 第 5 条：未经 CHGIS 管理委员会书面同意，不得通过互联�
 ## 11. OpenStreetMap 的地名点、长城和小河
 
 - https://www.openstreetmap.org/copyright ，ODbL 1.0：可以改、可以再分发，要写明 © OpenStreetMap contributors，改编出来的数据也得用 ODbL
-- **写进记录的坐标，全站不能到 100 处**：基金会的说明（https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline ，2026-12-24 看的）说，一次性取用、少于 100 个地物的，不算「大量」。算了大量，取出来的数据要用 ODbL，和本站的 CC BY-NC 合不到一起。到 2026-12-25 用了 48 处：州县 14 处，堡、港口、岛和战场 5 处，山、河、湖 18 处，内地的关和打过大仗的地方 11 处。只拿来比对、没有写进记录的不算
+- **写进记录的坐标，全站不能到 100 处**：基金会的说明（https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline ，2026-12-24 看的）说，一次性取用、少于 100 个地物的，不算「大量」。算了大量，取出来的数据要用 ODbL，和本站的 CC BY-NC 合不到一起。到 2026-12-25 用了 57 处：州县 14 处，堡、港口、岛和战场 5 处，山、河、湖 18 处，内地的关和打过大仗的地方 11 处，后来补的卫所和堡 9 处。只拿来比对、没有写进记录的不算
 - 名字里有「长城」的线约 6,000 小段，2026-12-23 从 Overpass 接口取的；取法见 `data/raw/osm/README.md`
 - **长城遗迹**：接成一条线，放在单独的文件里（`scripts/build_wall_remains.py` → `data/curated/generated/wall-remains.geojson`）。大多没有写是哪一代修的，所以只当「今天还在的遗迹」画，不当 1582 年的走向
-- **Natural Earth 没有的河**：漓江照 OpenStreetMap 画（`scripts/build_ming_rivers.py` 里的 `osm()`），也单独放一个文件（`data/curated/generated/rivers-osm-1582.geojson`，用 ODbL），不和照 Natural Earth 画的混在一起；取法见 `data/raw/osm/README.md`
+- **Natural Earth 没有的河**：漓江、滹沱河、洛水、涪江等 25 条照 OpenStreetMap 画（`scripts/build_ming_rivers.py` 里的 `osm()`），也单独放一个文件（`data/curated/generated/rivers-osm-1582.geojson`，用 ODbL），不和照 Natural Earth 画的混在一起；取法见 `data/raw/osm/README.md`
 
 ---
 
