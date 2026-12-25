@@ -11,6 +11,15 @@
       "level": "县"
     },
     {
+      "name": "皖城",
+      "trad": "皖城",
+      "pinyin": "Wancheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《三国志》也这样写"
+    },
+    {
       "name": "潜山",
       "trad": "潛山",
       "pinyin": "Qianshan",
@@ -68,13 +77,6 @@
       "安徽潜山县治梅城镇"
     ]
   },
-  "notes": "庐江郡属县。孙策、周瑜攻皖，拔之，「時得橋公兩女」（《三国志·周瑜传》）。 坐标依据：CHGIS SYS_ID 43000（皖县，-121–309）。 明代：潜山，安庆府的县城，在府城西北面（《明史·地理志一》：「潛山府西北」）。坐标取今天的潜山市区（Wikidata Q1375307）。",
-  "sources": [
-    "chgis-cnty",
-    "sgz-54",
-    "wikidata",
-    "mingshi-dili1"
-  ],
   "relations": [
     {
       "type": "part_of",
@@ -85,5 +87,13 @@
         "mingshi-dili1"
       ]
     }
+  ],
+  "notes": "庐江郡属县。孙策、周瑜攻皖，拔之，「時得橋公兩女」（《三国志·周瑜传》）。 坐标依据：CHGIS SYS_ID 43000（皖县，-121–309）。 明代：潜山，安庆府的县城，在府城西北面（《明史·地理志一》：「潛山府西北」）。坐标取今天的潜山市区（Wikidata Q1375307）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-54",
+    "wikidata",
+    "mingshi-dili1",
+    "sgz-47"
   ]
 }

@@ -9,6 +9,24 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "冀城",
+      "trad": "冀城",
+      "pinyin": "Jicheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《三国志》也这样写"
+    },
+    {
+      "name": "冀县",
+      "trad": "冀縣",
+      "pinyin": "Jixian",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说里的写法"
     }
   ],
   "states": [
@@ -34,6 +52,8 @@
   "notes": "汉阳郡首县。姜维「天水冀人也」（《三国志·姜维传》）。 坐标依据：CHGIS SYS_ID 70040（冀县，23–316）。",
   "sources": [
     "chgis-cnty",
-    "sgz-44"
+    "sgz-44",
+    "sgz-25",
+    "sgyy-93"
   ]
 }

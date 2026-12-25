@@ -21,6 +21,15 @@
       "note": "《郡国志》首县"
     },
     {
+      "name": "涿县",
+      "trad": "涿縣",
+      "pinyin": "Zhuoxian",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "治所；《三国志》说刘备是「涿郡涿縣人」"
+    },
+    {
       "name": "桃园",
       "trad": "桃園",
       "pinyin": "Taoyuan",
@@ -86,6 +95,7 @@
     "hhs-jgz5",
     "chgis-pref-pts",
     "sgyy-1",
-    "sgz-36"
+    "sgz-36",
+    "sgz-32"
   ]
 }

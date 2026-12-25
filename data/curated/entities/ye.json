@@ -11,6 +11,24 @@
       "level": "县"
     },
     {
+      "name": "邺城",
+      "trad": "鄴城",
+      "pinyin": "Yecheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《三国志》也这样写"
+    },
+    {
+      "name": "邺郡",
+      "trad": "鄴郡",
+      "pinyin": "Yejun",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说用语；史书里是魏郡"
+    },
+    {
       "name": "铜雀台",
       "trad": "銅雀臺",
       "pinyin": "Tongquetai",
@@ -58,12 +76,18 @@
     {
       "book": "三国演义",
       "note": "第五十六回「曹操大宴銅雀臺」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "小说常把这里叫「邺郡」，如第二十四回袁绍「出鄴郡三十里迎接玄德」；《郡国志》里是魏郡，邺是它的首县。"
     }
   ],
   "sources": [
     "chgis-cnty",
     "sgz-1",
     "sjz-10",
-    "sgyy-56"
+    "sgyy-56",
+    "sgz-14",
+    "sgyy-24"
   ]
 }

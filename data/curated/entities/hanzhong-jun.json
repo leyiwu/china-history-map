@@ -20,6 +20,15 @@
       "end": 214,
       "level": "郡",
       "note": "张鲁据汉中时的名称"
+    },
+    {
+      "name": "东川",
+      "trad": "東川",
+      "pinyin": "Dongchuan",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "小说用语"
     }
   ],
   "states": [
@@ -64,8 +73,17 @@
     }
   ],
   "notes": "属**益州**。《郡国志》首县南郑。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 211676（汉宁郡，191–214）。CHGIS 记作「汉宁郡」（191–214），即张鲁据汉中时期。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "小说叫「东川」，和刘璋的「西川」相对：第六十七回「曹操已得東川」，指打下汉中。《三国志》里没有这样的说法；唐朝的东川治所在今四川三台，不是这里（据维基百科）。"
+    }
+  ],
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgyy-64",
+    "sgyy-67",
+    "zhwiki-dongchuan-jiedushi"
   ]
 }

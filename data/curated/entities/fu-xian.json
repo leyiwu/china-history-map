@@ -11,6 +11,15 @@
       "level": "县"
     },
     {
+      "name": "涪城",
+      "trad": "涪城",
+      "pinyin": "Fucheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说里的写法"
+    },
+    {
       "name": "涪水关",
       "trad": "涪水關",
       "pinyin": "Fushuiguan",
@@ -64,6 +73,7 @@
     "chgis-cnty",
     "sgz-32",
     "sgyy-61",
-    "sgyy-62"
+    "sgyy-62",
+    "sgyy-60"
   ]
 }

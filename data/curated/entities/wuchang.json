@@ -19,6 +19,15 @@
       "level": "县"
     },
     {
+      "name": "鄂县",
+      "trad": "鄂縣",
+      "pinyin": "Exian",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "《三国志》注引《江表传》：刘备「進住鄂縣之樊口」"
+    },
+    {
       "name": "武昌",
       "trad": "武昌",
       "pinyin": "Wuchang",
@@ -88,13 +97,6 @@
   "modern": {
     "name": "湖北鄂州市"
   },
-  "notes": "江夏郡属县。黄初二年（221 年）孙权「自公安都鄂，改名武昌」（《三国志·吴主传》）。今武汉市的「武昌」与此不是一地。 坐标依据：CHGIS SYS_ID 43423（鄂县，-202–220）；CHGIS SYS_ID 43425（武昌县，221–1911）。 明代：武昌，武昌府的县城，在府城东面（《明史·地理志五》：「武昌府東」）。坐标取 Wikidata Q124299816（武昌）。",
-  "sources": [
-    "chgis-cnty",
-    "sgz-47",
-    "wikidata",
-    "mingshi-dili5"
-  ],
   "relations": [
     {
       "type": "part_of",
@@ -105,5 +107,13 @@
         "mingshi-dili5"
       ]
     }
+  ],
+  "notes": "江夏郡属县。黄初二年（221 年）孙权「自公安都鄂，改名武昌」（《三国志·吴主传》）。今武汉市的「武昌」与此不是一地。 坐标依据：CHGIS SYS_ID 43423（鄂县，-202–220）；CHGIS SYS_ID 43425（武昌县，221–1911）。 明代：武昌，武昌府的县城，在府城东面（《明史·地理志五》：「武昌府東」）。坐标取 Wikidata Q124299816（武昌）。",
+  "sources": [
+    "chgis-cnty",
+    "sgz-47",
+    "wikidata",
+    "mingshi-dili5",
+    "sgz-32"
   ]
 }

@@ -9,6 +9,15 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "郿城",
+      "trad": "郿城",
+      "pinyin": "Meicheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《三国志》注里也这样写"
     }
   ],
   "states": [
@@ -34,6 +43,7 @@
   "notes": "右扶风属县。董卓封郿侯（《三国志·董卓传》）。 坐标依据：CHGIS SYS_ID 70930（郿县，-763–385）。",
   "sources": [
     "chgis-cnty",
-    "sgz-6"
+    "sgz-6",
+    "sgyy-95"
   ]
 }

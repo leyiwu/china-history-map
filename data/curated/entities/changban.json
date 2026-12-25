@@ -30,6 +30,15 @@
       "note": "《三国志》两种写法都有"
     },
     {
+      "name": "长阪坡",
+      "trad": "長阪坡",
+      "pinyin": "Changbanpo",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说里的写法"
+    },
+    {
       "name": "长阪桥",
       "trad": "長阪橋",
       "pinyin": "Changbanqiao",
@@ -74,6 +83,7 @@
     "zhwiki-changbanpozhizhan",
     "sgz-32",
     "sgz-36",
-    "sgyy-42"
+    "sgyy-42",
+    "sgyy-41"
   ]
 }
