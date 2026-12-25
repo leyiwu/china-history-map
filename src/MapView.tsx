@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as maplibregl from "maplibre-gl";
 import type { GeoJSONSource, LayerSpecification, LngLatLike, Map as MLMap, MapGeoJSONFeature, Point, PointLike, StyleSpecification } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
@@ -181,6 +181,8 @@ export function MapView(props: Props) {
   const mapRef = useRef<MLMap | null>(null);
   const readyRef = useRef(false);
   const attribRef = useRef<SourceBar | null>(null);
+  /** 显卡重启过几次。丢着的时候换了年代、选了地方，地图上改不了，恢复以后下面几条都再做一遍 */
+  const [restarts, setRestarts] = useState(0);
   const propsRef = useRef(props);
   propsRef.current = props;
 
@@ -228,6 +230,18 @@ export function MapView(props: Props) {
     map.once("load", () => {
       map.setTerrain({ source: "dem", exaggeration: propsRef.current.exaggeration });
     });
+    // 有立体地形时，地面先画成一张张贴图存着。显卡重启以后旧贴图都作废了，地图库（6.21.0，到 6.23.1 也没有改）却还拿来用，
+    // 地面就成了一格一格的黑块。丢掉显卡时先把它们扔掉，恢复以后地图库自己会重新画
+    map.on("webglcontextlost", () => {
+      map.terrain?.tileManager.releaseAllRTT();
+      readyRef.current = false; // 恢复以前地图是空的，下面几条先不做，做了会报错，整页变白
+    });
+    map.on("webglcontextrestored", () => {
+      map.once("style.load", () => {
+        readyRef.current = true;
+        setRestarts((n) => n + 1);
+      });
+    });
     map.on("click", (e) => {
       const p = propsRef.current;
       if (p.measuring) {
@@ -273,35 +287,36 @@ export function MapView(props: Props) {
   useEffect(() => {
     const map = mapRef.current;
     if (map && readyRef.current) (map.getSource("hist") as GeoJSONSource).setData(props.features);
-  }, [props.features]);
+  }, [props.features, restarts]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) restyle(mapRef.current);
-  }, [props.theme]);
+  }, [props.theme, restarts]);
   // 换年代：州治、郡国两档的起始级别和地图署名跟着换
   const { top, second } = props.seatFrom;
   useEffect(() => {
     if (mapRef.current && readyRef.current) applySeatFrom(mapRef.current, { top, second });
-  }, [top, second]);
+  }, [top, second, restarts]);
   const attribution = props.attribution.join("\n");
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !readyRef.current || !attribRef.current) return;
+    if (String(attribRef.current.options.customAttribution) === String(attribution.split("\n"))) return; // 只是显卡重启过，来源没变：读者展开着的不收
     map.removeControl(attribRef.current);
     attribRef.current = new SourceBar(attribution.split("\n"), attribRef.current.folded);
     map.addControl(attribRef.current, "bottom-right");
-  }, [attribution]);
+  }, [attribution, restarts]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) applyVisibility(mapRef.current, props.visibility, props.namesAvoidDots);
-  }, [props.visibility, props.namesAvoidDots]);
+  }, [props.visibility, props.namesAvoidDots, restarts]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) applySelection(mapRef.current, props.selectedId);
-  }, [props.selectedId]);
+  }, [props.selectedId, restarts]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) mapRef.current.setTerrain({ source: "dem", exaggeration: props.exaggeration });
-  }, [props.exaggeration]);
+  }, [props.exaggeration, restarts]);
   useEffect(() => {
     if (mapRef.current && readyRef.current) updateMeasure(mapRef.current, props.measurePoints);
-  }, [props.measurePoints]);
+  }, [props.measurePoints, restarts]);
   useEffect(() => {
     if (mapRef.current) mapRef.current.getCanvas().style.cursor = props.measuring ? "crosshair" : "";
   }, [props.measuring]);
