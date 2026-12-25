@@ -19,6 +19,28 @@
       "level": "县",
       "seat": true,
       "note": "《郡国志》首县"
+    },
+    {
+      "name": "桃园",
+      "trad": "桃園",
+      "pinyin": "Taoyuan",
+      "begin": 25,
+      "end": 220,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语；第一回在张飞庄后结义的地方",
+      "nearby": true
+    },
+    {
+      "name": "楼桑村",
+      "trad": "樓桑村",
+      "pinyin": "Lousangcun",
+      "begin": 25,
+      "end": 220,
+      "level": "地名",
+      "alias": true,
+      "note": "小说里刘备住的村子",
+      "nearby": true
     }
   ],
   "states": [
@@ -54,8 +76,16 @@
     }
   ],
   "notes": "属**幽州**。《郡国志》首县涿。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 87304（涿郡，23–223）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一回「宴桃園豪傑三結義」：桃园在张飞庄后，刘备住在本县楼桑村。桃园结义是**小说情节**，《三国志》只说三人「寢則同床，恩若兄弟」。"
+    }
+  ],
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgyy-1",
+    "sgz-36"
   ]
 }

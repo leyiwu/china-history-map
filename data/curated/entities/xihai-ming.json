@@ -6,6 +6,44 @@
       "name": "西海",
       "trad": "西海",
       "pinyin": "Xihai",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽"
+    },
+    {
+      "name": "青海",
+      "trad": "青海",
+      "pinyin": "Qinghai",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "俗名；《水经注》：「世謂之青海」"
+    },
+    {
+      "name": "青海湖",
+      "trad": "青海湖",
+      "pinyin": "Qinghaihu",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "今名"
+    },
+    {
+      "name": "卑禾羌海",
+      "trad": "卑禾羌海",
+      "pinyin": "Beiheqianghai",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "又名；《水经注》引阚骃：「縣西有卑禾羌海者也」"
+    },
+    {
+      "name": "西海",
+      "trad": "西海",
+      "pinyin": "Xihai",
       "begin": 1368,
       "end": 1644,
       "level": "湖泽"
@@ -43,6 +81,25 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100,
+          37
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-87",
+        "sjz-02",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今湖面的位置（Wikidata Q201294）；东汉时的湖面范围待考"
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -53,17 +110,21 @@
       "sourceIds": [
         "mingshi-dili3",
         "natural-earth-lakes"
-      ]
+      ],
+      "prominence": 1
     }
   ],
   "modern": {
     "name": "今青海湖",
     "province": "青海"
   },
-  "notes": "《明史·地理志》西宁卫：「又西有西海，亦名卑禾羌海，俗呼青海」。 湖面照今天的画，1582 年有多大，待考。",
-  "prominence": 1,
+  "notes": "东汉：羌人的地方。《后汉书·西羌传》说羌人「依西海、鹽池左右」，王莽曾在这里设西海郡，王莽败后羌人又「還據西海爲寇」。和 196 年河西的西海郡（治居延）不是一个地方。位置取 Wikidata「青海湖」（Q201294）的点，当时的湖面多大，待考。 明代：《明史·地理志》西宁卫：「又西有西海，亦名卑禾羌海，俗呼青海」。 湖面照今天的画，1582 年有多大，待考。",
   "sources": [
     "mingshi-dili3",
-    "natural-earth-lakes"
+    "natural-earth-lakes",
+    "hhs-87",
+    "sjz-02",
+    "zhwiki-qinghaihu",
+    "wikidata"
   ]
 }

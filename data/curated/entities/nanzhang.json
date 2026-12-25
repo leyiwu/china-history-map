@@ -6,6 +6,15 @@
       "name": "南漳",
       "trad": "南漳",
       "pinyin": "Nanzhang",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "note": "小说用语；隋代才有这个县名"
+    },
+    {
+      "name": "南漳",
+      "trad": "南漳",
+      "pinyin": "Nanzhang",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +31,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8406,
+          31.7783
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata",
+        "zhwiki-nanzhangxian"
+      ]
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,7 +60,8 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
@@ -52,10 +78,17 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "襄阳府的县城，在府城西南面（《明史·地理志五》：「南漳府西南」）。坐标取今天的南漳县城关镇（Wikidata Q10929383）。",
+  "notes": "东汉还没有南漳这个县：南朝在这里设思安县，隋开皇十八年（598 年）才改名南漳（据维基百科「南漳县」）。史书里也没有刘备到南漳的事，地图上画这个点，是给读小说的人看的。坐标取今天的南漳县城关镇（Wikidata Q10929383）。 明代：襄阳府的县城，在府城西南面（《明史·地理志五》：「南漳府西南」）。坐标取今天的南漳县城关镇（Wikidata Q10929383）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十五回「玄德南漳逢隱淪」：刘备骑的卢马跳过檀溪，往南漳走，遇见水镜先生司马徽。这是**小说情节**，地名也是后来的。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "zhwiki-nanzhangxian",
+    "sgyy-35"
   ]
 }

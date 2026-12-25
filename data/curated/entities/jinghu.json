@@ -1,0 +1,66 @@
+{
+  "id": "jinghu",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "镜湖",
+      "trad": "鏡湖",
+      "pinyin": "Jinghu",
+      "begin": 140,
+      "end": 280,
+      "level": "湖泽"
+    },
+    {
+      "name": "鉴湖",
+      "trad": "鑒湖",
+      "pinyin": "Jianhu",
+      "begin": 140,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "后来的写法，今名"
+    },
+    {
+      "name": "长湖",
+      "trad": "長湖",
+      "pinyin": "Changhu",
+      "begin": 140,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "《水经注》的叫法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 140,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5712,
+          29.9799
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "tpyl-66",
+        "sjz-40",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今鉴湖的位置（Wikidata Q16936673）；当时的湖沿着山阴城东西一百多里，范围待考"
+    }
+  ],
+  "modern": {
+    "name": "今鉴湖一带，只剩一小部分",
+    "province": "浙江"
+  },
+  "notes": "东汉永和五年（140 年）会稽太守马臻筑堤修成的大湖，「在會稽、山陰兩縣界」（《太平御览》卷六十六引《会稽记》）。《水经注》叫它长湖：「湖廣五里，東西百三十里。沿湖開水門六十九所，下溉田萬頃」。镜湖这个名字哪一年开始有，说法不一，待考：《会稽记》说修成时就叫镜湖，另一说来自王羲之的话，那就要到东晋。湖面后来大半变成田，今天只剩一小部分（维基百科「鉴湖」）。",
+  "sources": [
+    "tpyl-66",
+    "sjz-40",
+    "zhwiki-jianhu",
+    "wikidata"
+  ]
+}

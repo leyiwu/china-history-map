@@ -1,0 +1,57 @@
+{
+  "id": "puleihai",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "蒲类海",
+      "trad": "蒲類海",
+      "pinyin": "Puleihai",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽"
+    },
+    {
+      "name": "巴里坤湖",
+      "trad": "巴里坤湖",
+      "pinyin": "Balikunhu",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7974,
+          43.6621
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "hhs-23",
+        "hhs-88",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今巴里坤湖的位置（Wikidata Q7238981）；东汉时的湖面范围待考"
+    }
+  ],
+  "modern": {
+    "name": "今巴里坤湖",
+    "province": "新疆"
+  },
+  "notes": "天山北面的咸水湖。永平十六年（73 年）窦固出兵到天山，打败匈奴呼衍王，「追至蒲類海」（《后汉书·窦融传》）；班超这次也在军中，「戰於蒲類海，多斬首虜而還」（《班超传》）。元嘉元年（151 年）伊吾的汉军又在「蒲類海東與呼衍王戰」，全军覆没（《西域传》）。今地据维基百科「巴里坤湖」。",
+  "sources": [
+    "hhs-23",
+    "hhs-47",
+    "hhs-88",
+    "zhwiki-balikunhu",
+    "wikidata"
+  ]
+}

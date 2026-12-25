@@ -1,0 +1,59 @@
+{
+  "id": "quebei",
+  "kind": "lake",
+  "names": [
+    {
+      "name": "芍陂",
+      "trad": "芍陂",
+      "pinyin": "Quebei",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽"
+    },
+    {
+      "name": "安丰塘",
+      "trad": "安豐塘",
+      "pinyin": "Anfengtang",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "今名"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.6832,
+          32.3276
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "sjz-32",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今安丰塘的位置（Wikidata Q2122510）；当时的水面大得多，范围待考"
+    }
+  ],
+  "modern": {
+    "name": "今安丰塘，在寿县南",
+    "province": "安徽"
+  },
+  "notes": "寿春南面的大水塘，用来灌田，相传是楚国孙叔敖修的。东汉建初八年（83 年）王景当庐江太守，「修起蕪廢，教用犁耕」（《后汉书·循吏传》）。建安十四年（209 年）曹操「開芍陂屯田」（《三国志·武帝纪》）。正始二年（241 年）吴将全琮来攻，决开芍陂，王凌、孙礼和他在这里打了一仗（《孙礼传》《吴主传》）。《水经注》：「陂周百二十許里，在壽春縣南八十里」。「芍」读 què：颜师古「芍，音鵲」（《资治通鉴》卷六十六胡三省注引）。",
+  "sources": [
+    "sjz-32",
+    "hhs-76",
+    "sgz-1",
+    "sgz-24",
+    "sgz-47",
+    "tjhz-66",
+    "zhwiki-quebei",
+    "wikidata"
+  ]
+}

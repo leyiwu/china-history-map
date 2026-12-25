@@ -3,6 +3,34 @@
   "kind": "lake",
   "names": [
     {
+      "name": "洞庭",
+      "trad": "洞庭",
+      "pinyin": "Dongting",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽"
+    },
+    {
+      "name": "洞庭湖",
+      "trad": "洞庭湖",
+      "pinyin": "Dongtinghu",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "后来通行的写法；小说也这样写"
+    },
+    {
+      "name": "巴丘湖",
+      "trad": "巴丘湖",
+      "pinyin": "Baqiuhu",
+      "begin": 25,
+      "end": 280,
+      "level": "湖泽",
+      "alias": true,
+      "note": "又名；《水经注》引郭璞：「華容縣東南巴丘湖是也」"
+    },
+    {
       "name": "洞庭湖",
       "trad": "洞庭湖",
       "pinyin": "Dongtinghu",
@@ -35,6 +63,24 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.95,
+          29.3167
+        ]
+      },
+      "precision": "area",
+      "inferred": true,
+      "sourceIds": [
+        "sjz-38",
+        "wikidata"
+      ],
+      "geometryChanges": "只标一个点：取今湖面的位置（Wikidata Q216083）；东汉时的湖面范围和岸线待考"
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -50,17 +96,28 @@
         "mingshi-dili5"
       ],
       "geometryChanges": "只标一个点：取今天东、南、西几片湖面中间的地方；当时的湖面范围和岸线待考",
-      "haloKm": 48
+      "haloKm": 48,
+      "prominence": 1
     }
   ],
   "modern": {
     "name": "今洞庭湖",
     "province": "湖南"
   },
-  "notes": "《明史·地理志》巴陵县（岳州）：君山「在洞庭湖中」；湘、沅、澧、资等几条江「皆匯於此，故亦名九江」，再流进大江。 **大小**：清代最大的时候约 6,000 平方公里，今天约 2,600 平方公里（据维基百科「洞庭湖」）；1582 年有多大，待考。 地图上只标一个点，周围一团水色是示意，不是湖岸。",
-  "prominence": 1,
+  "notes": "东汉：这个名字早就有了，《后汉书·南蛮传》讲战国时的事，说吴起「南幷蠻越，遂有洞庭、蒼梧」。沅水、资水、澧水、湘水都流到这里，再入大江（《水经注》）。湖面多大、岸在哪里，待考。《水经注》说「湖水廣圓五百餘里」，那是北魏时的说法。 明代：《明史·地理志》巴陵县（岳州）：君山「在洞庭湖中」；湘、沅、澧、资等几条江「皆匯於此，故亦名九江」，再流进大江。 **大小**：清代最大的时候约 6,000 平方公里，今天约 2,600 平方公里（据维基百科「洞庭湖」）；1582 年有多大，待考。 地图上只标一个点，周围一团水色是示意，不是湖岸。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六回说秦始皇「巡狩至洞庭湖」，风浪大作，把传国玉玺投进湖里。"
+    }
+  ],
   "sources": [
     "mingshi-dili5",
-    "zhwiki-dongtinghu"
+    "zhwiki-dongtinghu",
+    "sjz-38",
+    "sjz-32",
+    "hhs-86",
+    "wikidata",
+    "sgyy-6"
   ]
 }
