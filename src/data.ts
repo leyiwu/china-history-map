@@ -317,7 +317,8 @@ const timeHint = (e: Entity, year: number) => (notYet(e, year) ? `${formatYear(y
  * 搜索：名称、繁体、拼音、别名；另外让「某地治所」也能被搜到（比如搜「徐州」出现下邳）。
  * 所有年代的名字都能搜到（设计原则 8）。每条结果归到一个年代：当前年代有这个地方，就归当前年代；
  * 没有的，归最近的、有这个地方的年代；哪个年代都没有的，归离它的年份最近的年代（如巴丘 200–280 归 196，算「以后才有」）。
- * 结果的名字、精度和年代提示都按它归的那个年代算。别的年代的结果排在当前年代的后面。
+ * 结果的名字、精度和年代提示都按它归的那个年代算。别的年代的结果排在当前年代的后面；
+ * 只有打拼音、完全对上的，提到当前年代「只是相近」的前面（196 年打 hangzhou，先出明代的杭州，再出江州、扬州）。
  * loaded 是数据已经到了的年代：还没到的，手上只有和别的年代共用的几处，不全，先不列。
  */
 export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] = periods) {
@@ -428,7 +429,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       const key = `${doc.entityId}|${doc.via ?? ""}|${p.year}`;
       const year = p.year;
       const e = inPeriod(doc.entityId, p);
-      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后。
+      // 排序：名字与搜索词完全一致的在前，其中主名在别名前；同名的，当年已有的在前；别的年代的排在最后（拼音完全一致的除外）。
       // 完全一致：中文名、繁体，或者拼音（不分大小写、不管空格，如搜 changbanpo 对上「长坂坡」）
       const exact = doc.name === q || doc.trad === raw || (!isCjk && !!doc.pinyin && flat(doc.pinyin) === flat(typed));
       // 同一个名字在一条记录里可以写两次（沛县：东汉是别名，明代是正名；江陵反过来）。到这一年已经做过正名的，认这一年用的那一次；
@@ -439,7 +440,10 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
       const seat = rec?.seat ? rec : undefined;
       const isAlias = rec?.alias || !!seat || !!doc.via;
       // 一样好的几个，成批补录的属州、县排在别的后面（搜「太平」，先出两个太平府，再出几个太平县）
-      const rank = (exact ? 0 : 2) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (lesserTown(e, year) ? 0.25 : 0) + (p === current ? 0 : 100);
+      // 别的年代的，拼音完全一致的排在当前年代完全一致的后面、只是相近的前面。汉字不这样排：
+      // 打汉字时，当前年代不完全一致的多半是今地名对上的（196 年搜「安庆」先出皖），本来就该在前
+      const away = p === current ? 0 : exact && !isCjk ? 2 : 100;
+      const rank = (exact ? 0 : 4) + (isAlias ? 1 : 0) + (notYet(e, year) || gone(e, year) ? 0.5 : 0) + (lesserTown(e, year) ? 0.25 : 0) + away;
       // 这个地方已经有一样好或更好的名字了
       const at = slot.get(key);
       if (at !== undefined && hits[at].rank <= rank) continue;
@@ -479,7 +483,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
         const n = nameAt(e, p.year);
         const s = placeAt(e, p.year);
         hits.push({
-          rank: 4 + Math.min(...scores) + (lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
+          rank: 6 + Math.min(...scores) + (lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
           entityId: e.id,
           label: n.name,
           sub: [`今：${m}`, KIND_LABEL[e.kind], n.level, timeHint(e, p.year), s && PRECISION_LABEL[s.precision].short].filter(Boolean).join(" · "),

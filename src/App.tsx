@@ -306,6 +306,8 @@ export default function App() {
     setQuery("");
   };
   const firstOther = hits.findIndex((h) => h.period !== period);
+  /** 打拼音时，别的年代完全对上的排在当前年代只是相近的前面（见 data.ts 的 buildSearch）：从别的年代又回到当前年代的那一条起，都是相近的 */
+  const similar = hits.findIndex((h, i) => i > 0 && h.period === period && hits[i - 1].period !== period);
   /** 别的年代没到齐时，搜索结果里缺它们的地名：在最后说一声 */
   const rest = PERIODS.some((p) => !parts.has(p) && !failed.includes(p)) ? (
     "别的年代还在下载…"
@@ -454,6 +456,7 @@ export default function App() {
                       ) : (
                         <li className="hits-divider">其他年代</li>
                       ))}
+                    {i === similar && <li className="hits-divider">拼音相近的</li>}
                     <li className={other ? "other" : undefined}>
                       <button onClick={() => pick(h)} title={other ? `点了换到 ${periodLabel(h.period)}` : undefined}>
                         {other ? (
