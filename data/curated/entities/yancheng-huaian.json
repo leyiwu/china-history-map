@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "盐渎",
+      "trad": "鹽瀆",
+      "pinyin": "Yandu",
+      "begin": 25,
+      "end": 223,
+      "level": "县"
+    },
+    {
       "name": "盐城",
       "trad": "鹽城",
       "pinyin": "Yancheng",
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 223,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.1337,
+          33.3852
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "江苏省盐城市亭湖区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "guangling-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "huai-an",
@@ -52,10 +86,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "淮安府的县城，在府城东南面（《明史·地理志一》：「鹽城府東南」）。坐标取今天的先锋街道（Wikidata Q10889998）。",
+  "notes": "东汉：盐渎县，属广陵郡，「故屬臨淮」（《郡国志》）。「渎」是河沟的意思。172 年孙坚平了许昌，「詔書除堅鹽瀆丞」（《三国志·孙坚传》），他的官就是从这里做起的。华佗一眼看出「鹽瀆嚴昕」有急病，劝他少喝酒，他散席回家，路上发病，半夜就死了（《三国志·华佗传》）。「三國時廢」，晋代重新设县，后来改名盐城（《读史方舆纪要》卷二十二）。坐标取 CHGIS SYS_ID 42739（盐渎县，-201–223），原注「江苏盐城市」。 明代：淮安府的县城，在府城东南面（《明史·地理志一》：「鹽城府東南」）。坐标取今天的先锋街道（Wikidata Q10889998）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二回孙坚打败许昌有功，「除堅為鹽瀆丞」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-46",
+    "sgz-29",
+    "fyjy-22",
+    "sgyy-2"
   ]
 }

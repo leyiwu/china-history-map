@@ -6,6 +6,14 @@
       "name": "阳武",
       "trad": "陽武",
       "pinyin": "Yangwu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "阳武",
+      "trad": "陽武",
+      "pinyin": "Yangwu",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0983,
+          34.9831
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河南省原阳县"
+    "name": "河南省原阳县",
+    "note": "东汉的阳武县城在今原阳县城东南，离县城约 14 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "henan-yin",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kaifeng",
@@ -52,10 +87,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "开封府的县城，在府城西北面（《明史·地理志三》：「陽武府西北」）。坐标取 Wikidata Q124032526（阳武）。",
+  "notes": "东汉：阳武县，属河南尹（《郡国志》）。200 年袁绍和曹操对峙，曹操「還軍官渡」，「紹進保陽武」，又「連營稍前，依沙塠爲屯，東西數十里」（《三国志·武帝纪》）。官渡就在南边不远：「渠水又左逕陽武縣故城南，東爲官渡水」（《水经注》卷二十二）。坐标取 CHGIS SYS_ID 82525（阳武县，-221–556），原注「今河南原阳东南二十八里」。 明代：开封府的县城，在府城西北面（《明史·地理志三》：「陽武府西北」）。坐标取 Wikidata Q124032526（阳武）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十回袁绍「行至陽武，下定寨柵」，沮授劝他慢慢打，他不听。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-1",
+    "sjz-22",
+    "sgyy-30"
   ]
 }

@@ -3,6 +3,32 @@
   "kind": "site",
   "names": [
     {
+      "name": "上洛",
+      "trad": "上洛",
+      "pinyin": "Shangluo",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "上潞",
+      "trad": "上潞",
+      "pinyin": "Shanglu",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说的写法"
+    },
+    {
+      "name": "上雒",
+      "trad": "上雒",
+      "pinyin": "Shangluo",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《郡国志》的写法"
+    },
+    {
       "name": "商州",
       "trad": "商州",
       "pinyin": "Shangzhou",
@@ -12,6 +38,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.9325,
+          33.8699
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1477,
       "end": 1644,
@@ -26,13 +68,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "陕西省商洛市商州区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhao-yin",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "xi-an",
@@ -43,10 +95,20 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "西安府的州城，在府城东南面，隔二百二十里（《明史·地理志三》：「西北距府二百二十里」）。1374 年降为县，1477 年又升为州。坐标取今天的商州区城关街道（Wikidata Q10929341）。",
+  "notes": "东汉：京兆尹的侯国，《郡国志》写作「上雒」，「有冢領山，雒水出」。在洛水的上游，所以叫上洛。206 年高干丢了并州，想逃到荆州去，「上洛都尉王琰捕斬之」（《三国志·武帝纪》）。就是明代的商州城：「上洛廢縣，即州治」（《读史方舆纪要》卷五十四）。坐标取 CHGIS SYS_ID 200093（上雒侯国，31–219），原注「今陕西商县」。 明代：西安府的州城，在府城东南面，隔二百二十里（《明史·地理志三》：「西北距府二百二十里」）。1374 年降为县，1477 年又升为州。坐标取今天的商州区城关街道（Wikidata Q10929341）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十三回高干去投刘表，「行至上潞，被都尉王琰所殺」；上潞就是上洛。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-1",
+    "fyjy-54",
+    "sgyy-33"
   ]
 }

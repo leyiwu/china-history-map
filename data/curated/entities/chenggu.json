@@ -3,6 +3,56 @@
   "kind": "site",
   "names": [
     {
+      "name": "成固",
+      "trad": "成固",
+      "pinyin": "Chenggu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "城固",
+      "trad": "城固",
+      "pinyin": "Chenggu",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说和后来的写法"
+    },
+    {
+      "name": "赤坂",
+      "trad": "赤坂",
+      "pinyin": "Chiban",
+      "begin": 25,
+      "end": 280,
+      "level": "山坡",
+      "alias": true,
+      "note": "230 年诸葛亮等魏军来攻的地方，在今洋县东边",
+      "nearby": true
+    },
+    {
+      "name": "赤坡",
+      "trad": "赤坡",
+      "pinyin": "Chipo",
+      "begin": 25,
+      "end": 280,
+      "level": "山坡",
+      "alias": true,
+      "note": "小说的写法，就是赤坂",
+      "nearby": true
+    },
+    {
+      "name": "乐城",
+      "trad": "樂城",
+      "pinyin": "Lecheng",
+      "begin": 229,
+      "end": 280,
+      "level": "城",
+      "alias": true,
+      "note": "229 年诸葛亮修的城，和汉城一起守汉中",
+      "nearby": true
+    },
+    {
       "name": "城固",
       "trad": "城固",
       "pinyin": "Chenggu",
@@ -22,6 +72,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.3716,
+          33.1483
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1370,
       "end": 1644,
       "geometry": {
@@ -35,13 +101,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "陕西省城固县"
+    "name": "陕西省城固县",
+    "note": "东汉的成固县城在今城固县城东边，离县城约 4 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hanzhong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "nanzheng",
@@ -52,10 +129,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "汉中府的县城，在府城东面偏北（《明史·地理志三》：「城固府東少北」）。坐标取今天的城固县城（Wikidata Q31855439）。",
+  "notes": "东汉：成固县，属汉中郡，「媯墟在西北」（《郡国志》）。也写作城固，明代以来就叫城固。229 年诸葛亮「築漢城於沔陽，築樂城於成固」（《资治通鉴》卷七十一），一西一东守着汉中。230 年魏军分几路来攻，诸葛亮「待之於城固、赤坂」，碰上大雨，栈道断了，魏军退走（《三国志·后主传》）；赤坂「在今洋州東二十里龍亭山，坂色正赤」（《资治通鉴》卷七十一胡三省注）。263 年钟会伐蜀，「蜀監軍王含守樂城」（《三国志·钟会传》）。旧城在明代的城固「縣東八里」（《读史方舆纪要》卷五十六），CHGIS 也是这样说。坐标取 CHGIS SYS_ID 200050（成固县，-325–433），原注「今陕西城固县东八里」。 明代：汉中府的县城，在府城东面偏北（《明史·地理志三》：「城固府東少北」）。坐标取今天的城固县城（Wikidata Q31855439）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十九回诸葛亮「自提一軍屯於城固」，叫大军到赤坡会合；这时候连下了一个月秋雨，魏军正要退兵。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "tjhz-71",
+    "sgz-33",
+    "sgz-28",
+    "fyjy-56",
+    "sgyy-99"
   ]
 }

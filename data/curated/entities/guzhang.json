@@ -1,0 +1,61 @@
+{
+  "id": "guzhang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "故鄣",
+      "trad": "故鄣",
+      "pinyin": "Guzhang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.6051,
+          30.9024
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省长兴县泗安镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "故鄣县，属丹阳郡（《郡国志》）。秦代鄣郡的治所，所以叫故鄣：「秦滅楚置鄣縣，爲鄣郡治」（《读史方舆纪要》卷九十一）。朱治是「丹楊故鄣人」（《三国志·朱治传》），朱然是他的外甥，也做了他的儿子。250 年孙权「廢太子和，處故鄣」（《三国志·吴主传》）。在明代长兴「縣西南八十里」（《读史方舆纪要》卷九十一）；据 CHGIS，今天在泗安水库里。 坐标依据：CHGIS SYS_ID 40161（故鄣县，23–588）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回劝孙策向袁术借兵的朱治，「乃丹陽故鄣人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "fyjy-91",
+    "sgz-56",
+    "sgz-47",
+    "sgyy-15"
+  ]
+}

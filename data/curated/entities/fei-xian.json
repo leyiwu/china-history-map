@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "费",
+      "trad": "費",
+      "pinyin": "Bi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "费县",
+      "trad": "費縣",
+      "pinyin": "Feixian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "费县",
       "trad": "費縣",
       "pinyin": "Fei Xian",
@@ -12,6 +28,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9329,
+          35.3553
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +58,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "山东省费县"
+    "name": "山东省费县",
+    "note": "东汉末的费县城在今费县城西北，离县城约 10 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "taishan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "yanzhou-fu",
@@ -43,10 +86,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "兖州府沂州的县城，在州城西北面（《明史·地理志二》：「費州西北」）。1385 年改属兖州府。坐标取今天的费城街道（Wikidata Q14797961）。",
+  "notes": "东汉：泰山郡的侯国，「故屬東海」（《郡国志》）。古书里读 bì，「費，音祕」（《资治通鉴》卷六十胡三省注）；今天的费县读 fèi。193 年陶谦「取泰山華、費，略任城」；曹操的父亲曹嵩也死在这一带，「於泰山華、費間」被陶谦的部将张闿杀害（都见《三国志·武帝纪》，后一句是注引《吴书》）。县城搬过几次，《读史方舆纪要》卷三十三说东汉先「移理薛固」，「尋又移理祊城」，就是明代的县城；CHGIS 说 190 年以后在县西北的西费城。这里照 CHGIS。坐标取 CHGIS SYS_ID 85602（费县，190–456），原注「今山东费县西北之西费城」。 明代：兖州府沂州的县城，在州城西北面（《明史·地理志二》：「費州西北」）。1385 年改属兖州府。坐标取今天的费城街道（Wikidata Q14797961）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十回曹嵩一家「行到華、費間」，遇上大雨，住进古寺，夜里被张闿杀害。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "tjhz-60",
+    "sgz-1",
+    "fyjy-33",
+    "sgyy-10"
   ]
 }

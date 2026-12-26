@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "朐",
+      "trad": "朐",
+      "pinyin": "Qu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "朐县",
+      "trad": "朐縣",
+      "pinyin": "Quxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "海州",
       "trad": "海州",
       "pinyin": "Haizhou",
@@ -22,6 +38,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.1234,
+          34.5631
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +67,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "江苏省连云港市海州区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "donghai-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "huai-an",
@@ -52,10 +94,21 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "淮安府的州城，在府城北面，隔二百七十里（《明史·地理志一》：「南距府二百七十里」）。元代叫海宁州，洪武初年改名。坐标取 Wikidata Q10387506（海州）。",
+  "notes": "东汉：朐县，属东海郡，「有鐵。有伊盧鄕」（《郡国志》）。读 qú。糜竺是「東海朐人」，家里世代做买卖，「僮客萬人，貲產鉅億」，后来把钱和人都拿出来帮刘备（《三国志·麋竺传》）。秦始皇在这里的海边立石，「以爲秦之東門」（《水经注》卷三十）。县城在朐山旁边，「朐山廢縣，今州治」（《读史方舆纪要》卷二十二），州就是明代的海州。坐标取 CHGIS SYS_ID 42869（朐县，-223–351），原注「江苏连云港市西南海州南锦屏山侧」。 明代：淮安府的州城，在府城北面，隔二百七十里（《明史·地理志一》：「南距府二百七十里」）。元代叫海宁州，洪武初年改名。坐标取 Wikidata Q10387506（海州）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十一回给陶谦出主意求救兵的糜竺，是「東海朐縣人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-38",
+    "sjz-30",
+    "fyjy-22",
+    "sgyy-11"
   ]
 }

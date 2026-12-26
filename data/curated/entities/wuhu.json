@@ -6,6 +6,14 @@
       "name": "芜湖",
       "trad": "蕪湖",
       "pinyin": "Wuhu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "芜湖",
+      "trad": "蕪湖",
+      "pinyin": "Wuhu",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,38 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 221,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4257,
+          31.3465
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
+      "begin": 222,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3626,
+          31.3349
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +75,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "安徽省芜湖市镜湖区"
+    "name": "安徽省芜湖市镜湖区",
+    "note": "东汉的芜湖县城在今芜湖市区东边，222 年前后才搬到今天的市区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "taiping-nanzhi",
@@ -52,10 +103,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "太平府的县城，在府城西南面（《明史·地理志一》：「蕪湖府西南」）。坐标取今天的芜湖市区（Wikidata Q359990）。",
+  "notes": "东汉：芜湖县，属丹阳郡，「中江在西」（《郡国志》）。孙策渡江时，太史慈打了败仗，「遁於蕪湖，亡入山中」，自称丹阳太守（《三国志·太史慈传》）。210 年周瑜病死，灵柩运回吴郡，孙权「又迎之蕪湖」（《三国志·周瑜传》）；后来陆逊平了山越，「還屯蕪湖」（《三国志·陆逊传》）。旧城在明代芜湖的「县东三十里，古鸠兹也」，「吴黄武初，徙县于今治」（《读史方舆纪要》卷二十七）。CHGIS 也写在市东三十里，可它的点离市区只有六公里，所以旧城的位置只当大概方位。坐标取 CHGIS SYS_ID 41366（芜湖县，-201–221），原注「今安徽芜湖市东三十里」。 明代：太平府的县城，在府城西南面（《明史·地理志一》：「蕪湖府西南」）。坐标取今天的芜湖市区（Wikidata Q359990）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十七回周瑜死后，「魯肅送周瑜靈柩至蕪湖」，孙权来接，哭着祭奠他。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-49",
+    "sgz-54",
+    "sgz-58",
+    "fyjy-27",
+    "sgyy-57"
   ]
 }

@@ -6,6 +6,14 @@
       "name": "馆陶",
       "trad": "館陶",
       "pinyin": "Guantao",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "馆陶",
+      "trad": "館陶",
+      "pinyin": "Guantao",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3181,
+          36.5251
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "山东省冠县北馆陶镇"
+    "name": "山东省冠县北馆陶镇",
+    "note": "东汉的馆陶县城在今冠县东古城镇，离明代的馆陶县城约 17 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "wei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "dongchang",
@@ -52,10 +87,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "东昌府临清州的县城，在州城西南面（《明史·地理志二》：「館陶州西南」）。坐标取今天的北馆陶镇（Wikidata Q10904115）。",
+  "notes": "东汉：馆陶县，属魏郡（《郡国志》）。会占卜的管辂在这里有一段故事：「館陶令諸葛原遷新興太守，輅往祖餞之」，席上让他猜盒子里装了什么，他猜中了燕子蛋、蜂窝和蜘蛛（《三国志·管辂传》）。旧城在明代馆陶「縣西南四十里」，「五代時移縣於今治」（《读史方舆纪要》卷三十四）；CHGIS 说的东古城也在西南。坐标取 CHGIS SYS_ID 45350（馆陶县，-152–1188），原注「今山东馆陶县东南东古城」。 明代：东昌府临清州的县城，在州城西南面（《明史·地理志二》：「館陶州西南」）。坐标取今天的北馆陶镇（Wikidata Q10904115）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十九回管辂给「館陶令諸葛原」送行，猜盒子里的东西。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-29",
+    "fyjy-34",
+    "sgyy-69"
   ]
 }

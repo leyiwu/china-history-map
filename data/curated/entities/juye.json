@@ -3,6 +3,23 @@
   "kind": "site",
   "names": [
     {
+      "name": "钜野",
+      "trad": "鉅野",
+      "pinyin": "Juye",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "巨野",
+      "trad": "巨野",
+      "pinyin": "Juye",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《郡国志》和今天的写法"
+    },
+    {
       "name": "巨野",
       "trad": "鉅野",
       "pinyin": "Juye",
@@ -22,6 +39,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.0887,
+          35.3962
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +68,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "山东省巨野县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "shanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "yanzhou-fu",
@@ -52,10 +95,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "兖州府济宁州的县城，在州城西面（《明史·地理志二》写作「鉅野州西北」）。1385 年改属兖州府。坐标取城里的巨野文庙（Wikidata Q11057940）。",
+  "notes": "东汉：钜野县，属山阳郡，「有大野澤」（《郡国志》，写作巨野）。195 年吕布的部将薛兰、李封「屯鉅野」，曹操来打，吕布来救，「蘭敗，布走，遂斬蘭等」（《三国志·武帝纪》）。李典是「山陽鉅野人」（《三国志·李典传》）。明代和今天的巨野县城也在这里。坐标取 CHGIS SYS_ID 85108（巨野县，-202–555），原注「今山东巨野县城」。 明代：兖州府济宁州的县城，在州城西面（《明史·地理志二》写作「鉅野州西北」）。1385 年改属兖州府。坐标取城里的巨野文庙（Wikidata Q11057940）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十二回曹操夺回兖州，薛兰「引軍投鉅野而去」，路上被吕虔一箭射死。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-1",
+    "sgz-18",
+    "sgyy-12"
   ]
 }

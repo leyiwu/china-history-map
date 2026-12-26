@@ -3,6 +3,36 @@
   "kind": "site",
   "names": [
     {
+      "name": "绵虒",
+      "trad": "緜虒",
+      "pinyin": "Miansi",
+      "begin": 25,
+      "end": 265,
+      "level": "县"
+    },
+    {
+      "name": "汶山",
+      "trad": "汶山",
+      "pinyin": "Wenshan",
+      "begin": 218,
+      "end": 265,
+      "level": "郡",
+      "alias": true,
+      "note": "汶山郡的简称",
+      "nearby": true
+    },
+    {
+      "name": "汶山郡",
+      "trad": "汶山郡",
+      "pinyin": "Wenshan",
+      "begin": 218,
+      "end": 265,
+      "level": "郡",
+      "alias": true,
+      "note": "刘备得益州以后设的郡，196 年还没有；廖立流放在这里",
+      "nearby": true
+    },
+    {
       "name": "汶川",
       "trad": "汶川",
       "pinyin": "Wenchuan",
@@ -22,6 +52,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 265,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.498,
+          31.3611
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1371,
       "end": 1644,
       "geometry": {
@@ -35,13 +81,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili4"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "四川省汶川县绵虒镇"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "shu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "chengdu",
@@ -52,10 +108,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "成都府茂州的县城，在州城西南面（《明史·地理志四》：「汶川州西南」）。坐标取今天的绵虒镇（Wikidata Q7213235）。",
+  "notes": "东汉：绵虒道，属蜀郡（《郡国志》）；「虒」读 sī，汉代有羌、氐等族居住的县叫道。刘备得了益州，把蜀郡北边分出来设汶山郡，陈震做过「汶山太守」（《三国志·陈震传》），廖立「徙汶山郡」（《三国志·廖立传》），196 年还没有。郡治在哪里有两说：《读史方舆纪要》卷六十七在汶川县（就是绵虒）下写「移汶山郡治此」，在茂州的汶山废县下又写「尋爲汶江郡治。蜀漢因之」，那是今天的茂县。CHGIS 用前一说。坐标取 CHGIS SYS_ID 200261（绵虒道，29–265），原注「今四川省汶川县西南绵虒镇」。 明代：成都府茂州的县城，在州城西南面（《明史·地理志四》：「汶川州西南」）。坐标取今天的绵虒镇（Wikidata Q7213235）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百四回廖立被诸葛亮废成平民，「徙之汶山」，听到诸葛亮去世，流着泪说自己再也回不去了。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili4"
+    "mingshi-dili4",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-39",
+    "sgz-40",
+    "fyjy-67",
+    "sgyy-104"
   ]
 }

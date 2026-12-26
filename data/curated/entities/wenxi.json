@@ -6,6 +6,14 @@
       "name": "闻喜",
       "trad": "聞喜",
       "pinyin": "Wenxi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "闻喜",
+      "trad": "聞喜",
+      "pinyin": "Wenxi",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,38 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 105,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1928,
+          35.3372
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
+      "begin": 106,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.2172,
+          35.3577
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +75,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "山西省闻喜县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hedong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "pingyang",
@@ -52,10 +102,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "平阳府解州的县城，在州城东北面（《明史·地理志二》：「聞喜州東北」）。坐标取今天的闻喜县城（Wikidata Q1334358）。",
+  "notes": "东汉：闻喜县，属河东郡，《郡国志》写作「聞喜邑」，「本曲沃」「有涑水」。汉武帝走到这里，听说南越打下来了，「改桐鄉為聞喜」（《三国志·三少帝纪》）。裴潜、毌丘俭都是「河東聞喜人」（《三国志·裴潜传》《三国志·毌丘俭传》）。据 CHGIS，106 年前后县城搬过一次，搬到了今天的县城这里，两处相距三公里。坐标取 CHGIS SYS_ID 95249（闻喜县，106–560），原注「今山西闻喜县城关」。 明代：平阳府解州的县城，在州城东北面（《明史·地理志二》：「聞喜州東北」）。坐标取今天的闻喜县城（Wikidata Q1334358）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十回说毌丘俭是「河南聞喜人」，史书作河东。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-4",
+    "sgz-23",
+    "sgz-28",
+    "sgyy-110"
   ]
 }

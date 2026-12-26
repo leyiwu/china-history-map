@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "攸",
+      "trad": "攸",
+      "pinyin": "You",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "攸县",
+      "trad": "攸縣",
+      "pinyin": "Youxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "攸县",
       "trad": "攸縣",
       "pinyin": "You Xian",
@@ -12,6 +28,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.4286,
+          27.1561
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1370,
       "end": 1644,
@@ -26,13 +58,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "湖南省攸县"
+    "name": "湖南省攸县",
+    "note": "东汉的攸县城在今攸县城北边偏东，攸水东侧，离县城约 19 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "changsha-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "changsha-fu",
@@ -43,10 +86,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "长沙府的县城，在府城南面偏东（《明史·地理志五》：「攸府南少東」）。1370 年由州改县。坐标取今天的攸县城（Wikidata Q1356807）。",
+  "notes": "东汉：攸县，属长沙郡（《郡国志》）。因为攸水得名，「縣北帶攸溪，蓋即溪以名縣也」（《水经注》卷三十九）。刘表让黄忠和侄子刘磐「共守長沙攸縣」（《三国志·黄忠传》）；吕岱平长沙时，安成的县官吴砀「據攸縣」响应关羽，被鲁肃打跑（《三国志·吕岱传》）。坐标取 CHGIS SYS_ID 41761（攸县，-104–556），原注「湖南攸县东攸水东侧」。 明代：长沙府的县城，在府城南面偏东（《明史·地理志五》：「攸府南少東」）。1370 年由州改县。坐标取今天的攸县城（Wikidata Q1356807）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十三回刘备得了长沙，黄忠推荐刘磐，他「現在攸縣閒居」，刘备请他回来管长沙。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sjz-39",
+    "sgz-36",
+    "sgz-60",
+    "sgyy-53"
   ]
 }

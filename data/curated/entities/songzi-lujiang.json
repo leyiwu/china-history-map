@@ -1,0 +1,60 @@
+{
+  "id": "songzi-lujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "松滋",
+      "trad": "松滋",
+      "pinyin": "Songzi",
+      "begin": 168,
+      "end": 212,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 168,
+      "end": 212,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.1729,
+          30.3597
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省宿松县东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lujiang-jun",
+      "begin": 168,
+      "end": 212,
+      "sourceIds": [
+        "sgz-55"
+      ]
+    }
+  ],
+  "notes": "松滋县，属庐江郡。《郡国志》里没有，据 CHGIS，168 年到 212 年有这个县。陈武是「廬江松滋人」，十八岁到寿春投奔孙策（《三国志·陈武传》）；孙策打败刘勋，收了很多庐江人，挑出精锐交给他带（同上）。湖北也有松滋县，那是东晋时「以廬江郡松滋縣流民避兵至此，乃僑置」的（《读史方舆纪要》卷七十八），不是这里。 坐标依据：CHGIS SYS_ID 43014（松滋县，168–212）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回来接应周瑜、投奔孙策的陈武，是「廬江松滋人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "sgz-55",
+    "hhs-jgz4",
+    "fyjy-78",
+    "sgyy-15"
+  ]
+}

@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "马邑",
+      "trad": "馬邑",
+      "pinyin": "Mayi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "朔州",
       "trad": "朔州",
       "pinyin": "Shuozhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.4215,
+          39.3081
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1369,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "山西省朔州市朔城区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yanmen-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "datong",
@@ -43,10 +77,21 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "大同府的州城，在府城西南面，隔二百八十里（《明史·地理志二》：「東北距府二百八十里」）。坐标取今天的朔城区（Wikidata Q1197150）。",
+  "notes": "东汉：马邑县，属雁门郡（《郡国志》）。张辽是「雁門馬邑人」（《三国志·张辽传》），祖上就是汉武帝时在马邑设计引诱匈奴的聂壹。传说筑城时老是塌，有马绕着一圈跑，照马跑的圈子去筑，城才立住，「遂名之爲馬邑」（《水经注》卷十三）。东汉末年北边的郡县往南撤，228 年田豫出塞，「爲軻比能所圍於故馬邑城」（《三国志·牵招传》），那时已经叫「故馬邑城」了。就在明代的朔州城。坐标取 CHGIS SYS_ID 95535（马邑县，23–212），原注「今山西朔州市区」。 明代：大同府的州城，在府城西南面，隔二百八十里（《明史·地理志二》：「東北距府二百八十里」）。坐标取今天的朔城区（Wikidata Q1197150）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十一回吕布手下八员健将，第一个就是「雁門馬邑人」张辽。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-17",
+    "sjz-13",
+    "sgz-26",
+    "sgyy-11"
   ]
 }

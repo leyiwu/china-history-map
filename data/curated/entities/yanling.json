@@ -6,6 +6,14 @@
       "name": "鄢陵",
       "trad": "鄢陵",
       "pinyin": "Yanling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "鄢陵",
+      "trad": "鄢陵",
+      "pinyin": "Yanling",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1787,
+          34.1872
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河南省鄢陵县"
+    "name": "河南省鄢陵县",
+    "note": "东汉的鄢陵县城在今鄢陵县城北边，离县城约 10 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yingchuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kaifeng",
@@ -52,10 +87,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "开封府的县城，在府城南面偏西（《明史·地理志三》：「鄢陵府南少西」）。坐标取 Wikidata Q124394793（鄢陵）。",
+  "notes": "东汉：鄢陵县，属颍川郡，《郡国志》写作「焉陵」。216 年曹操封儿子曹彰做「鄢陵侯」（《三国志·任城王传》），就是人称「黃鬚兒」的那一位（同传）。旧城在哪里，《读史方舆纪要》卷四十七写了两个说法：「在今縣西南四十里」，又引《括地志》「故城在今鄢陵縣西北十五里」。CHGIS 的位置在今县城北边，和《括地志》接近，这里照 CHGIS；唐代才搬到今天的县城（同上）。坐标取 CHGIS SYS_ID 44352（鄢陵县，22–215），原注「今河南鄢陵县西北古城」。 明代：开封府的县城，在府城南面偏西（《明史·地理志三》：「鄢陵府南少西」）。坐标取 Wikidata Q124394793（鄢陵）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十八回曹操死后，「鄢陵侯曹彰，自長安領十萬大軍來到」；第七十九回贾逵劝得他交出兵马，回鄢陵去。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-19",
+    "fyjy-47",
+    "sgyy-78",
+    "sgyy-79"
   ]
 }

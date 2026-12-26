@@ -6,6 +6,14 @@
       "name": "宜阳",
       "trad": "宜陽",
       "pinyin": "Yiyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "宜阳",
+      "trad": "宜陽",
+      "pinyin": "Yiyang",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.925,
+          34.4986
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河南省宜阳县"
+    "name": "河南省宜阳县",
+    "note": "东汉的宜阳县城在今宜阳县城西边的韩城镇，离县城约 23 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hongnong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "henan-fu",
@@ -52,10 +87,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "河南府的县城，在府城西南面（《明史·地理志三》：「宜陽府西南」）。坐标取今天的宜阳县城（Wikidata Q1198654）。",
+  "notes": "东汉：宜阳县，属弘农郡（《郡国志》）。战国时是韩国的大城。27 年赤眉军在这里向光武帝投降，献出传国玉玺：「赤眉樊崇與盆子及大將軍等，奉璽綬劒璧處」（《水经注》卷十五）。曹魏把洛阳一带定成中都，「西界宜陽」（《三国志·文帝纪》注引《魏略》）。县城在洛水北岸，「洛水又東逕宜陽縣故城南」（《水经注》卷十五）。《读史方舆纪要》卷四十八说「在县东北十四里，韩城也」，方位不一样；今天的韩城镇在宜阳县城西边，CHGIS 照这个，这里也照这个。坐标取 CHGIS SYS_ID 82871（宜阳县，-249–617），原注「今河南宜阳西韩城镇」。 明代：河南府的县城，在府城西南面（《明史·地理志三》：「宜陽府西南」）。坐标取今天的宜阳县城（Wikidata Q1198654）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六回程普讲传国玉玺的来历，「光武得此寶於宜陽」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sjz-15",
+    "sgz-2",
+    "fyjy-48",
+    "sgyy-6"
   ]
 }

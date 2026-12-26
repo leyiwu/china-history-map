@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "令支",
+      "trad": "令支",
+      "pinyin": "Lingzhi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "迁安",
       "trad": "遷安",
       "pinyin": "Qian'an",
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.664,
+          39.9989
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1369,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河北省迁安市"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "liaoxi-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "yongping",
@@ -52,10 +86,23 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "永平府的县城，在府城西北面（《明史·地理志一》：「遷安府西北」）。坐标取今天的永顺街道（Wikidata Q13739717）。",
+  "notes": "东汉：令支县，属辽西郡，「有孤竹城」（《郡国志》）。旧读 líng qí：「令，音鈴」，「支，其兒翻」（《资治通鉴》卷八十九胡三省注引应劭、裴松之）。公孙瓒和韩当都是「遼西令支人」（《三国志·公孙瓒传》《三国志·韩当传》）。在滦河西岸：「濡水又東南流逕令支縣故城東」（《水经注》卷十四）；《读史方舆纪要》卷十七引旧志，说「城蓋在遷安縣東也」。这里照 CHGIS，在迁安西边。坐标取 CHGIS SYS_ID 87473（令支县，23–281），原注「今河北迁安县迁安镇西」。 明代：永平府的县城，在府城西北面（《明史·地理志一》：「遷安府西北」）。坐标取今天的永顺街道（Wikidata Q13739717）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五回孙坚手下四员大将，第三个就是「遼西令支人」韩当。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "tjhz-89",
+    "sgz-8",
+    "sgz-55",
+    "sjz-14",
+    "fyjy-17",
+    "sgyy-5"
   ]
 }

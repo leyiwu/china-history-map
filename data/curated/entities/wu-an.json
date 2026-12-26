@@ -6,6 +6,25 @@
       "name": "武安",
       "trad": "武安",
       "pinyin": "Wu'an",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "毛城",
+      "trad": "毛城",
+      "pinyin": "Maocheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城",
+      "alias": true,
+      "note": "尹楷守粮道的地方，「在縣西」（《读史方舆纪要》卷四十九），县是武安",
+      "nearby": true
+    },
+    {
+      "name": "武安",
+      "trad": "武安",
+      "pinyin": "Wu'an",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +41,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9538,
+          36.6371
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +70,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河北省武安市"
+    "name": "河北省武安市",
+    "note": "东汉的武安县城在今武安市区西南的固镇，离市区约 22 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "wei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "zhangde",
@@ -52,10 +98,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "彰德府磁州的县城，在州城西北面（《明史·地理志三》：「武安州西北」）。1369 年改属彰德府。坐标取今天的武安镇（Wikidata Q11124074）。",
+  "notes": "东汉：武安县，属魏郡，「有鐵」（《郡国志》）。204 年曹操攻邺，「武安長尹楷屯毛城，通上黨糧道」，曹操亲自带兵把他打败（《三国志·武帝纪》），邺城的粮道就断了。旧城在明代武安「縣西南五十里」（《读史方舆纪要》卷四十九），CHGIS 说在今固镇。坐标取 CHGIS SYS_ID 82228（武安县，23–589），原注「今河北武安西南固镇」。 明代：彰德府磁州的县城，在州城西北面（《明史·地理志三》：「武安州西北」）。1369 年改属彰德府。坐标取今天的武安镇（Wikidata Q11124074）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十二回审配「使武安長尹楷屯毛城，通上黨運糧道」，曹操来攻，许褚一刀斩了尹楷。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-1",
+    "fyjy-49",
+    "sgyy-32"
   ]
 }

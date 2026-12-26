@@ -1,0 +1,62 @@
+{
+  "id": "huaiyin-xiapi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "淮阴",
+      "trad": "淮陰",
+      "pinyin": "Huaiyin",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.9336,
+          33.5313
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省淮安市淮阴区码头镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "xiapi-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "淮阴县，属下邳国（《郡国志》），韩信的封地，「韓信以楚王改封淮陰侯，是也」（《读史方舆纪要》卷二十二）。196 年袁术来攻徐州，刘备「拒之於盱眙、淮陰」（《三国志·先主传》），下邳却被吕布偷袭占了。孙权的步夫人是「臨淮淮陰人」（《三国志·步夫人传》），丞相步骘和她同族。县城紧靠淮河南岸，「淮水右岸即淮陰也」（《水经注》卷三十）。 坐标依据：CHGIS SYS_ID 42746（淮阴县，23–470）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十四回刘备、关羽打败袁术的部将纪灵，纪灵「大敗退守淮陰河口」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "fyjy-22",
+    "sgz-32",
+    "sgz-50",
+    "sjz-30",
+    "sgyy-14"
+  ]
+}

@@ -6,6 +6,14 @@
       "name": "蓝田",
       "trad": "藍田",
       "pinyin": "Lantian",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "蓝田",
+      "trad": "藍田",
+      "pinyin": "Lantian",
       "begin": 1369,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.147,
+          34.2393
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1369,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "陕西省蓝田县"
+    "name": "陕西省蓝田县",
+    "note": "东汉的蓝田县城在今蓝田县城西边，灞水西岸，离县城约 17 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhao-yin",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "xi-an",
@@ -52,10 +87,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "西安府的县城，在府城东南面（《明史·地理志三》：「藍田府東南」）。坐标取今天的蓝田县城（Wikidata Q1204238）。",
+  "notes": "东汉：蓝田县，属京兆尹，「出美玉」（《郡国志》）。孙权夸诸葛恪聪明，对他父亲诸葛瑾说「藍田生玉，真不虛也」（《三国志·诸葛恪传》注引《江表传》）。212 年马超的余部梁兴等人「屯藍田，使夏侯淵擊平之」（《三国志·武帝纪》）。旧城在今县城西边，多远说法不一：《读史方舆纪要》卷五十三说「在縣治西十一里」，CHGIS 说西三十里、灞水西岸，这里照 CHGIS。坐标取 CHGIS SYS_ID 70749（蓝田县，-379–445），原注「今蓝田县西三十里坝水西岸」。 明代：西安府的县城，在府城东南面（《明史·地理志三》：「藍田府東南」）。坐标取今天的蓝田县城（Wikidata Q1204238）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十一回曹操去汉中，路过「藍田」，顺路到蔡邕的庄子看蔡琰。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-64",
+    "sgz-1",
+    "fyjy-53",
+    "sgyy-71"
   ]
 }

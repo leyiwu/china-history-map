@@ -3,6 +3,58 @@
   "kind": "site",
   "names": [
     {
+      "name": "褒中",
+      "trad": "褒中",
+      "pinyin": "Baozhong",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "褒州",
+      "trad": "褒州",
+      "pinyin": "Baozhou",
+      "begin": 25,
+      "end": 280,
+      "level": "地名",
+      "alias": true,
+      "note": "小说用语，说的是褒中一带；东汉没有褒州",
+      "nearby": true
+    },
+    {
+      "name": "赤崖",
+      "trad": "赤崖",
+      "pinyin": "Chiya",
+      "begin": 25,
+      "end": 280,
+      "level": "山崖",
+      "alias": true,
+      "note": "褒谷里栈道边上的地方，赵云、邓芝在这里屯田",
+      "nearby": true
+    },
+    {
+      "name": "赤岸",
+      "trad": "赤岸",
+      "pinyin": "Chi'an",
+      "begin": 25,
+      "end": 280,
+      "level": "山崖",
+      "alias": true,
+      "note": "就是赤崖，蜀军在这里存军资",
+      "nearby": true
+    },
+    {
+      "name": "赤岸坡",
+      "trad": "赤岸坡",
+      "pinyin": "Chi'anpo",
+      "begin": 25,
+      "end": 280,
+      "level": "山崖",
+      "alias": true,
+      "note": "小说的写法，就是赤岸",
+      "nearby": true
+    },
+    {
       "name": "褒城",
       "trad": "褒城",
       "pinyin": "Baocheng",
@@ -22,6 +74,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.9535,
+          33.189
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1370,
       "end": 1644,
       "geometry": {
@@ -35,13 +103,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "陕西省勉县褒城镇"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hanzhong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "nanzheng",
@@ -52,10 +130,31 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "汉中府的县城，在府城西北面（《明史·地理志三》：「褒城府西北」）。1377 年裁撤，后来复设。坐标取今天的褒城镇（Wikidata Q31855447）。",
+  "notes": "东汉：褒中县，属汉中郡（《郡国志》）。褒斜道南边的出口。228 年魏延向诸葛亮要五千精兵，「直從褒中出，循秦嶺而東，當子午而北」，说十天就能到长安，诸葛亮觉得太冒险，没有答应（《三国志·魏延传》注引《魏略》）。这一年赵云在箕谷失利，撤退的时候「燒壞赤崖以北閣道」，留下「一戍赤崖屯田，一戍赤崖口」（《水经注》卷二十七）；赤崖也写赤岸，蜀军的军资存在这里，赵云请求把多出来的绢「悉入赤岸府庫」（《三国志·赵云传》注引《云别传》）。坐标取 CHGIS SYS_ID 200048（褒中县，-75–228），原注「今陕西南郑县西北褒城镇东」。 明代：汉中府的县城，在府城西北面（《明史·地理志三》：「褒城府西北」）。1377 年裁撤，后来复设。坐标取今天的褒城镇（Wikidata Q31855447）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十二回刘备「追至南鄭、褒州」，张飞在这一带截了许褚护送的粮草。东汉没有褒州，说的是褒中一带。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第九十二回魏延献计，「取路出褒中，循秦嶺以東，當子午谷而投北」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第一百四回诸葛亮死后，司马懿追「到赤岸坡，見蜀兵已去遠，乃引還」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-40",
+    "sjz-27",
+    "sgz-36",
+    "sgyy-72",
+    "sgyy-92",
+    "sgyy-104"
   ]
 }

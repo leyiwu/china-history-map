@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "叶",
+      "trad": "葉",
+      "pinyin": "Ye",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "叶县",
+      "trad": "葉縣",
+      "pinyin": "Yexian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "叶县",
       "trad": "葉縣",
       "pinyin": "Ye Xian",
@@ -12,6 +28,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.3002,
+          33.5001
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +58,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河南省叶县"
+    "name": "河南省叶县",
+    "note": "东汉的叶县城在今叶县城南边的旧县，离县城约 15 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "nanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "wan",
@@ -43,10 +86,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "南阳府裕州的县城，在州城北面偏东（《明史·地理志三》：「葉州北少東」）。坐标取今天的叶县城（Wikidata Q1337567）。",
+  "notes": "东汉：叶县，属南阳郡，「有長山，曰方城」（《郡国志》）。从前读 shè，「葉，式涉翻」（《资治通鉴》卷五十胡三省注），现在通常读 yè。从宛往北去许都，要经过这里：197 年曹洪打张绣失利，「還屯葉，數爲繡、表所侵」（《三国志·武帝纪》）；208 年曹操南征，荀彧出主意「可顯出宛、葉而間行輕進」（《三国志·荀彧传》）。202 年刘备从新野「引兵北出至葉」，夏侯惇追上来，中了埋伏（《读史方舆纪要》卷五十一）。据 CHGIS，1135 年以前县城在今叶县南边的旧县。坐标取 CHGIS SYS_ID 82811（叶县，-272–1135），原注「今河南叶县南旧县街」。 明代：南阳府裕州的县城，在州城北面偏东（《明史·地理志三》：「葉州北少東」）。坐标取今天的叶县城（Wikidata Q1337567）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二十二回陈琳写的讨曹操檄文，有「荊州下宛、葉而犄其後」一句。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "tjhz-50",
+    "sgz-1",
+    "sgz-10",
+    "fyjy-51",
+    "sgyy-22"
   ]
 }

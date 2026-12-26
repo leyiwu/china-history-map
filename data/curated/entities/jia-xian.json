@@ -3,6 +3,44 @@
   "kind": "site",
   "names": [
     {
+      "name": "郏",
+      "trad": "郟",
+      "pinyin": "Jia",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "郏县",
+      "trad": "郟縣",
+      "pinyin": "Jiaxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
+      "name": "摩陂",
+      "trad": "摩陂",
+      "pinyin": "Mopi",
+      "begin": 25,
+      "end": 280,
+      "level": "湖",
+      "alias": true,
+      "note": "郏县境内的一片湖，219 年曹操救樊城时在这里驻兵",
+      "nearby": true
+    },
+    {
+      "name": "龙陂",
+      "trad": "龍陂",
+      "pinyin": "Longpi",
+      "begin": 233,
+      "end": 280,
+      "level": "湖",
+      "alias": true,
+      "note": "就是摩陂，233 年改的名",
+      "nearby": true
+    },
+    {
       "name": "郏县",
       "trad": "郟縣",
       "pinyin": "Jia Xian",
@@ -12,6 +50,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.2034,
+          33.9721
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +80,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省郏县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yingchuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "sjz-21"
+      ]
+    },
     {
       "type": "part_of",
       "target": "ruzhou",
@@ -43,10 +107,24 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "汝州的县城，在州城东面偏南（《明史·地理志三》：「郟州東少南」）。坐标取今天的郏县城关镇（Wikidata Q31853403）。",
+  "notes": "东汉：郏县，属颍川郡：「又東南過潁川郟縣南」（《水经注》卷二十一，说的是汝水）。「郏」读 jiá。《郡国志》颍川郡的十七座城里没有它，原因待考；CHGIS 说从秦末到北魏一直有这个县。219 年关羽围樊城，「遣別將已在郟下」（《三国志·满宠传》），「梁、郟、陸渾」的群盗都响应他，曹操甚至商量过迁都（《三国志·关羽传》）；曹操自己带兵南下，「軍摩陂」（《三国志·武帝纪》）。摩陂是郏县境内的一片湖，「縱廣可十五里」（《水经注》卷二十一）；233 年正月「青龍見郟之摩陂井中」，魏明帝来看，「改摩陂爲龍陂」（《三国志·明帝纪》）。坐标取 CHGIS SYS_ID 82976（郏县，-207–497），原注「今河南郏县」。 明代：汝州的县城，在州城东面偏南（《明史·地理志三》：「郟州東少南」）。坐标取今天的郏县城关镇（Wikidata Q31853403）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十四回关羽围樊城，「已遣別將在郟下」；第七十六回徐晃解了樊城的围，曹操「屯兵於摩陂」，等荆州的消息。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "sjz-21",
+    "hhs-jgz2",
+    "sgz-26",
+    "sgz-36",
+    "sgz-1",
+    "sgz-3",
+    "sgyy-74",
+    "sgyy-76"
   ]
 }

@@ -6,6 +6,14 @@
       "name": "宁陵",
       "trad": "寧陵",
       "pinyin": "Ningling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "宁陵",
+      "trad": "寧陵",
+      "pinyin": "Ningling",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3154,
+          34.446
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省宁陵县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "liang-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "guide",
@@ -52,10 +86,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "归德府的县城，在府城西面（《明史·地理志三》：「寧陵府西」）。1545 年改属归德府。坐标取今天的宁陵县城关回族镇（Wikidata Q10929325）。",
+  "notes": "东汉：宁陵县，属梁国，「故屬陳留。有葛鄕，故葛伯國」（《郡国志》）。193 年曹操追打袁术，袁术从襄邑「走寧陵」，再逃到九江（《三国志·武帝纪》）。259 年正月「黃龍二，見寧陵縣界井中」（《三国志·三少帝纪》），魏帝曹髦觉得龙困在井里，不是好兆头。坐标取 CHGIS SYS_ID 82085（宁陵县，23–555），原注「今河南宁陵」。 明代：归德府的县城，在府城西面（《明史·地理志三》：「寧陵府西」）。1545 年改属归德府。坐标取今天的宁陵县城关回族镇（Wikidata Q10929325）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十四回「黃龍兩見於寧陵井中」，曹髦写了《潜龙诗》，惹怒了司马昭。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-1",
+    "sgz-4",
+    "sgyy-114"
   ]
 }

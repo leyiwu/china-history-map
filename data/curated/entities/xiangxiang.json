@@ -6,6 +6,14 @@
       "name": "湘乡",
       "trad": "湘鄉",
       "pinyin": "Xiangxiang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "湘乡",
+      "trad": "湘鄉",
+      "pinyin": "Xiangxiang",
       "begin": 1364,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5187,
+          27.7372
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1364,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "湖南省湘乡市"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "lingling-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "changsha-fu",
@@ -52,10 +86,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "长沙府的县城，在府城西南面（《明史·地理志五》：「湘鄉府西南」）。1364 年由州改县。坐标取 Wikidata Q124343512（湘乡）。",
+  "notes": "东汉：湘乡县，属零陵郡（《郡国志》）。蒋琬是「零陵湘鄉人」，年轻时就和表弟刘敏一起出名（《三国志·蒋琬传》）；潘濬做过「湘鄉令，治甚有名」（《三国志·潘濬传》）。南边临着涟水，「南臨漣水」（《水经注》卷三十八）。孙吴改属衡阳郡（《读史方舆纪要》卷八十）。坐标取 CHGIS SYS_ID 41740（湘乡县，9–588），原注「湖南湘乡市驻地」。 明代：长沙府的县城，在府城西南面（《明史·地理志五》：「湘鄉府西南」）。1364 年由州改县。坐标取 Wikidata Q124343512（湘乡）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十三回随诸葛亮入川的蒋琬，是「零陵湘鄉人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-44",
+    "sgz-61",
+    "sjz-38",
+    "fyjy-80",
+    "sgyy-63"
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "id": "yangdu-langya",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阳都",
+      "trad": "陽都",
+      "pinyin": "Yangdu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.5267,
+          35.4929
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省沂南县南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "langya-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "阳都县，属琅邪国，「有牟臺」（《郡国志》）。诸葛亮的老家：「琅邪陽都人也」（《三国志·诸葛亮传》），诸葛瑾、诸葛诞也是这一家。《吴书》说他们本来姓葛，从琅邪的诸县搬到阳都，当地人叫他们「諸葛」，就成了姓（《三国志·诸葛瑾传》注）。在明代的沂水县南边，「陽都城，在縣南」（《读史方舆纪要》卷三十五），城的东边就是沂水，「沂水又南逕陽都縣故城東」（《水经注》卷二十五）。 坐标依据：CHGIS SYS_ID 85640（阳都县，-164–419）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十六回徐庶向刘备推荐诸葛亮，说他「乃瑯琊陽都人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-35",
+    "sgz-52",
+    "fyjy-35",
+    "sjz-25",
+    "sgyy-36"
+  ]
+}
