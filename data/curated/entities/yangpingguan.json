@@ -18,6 +18,28 @@
       "end": 280,
       "alias": true,
       "showOnMap": false
+    },
+    {
+      "name": "石城",
+      "trad": "石城",
+      "pinyin": "Shicheng",
+      "begin": 25,
+      "end": 280,
+      "level": "地方",
+      "alias": true,
+      "note": "小说用语，史书写作石马；不是丹阳郡的石城县",
+      "nearby": true
+    },
+    {
+      "name": "石马",
+      "trad": "石馬",
+      "pinyin": "Shima",
+      "begin": 25,
+      "end": 280,
+      "level": "地方",
+      "alias": true,
+      "note": "阳平关旁边，山石像马；227 年诸葛亮在这里扎营",
+      "nearby": true
     }
   ],
   "states": [
@@ -41,9 +63,18 @@
   "modern": {
     "name": "陕西勉县武侯镇"
   },
-  "notes": "据维基百科「阳平关」条：汉代古阳平关在今勉县武侯镇，汉水与浕水交汇处；今宁强县的阳平关是后来的，**两地不同**。点位取武侯镇坐标。 坐标依据：Wikidata Q11123833。",
+  "notes": "据维基百科「阳平关」条：汉代古阳平关在今勉县武侯镇，汉水与浕水交汇处；今宁强县的阳平关是后来的，**两地不同**。点位取武侯镇坐标。 227 年诸葛亮进驻汉中，「營沔北陽平石馬」（《三国志·后主传》）；「又有白馬山，山石似馬，望之逼眞」（《资治通鉴》卷七十胡三省注）。 坐标依据：Wikidata Q11123833。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十二回诸葛亮「左軍屯陽平，右軍屯石城」，说的就是阳平、石马。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "zhwiki-yangpingguan"
+    "zhwiki-yangpingguan",
+    "sgz-33",
+    "tjhz-70",
+    "sgyy-92"
   ]
 }

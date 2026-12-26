@@ -31,6 +31,15 @@
       "alias": true,
       "note": "就是魏兴郡",
       "nearby": true
+    },
+    {
+      "name": "西城县",
+      "trad": "西城縣",
+      "pinyin": "Xichengxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说的写法，第九十五回空城计的地方"
     }
   ],
   "states": [
