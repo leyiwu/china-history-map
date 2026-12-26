@@ -3,6 +3,33 @@
   "kind": "site",
   "names": [
     {
+      "name": "歙",
+      "trad": "歙",
+      "pinyin": "She",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "歙县",
+      "trad": "歙縣",
+      "pinyin": "Shexian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
+      "name": "新都郡",
+      "trad": "新都郡",
+      "pinyin": "Xindu",
+      "begin": 208,
+      "end": 280,
+      "level": "郡",
+      "alias": true,
+      "note": "208 年孙权设的，管歙、黟等六个县；196 年还没有",
+      "nearby": true
+    },
+    {
       "name": "徽州",
       "trad": "徽州",
       "pinyin": "Huizhou",
@@ -50,6 +77,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.4339,
+          29.8658
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1367,
       "end": 1644,
       "geometry": {
@@ -72,6 +115,15 @@
   "relations": [
     {
       "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
+    {
+      "type": "part_of",
       "target": "nan-zhili",
       "begin": 1368,
       "end": 1644,
@@ -80,10 +132,14 @@
       ]
     }
   ],
-  "notes": "徽州府城，属南直隶，附郭县是歙县。《明史·地理志一》：「徽州府元徽州路，屬江浙行省。太祖丁酉年七月曰興安府。吳元年曰徽州府」。坐标取 CHGIS SYS_ID 32454（徽州府，1367–1911），原注「今安徽歙县（徽城镇）治」。旧称照《明一统志》卷十六「郡名」录：「新都〈吳名〉新安〈晉名〉」。",
+  "notes": "东汉：歙县，属丹阳郡（《郡国志》），「歙音攝」（《三国志·吴主传》裴松之注）。山里的豪强占着险要，不服孙家。208 年孙权派贺齐去打黟、歙，毛甘「萬戶屯烏聊山」，打平以后把这一带分成六个县，「權遂割為新都郡」，贺齐做第一任太守，「立府於始新」（《三国志·贺齐传》），在今浙江淳安县一带。坐标取 CHGIS SYS_ID 41319（歙县，-221–588），原注「今安徽歙县（徽城镇）治」。 明代：徽州府城，属南直隶，附郭县是歙县。《明史·地理志一》：「徽州府元徽州路，屬江浙行省。太祖丁酉年七月曰興安府。吳元年曰徽州府」。坐标取 CHGIS SYS_ID 32454（徽州府，1367–1911），原注「今安徽歙县（徽城镇）治」。旧称照《明一统志》卷十六「郡名」录：「新都〈吳名〉新安〈晉名〉」。",
   "sources": [
     "chgis-pref-pts",
     "mingshi-dili1",
-    "mytz-16"
+    "mytz-16",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-47",
+    "sgz-60"
   ]
 }

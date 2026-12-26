@@ -1,0 +1,55 @@
+{
+  "id": "gaotang-pingyuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高唐",
+      "trad": "高唐",
+      "pinyin": "Gaotang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5595,
+          36.7774
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省禹城市伦镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "高唐县，属平原郡（《郡国志》）。刘备起家的地方之一：先做「高唐尉，遷為令」（《三国志·先主传》）；192 年公孙瓒让「劉備屯高唐」，逼袁绍（《三国志·武帝纪》）。华歆是「平原高唐人也」，「高唐爲齊名都，衣冠無不游行市里」，他在这里做小吏，休假就闭门不出（《三国志·华歆传》）。县城在哪里有两说：春秋时齐国的高唐「在今濟南禹城縣境」（《读史方舆纪要》卷三十四），CHGIS 把汉代的县城也放在那里，图上照它；《读史方舆纪要》同一卷却说汉代的县就在明代的高唐州，在这里西边约 29 公里。待考。 坐标依据：CHGIS SYS_ID 45087（高唐县，-153–315）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-32",
+    "sgz-1",
+    "sgz-13",
+    "fyjy-34"
+  ]
+}

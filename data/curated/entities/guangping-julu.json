@@ -1,0 +1,54 @@
+{
+  "id": "guangping-julu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "广平",
+      "trad": "廣平",
+      "pinyin": "Guangping",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9334,
+          36.8362
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省鸡泽县东南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "julu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "广平县，属巨鹿郡（《郡国志》）。沮授的老家，「沮授，廣平人」（《三国志·袁绍传》注引《献帝传》）。221 年曹丕把魏郡「西部爲廣平郡」（《三国志·文帝纪》），治所也在这里；196 年还没有这个郡。「漢置廣平縣，蓋治此」，在明代永年县的北边（《读史方舆纪要》卷十五）；明代广平府的广平县是另一处。 坐标依据：CHGIS SYS_ID 87159（广平县，-221–316）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-6",
+    "sgz-2",
+    "fyjy-15"
+  ]
+}

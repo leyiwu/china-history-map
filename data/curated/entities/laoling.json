@@ -6,6 +6,14 @@
       "name": "乐陵",
       "trad": "樂陵",
       "pinyin": "Laoling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "乐陵",
+      "trad": "樂陵",
+      "pinyin": "Laoling",
       "begin": 1369,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.2165,
+          37.6217
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1369,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "山东省乐陵市"
+    "name": "山东省乐陵市",
+    "note": "东汉的乐陵县城在今乐陵市区东南，离市区约 12 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "pingyuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "jinan",
@@ -52,10 +87,13 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "济南府武定州的县城，在州城西北面（《明史·地理志二》：「樂陵州西北」）。1369 年县城迁到这里。坐标取今天的乐陵市区（Wikidata Q1026399）。",
+  "notes": "东汉：乐陵县，属平原郡（《郡国志》）。曹操时已经有乐陵郡：韩暨做过「樂陵太守」（《三国志·韩暨传》），陈矫也做过。曹操的儿子曹茂后来封在这里，叫「樂陵王茂」（《三国志·武文世王公传》）。乐，山东人读 lào。坐标取 CHGIS SYS_ID 85553（乐陵县，23–508），原注「今山东乐陵市东南刘武官」。 明代：济南府武定州的县城，在州城西北面（《明史·地理志二》：「樂陵州西北」）。1369 年县城迁到这里。坐标取今天的乐陵市区（Wikidata Q1026399）。",
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-24",
+    "sgz-20"
   ]
 }

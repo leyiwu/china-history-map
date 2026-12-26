@@ -6,6 +6,14 @@
       "name": "寿张",
       "trad": "壽張",
       "pinyin": "Shouzhang",
+      "begin": 39,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "寿张",
+      "trad": "壽張",
+      "pinyin": "Shouzhang",
       "begin": 1380,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 39,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2751,
+          35.8814
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1380,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "山东省阳谷县寿张镇"
+    "name": "山东省阳谷县寿张镇",
+    "note": "东汉的寿张县城在今东平县西南、东平湖西岸，离明代的寿张县城约 41 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "dongping-guo",
+      "begin": 39,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "yanzhou-fu",
@@ -52,10 +87,14 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "兖州府东平州的县城，在州城西面（《明史·地理志二》：「壽張州西」）。1370 年裁撤，1380 年复设，同年县城迁到这里，1385 年改属兖州府。坐标取今天的寿张镇（Wikidata Q14812106）。",
+  "notes": "东汉：寿张县，属东平国，「光武改曰壽張」（《郡国志》）；本来叫寿良，光武帝的叔父名叫良，要避开这个字（《读史方舆纪要》卷三十三引应劭）。192 年青州黄巾军打进兖州，曹操在「壽張東」和他们打，「信力戰鬬死，僅而破之」（《三国志·武帝纪》），死的是劝曹操来做兖州牧的济北相鲍信。程昱做过「壽張令」（《三国志·程昱传》）。旧城在明代寿张县的「東南五十里」，金代、明初为躲黄河的大水搬过几次（《读史方舆纪要》卷三十三）。坐标取 CHGIS SYS_ID 45258（寿张县，76–456），原注「今山东东平县西南东平湖西运河东岸」。 明代：兖州府东平州的县城，在州城西面（《明史·地理志二》：「壽張州西」）。1370 年裁撤，1380 年复设，同年县城迁到这里，1385 年改属兖州府。坐标取今天的寿张镇（Wikidata Q14812106）。",
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "fyjy-33",
+    "sgz-1",
+    "sgz-14"
   ]
 }

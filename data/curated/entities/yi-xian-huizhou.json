@@ -3,6 +3,31 @@
   "kind": "site",
   "names": [
     {
+      "name": "黟",
+      "trad": "黟",
+      "pinyin": "Yi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "黟县",
+      "trad": "黟縣",
+      "pinyin": "Yixian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
+      "name": "黝县",
+      "trad": "黝縣",
+      "pinyin": "Yixian",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《郡国志》的写法"
+    },
+    {
       "name": "黟县",
       "trad": "黟縣",
       "pinyin": "Yi Xian",
@@ -12,6 +37,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.9393,
+          29.9228
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +67,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "安徽省黟县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "huizhou-fu",
@@ -43,10 +94,14 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "徽州府的县城，在府城西面（《明史·地理志一》：「黟府西」）。坐标取今天的黟县城（Wikidata Q786612）。",
+  "notes": "东汉：黟县，属丹阳郡，《郡国志》写作「黝」；「黟音伊」（《三国志·吴主传》裴松之注）。208 年贺齐来打，陈仆、祖山带两万户守在林历山，「四面壁立，高數十丈」，石头往下滚，攻不上去；贺齐挑身手轻快的人，夜里在山崖上凿出路，偷偷爬上去，一面擂鼓一面吹号角，守山的人都吓跑了（《三国志·贺齐传》）。林历山在明代的黟县「縣西南十里」（《读史方舆纪要》卷二十八）。坐标取 CHGIS SYS_ID 41323（黝县，23–588），原注「今安徽黟县东五里」。 明代：徽州府的县城，在府城西面（《明史·地理志一》：「黟府西」）。坐标取今天的黟县城（Wikidata Q786612）。",
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-47",
+    "sgz-60",
+    "fyjy-28"
   ]
 }

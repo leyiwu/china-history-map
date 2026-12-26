@@ -6,6 +6,14 @@
       "name": "溧阳",
       "trad": "溧陽",
       "pinyin": "Liyang",
+      "begin": 30,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "溧阳",
+      "trad": "溧陽",
+      "pinyin": "Liyang",
       "begin": 1369,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 30,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.9681,
+          31.3056
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1369,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "江苏省溧阳市"
+    "name": "江苏省溧阳市",
+    "note": "东汉的溧阳县城在今南京市高淳区的固城，离今天的溧阳市区约 50 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 30,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "jianye",
@@ -52,10 +87,15 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "应天府的县城，在府城东南面（《明史·地理志一》：「溧陽府東南」）。1369 年由州改县。坐标取今天的溧阳市区（Wikidata Q1365505）。",
+  "notes": "东汉：溧阳县，属丹阳郡（《郡国志》）。193 年前后陶谦「封溧陽侯」（《三国志·陶谦传》），219 年潘璋的部下捉了关羽，孙权也封他「溧陽侯」（《三国志·潘璋传》）；吕范「以溧陽、懷安、寧國為奉邑」（《三国志·吕范传》），收的税归他养兵。「漢置於固城，在今高淳縣界」，唐代才搬到今天的溧阳（《读史方舆纪要》卷二十）。坐标取 CHGIS SYS_ID 40581（溧阳县，30–221），原注「今江苏高淳县东固城」。 明代：应天府的县城，在府城东南面（《明史·地理志一》：「溧陽府東南」）。1369 年由州改县。坐标取今天的溧阳市区（Wikidata Q1365505）。",
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-8",
+    "sgz-55",
+    "sgz-56",
+    "fyjy-20"
   ]
 }

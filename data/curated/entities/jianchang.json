@@ -3,6 +3,25 @@
   "kind": "site",
   "names": [
     {
+      "name": "海昏",
+      "trad": "海昏",
+      "pinyin": "Haihun",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "建昌",
+      "trad": "建昌",
+      "pinyin": "Jianchang",
+      "begin": 25,
+      "end": 280,
+      "level": "县",
+      "alias": true,
+      "note": "104 年从海昏分出来的县；太史慈做建昌都尉，住在海昏",
+      "nearby": true
+    },
+    {
       "name": "建昌",
       "trad": "建昌",
       "pinyin": "Jianchang",
@@ -22,6 +41,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7618,
+          29.0878
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +70,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili4"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "江西省永修县艾城镇"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yuzhang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "nankang",
@@ -52,10 +97,14 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "南康府的县城，在府城西南面（《明史·地理志四》：「建昌府西南」）。洪武初年由州改县。坐标取今天的艾城镇（Wikidata Q14484428）。",
+  "notes": "东汉：豫章郡的侯国，《郡国志》写作「海昬」；西汉废掉的皇帝刘贺封在这里，就是海昏侯。199 年庐江太守刘勋缺粮，听说这里的豪强粮食多，带兵「到海昏邑下」，什么也没抢到，老家皖城却被孙策趁机占了（《三国志·孙策传》注引《江表传》）。后来孙策「分海昏、建昌左右六縣，以慈為建昌都尉，治海昏」，让太史慈挡住刘表的侄子刘磐（《三国志·太史慈传》）。建昌县是「永元十六年分海昬置」（《郡国志》），也就是 104 年，城在哪里待考，「或云縣在今奉新縣界」（《读史方舆纪要》卷八十四）。明代的建昌县城就是「海昏城」（《读史方舆纪要》卷八十四）。坐标取 CHGIS SYS_ID 41136（海昏侯国，23–220），原注「江西永修县西北艾城」。 明代：南康府的县城，在府城西南面（《明史·地理志四》：「建昌府西南」）。洪武初年由州改县。坐标取今天的艾城镇（Wikidata Q14484428）。",
   "sources": [
     "wikidata",
-    "mingshi-dili4"
+    "mingshi-dili4",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-46",
+    "sgz-49",
+    "fyjy-84"
   ]
 }

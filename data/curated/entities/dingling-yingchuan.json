@@ -1,0 +1,54 @@
+{
+  "id": "dingling-yingchuan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "定陵",
+      "trad": "定陵",
+      "pinyin": "Dingling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6859,
+          33.6192
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省舞阳县北舞渡镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "yingchuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "定陵县，属颍川郡，「有東不羹」（《郡国志》）。196 年曹操把献帝迁到许县，杨奉没有赶上，和韩暹「到定陵鈔暴」，曹操不理他们，暗中去打杨奉在梁县的营寨（《三国志·董昭传》）。杜袭是「潁川定陵人也」（《三国志·杜袭传》）。汝水从城北流过，「汝水又東南逕定陵縣故城北」（《水经注》卷二十一）。 坐标依据：CHGIS SYS_ID 82803（定陵县，23–466）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-14",
+    "sgz-23",
+    "sjz-21"
+  ]
+}

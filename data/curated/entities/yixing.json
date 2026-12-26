@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "阳羡",
+      "trad": "陽羨",
+      "pinyin": "Yangxian",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "宜兴",
       "trad": "宜興",
       "pinyin": "Yixing",
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.8156,
+          31.3537
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1369,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "江苏省宜兴市"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "wu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "changzhou",
@@ -52,10 +86,14 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "常州府的县城，在府城南面（《明史·地理志一》：「宜興府南」）。1369 年由州改县。坐标取今天的宜兴市区（Wikidata Q1015788）。",
+  "notes": "东汉：阳羡县，属吴郡（《郡国志》）。孙权做的第一个官就在这里：孙策平定江东以后，「時權年十五，以爲陽羨長」（《三国志·吴主传》），正是 196 年。他偷偷花公家的钱，功曹周谷替他改账本遮掩过去；吕范管钱，一定要问过孙策。孙权当时喜欢周谷，掌权以后却重用吕范，「以谷能欺更簿書，不用也」（《三国志·吕范传》）。潘璋就是在这里跟了孙权（《三国志·潘璋传》）。坐标取 CHGIS SYS_ID 40463（阳羡县，-168–588），原注「今江苏宜兴县城南五里」。 明代：常州府的县城，在府城南面（《明史·地理志一》：「宜興府南」）。1369 年由州改县。坐标取今天的宜兴市区（Wikidata Q1015788）。",
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-47",
+    "sgz-56",
+    "sgz-55"
   ]
 }
