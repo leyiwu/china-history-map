@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "钟离",
+      "trad": "鍾離",
+      "pinyin": "Zhongli",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "临淮",
       "trad": "臨淮",
       "pinyin": "Linhuai",
@@ -31,6 +39,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.6402,
+          32.9016
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1370,
       "end": 1644,
       "geometry": {
@@ -44,13 +68,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "安徽省凤阳县临淮关镇"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "jiujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "fengyang",
@@ -61,10 +95,14 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "凤阳府的县城，在府城东北面（《明史·地理志一》：「臨淮府東北」）。元代叫钟离，1370 年改名。坐标取今天的临淮关镇（Wikidata Q10877183）。",
+  "notes": "东汉：九江郡的侯国（《郡国志》），春秋时是钟离国，「古鍾離子國」（《读史方舆纪要》卷二十一）。197 年吕布和韩暹、杨奉去打寿春，「到鍾離，大獲而還」（《三国志·吕布传》注引《英雄记》）。在淮河南岸：「又東過鍾離縣北」（《水经注》卷三十）。坐标取 CHGIS SYS_ID 43072（钟离侯国，126–212），原注「安徽凤阳县临淮镇」。 明代：凤阳府的县城，在府城东北面（《明史·地理志一》：「臨淮府東北」）。元代叫钟离，1370 年改名。坐标取今天的临淮关镇（Wikidata Q10877183）。",
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "fyjy-21",
+    "sgz-7",
+    "sjz-30"
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "id": "fuling-jiujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "阜陵",
+      "trad": "阜陵",
+      "pinyin": "Fuling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 86,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1855,
+          31.6812
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 87,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.3582,
+          32.1037
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省全椒县东"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "阜陵县，属九江郡（《郡国志》）。孙策渡江以前「徙母阜陵」，打下曲阿以后才派人接过去（《三国志·孙策传》）；吕布「擊術於阜陵」（《三国志·袁涣传》）；231 年孙权派人诈降，「以大兵潛伏於阜陵」，等魏将王凌来接（《三国志·吴主传》）。据 CHGIS，87 年以前县城在今含山县东边，后来搬到全椒县东边；《读史方舆纪要》卷二十九说在全椒「縣東南十五里」，《晋书·地理志》说这里「漢明帝時淪爲麻湖」（《资治通鉴》卷七十二胡三省注引）。这里照 CHGIS。 坐标依据：CHGIS SYS_ID 43099（阜陵县，87–212）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-46",
+    "sgz-11",
+    "sgz-47",
+    "fyjy-29",
+    "jinshu-14",
+    "tjhz-72"
+  ]
+}

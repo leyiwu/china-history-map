@@ -1,0 +1,55 @@
+{
+  "id": "langling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "朗陵",
+      "trad": "朗陵",
+      "pinyin": "Langling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.7543,
+          32.7471
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省确山县石滚河镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "汝南郡的侯国，《郡国志》写作「郎陵」。荀彧的祖父荀淑「爲朗陵侯相，號稱神君」（《三国志·荀彧传》注引《续汉书》）；李通和同郡人陈恭「共起兵於朗陵」（《三国志·李通传》）；曹操让赵俨做「朗陵長」（《三国志·赵俨传》）。故城在确山「縣西南三十五里」（《读史方舆纪要》卷五十），和 CHGIS 说的一样。 坐标依据：CHGIS SYS_ID 83170（朗陵县，-206–471）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-10",
+    "sgz-18",
+    "sgz-23",
+    "fyjy-50"
+  ]
+}

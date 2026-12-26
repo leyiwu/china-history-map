@@ -1,0 +1,63 @@
+{
+  "id": "jiangdu-guangling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "江都",
+      "trad": "江都",
+      "pinyin": "Jiangdu",
+      "begin": 25,
+      "end": 254,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 254,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.4494,
+          32.2712
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "江苏省扬州市邗江区西南江边"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "guangling-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "江都县，属广陵郡，「有江水祠」（《郡国志》）。孙坚死后，孙策葬了父亲，「渡江居江都」（《三国志·孙策传》）；222 年张辽带病出征，「遂薨於江都」（《三国志·张辽传》）；256 年吴将吕据等「自江都入淮、泗」（《三国志·三嗣主传》）。县城紧靠长江，「縣城臨江」（《水经注》卷三十），后来塌进了江里，「今故城已圮於江」（《读史方舆纪要》卷二十三）。明代的江都县是扬州府城，不是这一座。 坐标依据：CHGIS SYS_ID 42681（江都县，-153–254）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第八回孙策安葬了父亲孙坚，「引軍居江都，招賢納士」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-46",
+    "sgz-17",
+    "sgz-48",
+    "sjz-30",
+    "fyjy-23",
+    "sgyy-8"
+  ]
+}

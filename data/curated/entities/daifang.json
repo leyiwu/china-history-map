@@ -1,0 +1,55 @@
+{
+  "id": "daifang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "带方",
+      "trad": "帶方",
+      "pinyin": "Daifang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.7589,
+          38.5039
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "朝鲜黄海北道沙里院市一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lelang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "带方县，属乐浪郡（《郡国志》）。196 年还只是一个县：建安年间「公孫康分屯有縣以南荒地爲帶方郡」（《三国志·东夷传》），公孙康 204 年才接替他父亲。238 年司马懿平了公孙渊，「遼東、帶方、樂浪、玄菟悉平」（《三国志·公孙度传》）；去日本的路从这里出发，「倭人在帶方東南大海之中」（《三国志·东夷传》）。县城在哪里说法不一：《读史方舆纪要》卷三十八只说「在平壤南」；据维基百科的带方郡条目，在凤山郡石城里，那里出过带方太守张抚夷的墓砖。这里用沙里院市的位置，只当大概方位。 坐标依据：Wikidata Q505807（沙里院市），凤山郡就在它旁边。",
+  "prominence": 4,
+  "sources": [
+    "wikidata",
+    "hhs-jgz5",
+    "zhwiki-daifang",
+    "sgz-30",
+    "sgz-8",
+    "fyjy-38"
+  ]
+}

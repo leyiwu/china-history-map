@@ -6,6 +6,14 @@
       "name": "六安",
       "trad": "六安",
       "pinyin": "Lu'an",
+      "begin": 30,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "六安",
+      "trad": "六安",
+      "pinyin": "Lu'an",
       "begin": 1368,
       "end": 1644,
       "level": "州城"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 30,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5176,
+          31.8202
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili1"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
-    "name": "安徽省六安市裕安区"
+    "name": "安徽省六安市裕安区",
+    "note": "东汉的六安县城在今六安市区北边，离明代的州城约 7 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "lujiang-jun",
+      "begin": 30,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "hefei",
@@ -52,10 +87,15 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "庐州府的州城，在府城西面，隔一百八十里（《明史·地理志一》：「東距府百八十里」）。1382 年改属庐州府。坐标取 Wikidata Q49295287（六安）。",
+  "notes": "东汉：庐江郡的侯国（《郡国志》），「後漢爲六安侯國」（《资治通鉴》卷七十四胡三省注）。魏的庐江太守文钦「營住六安」（《三国志·朱桓传》）；吴将全琮、诸葛恪几次来攻，243 年「諸葛恪征六安」（《三国志·吴主传》）。传说是皋陶后代的封地，「故臯陶國也」（《水经注》卷三十二）。坐标取 CHGIS SYS_ID 43137（六安侯国，58–198），原注「安徽六安市治北」。 明代：庐州府的州城，在府城西面，隔一百八十里（《明史·地理志一》：「東距府百八十里」）。1382 年改属庐州府。坐标取 Wikidata Q49295287（六安）。",
   "sources": [
     "wikidata",
-    "mingshi-dili1"
+    "mingshi-dili1",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "tjhz-74",
+    "sgz-56",
+    "sgz-47",
+    "sjz-32"
   ]
 }

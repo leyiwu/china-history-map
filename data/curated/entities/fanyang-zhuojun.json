@@ -1,0 +1,54 @@
+{
+  "id": "fanyang-zhuojun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "范阳",
+      "trad": "范陽",
+      "pinyin": "Fanyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6967,
+          39.1352
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省定兴县固城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "zhuo-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "涿郡的侯国（《郡国志》），因为在范水北面得名，「在範水之陽」（《读史方舆纪要》卷十二引应劭）。211 年曹操的儿子曹据封「范陽侯」（《三国志·武帝纪》注引《魏书》）。唐代的范阳郡在今北京、涿州一带，不是这座县城。易水从县城南边流过（《水经注》卷十一）。 坐标依据：CHGIS SYS_ID 87293（范阳县，23–210）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5",
+    "fyjy-12",
+    "sgz-1",
+    "sjz-11"
+  ]
+}

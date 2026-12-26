@@ -6,6 +6,14 @@
       "name": "高密",
       "trad": "高密",
       "pinyin": "Gaomi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "高密",
+      "trad": "高密",
+      "pinyin": "Gaomi",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5282,
+          36.3314
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "山东省高密市"
+    "name": "山东省高密市",
+    "note": "东汉的高密县城在今高密市西南，离市区约 21 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "beihai-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "laizhou",
@@ -52,10 +87,15 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "莱州府胶州的县城，在州城西北面（《明史·地理志二》：「高密州西北」）。1376 年改属莱州府。坐标取今天的高密市区（Wikidata Q651101）。",
+  "notes": "东汉：北海国的侯国（《郡国志》）。郑玄的老家：北海相孔融「告高密縣爲鄭玄特立一鄉，名爲鄭公鄉」（《三国志·崔琰传》注引《续汉书》）；孔融又让王修「守高密令」（《三国志·王修传》）。潍水从县西流过，「又北過高密縣西」（《水经注》卷二十六）。唐代才搬到「故夷安城，即今縣也」（《读史方舆纪要》卷三十六），就是明代和今天的高密。坐标取 CHGIS SYS_ID 85496（高密县，190–584），原注「今山东高密县西南秦家店子」。 明代：莱州府胶州的县城，在州城西北面（《明史·地理志二》：「高密州西北」）。1376 年改属莱州府。坐标取今天的高密市区（Wikidata Q651101）。",
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-12",
+    "sgz-11",
+    "sjz-26",
+    "fyjy-36"
   ]
 }

@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "襄邑",
+      "trad": "襄邑",
+      "pinyin": "Xiangyi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "睢州",
       "trad": "睢州",
       "pinyin": "Suizhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.066,
+          34.4305
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "河南省睢县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "chenliu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "guide",
@@ -43,10 +77,14 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "归德府的州城，在府城西面，隔一百七十里（《明史·地理志三》：「東距府百七十里」）。1377 年一度降为县，1380 年又升为州，1545 年改属归德府。坐标取 Wikidata Q10438158（睢州）。",
+  "notes": "东汉：襄邑县，属陈留郡，「有滑亭」「有承匡城」（《郡国志》）。193 年袁术被曹操打败，「術走襄邑」（《三国志·武帝纪》）；典韦替襄邑人刘氏报过仇，战死以后也「歸葬襄邑」（《三国志·典韦传》）。就在明代的睢州城：「今州治」（《读史方舆纪要》卷五十）。坐标取 CHGIS SYS_ID 82158（襄邑县，37–216），原注「今河南睢县」。 明代：归德府的州城，在府城西面，隔一百七十里（《明史·地理志三》：「東距府百七十里」）。1377 年一度降为县，1380 年又升为州，1545 年改属归德府。坐标取 Wikidata Q10438158（睢州）。",
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-1",
+    "sgz-18",
+    "fyjy-50"
   ]
 }

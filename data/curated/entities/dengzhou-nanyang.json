@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "穰",
+      "trad": "穰",
+      "pinyin": "Rang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "穰城",
+      "trad": "穰城",
+      "pinyin": "Rangcheng",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "邓州",
       "trad": "鄧州",
       "pinyin": "Dengzhou",
@@ -12,6 +28,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.081,
+          32.6848
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1381,
       "end": 1644,
@@ -26,13 +58,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "河南省邓州市"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "nanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "wan",
@@ -43,10 +85,22 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "南阳府的州城，在府城西南面，隔一百二十里（《明史·地理志三》：「東北距府百二十里」）。1369 年裁撤，1381 年复设。坐标取今天的花洲街道（Wikidata Q13916333）。",
+  "notes": "东汉：穰县，属南阳郡（《郡国志》），读 ráng。张济从关中来，「攻穰城，爲流矢所中死」（《三国志·刘表传》）；他侄子张绣投靠刘表，曹操 198 年「圍張繡於穰」（《三国志·武帝纪》），刘表派兵来救。后来的邓州治所就在这里（《读史方舆纪要》卷五十一）。坐标取 CHGIS SYS_ID 82696（穰县，23–1368），原注「今河南邓州市」。 明代：南阳府的州城，在府城西南面，隔一百二十里（《明史·地理志三》：「東北距府百二十里」）。1369 年裁撤，1381 年复设。坐标取今天的花洲街道（Wikidata Q13916333）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十八回张绣「守襄城」，第二十三回刘晔也到「襄城」去劝他投降。照《三国志·武帝纪》，张绣守的是穰；襄城在颍川，离得很远，小说大概是把穰城写成了襄城。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-6",
+    "sgz-1",
+    "fyjy-51",
+    "sgyy-18",
+    "sgyy-23"
   ]
 }

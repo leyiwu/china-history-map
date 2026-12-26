@@ -1,0 +1,63 @@
+{
+  "id": "anfeng-lujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "安丰",
+      "trad": "安豐",
+      "pinyin": "Anfeng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.8059,
+          32.0224
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省固始县张老埠乡"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "安丰县，属庐江郡，「有大別山」（《郡国志》）。丁奉是「廬江安豐人」（《三国志·丁奉传》）。魏文帝从庐江郡分出安丰郡（《宋书·州郡志》卷三十六），196 年还没有；王基做过「安豐太守」（《三国志·王基传》）。在哪里有两说：《水经注》卷三十二说决水「又北過安豐縣東」，决水就是今天的史河，CHGIS 照这个放在今固始县；《读史方舆纪要》卷二十一说在寿州「州西南六十里」，又说南朝以后迁过几次，不止一座。这里照 CHGIS。 坐标依据：CHGIS SYS_ID 82574（安丰侯国，32–219）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十二回诸葛诞守寿春，来救他的吴兵「退屯安豐」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-55",
+    "songshu-36",
+    "sgz-27",
+    "sjz-32",
+    "fyjy-21",
+    "sgyy-112"
+  ]
+}

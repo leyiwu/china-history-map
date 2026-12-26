@@ -1,0 +1,54 @@
+{
+  "id": "shengshi",
+  "kind": "site",
+  "names": [
+    {
+      "name": "乘氏",
+      "trad": "乘氏",
+      "pinyin": "Shengshi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.9291,
+          35.2285
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省巨野县西南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiyin-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "济阴郡的侯国（《郡国志》）。「乘，繩證翻」，读 shèng（《资治通鉴》卷六十一胡三省注）。194 年吕布「到乘氏，爲其縣人李進所破」（《三国志·武帝纪》）。李典的家族在这里，「宗族部曲三千餘家，居乘氏」，后来他自己请求全部搬到邺去（《三国志·李典传》）。在巨野「縣西南五十七里」（《资治通鉴》卷六十一胡三省注引宋白），CHGIS 说的也是这里。 坐标依据：CHGIS SYS_ID 85002（乘氏县，-143–316）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "tjhz-61",
+    "sgz-1",
+    "sgz-18"
+  ]
+}

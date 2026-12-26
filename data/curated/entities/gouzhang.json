@@ -1,0 +1,55 @@
+{
+  "id": "gouzhang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "句章",
+      "trad": "句章",
+      "pinyin": "Gouzhang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.3878,
+          29.9549
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "浙江省宁波市江北区慈城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "kuaiji-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "句章县，属会稽郡（《郡国志》）。172 年「會稽妖賊許昌起於句章」，孙坚招募一千多人，和州郡的兵一起把他打败，从此出名（《三国志·孙坚传》）。孙权的潘夫人是「會稽句章人」（《三国志·潘夫人传》）；264 年魏将王稚从海上来，「浮海入句章」，抢走两百多人（《三国志·三嗣主传》）。「句」读 gōu。东汉的县城在今慈城镇西南的城山渡：「縣西南三十五里城山渡東」（《读史方舆纪要》卷九十二，县是明代的慈溪县）；东晋以后才往南搬到小溪镇（同上）。 坐标依据：句章故城遗址（Wikidata Q123633313）。",
+  "prominence": 4,
+  "sources": [
+    "wikidata",
+    "hhs-jgz4",
+    "sgz-46",
+    "sgz-50",
+    "sgz-48",
+    "fyjy-92"
+  ]
+}

@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "蕲春",
+      "trad": "蘄春",
+      "pinyin": "Qichun",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "蕲州",
       "trad": "蘄州",
       "pinyin": "Qizhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.3214,
+          30.1376
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1376,
       "end": 1644,
@@ -26,13 +50,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
-    "name": "湖北省蕲春县蕲州镇"
+    "name": "湖北省蕲春县蕲州镇",
+    "note": "东汉的蕲春县城在今蕲州镇西北，蕲水东岸，离镇约 7 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxia-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "huangzhou",
@@ -43,10 +78,15 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "黄州府的州城，在府城东面，隔二百十里（《明史·地理志五》：「西距府二百十里」）。元代是蕲州路，1376 年改为州。坐标取今天的蕲州镇（Wikidata Q14135188）。",
+  "notes": "东汉：江夏郡的侯国（《郡国志》）。「蘄，音祁」（《资治通鉴》卷六十六胡三省注），读 qí。213 年曹操要沿江的百姓往北搬，「自廬江、九江、蘄春、廣陵戸十餘萬皆東渡江」（《三国志·吴主传》），反而都跑到了孙权那边。223 年吴将贺齐等「襲蘄春」，活捉投魏的太守晋宗（《三国志·贺齐传》）。孙吴在这里设过蕲春郡，196 年还没有（《读史方舆纪要》卷七十六）。坐标取 CHGIS SYS_ID 43541（蕲春侯国，54–207），原注「今湖北蕲春县西南蕲州镇西北、蕲水东岸」。 明代：黄州府的州城，在府城东面，隔二百十里（《明史·地理志五》：「西距府二百十里」）。元代是蕲州路，1376 年改为州。坐标取今天的蕲州镇（Wikidata Q14135188）。",
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "tjhz-66",
+    "sgz-47",
+    "sgz-60",
+    "fyjy-76"
   ]
 }

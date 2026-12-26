@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "雍丘",
+      "trad": "雍丘",
+      "pinyin": "Yongqiu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "杞县",
       "trad": "杞縣",
       "pinyin": "Qi Xian",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.7745,
+          34.5535
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省杞县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "chenliu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kaifeng",
@@ -43,10 +77,16 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "开封府的县城，在府城东南面（《明史·地理志三》：「杞府東南」）。坐标取今天的杞县城（Wikidata Q1198543）。",
+  "notes": "东汉：雍丘县，属陈留郡（《郡国志》），「故杞國也」（《资治通鉴》卷六十一胡三省注）。195 年张超守在这里，曹操「圍雍丘」四个月，「雍丘潰，超自殺」（《三国志·武帝纪》）；曹植 223 年「徙封雍丘王」（《三国志·陈思王传》）；张辽晚年「還屯雍丘」（《三国志·张辽传》）。就在明代的杞县城：「今縣治」（《读史方舆纪要》卷四十七）。坐标取 CHGIS SYS_ID 44326（雍丘县，-242–936），原注「今河南杞县」。 明代：开封府的县城，在府城东南面（《明史·地理志三》：「杞府東南」）。坐标取今天的杞县城（Wikidata Q1198543）。",
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz3",
+    "tjhz-61",
+    "sgz-1",
+    "sgz-19",
+    "sgz-17",
+    "fyjy-47"
   ]
 }

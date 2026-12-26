@@ -1,0 +1,69 @@
+{
+  "id": "dongwuyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东武阳",
+      "trad": "東武陽",
+      "pinyin": "Dongwuyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 190,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6457,
+          36.1719
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 191,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.4749,
+          36.0674
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省莘县朝城镇西"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "东武阳县，属东郡（《郡国志》）。191 年袁绍上表让曹操做东郡太守，「治東武陽」（《三国志·武帝纪》）。后来臧洪做太守，因为袁绍不肯发兵救张超，和他断了来往；「紹興兵圍之，歷年不下」，最后粮尽城破，臧洪被杀（《三国志·臧洪传》）。据 CHGIS，191 年前后县城从今莘县城南边搬到了朝城镇的西边；《读史方舆纪要》卷三十四却说在朝城「縣東南」。两说不一样，这里照 CHGIS。 坐标依据：CHGIS SYS_ID 85093（东武阳县，191–404）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-1",
+    "sgz-7",
+    "fyjy-34"
+  ]
+}

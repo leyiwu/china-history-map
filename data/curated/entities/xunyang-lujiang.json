@@ -1,0 +1,82 @@
+{
+  "id": "xunyang-lujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "寻阳",
+      "trad": "尋陽",
+      "pinyin": "Xunyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "浔阳",
+      "trad": "潯陽",
+      "pinyin": "Xunyang",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "后来的写法"
+    },
+    {
+      "name": "浔阳江",
+      "trad": "潯陽江",
+      "pinyin": "Xunyangjiang",
+      "begin": 25,
+      "end": 280,
+      "level": "江面",
+      "alias": true,
+      "note": "长江在寻阳的一段；小说里吕蒙白衣渡江走这里",
+      "nearby": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.6975,
+          29.9092
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省武穴市东北、黄梅县西南一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "寻阳县，属庐江郡，「南有九江，東合爲大江」（《郡国志》）。199 年刘勋丢了皖城，「從尋陽歩上到置馬亭」（《三国志·孙策传》注）；周瑜也到过寻阳，「破劉勳，討江夏」（《三国志·周瑜传》）；吕蒙做过这里的县令，「領尋陽令」（《三国志·吕蒙传》）。东汉的寻阳在长江北边；晋代在江南的柴桑设寻阳郡，「於是江南之尋陽著於此，江北之尋陽晦矣」（《资治通鉴》卷五十二胡三省注），后来说的寻阳、浔阳，多半指江南今九江那一座。县城确切在哪里，**待考**：CHGIS 放在今武穴市东北的太白湖西边，《读史方舆纪要》卷七十六说是蕲州东边的「潯水城」。 坐标依据：CHGIS SYS_ID 41256（寻阳县，-202–333）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十五回吕蒙白衣渡江，「駕快船往潯陽江去」，到了北岸，捉住烽火台上的守军。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-46",
+    "sgz-54",
+    "tjhz-52",
+    "fyjy-76",
+    "sgyy-75"
+  ]
+}

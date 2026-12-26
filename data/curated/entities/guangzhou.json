@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "弋阳",
+      "trad": "弋陽",
+      "pinyin": "Yiyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "光州",
       "trad": "光州",
       "pinyin": "Guangzhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.9972,
+          32.1693
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +50,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
-    "name": "河南省潢川县老城街道"
+    "name": "河南省潢川县老城街道",
+    "note": "东汉的弋阳县城在今潢川县西北的隆古乡，离县城约 5 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "runing",
@@ -43,10 +78,15 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "汝宁府的州城，在府城东南面，隔三百里（《明史·地理志三》：「西北距府三百里」）。1380 年改属汝宁府。坐标取今天的老城街道（Wikidata Q13957850）。",
+  "notes": "东汉：汝南郡的侯国，「有黃亭，故黃國」（《郡国志》）。魏文帝从汝南郡分出弋阳郡（《资治通鉴》卷六十九胡三省注），196 年还没有；田豫做过「弋陽太守」（《三国志·田豫传》）；吴使丁忠劝孙皓「弋陽可襲而取」（《三国志·三嗣主传》）。故城在光州的哪一边，《读史方舆纪要》卷五十说「在州東北」，CHGIS 放在西北边的隆古，这里照 CHGIS。江西也有弋阳县，不是这里。坐标取 CHGIS SYS_ID 82552（弋阳侯国，26–219），原注「今河南潢川西北隆古」。 明代：汝宁府的州城，在府城东南面，隔三百里（《明史·地理志三》：「西北距府三百里」）。1380 年改属汝宁府。坐标取今天的老城街道（Wikidata Q13957850）。",
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "tjhz-69",
+    "sgz-26",
+    "sgz-48",
+    "fyjy-50"
   ]
 }

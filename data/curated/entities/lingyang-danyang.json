@@ -1,0 +1,55 @@
+{
+  "id": "lingyang-danyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "陵阳",
+      "trad": "陵陽",
+      "pinyin": "Lingyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.8868,
+          30.4163
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省青阳县陵阳镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "danyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "陵阳县，属丹阳郡（《郡国志》）。孙策渡江以后，这里被祖郎占着：孙策「自將討祖郎於陵陽，禽之」（《资治通鉴》卷六十二）；周泰封「陵陽侯」（《三国志·周泰传》）。在哪里有两说：《读史方舆纪要》卷二十七说在青阳「县南六十里」，「今为陵阳镇」，CHGIS 相同；维基百科的石台县条目说在广阳，今天已经淹在太平湖底下。这里照前一说。 坐标依据：CHGIS SYS_ID 41347（陵阳县，-201–337）。",
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "zhwiki-shitai",
+    "tjhz-62",
+    "sgz-55",
+    "fyjy-27"
+  ]
+}
