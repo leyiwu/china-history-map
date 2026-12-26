@@ -1,0 +1,61 @@
+{
+  "id": "yuancheng-weijun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "元城",
+      "trad": "元城",
+      "pinyin": "Yuancheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2956,
+          36.337
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省大名县东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "wei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "魏郡的县（《郡国志》）。254 年司马师废掉曹芳，派人「迎公于元城」，接来高贵乡公曹髦做皇帝（《三国志·三少帝纪》）。吴质先做朝歌长，「後遷元城令」（《三国志·王粲传》注引《魏略》）。明代在大名府东边：「元城故城，在府東」（《读史方舆纪要》卷十六）。 坐标依据：CHGIS SYS_ID 87158（元城县，-202–316）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百九回司马师「遣使往元城召高貴鄉公」，立他做皇帝。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-4",
+    "sgz-21",
+    "fyjy-16",
+    "sgyy-109"
+  ]
+}

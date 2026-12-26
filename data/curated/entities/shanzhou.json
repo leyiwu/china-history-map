@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "陕",
+      "trad": "陝",
+      "pinyin": "Shan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "陕县",
+      "trad": "陝縣",
+      "pinyin": "Shanxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "陕州",
       "trad": "陝州",
       "pinyin": "Shanzhou",
@@ -12,6 +28,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.1514,
+          34.7918
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +58,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "河南省三门峡市湖滨区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hongnong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "henan-fu",
@@ -43,10 +85,21 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "河南府的州城，在府城西面，隔三百里（《明史·地理志三》：「東距府三百里」）。坐标取城里的宝轮寺塔（Wikidata Q10949508）。",
+  "notes": "东汉：陕县，属弘农郡（《郡国志》）。董卓的女婿牛辅「典兵別屯陝」（《三国志·董卓传》）；195 年献帝东归，「天子走陝，北渡河」，到了对岸的大阳（同上）。「陝，式冉翻」，读 shǎn（《资治通鉴》卷六十一胡三省注）。坐标取 CHGIS SYS_ID 83046（陕县，23–533），原注「今河南三门峡市崖底乡西北陕县老城」。 明代：河南府的州城，在府城西面，隔三百里（《明史·地理志三》：「東距府三百里」）。坐标取城里的宝轮寺塔（Wikidata Q10949508）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三回董卓进京，留女婿牛辅「守住陝西」；第十三回张济「自陝西來到」，替李傕、郭汜讲和。小说里写的陕西，《三国志》里都只写一个陕字，说的就是这座城。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-6",
+    "tjhz-61",
+    "sgyy-3",
+    "sgyy-13"
   ]
 }

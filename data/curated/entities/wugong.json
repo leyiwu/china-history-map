@@ -6,6 +6,25 @@
       "name": "武功",
       "trad": "武功",
       "pinyin": "Wugong",
+      "begin": 65,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "武功山",
+      "trad": "武功山",
+      "pinyin": "Wugongshan",
+      "begin": 65,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；空城计里关兴、张苞在这里虚张声势",
+      "nearby": true
+    },
+    {
+      "name": "武功",
+      "trad": "武功",
+      "pinyin": "Wugong",
       "begin": 1369,
       "end": 1644,
       "level": "县"
@@ -22,6 +41,22 @@
   ],
   "states": [
     {
+      "begin": 65,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.1002,
+          34.2589
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1369,
       "end": 1644,
       "geometry": {
@@ -35,13 +70,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "陕西省武功县武功镇"
+    "name": "陕西省武功县武功镇",
+    "note": "东汉的武功县城在今咸阳市杨陵区一带，武功镇南面约 8 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "youfufeng",
+      "begin": 65,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "xi-an",
@@ -52,10 +98,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "西安府乾州的县城，在州城西南面（《明史·地理志三》：「武功州西南」）。坐标取今天的武功镇（Wikidata Q11123876）。",
+  "notes": "东汉：武功县，属右扶风，「有太一山，本终南」，又「有斜谷」（《郡国志》）。234 年诸葛亮从斜谷出兵，「據武功五丈原」（《三国志·诸葛亮传》）。苏则是「扶風武功人」（《三国志·苏则传》）。西汉的县城在渭水南边，「後漢移治古斄城」（《读史方舆纪要》卷五十四），在今天的杨陵一带。坐标取 CHGIS SYS_ID 70249（武功县，65–445），原注「今陕西武功县杨陵区东台乡」。 明代：西安府乾州的县城，在州城西南面（《明史·地理志三》：「武功州西南」）。坐标取今天的武功镇（Wikidata Q11123876）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十五回诸葛亮摆空城计，先叫关兴、张苞「投武功山小路而行」，虚张声势，吓走司马懿；第一百三回司马懿最怕诸葛亮「若出武功，依山而東」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-35",
+    "sgz-16",
+    "fyjy-54",
+    "sgyy-95",
+    "sgyy-103"
   ]
 }

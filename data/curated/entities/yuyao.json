@@ -6,6 +6,14 @@
       "name": "余姚",
       "trad": "餘姚",
       "pinyin": "Yuyao",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "余姚",
+      "trad": "餘姚",
+      "pinyin": "Yuyao",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1528,
+          30.0491
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "浙江省余姚市"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "kuaiji-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "shaoxing",
@@ -52,10 +86,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "绍兴府的县城，在府城东北面（《明史·地理志五》：「餘姚府東北」）。洪武初年由州改县。坐标取今天的余姚市区（Wikidata Q1011201）。",
+  "notes": "东汉：余姚县，属会稽郡（《郡国志》）。虞翻、董袭都是「會稽餘姚人」（《三国志·虞翻传》《三国志·董袭传》）；朱然「爲餘姚長，時年十九」（《三国志·朱然传》）。坐标取 CHGIS SYS_ID 40785（余姚县，-202–588），原注「治今浙江余姚市」。 明代：绍兴府的县城，在府城东北面（《明史·地理志五》：「餘姚府東北」）。洪武初年由州改县。坐标取今天的余姚市区（Wikidata Q1011201）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回劝王朗的虞翻、来投孙策的董袭，都是「會稽餘姚人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-57",
+    "sgz-55",
+    "sgz-56",
+    "sgyy-15"
   ]
 }

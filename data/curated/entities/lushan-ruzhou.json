@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "鲁阳",
+      "trad": "魯陽",
+      "pinyin": "Luyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "鲁山",
       "trad": "魯山",
       "pinyin": "Lushan",
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9019,
+          33.7371
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省鲁山县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "nanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "ruzhou",
@@ -52,10 +86,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "汝州的县城，在州城南面（《明史·地理志三》写作「魯山州西南」）。坐标取今天的鲁山县城（Wikidata Q1337585）。",
+  "notes": "东汉：鲁阳县，属南阳郡，「有魯山」（《郡国志》）。190 年各路人马讨董卓，「袁術屯魯陽，盡有南陽之衆」（《三国志·刘表传》注引司马彪《战略》）；孙坚「前到魯陽，與袁術相見」（《三国志·孙坚传》）。196 年董昭劝曹操把献帝接到许，说「魯陽近許，轉運稍易」（《三国志·董昭传》）。就在明代的鲁山县城：「今縣治南」（《读史方舆纪要》卷五十一）。坐标取 CHGIS SYS_ID 82971（鲁阳县，-272–497），原注「今河南鲁山」。 明代：汝州的县城，在州城南面（《明史·地理志三》写作「魯山州西南」）。坐标取今天的鲁山县城（Wikidata Q1337585）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十四回曹操照董昭的主意，对献帝说「許都地近魯陽」，运粮方便，请他搬过去。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-6",
+    "sgz-46",
+    "sgz-14",
+    "fyjy-51",
+    "sgyy-14"
   ]
 }

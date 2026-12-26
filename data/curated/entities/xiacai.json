@@ -1,0 +1,62 @@
+{
+  "id": "xiacai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "下蔡",
+      "trad": "下蔡",
+      "pinyin": "Xiacai",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7201,
+          32.7056
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省凤台县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "九江郡的县，「故屬沛」（《郡国志》）；春秋时叫州来（《水经注》卷三十「本州來之城也」）。周泰是「九江下蔡人」（《三国志·周泰传》）；郑浑做过这里的县长（《三国志·郑浑传》）。在寿春北面，隔着淮河：「州北三十里」（《读史方舆纪要》卷二十一，州是寿州，今寿县）。 坐标依据：CHGIS SYS_ID 43187（下蔡县，-222–310）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回来投孙策的周泰是「九江下蔡人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sjz-30",
+    "sgz-55",
+    "sgz-16",
+    "fyjy-21",
+    "sgyy-15"
+  ]
+}

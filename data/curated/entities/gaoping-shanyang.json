@@ -1,0 +1,63 @@
+{
+  "id": "gaoping-shanyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "高平",
+      "trad": "高平",
+      "pinyin": "Gaoping",
+      "begin": 84,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 84,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7187,
+          35.1503
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省微山县两城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "shanyang-jun",
+      "begin": 84,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "山阳郡的侯国，原来叫橐县，「章帝更名」（《郡国志》）。刘表（《三国志·刘表传》）、王粲（《三国志·王粲传》）都是「山陽高平人」。县城在泗水边上（《水经注》卷二十五「又南過高平縣西」）。安定郡另有一个高平县，在今宁夏固原，不是这里。 坐标依据：CHGIS SYS_ID 45198（高平县，84–555）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六回说刘表是「山陽高平人」，第四十回说王粲也是。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "hhs-jgz5",
+    "sgz-6",
+    "sgz-21",
+    "sjz-25",
+    "sgyy-6",
+    "sgyy-40"
+  ]
+}

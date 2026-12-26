@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "枹罕",
+      "trad": "枹罕",
+      "pinyin": "Fuhan",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "河州",
       "trad": "河州",
       "pinyin": "Hezhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.2167,
+          35.6
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1473,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "甘肃省临夏市"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "longxi-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "lintao",
@@ -43,10 +77,21 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "临洮府的州城，在府城西北面（《明史·地理志三》写作「東北距府百八十里」）。明初设过河州府，1379 年裁掉，只留卫，1473 年又设州。坐标取今天的临夏市区（Wikidata Q653608）。",
+  "notes": "东汉：枹罕县，属陇西郡，「故屬金城」（《郡国志》）。「枹，音膚」，读 fū（《资治通鉴》卷六十七胡三省注）。宋建在这里自称河首平汉王，「置百官，三十餘年」，214 年被夏侯渊攻灭（《三国志·武帝纪》）。255 年姜维带几万人「至枹罕，趣狄道」（《三国志·陈泰传》）。在哪里有两说：《读史方舆纪要》卷六十说就是明代的河州，「今州治」，在今临夏市；CHGIS 放在今临夏县（SYS_ID 70126），在西南边约 24 公里。这里先照前一说。坐标取和明代的河州相同（Wikidata Q653608）。 明代：临洮府的州城，在府城西北面（《明史·地理志三》写作「東北距府百八十里」）。明初设过河州府，1379 年裁掉，只留卫，1473 年又设州。坐标取今天的临夏市区（Wikidata Q653608）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十回夏侯霸劝姜维「先出枹罕」，再取洮西、南安。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "hhs-jgz5",
+    "tjhz-67",
+    "sgz-1",
+    "sgz-22",
+    "fyjy-60",
+    "sgyy-110"
   ]
 }

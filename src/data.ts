@@ -142,7 +142,7 @@ function siteRanks(entities: Entity[], p: Period, byId: Map<string, Entity>): Ma
 /** 二级政区的治所，但辖区没有另立记录，从城的名称类别认出来的（见 periods.ts 的 secondSeatLevels） */
 const isSeatCity = (e: Entity, p: Period) => e.kind === "site" && !!p.admin.secondSeatLevels?.test(nameAt(e, p.year).level ?? "");
 
-/** 成批补录的属州、县，几座挨得太近的城、岛，和内地次要的关（数据里 prominence 写 3、4，见 types.ts）：3、4，别的地点是 undefined */
+/** 成批补录的属州、县，196 年次要的县城，几座挨得太近的城、岛，和内地次要的关（数据里 prominence 写 3、4，见 types.ts）：3、4，别的地点是 undefined */
 const lesserTown = (e: Entity, year: number) => (["site", "pass"].includes(e.kind) ? prominenceAt(e, year) : undefined);
 
 /** 不是都城、治所的：关隘和县城一类（名称类别见 config.ts 的 TOWN_LEVELS）是 3，其余地名是 4；数据里 prominence 写 3 的（属州、内地次要的关等）是 5，写 4 的（县）是 6 */
@@ -385,8 +385,6 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     ]),
   );
   for (const d of docs) for (const p of periodsNearSpan((d.seat ?? d.span)!, periods)) indexes.get(p)!.add(d);
-  /** 城分了大小的年代（录了县城的，如 1582 年） */
-  const tiered = new Set(periods.filter((p) => entities.some((e) => existsAt(e, p.year) && lesserTown(e, p.year))));
 
   return (query: string, current: Period): SearchHit[] => {
     const raw = query.trim();
@@ -474,7 +472,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
     // 用今地名搜古地名：比如搜「南京」找到建业 / 秣陵。排在名字匹配之后。属州、县照旧排在别的后面（搜「西安市」，先出西安，再出高陵）。
     // 今天的市、县和古城同名的，不让城外的卫所、市镇抢先：打「余姚市」「浙江省余姚市」，先出余姚，再出余姚市里的临山卫。省也一样：打「福建省」，先出福建
     const bare = q.match(/([^省市县区旗]+)[市县区旗]$/)?.[1];
-    // 城没分大小的年代（196 年）：今天的地名写到这个词为止的排前面。打「定州」，先出中山国（治所在河北定州市），再出安憙（河北省定州市东南）
+    // 城名多半和今天不一样的年代（196 年）：今天的地名写到这个词为止的排前面。打「定州」，先出中山国（治所在河北定州市），再出安憙（河北省定州市东南）
     const stem = (s: string) => s.replace(/[市县区旗]$/, "");
     if (isCjk && q.length >= 2) {
       for (const e0 of entities) {
@@ -490,7 +488,7 @@ export function buildSearch(data: Dataset, periods: Period[], loaded: Period[] =
         const e = inPeriod(e0.id, p);
         const n = nameAt(e, p.year);
         const s = placeAt(e, p.year);
-        const itself = tiered.has(p) ? (e.kind === "admin" ? m === q : e.names.some((x) => within(x, p.year) && x.name === bare)) : !scores[0] && stem(m).endsWith(stem(q));
+        const itself = p.namedLikeToday ? (e.kind === "admin" ? m === q : e.names.some((x) => within(x, p.year) && x.name === bare)) : !scores[0] && stem(m).endsWith(stem(q));
         hits.push({
           rank: 6 + Math.min(...scores) + (itself ? -0.1 : lesserTown(e, p.year) ? 0.25 : 0) + (p === current ? 0 : 100),
           entityId: e.id,

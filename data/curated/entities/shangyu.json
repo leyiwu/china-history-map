@@ -6,6 +6,14 @@
       "name": "上虞",
       "trad": "上虞",
       "pinyin": "Shangyu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "上虞",
+      "trad": "上虞",
+      "pinyin": "Shangyu",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.8767,
+          30.0173
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "浙江省绍兴市上虞区丰惠镇"
+    "name": "浙江省绍兴市上虞区丰惠镇",
+    "note": "东汉的上虞县城在今上虞区城区一带，丰惠镇西北约 12 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "kuaiji-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "shaoxing",
@@ -52,10 +87,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "绍兴府的县城，在府城东面（《明史·地理志五》：「上虞府東」）。坐标取今天的丰惠镇（Wikidata Q10876944）。",
+  "notes": "东汉：上虞县，属会稽郡（《郡国志》）。孙策的儿子孙绍「改封上虞侯」（《三国志·孙策传》）；顾雍做过这里的县长（《三国志·顾雍传》）；王充也是这里人（《三国志·虞翻传》注说「徵士上虞王充」）。坐标取 CHGIS SYS_ID 40772（上虞县，23–588），原注「治今浙江上虞县」。 明代：绍兴府的县城，在府城东面（《明史·地理志五》：「上虞府東」）。坐标取今天的丰惠镇（Wikidata Q10876944）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十一回曹操在蓝田蔡琰家里看到曹娥碑的碑文，蔡琰说「上虞有一巫者」，曹娥是他的女儿。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-46",
+    "sgz-52",
+    "sgz-57",
+    "sgyy-71"
   ]
 }

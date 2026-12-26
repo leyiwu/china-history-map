@@ -6,12 +6,37 @@
       "name": "青城山",
       "trad": "青城山",
       "pinyin": "Qingchengshan",
+      "begin": 25,
+      "end": 280,
+      "level": "名山"
+    },
+    {
+      "name": "青城山",
+      "trad": "青城山",
+      "pinyin": "Qingchengshan",
       "begin": 1368,
       "end": 1644,
       "level": "名山"
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.605,
+          31.002
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata"
+      ],
+      "prominence": 3,
+      "geometryChanges": "取今天的位置（Wikidata Q905536）"
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -34,10 +59,19 @@
     "name": "今青城山",
     "province": "四川"
   },
+  "notes": "东汉：《水经注》卷三十三说蜀郡江原县有朱亭，「亭南有青城山」；《华阳国志》卷三也说江原县「有青城山」。东汉末是不是已经叫这个名字，**待考**。 明代：《明史·地理志》灌县（成都府）：「又西南有青城山」。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第八十一回刘备伐吴以前，派陈震到青城山请隐士李意，问吉凶。"
+    }
+  ],
   "prominence": 2,
-  "notes": "《明史·地理志》灌县（成都府）：「又西南有青城山」。",
   "sources": [
     "mingshi-dili4",
-    "wikidata"
+    "wikidata",
+    "sjz-33",
+    "hyz-3",
+    "sgyy-81"
   ]
 }

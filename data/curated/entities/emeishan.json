@@ -6,12 +6,46 @@
       "name": "峨眉山",
       "trad": "峨眉山",
       "pinyin": "Emeishan",
+      "begin": 25,
+      "end": 280,
+      "level": "名山"
+    },
+    {
+      "name": "峨嵋山",
+      "trad": "峨嵋山",
+      "pinyin": "Emeishan",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说的写法"
+    },
+    {
+      "name": "峨眉山",
+      "trad": "峨眉山",
+      "pinyin": "Emeishan",
       "begin": 1368,
       "end": 1644,
       "level": "名山"
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.3325,
+          29.5197
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata"
+      ],
+      "prominence": 3,
+      "geometryChanges": "取今天的位置（Wikidata Q134927）"
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -34,10 +68,20 @@
     "name": "今峨眉山",
     "province": "四川"
   },
+  "notes": "东汉：《华阳国志》卷三说犍为郡南安县「南有峨眉山，山去縣八十里」，汉武帝派人来祭过，想求仙药。名字的来历：「望見兩山，相峙如峨眉焉」（《水经注》卷三十六引《益州记》）。 明代：《明史·地理志》峨眉县（嘉定州）：「西南有峨眉山，有大峨、中峨、小峨」。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十八回左慈说自己「於西川嘉陵峨嵋山中」学道三十年；第一百十九回姜维劝钟会功成身退，「登峨嵋之嶺」。"
+    }
+  ],
   "prominence": 1,
-  "notes": "《明史·地理志》峨眉县（嘉定州）：「西南有峨眉山，有大峨、中峨、小峨」。",
   "sources": [
     "mingshi-dili4",
-    "wikidata"
+    "wikidata",
+    "hyz-3",
+    "sjz-36",
+    "sgyy-68",
+    "sgyy-119"
   ]
 }

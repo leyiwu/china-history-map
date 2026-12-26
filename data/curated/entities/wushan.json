@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "巫",
+      "trad": "巫",
+      "pinyin": "Wu",
+      "begin": 25,
+      "end": 279,
+      "level": "县"
+    },
+    {
+      "name": "巫县",
+      "trad": "巫縣",
+      "pinyin": "Wuxian",
+      "begin": 25,
+      "end": 279,
+      "alias": true
+    },
+    {
       "name": "巫山",
       "trad": "巫山",
       "pinyin": "Wushan",
@@ -22,6 +38,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 279,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.8893,
+          31.0946
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1371,
       "end": 1644,
       "geometry": {
@@ -35,13 +67,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili4"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "重庆市巫山县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kuizhou",
@@ -52,10 +94,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "夔州府的县城，在府城东面（《明史·地理志四》：「巫山府東」）。坐标取今天的巫山县城（Wikidata Q1262713）。",
+  "notes": "东汉：巫县，属南郡，「西有白帝城」（《郡国志》）。221 年刘备伐吴，吴班、冯习「自巫攻破異等」，前锋到了秭归（《三国志·先主传》）。故城「在今縣北」（《资治通鉴》卷六十九胡三省注），CHGIS 也放在今巫山县城北边。坐标取 CHGIS SYS_ID 44493（巫县，-277–279），原注「今四川巫山县北中和」。 明代：夔州府的县城，在府城东面（《明史·地理志四》：「巫山府東」）。坐标取今天的巫山县城（Wikidata Q1262713）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第八十二回刘备伐吴，「水路軍已出巫口，旱路軍已到秭歸」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili4"
+    "mingshi-dili4",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-32",
+    "tjhz-69",
+    "sgyy-82"
   ]
 }

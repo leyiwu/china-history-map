@@ -1,0 +1,62 @@
+{
+  "id": "jingling-jiangxia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "竟陵",
+      "trad": "竟陵",
+      "pinyin": "Jingling",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.8453,
+          30.4829
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖北省潜江市西北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxia-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "江夏郡的侯国（《郡国志》）。刘焉是「江夏竟陵人」，祖上是汉鲁恭王的后代，「章帝元和中徙封竟陵」（《三国志·刘焉传》）。孙皎得过沙羡、云杜、南新市、竟陵四县做奉邑（《三国志·宗室传》）。县城在哪里，说法略有不同：CHGIS 放在今潜江市西北，《读史方舆纪要》卷七十七说故城「在縣西南」，指明代的景陵县（今天门市）西南，两处大致合得上。今天的天门市区也叫竟陵，那是「後周改縣曰竟陵」以后的县城（同上），不是东汉的这一座。 坐标依据：CHGIS SYS_ID 43594（竟陵侯国，62–207）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一回说刘焉是「江夏竟陵人」；第五十九回讲刘璋的家世，又说到「徙封竟陵」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-31",
+    "sgz-51",
+    "fyjy-77",
+    "sgyy-1",
+    "sgyy-59"
+  ]
+}

@@ -6,6 +6,14 @@
       "name": "枝江",
       "trad": "枝江",
       "pinyin": "Zhijiang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "枝江",
+      "trad": "枝江",
+      "pinyin": "Zhijiang",
       "begin": 1380,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.9126,
+          30.4715
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1380,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "湖北省宜都市枝城镇"
+    "name": "湖北省宜都市枝城镇",
+    "note": "东汉的枝江县城在今枝江市东北的沮漳河边，离枝城镇约 44 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "jiangling",
@@ -52,10 +87,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "荆州府的县城，在府城西面（《明史·地理志五》：「枝江府西」）。1377 年裁撤，1380 年复设。坐标取今天的枝城镇（Wikidata Q2009842）。",
+  "notes": "东汉：枝江，南郡的侯国，「有丹陽聚」（《郡国志》）。霍峻、董和都是「南郡枝江人」（《三国志·霍峻传》《三国志·董和传》）。县城在沮水、漳水流进长江的地方：「又東南過枝江縣東，南入于江」（《水经注》卷三十二）。坐标取 CHGIS SYS_ID 43720（枝江县，193–316），原注「今湖北枝江县东北沮漳河岸」。 明代：荆州府的县城，在府城西面（《明史·地理志五》：「枝江府西」）。1377 年裁撤，1380 年复设。坐标取今天的枝城镇（Wikidata Q2009842）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十二回守葭萌关的霍峻，第六十四回劝刘璋向汉中借兵的董和，都是「南郡枝江人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-41",
+    "sgz-39",
+    "sjz-32",
+    "sgyy-62",
+    "sgyy-64"
   ]
 }

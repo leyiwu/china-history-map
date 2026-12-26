@@ -6,6 +6,23 @@
       "name": "渑池",
       "trad": "澠池",
       "pinyin": "Mianchi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "黾池",
+      "trad": "黽池",
+      "pinyin": "Mianchi",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "《郡国志》的写法"
+    },
+    {
+      "name": "渑池",
+      "trad": "澠池",
+      "pinyin": "Mianchi",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +39,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7633,
+          34.7612
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "wikidata"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +68,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省渑池县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hongnong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "henan-fu",
@@ -52,10 +95,19 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "河南府的县城，在府城西面（《明史·地理志三》：「澠池府西」）。坐标取今天的渑池县城（Wikidata Q131997122）。",
+  "notes": "东汉：渑池县，《郡国志》写作黾池，属弘农郡。在洛阳到长安的大路上：191 年孙坚打败董卓，董卓「却屯黽池，聚兵於陝」（《后汉书·董卓传》）。CHGIS 说 190 年起县城搬到了今洛宁县西（SYS_ID 82922），可是 191 年孙坚分兵「至新安、黽池閒」（同上），走的还是这条大路，所以仍旧放在今渑池县。坐标取今天的渑池县城（Wikidata Q1198833）。 明代：河南府的县城，在府城西面（《明史·地理志三》：「澠池府西」）。坐标取今天的渑池县城（Wikidata Q131997122）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三回何进派人「迎董卓於澠池」，董卓却「按兵不動」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "hhs-jgz1",
+    "chgis-cnty",
+    "hhs-72",
+    "sgyy-3"
   ]
 }

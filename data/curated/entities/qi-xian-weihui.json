@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "朝歌",
+      "trad": "朝歌",
+      "pinyin": "Chaoge",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "淇县",
       "trad": "淇縣",
       "pinyin": "Qi Xian",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.1944,
+          35.6065
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "河南省淇县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "henei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "weihui",
@@ -43,10 +77,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "卫辉府的县城，在府城北面（《明史·地理志三》：「淇府北」）。1368 年由州改县。坐标取今天的朝歌街道（Wikidata Q11092554）。",
+  "notes": "东汉：朝歌县，属河内郡，「纣所都居」（《郡国志》）：商纣的都城。193 年袁绍「入朝歌鹿腸山蒼巖谷口」，攻打黑山军的于毒（《后汉书·袁绍传》）。吴质做过「朝歌長」（《三国志·王粲传》注引《魏略》）。胡三省说「縣西北有黑山」（《资治通鉴》卷五十八注）。坐标取 CHGIS SYS_ID 82269（朝歌县，22–534），原注「今河南淇县」。 明代：卫辉府的县城，在府城北面（《明史·地理志三》：「淇府北」）。1368 年由州改县。坐标取今天的朝歌街道（Wikidata Q11092554）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十二回曹丕把「朝歌長吳質」藏在大簏里接进府，商量怎么和曹植争做太子。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "hhs-74a",
+    "sgz-21",
+    "tjhz-58",
+    "sgyy-72"
   ]
 }

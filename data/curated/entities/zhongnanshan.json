@@ -6,12 +6,37 @@
       "name": "终南山",
       "trad": "終南山",
       "pinyin": "Zhongnanshan",
+      "begin": 25,
+      "end": 280,
+      "level": "名山"
+    },
+    {
+      "name": "终南山",
+      "trad": "終南山",
+      "pinyin": "Zhongnanshan",
       "begin": 1368,
       "end": 1644,
       "level": "名山"
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0455,
+          33.9244
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "osm"
+      ],
+      "prominence": 3,
+      "geometryChanges": "取今天终南山主峰的位置（OpenStreetMap）"
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -34,10 +59,19 @@
     "name": "今终南山",
     "province": "陕西"
   },
+  "notes": "东汉：长安南边的大山。《郡国志》右扶风武功县「有太一山，本终南」。《三国志》里没有提到，地图上画出来，是给读小说的人看的。 明代：《明史·地理志》长安县（西安府）：「南有終南山。西南有太一山，又有子午谷，谷中有關」。它是**秦岭**在西安南边的一段。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十三回杨奉「引軍屯終南山下」，出来救献帝；第五十九回曹操和马超隔着渭水对阵，隐居终南山的娄子伯教他泼水筑城。"
+    }
+  ],
   "prominence": 2,
-  "notes": "《明史·地理志》长安县（西安府）：「南有終南山。西南有太一山，又有子午谷，谷中有關」。它是**秦岭**在西安南边的一段。",
   "sources": [
     "mingshi-dili3",
-    "osm"
+    "osm",
+    "hhs-jgz1",
+    "sgyy-13",
+    "sgyy-59"
   ]
 }

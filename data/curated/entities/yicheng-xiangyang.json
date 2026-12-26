@@ -6,6 +6,14 @@
       "name": "宜城",
       "trad": "宜城",
       "pinyin": "Yicheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "宜城",
+      "trad": "宜城",
+      "pinyin": "Yicheng",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.3074,
+          31.6682
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili5"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "湖北省宜城市"
+    "name": "湖北省宜城市",
+    "note": "东汉的宜城县城在今市区东南约 7 公里，遗址叫楚皇城"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "nan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    },
     {
       "type": "part_of",
       "target": "xiangyang",
@@ -52,10 +87,21 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "襄阳府的县城，在府城东南面（《明史·地理志五》：「宜城府東南」）。坐标取今天的宜城市区（Wikidata Q1199240）。",
+  "notes": "东汉：宜城，南郡的侯国（《郡国志》）。刘表刚到荆州，「單馬入宜城」，找蒯良、蒯越、蔡瑁商量（《三国志·刘表传》注引司马彪《战略》）。马良是「襄陽宜城人」（《三国志·马良传》）。刘备 196 年封的是宜城亭侯（《三国志·先主传》）。坐标取 CHGIS SYS_ID 45675（宜城侯国，126–207），原注「今湖北宜城县东南十余里的楚皇城遗址」。 明代：襄阳府的县城，在府城东南面（《明史·地理志五》：「宜城府東南」）。坐标取今天的宜城市区（Wikidata Q1199240）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十四回曹操奏请朝廷，封刘备做「宜城亭侯」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili5"
+    "mingshi-dili5",
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-6",
+    "sgz-39",
+    "sgz-32",
+    "sgyy-14"
   ]
 }

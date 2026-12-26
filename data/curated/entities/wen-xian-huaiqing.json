@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "温",
+      "trad": "溫",
+      "pinyin": "Wen",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "温县",
+      "trad": "溫縣",
+      "pinyin": "Wenxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "温县",
       "trad": "溫縣",
       "pinyin": "Wen Xian",
@@ -12,6 +28,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9507,
+          34.9106
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +58,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河南省温县"
+    "name": "河南省温县",
+    "note": "东汉的温县城在今县城西南的招贤乡，相距约 12 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "henei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "huaiqing",
@@ -43,10 +86,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "怀庆府的县城，在府城东南面（《明史·地理志三》：「溫府東南」）。坐标取今天的温县城（Wikidata Q1198768）。",
+  "notes": "东汉：温县，属河内郡（《郡国志》）。司马懿的老家：他哥哥司马朗是「河內溫人」（《三国志·司马朗传》）。后来的晋朝，国号也从这里来：「以溫縣本晉地，故以爲國號」（《资治通鉴》卷七十九胡三省注）。吕布封过温侯（《三国志·吕布传》）。故城「在今縣西南三十里」（《读史方舆纪要》卷四十九）。坐标取 CHGIS SYS_ID 82520（温县，-221–533），原注「今河南温县西南招贤附近」。 明代：怀庆府的县城，在府城东南面（《明史·地理志三》：「溫府東南」）。坐标取今天的温县城（Wikidata Q1198768）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十九回司马懿第一次出场，说他是「河內溫人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sgz-15",
+    "tjhz-79",
+    "sgz-7",
+    "fyjy-49",
+    "sgyy-39"
   ]
 }

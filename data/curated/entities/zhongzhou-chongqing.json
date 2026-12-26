@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "临江",
+      "trad": "臨江",
+      "pinyin": "Linjiang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "忠州",
       "trad": "忠州",
       "pinyin": "Zhongzhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.0316,
+          30.2986
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1371,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili4"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "重庆市忠县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "ba-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "jiangzhou",
@@ -43,10 +77,20 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "重庆府的州城，在府城东面（《明史·地理志四》：「忠州府東」）。坐标取今天的忠州镇（Wikidata Q11072321）。",
+  "notes": "东汉：临江县，属巴郡（《郡国志》）。甘宁是「巴郡臨江人」（《三国志·甘宁传》）。就是后来的忠州城：「今州治。漢縣，屬巴郡」（《读史方舆纪要》卷六十九）。坐标取 CHGIS SYS_ID 44537（临江县，23–1376），原注「今重庆市忠县治」。 明代：重庆府的州城，在府城东面（《明史·地理志四》：「忠州府東」）。坐标取今天的忠州镇（Wikidata Q11072321）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十八回甘宁来投孙权，说他是「巴郡臨江人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili4"
+    "mingshi-dili4",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-55",
+    "fyjy-69",
+    "sgyy-38"
   ]
 }
