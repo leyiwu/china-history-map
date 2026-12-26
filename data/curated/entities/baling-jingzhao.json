@@ -1,0 +1,68 @@
+{
+  "id": "baling-jingzhao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "霸陵",
+      "trad": "霸陵",
+      "pinyin": "Baling",
+      "begin": 25,
+      "end": 219,
+      "level": "县"
+    },
+    {
+      "name": "霸城",
+      "trad": "霸城",
+      "pinyin": "Bacheng",
+      "begin": 220,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.0695,
+          34.3603
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省西安市灞桥区一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhao-yin",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "notes": "霸陵县，属京兆尹，「有枳道亭。有長門亭」（《郡国志》）。汉文帝葬在这里，县从陵墓得名；在霸水边上，是长安往东去的头一站。王粲离开长安去荆州，写过「南登霸陵岸，回首望長安」（《水经注》卷十九引）。195 年献帝东归，「至新豐、霸陵間」（《三国志·董卓传》）。曹魏改名霸城，「霸城縣故城南，漢文帝之霸陵縣也」（《水经注》卷十九）。 坐标依据：CHGIS SYS_ID 70646（霸陵县，23–219）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十三回献帝走到霸陵，郭汜的几百个兵在桥上拦住车驾，侍中杨琦上桥喝问：「聖駕過此，誰敢攔阻」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sjz-19",
+    "sgz-6",
+    "sgyy-13"
+  ]
+}

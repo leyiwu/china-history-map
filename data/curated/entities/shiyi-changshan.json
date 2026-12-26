@@ -1,0 +1,60 @@
+{
+  "id": "shiyi-changshan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "石邑",
+      "trad": "石邑",
+      "pinyin": "Shiyi",
+      "begin": 196,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 196,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.3398,
+          37.9281
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省石家庄市鹿泉区东南"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "changshan-guo",
+      "begin": 196,
+      "end": 220,
+      "sourceIds": [
+        "fyjy-14"
+      ]
+    }
+  ],
+  "notes": "石邑县，属常山国，守着井陉东边的路口，「蓋縣當井陘之口，向爲要地」（《读史方舆纪要》卷十四）。东汉有没有这个县说不准：《郡国志》里没有，《读史方舆纪要》卷十四说「後漢省。晉復置」；CHGIS 从 196 年记起。220 年八月「石邑縣言鳳皇集」（《三国志·文帝纪》），所以至少这一年有。 坐标依据：CHGIS SYS_ID 87091（石邑县，196–316）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十九回曹丕要称帝，各地都报祥瑞，「石邑縣鳳凰來儀」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "fyjy-14",
+    "hhs-jgz2",
+    "sgz-2",
+    "sgyy-79"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sanggan-daijun",
+  "kind": "site",
+  "names": [
+    {
+      "name": "桑干",
+      "trad": "桑乾",
+      "pinyin": "Sanggan",
+      "begin": 25,
+      "end": 220,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 220,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6925,
+          40.1508
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省阳原县东、蔚县东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "dai-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "桑干县，属代郡（《郡国志》）。也写作桑乾，乾读 gān。218 年代郡的乌桓造反，曹操的儿子曹彰去打，「乘勝逐北，至于桑乾」，已经「去代二百餘里」（《三国志·任城王传》）。轲比能也是在这里的盟会上杀了扶罗韩，「扶羅韓子泄歸泥及部衆悉屬比能」（《三国志·鲜卑传》）。城在桑干河边，「城西渡桑乾水」（《水经注》卷十三）。 坐标依据：CHGIS SYS_ID 87424（桑干县，23–220）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十二回曹彰北征，「身先戰陣，直殺至桑乾，北方皆平」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5",
+    "sgz-19",
+    "sgz-30",
+    "sjz-13",
+    "sgyy-72"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "xiyang-runan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "细阳",
+      "trad": "細陽",
+      "pinyin": "Xiyang",
+      "begin": 25,
+      "end": 219,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 219,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.7444,
+          33.1883
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省太和县关集镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 219,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "细阳县，属汝南郡（《郡国志》），「細水又南逕細陽縣」（《水经注》卷二十二）。吕范的老家：「汝南細陽人也」（《三国志·吕范传》）。他年轻时向县里的富户刘家求亲，刘太太不愿意，刘家说「觀呂子衡，寧當久貧者邪」，还是把女儿嫁给了他；后来他「將私客百人歸策」，跟着孙策吃了很多苦，「策亦親戚待之」（同上）。旧城在明代颍州的「州西北四十里」，晋代就没有这个县了（《读史方舆纪要》卷二十一）。 坐标依据：CHGIS SYS_ID 43359（细阳县，23–219）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回孙策想离开袁术，来帮他的吕范是「汝南細陽人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sjz-22",
+    "sgz-56",
+    "fyjy-21",
+    "sgyy-15"
+  ]
+}

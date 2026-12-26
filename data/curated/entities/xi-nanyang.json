@@ -1,0 +1,79 @@
+{
+  "id": "xi-nanyang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "析",
+      "trad": "析",
+      "pinyin": "Xi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "析县",
+      "trad": "析縣",
+      "pinyin": "Xixian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
+      "name": "丹水",
+      "trad": "丹水",
+      "pinyin": "Danshui",
+      "begin": 25,
+      "end": 280,
+      "level": "县",
+      "alias": true,
+      "note": "南阳郡的县，在析县西南；曹操说的丹、析，丹就是这里",
+      "nearby": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4745,
+          33.3007
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省西峡县"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "nanyang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "析县，属南阳郡，「故屬弘農，故楚白羽邑」；「有武關，在縣西」（《郡国志》）。从南阳往西进武关，先要过这里。190 年各路兵马讨董卓，都不肯动，曹操出主意，让袁术的兵「軍丹、析，入武關，以震三輔」（《三国志·武帝纪》），没有人听。「丹」是丹水县，也「故屬弘農」（《郡国志》），在析县西南，「南去丹水二百步」（《读史方舆纪要》卷五十一）。 坐标依据：CHGIS SYS_ID 82762（析县侯国，79–219）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六回曹操说起当初的打算：让袁术「駐丹、析，入武關，以震三輔」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-1",
+    "fyjy-51",
+    "sgyy-6"
+  ]
+}

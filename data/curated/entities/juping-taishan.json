@@ -1,0 +1,69 @@
+{
+  "id": "juping-taishan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "巨平",
+      "trad": "鉅平",
+      "pinyin": "Juping",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "钜平",
+      "trad": "鉅平",
+      "pinyin": "Juping",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "另一种写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.0967,
+          35.9557
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省泰安市岱岳区大汶口镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taishan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "泰山郡的侯国，「有亭禪山。有陽關亭」（《郡国志》）；也写作钜平。于禁的老家：「泰山鉅平人也」，黄巾军起来时跟着鲍信，后来做了曹操的部将（《三国志·于禁传》）。汶水从城东流过，「汶水又南逕鉅平縣故城東」（《水经注》卷二十四）。 坐标依据：CHGIS SYS_ID 85669（巨平县，-122–468）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十回带着几百人来投曹操的于禁，是「泰山鉅平人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz3",
+    "sgz-17",
+    "sjz-24",
+    "sgyy-10"
+  ]
+}

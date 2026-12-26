@@ -3,6 +3,22 @@
   "kind": "site",
   "names": [
     {
+      "name": "杨",
+      "trad": "楊",
+      "pinyin": "Yang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "杨县",
+      "trad": "楊縣",
+      "pinyin": "Yangxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "洪洞",
       "trad": "洪洞",
       "pinyin": "Hongtong",
@@ -22,6 +38,23 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.7167,
+          36.2208
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty",
+        "hyj-43"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +68,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "山西省洪洞县"
+    "name": "山西省洪洞县",
+    "note": "东汉的杨县城在今洪洞县城东南，离县城约 6 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "hedong-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    },
     {
       "type": "part_of",
       "target": "pingyang",
@@ -52,10 +96,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "平阳府的县城，在府城北面偏东（《明史·地理志二》：「洪洞府北少東」）。坐标取今天的洪洞县城（Wikidata Q1197616）。",
+  "notes": "东汉：杨县，属河东郡，「有高梁亭」（《郡国志》），本来是春秋时的杨国。徐晃的老家：「河東楊人也」，跟着杨奉立了功；李傕、郭汜在长安作乱，是他劝杨奉护送献帝回洛阳的（《三国志·徐晃传》）。旧城在宋代洪洞县「縣東南十八里」（《太平寰宇记》卷四十三）；隋末才改名洪洞。坐标取 CHGIS SYS_ID 95392（杨县，497–617），原注「今山西洪洞县东南范村东古城址」。CHGIS 从 497 年记起；《太平寰宇记》说的汉代杨县城，方向、远近和这里大致相合，所以用这个点。 明代：平阳府的县城，在府城北面偏东（《明史·地理志二》：「洪洞府北少東」）。坐标取今天的洪洞县城（Wikidata Q1197616）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十三回徐晃出场，小说写成「河東楊郡人」；没有杨郡，应当是杨县。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hyj-43",
+    "hhs-jgz1",
+    "sgz-17",
+    "sgyy-13"
   ]
 }

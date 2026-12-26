@@ -1,0 +1,60 @@
+{
+  "id": "muping-donglai",
+  "kind": "site",
+  "names": [
+    {
+      "name": "牟平",
+      "trad": "牟平",
+      "pinyin": "Muping",
+      "begin": 25,
+      "end": 265,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 265,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1213,
+          37.5695
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省烟台市福山区古现街道"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "donglai-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "牟平县，属东莱郡（《郡国志》）。刘繇的老家：「東萊牟平人也」，祖上是「齊孝王少子封牟平侯，子孫家焉」（《三国志·刘繇传》）；伯父刘宠做过太尉，哥哥刘岱是兖州刺史。旧城在明代登州「府東南九十里」（《读史方舆纪要》卷三十六）。 坐标依据：CHGIS SYS_ID 85401（牟平县，23–265）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十五回孙策渡江，要打的扬州刺史刘繇是「東萊牟平人也」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-49",
+    "fyjy-36",
+    "sgyy-15"
+  ]
+}

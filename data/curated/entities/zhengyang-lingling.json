@@ -1,0 +1,69 @@
+{
+  "id": "zhengyang-lingling",
+  "kind": "site",
+  "names": [
+    {
+      "name": "烝阳",
+      "trad": "烝陽",
+      "pinyin": "Zhengyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "承阳",
+      "trad": "承陽",
+      "pinyin": "Zhengyang",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "西汉和《读史方舆纪要》的写法"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.1663,
+          27.1752
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "湖南省衡阳县西北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "lingling-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "零陵郡的侯国，「故屬長沙」（《郡国志》），也写作承阳。刘巴的老家：「零陵烝陽人也」，年轻时就有名气（《三国志·刘巴传》）；他一直躲着刘备，绕了一大圈，最后还是在成都跟了刘备。旧城在明代衡州府的「府西百七十里」（《读史方舆纪要》卷八十）；CHGIS 的点在今衡阳市西北，要近一些。 坐标依据：CHGIS SYS_ID 41882（烝阳侯国，25–221）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十二回刘巴劝刘璋不要给刘备兵粮，「零陵烝陽人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-39",
+    "fyjy-80",
+    "sgyy-62"
+  ]
+}

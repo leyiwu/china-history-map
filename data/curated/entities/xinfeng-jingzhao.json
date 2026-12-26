@@ -1,0 +1,76 @@
+{
+  "id": "xinfeng-jingzhao",
+  "kind": "site",
+  "names": [
+    {
+      "name": "新丰",
+      "trad": "新豐",
+      "pinyin": "Xinfeng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 187,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.2577,
+          34.3989
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    },
+    {
+      "begin": 188,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.3734,
+          34.4496
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "陕西省西安市临潼区东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jingzhao-yin",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "notes": "新丰县，属京兆尹，「有驪山」，「東有鴻門亭」（《郡国志》），鸿门宴就在附近。刘邦的父亲在关中想念老家丰县，刘邦照丰县的样子造了一座城，把老家的人也搬来，「故名之爲新豐也」（《水经注》卷十九）。195 年八月献帝离开长安东归，「車駕幸新豐」；郭汜想把他劫回郿县，走漏了消息，丢下军队逃进南山（《资治通鉴》卷六十一）。东汉末年「移安定郡陰盤縣寄理於此」（《读史方舆纪要》卷五十三），旧城给了阴盘县，新丰往东搬了约 12 公里；CHGIS 记在 188 年。 坐标依据：CHGIS SYS_ID 70726（新丰县，188–556）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十三回献帝东归，「鑾輿過新豐，至霸陵」。从长安往东走，其实先到霸陵，再到新丰。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz1",
+    "sjz-19",
+    "tjhz-61",
+    "fyjy-53",
+    "sgyy-13"
+  ]
+}

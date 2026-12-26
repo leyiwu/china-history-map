@@ -6,6 +6,14 @@
       "name": "西平",
       "trad": "西平",
       "pinyin": "Xiping",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "西平",
+      "trad": "西平",
+      "pinyin": "Xiping",
       "begin": 1368,
       "end": 1644,
       "level": "县"
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.9569,
+          33.3841
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,24 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
-    "name": "河南省西平县"
+    "name": "河南省西平县",
+    "note": "东汉的西平县城在今西平县城西边，离县城约 6 公里"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "runing",
@@ -52,10 +87,22 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "汝宁府的县城，在府城西北面（《明史·地理志三》：「西平府西北」）。坐标取今天的柏城街道（Wikidata Q13996691）。",
+  "notes": "东汉：西平县，属汝南郡，「有鐵。有柏亭，故柏國」（《郡国志》）。203 年八月「公征劉表，軍西平」，袁谭被袁尚打败，派辛毗到这里求救，曹操就掉头回河北，先收拾袁家兄弟（《三国志·武帝纪》）。和洽是「汝南西平人也」，袁绍派人来接汝南的士大夫，只有他不肯去，带着亲友投了刘表（《三国志·和洽传》）。坐标取 CHGIS SYS_ID 83167（西平县，-206–627），原注「今河南西平县西」。 明代：汝宁府的县城，在府城西北面（《明史·地理志三》：「西平府西北」）。坐标取今天的柏城街道（Wikidata Q13996691）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十二回曹操「屯軍西平伐劉表」，辛毗来替袁谭求救。第八十五回、第九十四回的西平关在西边，是另一处。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-1",
+    "sgz-23",
+    "sgyy-32",
+    "sgyy-85",
+    "sgyy-94"
   ]
 }

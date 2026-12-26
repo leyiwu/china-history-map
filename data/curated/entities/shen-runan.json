@@ -1,0 +1,69 @@
+{
+  "id": "shen-runan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "慎",
+      "trad": "慎",
+      "pinyin": "Shen",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "慎县",
+      "trad": "慎縣",
+      "pinyin": "Shenxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.199,
+          32.7897
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省颍上县江口镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "慎县，属汝南郡，《郡国志》写作「愼」。春秋时「吳人伐慎，白公敗之，即此」（《读史方舆纪要》卷二十一）。255 年毌丘俭在寿春起兵反对司马师，打败了连夜逃走，「比至慎縣，左右人兵稍棄儉去」，躲在水边的草里，被射死（《三国志·毌丘俭传》）。颍水从城东流过，「又東南至慎縣東，南入于淮」（《水经注》卷二十二）。 坐标依据：CHGIS SYS_ID 43328（慎县，23–412）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第一百十回毌丘俭逃到慎县，「縣令宋白，開門迎入」，把他灌醉杀了；史书上不是这样死的。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "fyjy-21",
+    "sgz-28",
+    "sjz-22",
+    "sgyy-110"
+  ]
+}

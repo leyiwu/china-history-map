@@ -1,0 +1,60 @@
+{
+  "id": "chengde-jiujiang",
+  "kind": "site",
+  "names": [
+    {
+      "name": "成德",
+      "trad": "成德",
+      "pinyin": "Chengde",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8635,
+          32.2498
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "安徽省寿县双庙集镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiujiang-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "成德县，属九江郡（《郡国志》）。刘晔的老家：「淮南成悳人」，光武帝的儿子阜陵王刘延的后代（《三国志·刘晔传》）；淮南郡就是九江郡。母亲临终时说，父亲身边的侍者会败坏家门，叫他们兄弟长大了除掉这个人；刘晔十三岁就「入室殺侍者，徑出拜墓」（同上）。县城在肥水东边，「肥水自荻丘北逕成德縣故城西」（《水经注》卷三十二）。 坐标依据：CHGIS SYS_ID 43121（成德县，23–310）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十回郭嘉向曹操推荐刘晔，「淮南成德人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "sgz-14",
+    "sjz-32",
+    "sgyy-10"
+  ]
+}

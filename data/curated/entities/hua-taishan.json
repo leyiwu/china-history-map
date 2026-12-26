@@ -1,0 +1,70 @@
+{
+  "id": "hua-taishan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "华",
+      "trad": "華",
+      "pinyin": "Hua",
+      "begin": 158,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "华县",
+      "trad": "華縣",
+      "pinyin": "Huaxian",
+      "begin": 158,
+      "end": 280,
+      "alias": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 158,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.1896,
+          35.3206
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "山东省临沂市兰山区方城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "taishan-jun",
+      "begin": 158,
+      "end": 220,
+      "sourceIds": [
+        "sgz-18"
+      ]
+    }
+  ],
+  "notes": "华县，属泰山郡。《郡国志》里没有，胡三省说「蓋併省也」，并到费县去了（《资治通鉴》卷六十胡三省注）；可《三国志》常把它和费县写在一起，CHGIS 从 158 年记起。193 年陶谦「取泰山華、費，略任城」；曹操的父亲「嵩在泰山華縣」，曹操叫泰山太守来接，陶谦的骑兵先到，把曹嵩一家杀了（都见《三国志·武帝纪》和注引《世语》）。臧霸的老家：「泰山華人也」（《三国志·臧霸传》）。旧城在明代费县「縣西北六十里」（《读史方舆纪要》卷三十三），CHGIS 在今费县东偏北，方向不同，这里照 CHGIS。 坐标依据：CHGIS SYS_ID 85616（华县，158–311）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十一回吕布手下的臧霸，小说写成「泰山華陰人」；史书上是「泰山華人也」（《三国志·臧霸传》）。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "sgz-18",
+    "hhs-jgz3",
+    "tjhz-60",
+    "sgz-1",
+    "fyjy-33",
+    "sgyy-11"
+  ]
+}

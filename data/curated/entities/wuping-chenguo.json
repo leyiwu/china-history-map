@@ -1,0 +1,65 @@
+{
+  "id": "wuping-chenguo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "武平",
+      "trad": "武平",
+      "pinyin": "Wuping",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.2815,
+          33.9394
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省鹿邑县西北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chen-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "武平县，属陈国（《郡国志》）。196 年正月「太祖軍臨武平，袁術所置陳相袁嗣降」；九月曹操接献帝到许县，献帝「以太祖爲大將軍，封武平侯」（都见《三国志·武帝纪》）。210 年他写文告表白自己，说兵权不能交，封地可以退，「但食武平萬戶」（同上）。旧城的方向说法不一：《读史方舆纪要》卷五十说「縣東北四十里有武平故城」，县指鹿邑；CHGIS 说在今鹿邑县西北，远近差不多，这里照 CHGIS。 坐标依据：CHGIS SYS_ID 82102（武平县，25–382）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十四回曹操「自封為大將軍武平侯」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第五十六回曹操在铜雀台上说，要他交出兵权，「歸就所封武平侯之職，實不可耳」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-1",
+    "fyjy-50",
+    "sgyy-14",
+    "sgyy-56"
+  ]
+}

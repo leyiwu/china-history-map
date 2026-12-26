@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "颍阴",
+      "trad": "潁陰",
+      "pinyin": "Yingyin",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
       "name": "许州",
       "trad": "許州",
       "pinyin": "Xuzhou",
@@ -12,6 +20,22 @@
     }
   ],
   "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8197,
+          34.0314
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
     {
       "begin": 1368,
       "end": 1644,
@@ -26,13 +50,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili3"
-      ]
+      ],
+      "prominence": 3
     }
   ],
   "modern": {
     "name": "河南省许昌市魏都区"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "yingchuan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    },
     {
       "type": "part_of",
       "target": "kaifeng",
@@ -43,10 +77,21 @@
       ]
     }
   ],
-  "prominence": 3,
-  "notes": "开封府的州城，在府城西南面，隔二百二十里（《明史·地理志三》：「東北距府二百二十里」）。坐标取 Wikidata Q111804279（许州）。",
+  "notes": "东汉：颍阴县，属颍川郡，「有狐宗鄉，或曰古狐人亭。有岸亭」（《郡国志》）。荀家的老家：荀彧「潁川潁陰人也」，祖父荀淑有八个儿子，「號曰八龍」（《三国志·荀彧传》）；荀攸也是这一家。220 年献帝让位给曹丕，地点就在县里的繁阳亭，后来「以潁陰之繁陽亭爲繁昌縣」（《三国志·文帝纪》）。离许县只有三十里：明代的许州城是「漢潁陰縣地」，「許昌城，在州東三十里」（《读史方舆纪要》卷四十七）。坐标取 CHGIS SYS_ID 83009（颍阴县，-142–445），原注「今河南许昌市」。 明代：开封府的州城，在府城西南面，隔二百二十里（《明史·地理志三》：「東北距府二百二十里」）。坐标取 Wikidata Q111804279（许州）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十回荀彧、荀攸叔侄来投曹操，荀彧是「穎川穎陰人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili3"
+    "mingshi-dili3",
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-10",
+    "sgz-2",
+    "fyjy-47",
+    "sgyy-10"
   ]
 }

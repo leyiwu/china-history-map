@@ -1,0 +1,62 @@
+{
+  "id": "ruyang-runan",
+  "kind": "site",
+  "names": [
+    {
+      "name": "汝阳",
+      "trad": "汝陽",
+      "pinyin": "Ruyang",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.4608,
+          33.5946
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省商水县西北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "runan-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "汝阳县，属汝南郡（《郡国志》）。袁绍、袁术的老家：袁绍是「汝南汝陽人也」，高祖父袁安做过司徒，「自安以下四世居三公位，由是勢傾天下」（《三国志·袁绍传》）。255 年毌丘俭起兵，司马师来打他，「大將軍屯汝陽」（《三国志·毌丘俭传》）。旧城在明代商水县的西北（《读史方舆纪要》卷四十七）；明代的汝阳县在汝宁府城，不是这里。 坐标依据：CHGIS SYS_ID 82015（汝阳县，25–605）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十八回说孙权得了「汝陽呂蒙」；史书上吕蒙是「汝南富陂人也」（《三国志·吕蒙传》）。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-6",
+    "sgz-28",
+    "fyjy-47",
+    "sgyy-38",
+    "sgz-54"
+  ]
+}

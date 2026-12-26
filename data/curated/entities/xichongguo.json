@@ -1,0 +1,69 @@
+{
+  "id": "xichongguo",
+  "kind": "site",
+  "names": [
+    {
+      "name": "西充国",
+      "trad": "西充國",
+      "pinyin": "Xichongguo",
+      "begin": 193,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "充国",
+      "trad": "充國",
+      "pinyin": "Chongguo",
+      "begin": 90,
+      "end": 192,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 90,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.8645,
+          31.4353
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "四川省阆中市天宫镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "ba-jun",
+      "begin": 90,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    }
+  ],
+  "notes": "属巴郡。本来叫充国县，「永元二年分閬中置」（《郡国志》），也就是 90 年；193 年「復分置南充國縣」（《读史方舆纪要》卷六十八引《巴记》），剩下的就叫西充国。县里「有鹽井。大姓侯、譙氏」（《华阳国志》卷一）。谯周是「巴西西充國人也」（《三国志·谯周传》），蜀汉最后就是听了他的话投降的；巴西郡是后来从巴郡分出来的。 坐标依据：CHGIS SYS_ID 44564（西充国县，193–305）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第六十五回劝刘璋投降的谯周，是「巴西西充國人也」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz5",
+    "fyjy-68",
+    "hyz-1",
+    "sgz-42",
+    "sgyy-65"
+  ]
+}

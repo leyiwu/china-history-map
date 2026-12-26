@@ -1,0 +1,107 @@
+{
+  "id": "zhi-henei",
+  "kind": "site",
+  "names": [
+    {
+      "name": "轵",
+      "trad": "軹",
+      "pinyin": "Zhi",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    },
+    {
+      "name": "轵县",
+      "trad": "軹縣",
+      "pinyin": "Zhixian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
+      "name": "轵道",
+      "trad": "軹道",
+      "pinyin": "Zhidao",
+      "begin": 25,
+      "end": 280,
+      "level": "路",
+      "alias": true,
+      "note": "从河内郡往西进山、通河东郡的路",
+      "nearby": true
+    },
+    {
+      "name": "箕关",
+      "trad": "箕關",
+      "pinyin": "Jiguan",
+      "begin": 25,
+      "end": 280,
+      "level": "关",
+      "alias": true,
+      "note": "在轵县西边、王屋山一带，具体地点待考",
+      "nearby": true
+    },
+    {
+      "name": "箕山",
+      "trad": "箕山",
+      "pinyin": "Jishan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说里李乐追上献帝的地方，在箕关旁边",
+      "nearby": true
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.5848,
+          35.045
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省济源市轵城镇"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "henei-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz1"
+      ]
+    }
+  ],
+  "notes": "轵县，属河内郡，「有原鄉」（《郡国志》）。在明代济源县「縣南十三里」，战国时的刺客聂政就住在旁边的深井里（《读史方舆纪要》卷四十九）。从这里往西进山，是河内通河东的路，叫轵道，路口有关，「關當軹道之險，因曰軹關」（同上）；再往西、王屋山一带有箕关，也写濝关，「獻帝自陝北渡安邑，東出濝關，即是關也」（《水经注》卷四），具体地点待考。196 年献帝从安邑回洛阳，「出箕關，下軹道，張楊以食迎道路」（《三国志·董卓传》）。 坐标依据：CHGIS SYS_ID 82494（轵县，-290–606）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十三回献帝从安邑出来，「護送車駕前奔箕關」，李乐半夜追到箕山下，假称李傕、郭汜来了。箕山在箕关旁边，史书上没有写到，和许由隐居的箕山不是一处。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第十四回徐晃杀了李乐，献帝过了箕关，「太守張揚具粟帛迎駕於軹道」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz1",
+    "fyjy-49",
+    "sjz-04",
+    "sgz-6",
+    "sgyy-13",
+    "sgyy-14"
+  ]
+}

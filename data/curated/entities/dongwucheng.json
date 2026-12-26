@@ -1,0 +1,60 @@
+{
+  "id": "dongwucheng",
+  "kind": "site",
+  "names": [
+    {
+      "name": "东武城",
+      "trad": "東武城",
+      "pinyin": "Dongwucheng",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.694,
+          37.0927
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河北省清河县东北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "qinghe-guo",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz2"
+      ]
+    }
+  ],
+  "notes": "东武城县，属清河国（《郡国志》）。崔琰的老家：「清河東武城人也」（《三国志·崔琰传》），堂弟崔林也是这里人（《三国志·崔林传》）。旧城在哪里，CHGIS 有两处：一处在今清河县东北（SYS_ID 87267），一处在今故城县西南（SYS_ID 85168，原注「今河北故城县西南祖杨北十里」），相距约 18 公里；哪个对待考，这里用前一处。 坐标依据：CHGIS SYS_ID 87267（东武城县，-202–316）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第三十三回曹操得了冀州，打听当地的贤士，百姓推荐崔琰，「清河東武城人也」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz2",
+    "sgz-12",
+    "sgz-24",
+    "sgyy-33"
+  ]
+}

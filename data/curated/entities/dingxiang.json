@@ -3,6 +3,14 @@
   "kind": "site",
   "names": [
     {
+      "name": "阳曲",
+      "trad": "陽曲",
+      "pinyin": "Yangqu",
+      "begin": 25,
+      "end": 214,
+      "level": "县"
+    },
+    {
       "name": "定襄",
       "trad": "定襄",
       "pinyin": "Dingxiang",
@@ -22,6 +30,22 @@
   ],
   "states": [
     {
+      "begin": 25,
+      "end": 214,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.9469,
+          38.4908
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ],
+      "prominence": 4
+    },
+    {
       "begin": 1368,
       "end": 1644,
       "geometry": {
@@ -35,13 +59,23 @@
       "sourceIds": [
         "wikidata",
         "mingshi-dili2"
-      ]
+      ],
+      "prominence": 4
     }
   ],
   "modern": {
     "name": "山西省定襄县"
   },
   "relations": [
+    {
+      "type": "part_of",
+      "target": "taiyuan-jun",
+      "begin": 25,
+      "end": 214,
+      "sourceIds": [
+        "hhs-jgz5"
+      ]
+    },
     {
       "type": "part_of",
       "target": "taiyuan",
@@ -52,10 +86,20 @@
       ]
     }
   ],
-  "prominence": 4,
-  "notes": "太原府忻州的县城，在州城东面偏北（《明史·地理志二》：「定襄州東少北」）。坐标取今天的定襄县城（Wikidata Q1197367）。",
+  "notes": "东汉：阳曲县，属太原郡（《郡国志》）。「河千里一曲，縣當其陽，故曰陽曲」（《读史方舆纪要》卷四十引应劭）。郭淮的老家：「太原陽曲人也」，后来「進封陽曲侯」（《三国志·郭淮传》）。这是汉代的县城，「在今忻州定襄縣境」（《读史方舆纪要》卷四十）；东汉末年起往南搬了几次，明代的阳曲县已经在太原府城里。坐标取 CHGIS SYS_ID 95675（阳曲县，-204–214），原注「今山西定襄县晋昌镇」。 明代：太原府忻州的县城，在州城东面偏北（《明史·地理志二》：「定襄州東少北」）。坐标取今天的定襄县城（Wikidata Q1197367）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十三回曹真请郭淮做副都督，「太原陽曲人」。"
+    }
+  ],
   "sources": [
     "wikidata",
-    "mingshi-dili2"
+    "mingshi-dili2",
+    "chgis-cnty",
+    "hhs-jgz5",
+    "fyjy-40",
+    "sgz-26",
+    "sgyy-93"
   ]
 }

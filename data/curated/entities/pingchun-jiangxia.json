@@ -1,0 +1,60 @@
+{
+  "id": "pingchun-jiangxia",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平春",
+      "trad": "平春",
+      "pinyin": "Pingchun",
+      "begin": 79,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 79,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.8896,
+          32.3508
+        ]
+      },
+      "precision": "approx",
+      "sourceIds": [
+        "chgis-cnty"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省信阳市西北"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "jiangxia-jun",
+      "begin": 79,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz4"
+      ]
+    }
+  ],
+  "notes": "江夏郡的侯国（《郡国志》）。79 年汉章帝「封子全爲平春王」（《读史方舆纪要》卷五十）。李通的老家：「江夏平春人也」，在朗陵起兵，196 年前后「舉眾詣太祖于許」，曹操让他守汝南的西边（《三国志·李通传》）。旧城的位置说法不一：《读史方舆纪要》卷五十说在明代信阳州的「州東南」，CHGIS 说在今信阳市西北，这里照 CHGIS。 坐标依据：CHGIS SYS_ID 83158（平春县，79–373）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十八回曹操打张绣、刘表，李通从汝南赶来接应，「江夏平春人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "chgis-cnty",
+    "hhs-jgz4",
+    "fyjy-50",
+    "sgz-18",
+    "sgyy-18"
+  ]
+}

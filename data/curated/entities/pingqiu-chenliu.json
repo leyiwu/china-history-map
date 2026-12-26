@@ -1,0 +1,60 @@
+{
+  "id": "pingqiu-chenliu",
+  "kind": "site",
+  "names": [
+    {
+      "name": "平丘",
+      "trad": "平丘",
+      "pinyin": "Pingqiu",
+      "begin": 25,
+      "end": 280,
+      "level": "县"
+    }
+  ],
+  "states": [
+    {
+      "begin": 25,
+      "end": 280,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.6459,
+          35.0063
+        ]
+      },
+      "precision": "area",
+      "sourceIds": [
+        "wikidata"
+      ]
+    }
+  ],
+  "modern": {
+    "name": "河南省封丘县黄陵镇一带"
+  },
+  "relations": [
+    {
+      "type": "part_of",
+      "target": "chenliu-jun",
+      "begin": 25,
+      "end": 220,
+      "sourceIds": [
+        "hhs-jgz3"
+      ]
+    }
+  ],
+  "notes": "平丘县，属陈留郡，「有臨濟亭，田儋死此」，又「有黃池亭」（《郡国志》），春秋时吴王夫差和晋国争盟主，就在黄池。毛玠的老家：「陳留平丘人也」，他劝曹操「宜奉天子以令不臣」（《三国志·毛玠传》）。旧城只知道远近，「平丘在封丘縣東四十里」（《读史方舆纪要》卷十六引《寰宇记》），所以只当大概方位。 坐标依据：今封丘县黄陵镇（Wikidata Q11178599），和《寰宇记》说的方向、远近相合。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第十回满宠、吕虔一起推荐毛玠，「陳留平邱人」。"
+    }
+  ],
+  "prominence": 4,
+  "sources": [
+    "wikidata",
+    "hhs-jgz3",
+    "sgz-12",
+    "fyjy-16",
+    "sgyy-10"
+  ]
+}
