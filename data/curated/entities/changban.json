@@ -48,6 +48,37 @@
       "alias": true,
       "note": "小说用语",
       "nearby": true
+    },
+    {
+      "name": "长板桥",
+      "trad": "長板橋",
+      "pinyin": "Changbanqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "桥",
+      "alias": true,
+      "note": "就是长坂桥；张飞喝退曹军的地方",
+      "nearby": true
+    },
+    {
+      "name": "长板坡",
+      "trad": "長板坡",
+      "pinyin": "Changbanpo",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "长坂坡的另一种写法"
+    },
+    {
+      "name": "长坂桥",
+      "trad": "長坂橋",
+      "pinyin": "Changbanqiao",
+      "begin": 25,
+      "end": 280,
+      "level": "桥",
+      "alias": true,
+      "note": "张飞喝退曹军的地方，小说正文写作长阪桥",
+      "nearby": true
     }
   ],
   "states": [
@@ -76,6 +107,10 @@
     {
       "book": "三国演义",
       "note": "赵云救阿斗、张飞据水断桥，《三国志》赵云传、张飞传都有记载（「雲身抱弱子」「飛據水斷橋」），小说加以渲染。第四十二回「張翼德大鬧長阪橋」，桥名是小说里的。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第八十一回的诗写作「長板橋邊水逆流」，第五十二回也写「當陽長板」。"
     }
   ],
   "sources": [
@@ -84,6 +119,8 @@
     "sgz-32",
     "sgz-36",
     "sgyy-42",
-    "sgyy-41"
+    "sgyy-41",
+    "sgyy-81",
+    "sgyy-52"
   ]
 }

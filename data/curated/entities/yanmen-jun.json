@@ -19,6 +19,15 @@
       "level": "县",
       "seat": true,
       "note": "《郡国志》首县"
+    },
+    {
+      "name": "代州",
+      "trad": "代州",
+      "pinyin": "Daizhou",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "小说用语；后代的名字"
     }
   ],
   "states": [
@@ -54,8 +63,15 @@
     }
   ],
   "notes": "属**并州**。《郡国志》首县阴馆。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210040（雁门郡，52–212）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第二回张飞打了督邮，刘备辞了官，三个人「往代州投劉恢」。代州是后代的名字，东汉是雁门郡。"
+    }
+  ],
   "sources": [
     "hhs-jgz5",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgyy-2"
   ]
 }

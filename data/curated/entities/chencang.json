@@ -9,6 +9,17 @@
       "begin": 25,
       "end": 280,
       "level": "县"
+    },
+    {
+      "name": "太白岭",
+      "trad": "太白嶺",
+      "pinyin": "Taibailing",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；有小路通祁山",
+      "nearby": true
     }
   ],
   "states": [
@@ -32,8 +43,15 @@
     "name": "陕西宝鸡市东二十里渭水北"
   },
   "notes": "右扶风属县。建兴六年（228 年）冬，诸葛亮「復出散關，圍陳倉」（《三国志·诸葛亮传》）。 坐标依据：CHGIS SYS_ID 70920（陈仓县，-221–315）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第九十七回蜀军的前队说陈仓难打，「不如棄了此城，從太白嶺鳥道出祁山甚便」。"
+    }
+  ],
   "sources": [
     "chgis-cnty",
-    "sgz-35"
+    "sgz-35",
+    "sgyy-97"
   ]
 }

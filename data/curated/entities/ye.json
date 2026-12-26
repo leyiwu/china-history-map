@@ -82,6 +82,26 @@
       "alias": true,
       "note": "邺城南边的河，离城五十里",
       "nearby": true
+    },
+    {
+      "name": "讲武城",
+      "trad": "講武城",
+      "pinyin": "Jiangwucheng",
+      "begin": 25,
+      "end": 280,
+      "level": "城",
+      "alias": true,
+      "note": "小说用语；曹操叫人在城外修七十二座假坟",
+      "nearby": true
+    },
+    {
+      "name": "彰德府",
+      "trad": "彰德府",
+      "pinyin": "Zhangdefu",
+      "begin": 25,
+      "end": 280,
+      "alias": true,
+      "note": "小说用语；后代的名字；东汉是邺和它附近"
     }
   ],
   "states": [
@@ -121,6 +141,10 @@
     {
       "book": "三国演义",
       "note": "第三十二回曹操「退軍於洹水之上，以候袁尚回兵」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第七十八回曹操临死吩咐，在「彰德府講武城外，設立疑塚七十二，勿令後人知吾葬處」。彰德府是后代的名字，就是邺这一带。"
     }
   ],
   "sources": [
@@ -132,6 +156,7 @@
     "sgyy-24",
     "sgz-6",
     "sgyy-32",
-    "tjhz-64"
+    "tjhz-64",
+    "sgyy-78"
   ]
 }

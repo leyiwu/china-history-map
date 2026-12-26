@@ -19,6 +19,17 @@
       "level": "县",
       "seat": true,
       "note": "《郡国志》首县"
+    },
+    {
+      "name": "桂阳岭",
+      "trad": "桂陽嶺",
+      "pinyin": "Guiyangling",
+      "begin": 25,
+      "end": 220,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；陈应、鲍隆是这里的猎户",
+      "nearby": true
     }
   ],
   "states": [
@@ -54,8 +65,15 @@
     }
   ],
   "notes": "属**荆州**。《郡国志》首县郴。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 32836（桂阳郡，58–588）。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五十二回桂阳太守赵范手下的陈应、鲍隆，「都是桂陽嶺山鄉獵戶出身」。"
+    }
+  ],
   "sources": [
     "hhs-jgz4",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgyy-52"
   ]
 }

@@ -9,6 +9,17 @@
       "begin": 25,
       "end": 280,
       "level": "山"
+    },
+    {
+      "name": "米仓山",
+      "trad": "米倉山",
+      "pinyin": "Micangshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；魏军屯粮的山，挨着定军山",
+      "nearby": true
     }
   ],
   "states": [
@@ -29,13 +40,21 @@
       ]
     }
   ],
+  "modern": {
+    "name": "陕西勉县城南"
+  },
   "notes": "据维基百科，在今陕西勉县城南。建安二十四年（219 年）黄忠「於漢中定軍山擊夏侯淵」（《三国志·黄忠传》）。 坐标依据：Wikidata Q838550。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第七十回夏侯尚说米仓山有夏侯渊分兵把守，「那裡正接定軍山」；第七十一回曹操把米仓山的粮草搬到汉水边的北山，后来被蜀军烧了。"
+    }
+  ],
   "sources": [
     "wikidata",
     "zhwiki-dingjunshan",
-    "sgz-36"
-  ],
-  "modern": {
-    "name": "陕西勉县城南"
-  }
+    "sgz-36",
+    "sgyy-70",
+    "sgyy-71"
+  ]
 }

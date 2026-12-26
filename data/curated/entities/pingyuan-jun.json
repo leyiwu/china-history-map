@@ -19,6 +19,15 @@
       "level": "县",
       "seat": true,
       "note": "《郡国志》首县"
+    },
+    {
+      "name": "德州",
+      "trad": "德州",
+      "pinyin": "Dezhou",
+      "begin": 25,
+      "end": 220,
+      "alias": true,
+      "note": "小说用语；后代的名字"
     }
   ],
   "states": [
@@ -54,8 +63,15 @@
     }
   ],
   "notes": "属**青州**。《郡国志》首县平原。地图上的点是郡国治所，不是郡国范围。坐标取 CHGIS 郡级治所点，SYS_ID 210463（平原国，148–205）。CHGIS 这条记录名为「平原国」。",
+  "novelNotes": [
+    {
+      "book": "三国演义",
+      "note": "第五回公孙瓒「路經德州平原縣」，在这里遇到刘备。德州是后代的名字，东汉是平原郡平原县。"
+    }
+  ],
   "sources": [
     "hhs-jgz4",
-    "chgis-pref-pts"
+    "chgis-pref-pts",
+    "sgyy-5"
   ]
 }

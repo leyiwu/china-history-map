@@ -22,6 +22,28 @@
       "nearby": true
     },
     {
+      "name": "博陵渡",
+      "trad": "博陵渡",
+      "pinyin": "Bolingdu",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "小说用语；白河的渡口，张飞在这里截曹仁",
+      "nearby": true
+    },
+    {
+      "name": "博陵渡口",
+      "trad": "博陵渡口",
+      "pinyin": "Bolingdukou",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "就是博陵渡",
+      "nearby": true
+    },
+    {
       "name": "新野",
       "trad": "新野",
       "pinyin": "Xinye",
@@ -92,6 +114,10 @@
     {
       "book": "三国演义",
       "note": "第四十回糜芳、刘封带兵在「新野城外三十里鵲尾坡」布疑兵。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第四十回诸葛亮水淹曹仁，叫张飞「去博陵渡口埋伏」。博陵渡是小说用语；博陵郡在河北，和这里没有关系。"
     }
   ],
   "sources": [

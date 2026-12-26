@@ -20,6 +20,17 @@
       "note": "小说里的写法"
     },
     {
+      "name": "西津渡口",
+      "trad": "西津渡口",
+      "pinyin": "Xijindukou",
+      "begin": 25,
+      "end": 280,
+      "level": "渡口",
+      "alias": true,
+      "note": "小说用语；严白虎在这里挡孙策",
+      "nearby": true
+    },
+    {
       "name": "杭州",
       "trad": "杭州",
       "pinyin": "Hangzhou",
@@ -149,6 +160,10 @@
     {
       "book": "三国演义",
       "note": "第二回孙坚在钱塘追杀海贼。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第十五回孙策渡江去打会稽，「嚴白虎聚寇，分布於西津渡口」，被程普打败。西津渡口是小说用语。"
     }
   ],
   "sources": [
@@ -163,6 +178,7 @@
     "chgis-cnty",
     "sgz-55",
     "sgz-46",
-    "sgyy-2"
+    "sgyy-2",
+    "sgyy-15"
   ]
 }

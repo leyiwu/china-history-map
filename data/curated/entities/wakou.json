@@ -62,6 +62,61 @@
       "alias": true,
       "note": "张郃和张飞对峙的地方",
       "nearby": true
+    },
+    {
+      "name": "宕渠山",
+      "trad": "宕渠山",
+      "pinyin": "Dangqushan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；张郃扎营的山",
+      "nearby": true
+    },
+    {
+      "name": "宕渠寨",
+      "trad": "宕渠寨",
+      "pinyin": "Dangquzhai",
+      "begin": 25,
+      "end": 280,
+      "level": "营寨",
+      "alias": true,
+      "note": "小说用语；张郃的三座寨子之一",
+      "nearby": true
+    },
+    {
+      "name": "蒙头寨",
+      "trad": "蒙頭寨",
+      "pinyin": "Mengtouzhai",
+      "begin": 25,
+      "end": 280,
+      "level": "营寨",
+      "alias": true,
+      "note": "小说用语；张郃的三座寨子之一",
+      "nearby": true
+    },
+    {
+      "name": "荡石寨",
+      "trad": "蕩石寨",
+      "pinyin": "Dangshizhai",
+      "begin": 25,
+      "end": 280,
+      "level": "营寨",
+      "alias": true,
+      "note": "小说用语；张郃的三座寨子之一",
+      "nearby": true
+    },
+    {
+      "name": "梓潼山",
+      "trad": "梓潼山",
+      "pinyin": "Zitongshan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "小说用语；从这里的小路能绕到瓦口关背后",
+      "nearby": true
     }
   ],
   "states": [
@@ -94,6 +149,14 @@
     {
       "book": "三国演义",
       "note": "第七十回张郃分三处扎营：宕渠寨、蒙头寨、荡石寨。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第七十回张郃的兵「各傍山險：一名宕渠寨，一名蒙頭寨，一名蕩石寨」，张飞把他赶到宕渠山，他守着三座寨子不出来。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第七十回几个要回汉中的百姓告诉张飞，「從梓潼山小路，卻是瓦口關背後」，张飞从这里抄到张郃背后，拿下瓦口关。"
     }
   ],
   "sources": [

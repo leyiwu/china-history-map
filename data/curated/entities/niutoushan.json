@@ -20,6 +20,28 @@
       "alias": true,
       "note": "姜维在这里筑了两座城",
       "nearby": true
+    },
+    {
+      "name": "曲山",
+      "trad": "麴山",
+      "pinyin": "Qushan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "麴山的另一种写法；姜维叫人在这里筑了两座城",
+      "nearby": true
+    },
+    {
+      "name": "麹山",
+      "trad": "麴山",
+      "pinyin": "Qushan",
+      "begin": 25,
+      "end": 280,
+      "level": "山",
+      "alias": true,
+      "note": "麴山的另一种写法",
+      "nearby": true
     }
   ],
   "states": [],
@@ -28,6 +50,10 @@
     {
       "book": "三国演义",
       "note": "第一百七回「姜維兵敗牛頭山」。"
+    },
+    {
+      "book": "三国演义",
+      "note": "第一百七回写作「麴山」，姜维叫人在山下筑两座城。"
     }
   ],
   "sources": [
