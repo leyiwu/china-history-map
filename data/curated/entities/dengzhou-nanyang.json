@@ -11,6 +11,14 @@
       "level": "县"
     },
     {
+      "name": "穰县",
+      "trad": "穰縣",
+      "pinyin": "Rangxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "穰城",
       "trad": "穰城",
       "pinyin": "Rangcheng",

@@ -11,6 +11,14 @@
       "level": "县"
     },
     {
+      "name": "梁县",
+      "trad": "梁縣",
+      "pinyin": "Liangxian",
+      "begin": 25,
+      "end": 280,
+      "alias": true
+    },
+    {
       "name": "梁东",
       "trad": "梁東",
       "pinyin": "Liangdong",
